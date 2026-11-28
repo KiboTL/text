@@ -78,8 +78,8 @@
 {"id":"task_target:138300966293210624","en":"Follow Xiaoyu","ru":"Следовать за Сяоюй"}
 {"id":"task_target:138300970588176896","en":"Talk to the girl bound by the Thread of Fate","ru":"Поговорить с девушкой, связанной Нитью судьбы"}
 {"id":"task_target:138300970588177920","en":"Talk to the girl bound by the Thread of Fate","ru":"Поговорить с девушкой, связанной Нитью судьбы"}
-{"id":"task_target:138300974883144192","en":"Talk to Sheriff Shilolo","ru":"Поговорить с шерифом Шилоло"}
-{"id":"task_target:138300974883145216","en":"Talk to Sheriff Shilolo","ru":"Поговорить с шерифом Шилоло"}
+{"id":"task_target:138300974883144192","en":"Talk to Sheriff Shiroro","ru":"Поговорить с шерифом Сироро"}
+{"id":"task_target:138300974883145216","en":"Talk to Sheriff Shiroro","ru":"Поговорить с шерифом Сироро"}
 {"id":"task_target:138300979178111488","en":"Find Avina","ru":"Найти Авину"}
 {"id":"task_target:138300979178112512","en":"Find Avina","ru":"Найти Авину"}
 {"id":"task_target:138300983473078784","en":"Find Avina","ru":"Найти Авину"}
@@ -160,7 +160,7 @@
 {"id":"task_target:138727886042433024","en":"Hide","ru":"Спрятаться"}
 {"id":"task_target:138727890337399296","en":"Find Abby","ru":"Найти Эбби"}
 {"id":"task_target:138727890337400320","en":"Find Abby","ru":"Найти Эбби"}
-{"id":"task_target:138727894632366592","en":"Go to Captain Ral","ru":"Навестить капитана Рала"}
+{"id":"task_target:138727894632366592","en":"Go to Captain Ral","ru":"Навестить капитана Раля"}
 {"id":"task_target:138727894632367616","en":"Rehabilitation training","ru":"Реабилитация"}
 {"id":"task_target:138727898927333888","en":"Fill Abby's belly","ru":"Накормить Эбби"}
 {"id":"task_target:138727898927334912","en":"Talk to Granny Luma","ru":"Поговорить с бабушкой Лумой"}
@@ -2398,7 +2398,7 @@
 {"id":"task_target:91483670988194304","en":"Talk to Katalua","ru":"Поговорить с Каталуа"}
 {"id":"task_target:91483670988195328","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:91483675283161600","en":"Follow Tiffy and Nono to make the delivery","ru":"Последовать за Тиффи и Ноно, чтобы доставить груз"}
-{"id":"task_target:91483679578128896","en":"Search for Pu-chan","ru":"Найти Пучaна"}
+{"id":"task_target:91483679578128896","en":"Search for Pu-chan","ru":"Найти Пучана"}
 {"id":"task_target:91484096189956608","en":"Faridah's Commission","ru":"Поручение Фариды"}
 {"id":"task_target:91484096189957632","en":"Faridah's Commission","ru":"Поручение Фариды"}
 {"id":"task_target:91484100484923904","en":"Find a way to help Mitty","ru":"Найти способ помочь Митти"}
@@ -2425,8 +2425,8 @@
 {"id":"task_target:91487124141901312","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:91487128436867584","en":"Approach the Folimelus","ru":"Подойти к Фолимелусу"}
 {"id":"task_target:91487128436868608","en":"Greet","ru":"Поприветствовать"}
-{"id":"task_target:91487532163793408","en":"Search for Pu-chan","ru":"Найти Пучaна"}
-{"id":"task_target:91487536458760704","en":"Protect Pu-chan","ru":"Защитить Пучaна"}
+{"id":"task_target:91487532163793408","en":"Search for Pu-chan","ru":"Найти Пучана"}
+{"id":"task_target:91487536458760704","en":"Protect Pu-chan","ru":"Защитить Пучана"}
 {"id":"task_target:91487540753728000","en":"Defeat the Dire Beasts","ru":"Победить лютых зверей"}
 {"id":"task_target:91487545048695296","en":"Ride Kinglaraga to make the delivery","ru":"Доставить груз верхом на Кинглага"}
 {"id":"task_target:91487545048696320","en":"Ride Kinglaraga","ru":"Сесть на Кинглага"}
@@ -2539,7 +2539,7 @@
 {"id":"task_target:92773492616857088","en":"Investigate the tracks","ru":"Изучить следы"}
 {"id":"task_target:92773496911823360","en":"Investigate the traces","ru":"Изучить следы"}
 {"id":"task_target:92773496911824384","en":"Investigate the traces","ru":"Изучить следы"}
-{"id":"task_target:92773501206790656","en":"Find the Fennwolf","ru":"Найти Феннвольфа"}
+{"id":"task_target:92773501206790656","en":"Find the Luporime","ru":"Найти Инееволка"}
 {"id":"task_target:92773501206791680","en":"Talk","ru":"Говорить"}
 {"id":"task_target:92773505501757952","en":"Rescue the Cabbird","ru":"Спасти Капустокрыла"}
 {"id":"task_target:927735097967247872","en":"Get to the bottom of this","ru":"Докопаться до истины"}
@@ -2789,7 +2789,7 @@
 {"id":"task_target:92779028829701632","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:92779033124667904","en":"Obtain Wimbles","ru":"Получить вимбели"}
 {"id":"task_target:92779033124668928","en":"Gather","ru":"Собрать"}
-{"id":"task_target:92779037419635200","en":"Go see the villagers gathering Hallucion Powder","ru":"Сходить посмотреть на сельчан, собирающих Порошок галлюциона"}
+{"id":"task_target:92779037419635200","en":"Go see the villagers gathering Lepidelic Dust","ru":"Сходить посмотреть на сельчан, собирающих Пыльцу Лепиделика"}
 {"id":"task_target:92779037419636224","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:927790417146020352","en":"Check on the villagers gathering Pure Crystal","ru":"Проведать сельчан, собирающих Чистый кристалл"}
 {"id":"task_target:92779041714602496","en":"Go see the villagers gathering Pure Water","ru":"Сходить посмотреть на сельчан, собирающих чистую воду"}
@@ -2804,7 +2804,7 @@
 {"id":"task_target:92779488391201280","en":"Talk to Metsa","ru":"Поговорить с Метсой"}
 {"id":"task_target:92779492686168576","en":"Pour in the materials","ru":"Влить материалы"}
 {"id":"task_target:92779492686169600","en":"Pour materials","ru":"Влить материалы"}
-{"id":"task_target:92779492686170112","en":"Pour 1 Wimble, 1 Hallucion Powder, 1 Pure Crystal, 1 Pure Water, and 1 Crimson Heat Soil onto the Yggdrasil sapling","ru":"Влить в саженец Иггдрасиля вимбель (1 шт.), Порошок галлюциона (1 шт.), Чистый кристалл (1 шт.), Чистую воду (1 шт.) и красную жгучую землю (1 шт.)"}
+{"id":"task_target:92779492686170112","en":"Pour 1 Wimble, 1 Lepidelic Dust, 1 Pure Crystal, 1 Pure Water, and 1 Crimson Heat Soil onto the Yggdrasil sapling","ru":"Влить в саженец Иггдрасиля вимбель (1 шт.), Пыльцу Лепиделика (1 шт.), Чистый кристалл (1 шт.), Чистую воду (1 шт.) и красную жгучую землю (1 шт.)"}
 {"id":"task_target:92779496981135872","en":"Talk to Metsa","ru":"Поговорить с Метсой"}
 {"id":"task_target:92779496981136896","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:936308157632741888","en":"Head to the village gate","ru":"Направиться к воротам деревни"}
@@ -2828,7 +2828,7 @@
 {"id":"task_target:9363496856715776","en":"Investigate the traces","ru":"Осмотреть следы"}
 {"id":"task_target:9363496856716800","en":"Investigate","ru":"Осмотреть"}
 {"id":"task_target:9363501151683072","en":"Head to Mistveil Forest","ru":"Направиться в Туманный лес"}
-{"id":"task_target:9363505446650368","en":"Defeat Hallusion","ru":"Победить Халлюсиона"}
+{"id":"task_target:9363505446650368","en":"Defeat Lepidelic","ru":"Победить Лепиделика"}
 {"id":"task_target:9363505446651392","en":"Battle","ru":"Бой"}
 {"id":"task_target:93635097416172032","en":"Escort Penny back to the village","ru":"Доставить Пенни в деревню"}
 {"id":"task_target:93635097416173056","en":"Escort","ru":"Сопроводить"}

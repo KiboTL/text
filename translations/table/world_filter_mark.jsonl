@@ -106,9 +106,9 @@
 {"id":"world_filter_mark:4299343867674880","en":"Fielock","ru":"Филок"}
 {"id":"world_filter_mark:4299343867677440","en":"An exceptionally powerful Kibo awaits the Starborn's challenge.","ru":"Необычайно сильная особь кибо ждёт вызова от Звездорождённого."}
 {"id":"world_filter_mark:4303561525559552","en":"Howling Plains Lumberyard","ru":"Лесопилка Воющих равнин"}
-{"id":"world_filter_mark:4303561525562112","en":"A field lumberyard. Once built, it grants a buff to the Farm's orchard.","ru":"Лесопилка на просторах. После постройки даёт усиление фруктовому саду на Ферме."}
+{"id":"world_filter_mark:4303561525562112","en":"A field lumberyard. Once built, it grants a buff to the Farm's orchard.","ru":"Лесопилка на просторах. После постройки даёт усиление плодовому саду на Ферме."}
 {"id":"world_filter_mark:4303565820526848","en":"Mistveil Forest Lumberyard","ru":"Лесопилка Туманного леса"}
-{"id":"world_filter_mark:4303565820529408","en":"A field lumberyard. Once built, it grants a buff to the Farm's orchard.","ru":"Лесопилка на просторах. После постройки даёт усиление фруктовому саду на Ферме."}
+{"id":"world_filter_mark:4303565820529408","en":"A field lumberyard. Once built, it grants a buff to the Farm's orchard.","ru":"Лесопилка на просторах. После постройки даёт усиление плодовому саду на Ферме."}
 {"id":"world_filter_mark:4303570115494144","en":"Howling Plains Mine","ru":"Шахта Воющих равнин"}
 {"id":"world_filter_mark:4303570115496704","en":"A field mine. Once built, it grants a buff to the Farm's windcopper mine.","ru":"Шахта на просторах. После постройки даёт усиление медной шахте ветра на Ферме."}
 {"id":"world_filter_mark:4303574410461440","en":"Windward Forest Mine","ru":"Шахта Леса Ветров"}
@@ -126,13 +126,13 @@
 {"id":"world_filter_mark:4303621655101696","en":"Shadowblight Cliff Feeding Ground","ru":"Кормушка Утёса Теневой скверны"}
 {"id":"world_filter_mark:4303621655104256","en":"A field feeding ground. Once built, it grants a buff to the Farm's feeding ground.","ru":"Кормушка на просторах. После постройки даёт усиление кормушке на Ферме."}
 {"id":"world_filter_mark:4303625950068992","en":"Mistveil Forest Gathering Hut","ru":"Собирательская хижина Туманного леса"}
-{"id":"world_filter_mark:4303625950071552","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление фруктовому саду на Ферме."}
+{"id":"world_filter_mark:4303625950071552","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление плодовому саду на Ферме."}
 {"id":"world_filter_mark:4303630245036288","en":"Hawk Range Gathering Hut","ru":"Собирательская хижина Ястребиного хребта"}
-{"id":"world_filter_mark:4303630245038848","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление фруктовому саду на Ферме."}
+{"id":"world_filter_mark:4303630245038848","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление плодовому саду на Ферме."}
 {"id":"world_filter_mark:4303634540003584","en":"Windward Forest Gathering Hut","ru":"Собирательская хижина Леса Ветров"}
-{"id":"world_filter_mark:4303634540006144","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление фруктовому саду на Ферме."}
+{"id":"world_filter_mark:4303634540006144","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление плодовому саду на Ферме."}
 {"id":"world_filter_mark:4303638834970880","en":"Shadowblight Cliff Gathering Hut","ru":"Собирательская хижина Утёса Теневой скверны"}
-{"id":"world_filter_mark:4303638834973440","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление фруктовому саду на Ферме."}
+{"id":"world_filter_mark:4303638834973440","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление плодовому саду на Ферме."}
 {"id":"world_filter_mark:4303643129938176","en":"Windward Forest Elemental Altar","ru":"Элементальный алтарь Леса Ветров"}
 {"id":"world_filter_mark:4303643129940736","en":"A mysterious altar. Once built, it grants a buff to the Farm's Elemental Altar.","ru":"Таинственный алтарь. После постройки даёт усиление Элементальному алтарю на Ферме."}
 {"id":"world_filter_mark:4303647424905472","en":"Mistveil Forest Elemental Altar","ru":"Элементальный алтарь Туманного леса"}
@@ -234,7 +234,7 @@
 {"id":"world_filter_mark:4342263475863808","en":"Gourmank","ru":"Гурманк"}
 {"id":"world_filter_mark:4342263475866368","en":"An exceptionally powerful Kibo awaits the Starborn's challenge.","ru":"Необычайно сильная особь кибо ждёт вызова от Звездорождённого."}
 {"id":"world_filter_mark:4346511198519552","en":"Harvest Valley Lumberyard","ru":"Лесопилка Долины Урожая"}
-{"id":"world_filter_mark:4346511198522112","en":"A field lumberyard. Once built, it grants a buff to the Farm's orchard.","ru":"Лесопилка на просторах. После постройки даёт усиление фруктовому саду на Ферме."}
+{"id":"world_filter_mark:4346511198522112","en":"A field lumberyard. Once built, it grants a buff to the Farm's orchard.","ru":"Лесопилка на просторах. После постройки даёт усиление плодовому саду на Ферме."}
 {"id":"world_filter_mark:4346515493486848","en":"Melt Lake Quarry","ru":"Каменоломня Озера Мелт-Лейк"}
 {"id":"world_filter_mark:4346515493489408","en":"A quarry in the field. Building it grants a buff to the farm's Mirror Iron mining site.","ru":"Каменоломня в открытом мире. После постройки даёт усиление на шахту зеркального железа фермы."}
 {"id":"world_filter_mark:4346519788454144","en":"Melt Lake Mining Site","ru":"Рудник Озера Мелт-Лейк"}
@@ -244,7 +244,7 @@
 {"id":"world_filter_mark:4346532673356032","en":"Harvest Valley Feeding Ground","ru":"Кормушка Долины Урожая"}
 {"id":"world_filter_mark:4346532673358592","en":"A field feeding ground. Once built, it grants a buff to the Farm's feeding ground.","ru":"Кормушка на просторах. После постройки даёт усиление кормушке на Ферме."}
 {"id":"world_filter_mark:4346541263290624","en":"Harvest Valley Gathering Cabin","ru":"Хижина сбора Долины Урожая"}
-{"id":"world_filter_mark:4346541263293184","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление фруктовому саду на Ферме."}
+{"id":"world_filter_mark:4346541263293184","en":"A field gathering hut. Once built, it grants a buff to the Farm's orchard.","ru":"Собирательская хижина на просторах. После постройки даёт усиление плодовому саду на Ферме."}
 {"id":"world_filter_mark:4346545558257920","en":"Fishing Spot: Harvest Lake","ru":"Рыбное место: озеро Харвест"}
 {"id":"world_filter_mark:4346545558260480","en":"A lake in Harvest Valley. Its water is well suited to irrigating farmland and is an extremely important water source for farmers. Various fish live on the lakebed, and during the farming off-season farmers are often seen fishing here.","ru":"Озеро в Долине Урожая. Вода в нём подходит для орошения полей и служит крайне важным источником воды для фермеров. На дне обитает множество рыб, а в межсезонье здесь часто можно увидеть фермеров с удочкой."}
 {"id":"world_filter_mark:4346549853225216","en":"Fishing Spot: Melt Lake","ru":"Рыбное место: Озеро Мелт-Лейк"}
@@ -258,7 +258,7 @@
 {"id":"world_filter_mark:4346567033094400","en":"Melt Lake Elemental Altar","ru":"Элементальный алтарь Озера Мелт-Лейк"}
 {"id":"world_filter_mark:4346567033096960","en":"A mysterious altar. Once built, it grants a buff to the Farm's Elemental Altar.","ru":"Таинственный алтарь. После постройки даёт усиление Элементальному алтарю на Ферме."}
 {"id":"world_filter_mark:4346571328061696","en":"Trailwood Forest Lumberyard","ru":"Лесопилка Леса Затерянных Троп"}
-{"id":"world_filter_mark:4346571328064256","en":"A field lumberyard. Once built, it grants a buff to the Farm's orchard.","ru":"Лесопилка на просторах. После постройки даёт усиление фруктовому саду на Ферме."}
+{"id":"world_filter_mark:4346571328064256","en":"A field lumberyard. Once built, it grants a buff to the Farm's orchard.","ru":"Лесопилка на просторах. После постройки даёт усиление плодовому саду на Ферме."}
 {"id":"world_filter_mark:4346575623028992","en":"Harvest Valley Mining Site","ru":"Рудник Долины Урожая"}
 {"id":"world_filter_mark:4346575623031552","en":"A mining site in the field. Building it grants a buff to the farm's Mirror Iron mining site.","ru":"Рудник в открытом мире. После постройки даёт усиление на шахту зеркального железа фермы."}
 {"id":"world_filter_mark:4346579917996288","en":"Trailwood Forest Mining Site","ru":"Рудник Леса Затерянных Троп"}

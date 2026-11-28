@@ -4,8 +4,8 @@
 {"id":"game_events_cul_status:42958262895360","en":"Increases Bond Points gained by 40%.","ru":"Повышает получаемые очки связи на 40%."}
 {"id":"game_events_cul_status:42962557862400","en":"Terara's Inspiration","ru":"Воодушевление Терары"}
 {"id":"game_events_cul_status:42962557862656","en":"Increases Stamina recovery by 15%.","ru":"Повышает восстановление выносливости на 15%."}
-{"id":"game_events_cul_status:42966852829696","en":"Symphoria's Admonition","ru":"Наставление Симфории"}
-{"id":"game_events_cul_status:42966852829952","en":"Reduces the chance of \"Groping in the Dark\" during training by 8%.","ru":"Снижает вероятность «Поиска в потёмках» во время тренировки на 8%."}
+{"id":"game_events_cul_status:42966852829696","en":"Symphoria's Guidance","ru":"Наставление Симфории"}
+{"id":"game_events_cul_status:42966852829952","en":"Reduces the chance of a \"Trial and Error\" training result by 8%.","ru":"На 8% снижает вероятность получить «Пробы и ошибки» во время тренировки."}
 {"id":"game_events_cul_status:42971147796992","en":"Maple's Company","ru":"Поддержка Мейпл"}
 {"id":"game_events_cul_status:42971147797248","en":"Reduces Stamina consumed when training with Maple by 10%.","ru":"Снижает расход выносливости при тренировке с Мейпл на 10%."}
 {"id":"game_events_cul_status:42975442764288","en":"Komugi's Support I","ru":"Поддержка Комуги I"}
@@ -22,8 +22,8 @@
 {"id":"game_events_cul_status:42996917601024","en":"Increases stats gained from trials by 15%.","ru":"Повышает характеристики, получаемые в испытаниях, на 15%."}
 {"id":"game_events_cul_status:43001212568064","en":"Henrietta's Assistance","ru":"Содействие Генриетты"}
 {"id":"game_events_cul_status:43001212568320","en":"Increases Stamina recovery by 10%.","ru":"Повышает восстановление выносливости на 10%."}
-{"id":"game_events_cul_status:43005507535360","en":"Cuicui's Assistance","ru":"Помощь Сяоцуй"}
-{"id":"game_events_cul_status:43005507535616","en":"Reduces the chance of \"Groping in the Dark\" during training by 6%.","ru":"Снижает вероятность «Поиска в потёмках» во время тренировки на 6%."}
+{"id":"game_events_cul_status:43005507535360","en":"Xiaocui's Help","ru":"Помощь Сяоцуй"}
+{"id":"game_events_cul_status:43005507535616","en":"Reduces the chance of a \"Trial and Error\" training result by 6%.","ru":"На 6% снижает вероятность получить «Пробы и ошибки» во время тренировки."}
 {"id":"game_events_cul_status:43009802502656","en":"Julian's Assistance","ru":"Помощь Джулиана"}
 {"id":"game_events_cul_status:43009802502912","en":"Stamina consumed while training with Julian is 8%reduced.","ru":"Выносливость, расходуемая при тренировке с Джулианом, 8%снижена."}
 {"id":"game_events_cul_status:43014097469952","en":"Starmy's Assistance","ru":"Помощь Старми"}
@@ -33,7 +33,7 @@
 {"id":"game_events_cul_status:43022687404544","en":"Otamit's Cooperation","ru":"Содействие Отамита"}
 {"id":"game_events_cul_status:43022687404800","en":"Stats gained while exploring increased by 10%.","ru":"Характеристики, получаемые во время странствий, увеличены на 10%."}
 {"id":"game_events_cul_status:43026982371840","en":"Frogremi's Cooperation","ru":"Содействие Фрогреми"}
-{"id":"game_events_cul_status:43026982372096","en":"Reduces the chance of \"Groping in the Dark\" during training by 4%.","ru":"Снижает вероятность «Поиска в потёмках» во время тренировки на 4%."}
+{"id":"game_events_cul_status:43026982372096","en":"Reduces the chance of a \"Trial and Error\" training result by 4%.","ru":"На 4% снижает вероятность получить «Пробы и ошибки» во время тренировки."}
 {"id":"game_events_cul_status:43031277339136","en":"Heavyro's Cooperation","ru":"Содействие Хэвиро"}
 {"id":"game_events_cul_status:43031277339392","en":"Stamina consumed when training with Heavyro decreased by 5%.","ru":"Выносливость, расходуемая при тренировке с Хэвиро, снижена на 5%."}
 {"id":"game_events_cul_status:43035572306432","en":"Contemplation: Courage","ru":"Размышление: отвага"}
@@ -77,7 +77,7 @@
 {"id":"game_events_cul_status:43117176685056","en":"Easy Victory","ru":"Лёгкая победа"}
 {"id":"game_events_cul_status:43117176685312","en":"After enduring the haunted house trial, Xiaoyu grew more confident. Courage gained during training increases by 30%.","ru":"Пройдя испытание в доме с привидениями, Сяоюй стала увереннее в себе. Смелость, получаемая на тренировках, повышается на 30%."}
 {"id":"game_events_cul_status:43121471652352","en":"Trembling All Over","ru":"Дрожь всем телом"}
-{"id":"game_events_cul_status:43121471652608","en":"Xiaoyu is trembling in the Starborn's arms... The chance of Groping in the Dark during training increases by 10%.","ru":"Сяоюй дрожит в руках Звездорождённого… Шанс «Поиска в потёмках» на тренировках повышается на 10%."}
+{"id":"game_events_cul_status:43121471652608","en":"Xiaoyu is trembling in the Starborn's arms… The chance of a \"Trial and Error\" training result increases by 10%.","ru":"Сяоюй дрожит в руках Звездорождённого… Вероятность результата «Пробы и ошибки» на тренировке повышается на 10%."}
 {"id":"game_events_cul_status:43125766619648","en":"Combat Training: Insight","ru":"Боевая тренировка: проницательность"}
 {"id":"game_events_cul_status:43125766619904","en":"After this valuable combat experience, Xiaoyu advanced a step in her training. Insight gained during training increases by 10%.","ru":"После этого ценного боевого опыта Сяоюй продвинулась в тренировках. Проницательность, получаемая на тренировках, повышается на 10%."}
 {"id":"game_events_cul_status:43130061586944","en":"Combat Training: Courage","ru":"Боевая тренировка: смелость"}

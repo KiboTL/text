@@ -128,7 +128,7 @@
 {"id":"world_text:2576993322631430400","en":"With the Immortal Fox's blessing,\nXiaobao is sure to come home safe...","ru":"С благословением Бессмертной лисы\nСяобао наверняка вернётся домой невредимым..."}
 {"id":"world_text:2576993326926397696","en":"Puu...","ru":"Пуу..."}
 {"id":"world_text:2576993331221364992","en":"Hm, did a fox just run past...?","ru":"М, кажется, тут только что пробежала лиса...?"}
-{"id":"world_text:2576993335516332288","en":"Whoa! Kibo the fox, you scared me!","ru":"Ух! Кибo-лиса, ты меня напугала!"}
+{"id":"world_text:2576993335516332288","en":"Whoa! Kibo the fox, you scared me!","ru":"Ух! Кибо-лиса, ты меня напугала!"}
 {"id":"world_text:2576993339811299584","en":"A fox? So the rumor about an Immortal Fox in the camp is actually true?","ru":"Лиса? Значит, слухи о Бессмертной лисе в лагере и правда не врут?"}
 {"id":"world_text:2576993344106266880","en":"The air is cold and dry. Be careful with fire.\nAll units, take your posts and stand ready, weapons at hand!","ru":"Воздух холодный и сухой. С огнём будьте осторожны.\nВсем отрядам занять посты и быть наготове, оружие держать под рукой!"}
 {"id":"world_text:2576993348401234176","en":"We're on high alert! Don't wander around!","ru":"Полная боевая готовность! Не разгуливайте без дела!"}
@@ -166,7 +166,7 @@
 {"id":"world_text:30075083288477952","en":"Take action, take action...","ru":"Действуй, действуй..."}
 {"id":"world_text:30075512785207552","en":"Every kibo needs to be cared for carefully...","ru":"За каждым кибо нужно тщательно ухаживать..."}
 {"id":"world_text:30075942281937152","en":"Hello. Is there anything I can help with?","ru":"Здравствуйте. Нужна какая-нибудь помощь?"}
-{"id":"world_text:30076371778666752","en":"Conversation... I have to be ready for it at all times. ...Wait—eek! Y-you're talking to me? Um, h-hello, w-welcome... Ugh, I knew I shouldn't have...","ru":"Разговор... надо быть к нему готовой в любой момент. ...Ой—ах! Т-ты со мной говоришь? Э-э, п-привет, д-добро пожаловать... У-у, зря я вообще начала..."}
+{"id":"world_text:30076371778666752","en":"Conversation... I have to be ready for it at all times. ...Wait—eek! Y-you're talking to me? Um, h-hello, w-welcome... Ugh, I knew I shouldn't have...","ru":"Разговор… Надо быть готовой заговорить в любой момент. Ой! Т-ты со мной говоришь? Эм, п-привет, д-добро пожаловать… У-у, нет, лучше не буду…"}
 {"id":"world_text:30076801275396352","en":"Haha, this place feels nice.","ru":"Ха-ха, здесь славно."}
 {"id":"world_text:30077230772125952","en":"I'm the most useful person in this village. If you ever need anything, just call on me!","ru":"Я самый полезный в этой деревне. Если что понадобится, только позови!"}
 {"id":"world_text:30077660268855552","en":"When I'm free, I often come here and wander around...","ru":"На досуге я частенько прихожу сюда побродить..."}
@@ -385,7 +385,7 @@
 {"id":"world_text:4312520827339008","en":"Regardless, we must fulfill our duty as gatekeepers to the very end.","ru":"Как бы то ни было, мы должны исполнять обязанности привратников до самого конца."}
 {"id":"world_text:4312525122306304","en":"Right. And if things really go bad, let's take this whole gate with us. Then at least we won't feel lonely.","ru":"Точно. А если станет совсем худо, давай утащим с собой эти ворота целиком. Так нам хотя бы не будет одиноко."}
 {"id":"world_text:4312529417273600","en":"What nonsense are you muttering about? It's not like we're never coming back, you know?","ru":"Что ты бормочешь глупости? Мы ведь не навсегда уходим, так?"}
-{"id":"world_text:4312533712240896","en":"Captain Ral! We don't want to leave this village!","ru":"Капитан Рал! Мы не хотим покидать эту деревню!"}
+{"id":"world_text:4312533712240896","en":"Captain Ral! We don't want to leave this village!","ru":"Капитан Раль! Мы не хотим покидать эту деревню!"}
 {"id":"world_text:4312538007208192","en":"That's right! Fleeing without a fight? All our training up to now would be wasted!","ru":"Именно! Убегать, не сразившись? Все наши тренировки пойдут прахом!"}
 {"id":"world_text:4312542302175488","en":"I understand how you feel. If you want to fight, I won't stop you.","ru":"Я понимаю ваши чувства. Если вы хотите сражаться, я вас не остановлю."}
 {"id":"world_text:4312546597142784","en":"Is that really all right with you, Captain?","ru":"Капитан, вы уверены, что так будет правильно?"}
@@ -613,7 +613,7 @@
 {"id":"world_text:455348215064035584","en":"Regardless, we've got to do our duty as gatekeepers to the very end.","ru":"Как бы то ни было, мы должны исполнять обязанности привратников до самого конца."}
 {"id":"world_text:455348219359002880","en":"Right. If things really go bad, let's just take the whole gate with us. That way it won't be so lonely.","ru":"Точно. Если совсем припрёт, заберём ворота целиком. Так будет не так одиноко."}
 {"id":"world_text:455348223653970176","en":"What nonsense are you muttering about? It's not like we're never coming back, you know?","ru":"Что за глупости ты бормочешь? Мы же не навсегда уходим, верно?"}
-{"id":"world_text:455348227948937472","en":"Captain Ral! We don't want to leave this village!","ru":"Капитан Рал! Мы не хотим покидать эту деревню!"}
+{"id":"world_text:455348227948937472","en":"Captain Ral! We don't want to leave this village!","ru":"Капитан Раль! Мы не хотим покидать эту деревню!"}
 {"id":"world_text:455348232243904768","en":"That's right! Running away without even fighting. All our training up to now will be for nothing!","ru":"Верно! Убегать, даже не сразившись. Все наши тренировки пойдут прахом!"}
 {"id":"world_text:455348236538872064","en":"I understand how you feel. If you say you want to fight, I won't stop you.","ru":"Я понимаю ваши чувства. Если вы хотите сражаться, я не стану вас останавливать."}
 {"id":"world_text:455348240833839360","en":"Captain, are you all right with that?","ru":"Капитан, вы уверены, что так можно?"}

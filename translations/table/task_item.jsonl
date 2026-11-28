@@ -104,7 +104,7 @@
 {"id":"task_item:1932851247318784","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1932855542284544","en":"Deluxe Snack Set","ru":"Набор роскошных лакомств"}
 {"id":"task_item:1932855542284800","en":"A snack set packed to bursting.","ru":"Набор лакомств, набитый до отвала."}
-{"id":"task_item:1932855542285056","en":"Judging by the label on top, it seems to have originally been prepared for Pu-chan.","ru":"Судя по этикетке сверху, изначально его приготовили для Пучaна."}
+{"id":"task_item:1932855542285056","en":"Judging by the label on top, it seems to have originally been prepared for Pu-chan.","ru":"Судя по этикетке сверху, изначально его приготовили для Пучана."}
 {"id":"task_item:1932855542286080","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1932859837251840","en":"Package","ru":"Посылка"}
 {"id":"task_item:1932859837252096","en":"A package the Village Chief ordered from the general store.","ru":"Посылка, которую Староста заказал в лавке товаров."}
@@ -566,8 +566,8 @@
 {"id":"task_item:1933349463523840","en":"A freshly picked moonberry fruit.","ru":"Свежесобранный плод лунной ягоды."}
 {"id":"task_item:1933349463524096","en":"A freshly picked moonberry fruit.\nIts crescent-shaped seed gives off a rich fragrance, and Wingfolk traditional medicine holds that it has special healing properties.","ru":"Свежесобранный плод лунной ягоды.\nЕго семя в форме полумесяца источает насыщенный аромат, и в традиционной медицине Крылатых считается, что оно обладает особыми целебными свойствами."}
 {"id":"task_item:1933349463525120","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1933353758490880","en":"Hallusion Scale Powder","ru":"Чешуйчатая пыльца Халлюсиона"}
-{"id":"task_item:1933353758491136","en":"Scale powder shed by a Hallusion.","ru":"Чешуйчатая пыльца, которую обронил Халлюсион."}
+{"id":"task_item:1933353758490880","en":"Lepidelic Scale Powder","ru":"Чешуйчатая пыльца Лепиделика"}
+{"id":"task_item:1933353758491136","en":"Scale powder shed by a Lepidelic.","ru":"Чешуйчатая пыльца, которую обронил Лепиделик."}
 {"id":"task_item:1933353758491392","en":"In the culture of Charlulu Village, it is used for various purposes, such as prayers and making medicine.","ru":"В культуре деревни Шарлулу её применяют для разных нужд, например для молитв и приготовления лекарств."}
 {"id":"task_item:1933353758492416","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933358053458176","en":"Transmutation Soft Shell","ru":"Мягкий панцирь трансмутации"}
@@ -1108,9 +1108,9 @@
 {"id":"task_item:1933976528749056","en":"A Wimble that plays a beautiful melody.","ru":"Вимбель, играющий прекрасную мелодию."}
 {"id":"task_item:1933976528749312","en":"The wind plucks the \"strings\" of grass and sways petals and leaves, playing a melody of harmony born amid life.","ru":"Ветер перебирает «струны» трав и колышет лепестки и листья, исполняя мелодию созвучия, рождённую в самой жизни."}
 {"id":"task_item:1933976528750336","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1933980823716096","en":"Hallusion Powder","ru":"Пыльца Халлюсиона"}
-{"id":"task_item:1933980823716352","en":"Fantastical dust scattered by a Hallusion.","ru":"Причудливая пыль, рассеянная Халлюсионом."}
-{"id":"task_item:1933980823716608","en":"A dancing Hallusion beats its splendid scaled wings, weaving dreams from stardust-like powder that lulls even plants into a gentle sleep.","ru":"Танцующий Халлюсион взмахивает роскошными чешуйчатыми крыльями и ткёт сны из звёздной пыли, что погружает в мягкий сон даже растения."}
+{"id":"task_item:1933980823716096","en":"Lepidelic Dust","ru":"Пыльца Лепиделика"}
+{"id":"task_item:1933980823716352","en":"Fantastical dust scattered by a Lepidelic.","ru":"Причудливая пыль, рассеянная Лепиделиком."}
+{"id":"task_item:1933980823716608","en":"A dancing Lepidelic beats its splendid scaled wings, weaving dreams from stardust-like powder that lulls even plants into a gentle sleep.","ru":"Танцующий Лепиделик взмахивает роскошными чешуйчатыми крыльями и ткёт сны из звёздной пыли, что погружает в мягкий сон даже растения."}
 {"id":"task_item:1933980823717632","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933985118683392","en":"Crimson Heat Soil","ru":"красная жгучая земля"}
 {"id":"task_item:1933985118683648","en":"Scorching red soil.","ru":"Раскалённая красная почва."}

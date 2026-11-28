@@ -1,7 +1,7 @@
 {"id":"ui_top_bar:1000727380736","en":"Stand","ru":"Стойка"}
 {"id":"ui_top_bar:1073741824768","en":"Featured","ru":"Избранное"}
 {"id":"ui_top_bar:1082331759360","en":"Kibo Fight Center","ru":"Центр кибо-боёв"}
-{"id":"ui_top_bar:111669150464","en":"Formation","ru":"Отряд"}
+{"id":"ui_top_bar:111669150464","en":"Team","ru":"Отряд"}
 {"id":"ui_top_bar:115964117760","en":"Quick Formation","ru":"Быстрый отряд"}
 {"id":"ui_top_bar:120259085056","en":"Anima","ru":"Анима"}
 {"id":"ui_top_bar:124554052352","en":"Character","ru":"Персонаж"}
@@ -21,7 +21,7 @@
 {"id":"ui_top_bar:176093659904","en":"Starborn Outfit","ru":"Костюм Звездорождённого"}
 {"id":"ui_top_bar:180388627200","en":"Back","ru":"Назад"}
 {"id":"ui_top_bar:184683594496","en":"Starshine Fight League","ru":"Боевая лига «Звёздный блеск»"}
-{"id":"ui_top_bar:197568496384","en":"Formation","ru":"Отряд"}
+{"id":"ui_top_bar:197568496384","en":"Team","ru":"Отряд"}
 {"id":"ui_top_bar:201863463680","en":"Kibo Compendium","ru":"Компендиум кибо"}
 {"id":"ui_top_bar:206158430976","en":"Scene Mode","ru":"Режим сцены"}
 {"id":"ui_top_bar:210453398272","en":"Ranch Management","ru":"Управление загоном"}
@@ -137,5 +137,5 @@
 {"id":"ui_top_bar:8589935360","en":"Events","ru":"События"}
 {"id":"ui_top_bar:901943132928","en":"Star Journey Record Anima Claim","ru":"Получение анимы из записей звёздного пути"}
 {"id":"ui_top_bar:90194313984","en":"Kibo Fight","ru":"Бой кибо"}
-{"id":"ui_top_bar:94489281280","en":"Change Formation","ru":"Изменить отряд"}
+{"id":"ui_top_bar:94489281280","en":"Change Team","ru":"Изменить отряд"}
 {"id":"ui_top_bar:983547511552","en":"Anima","ru":"Анима"}

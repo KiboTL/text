@@ -31,7 +31,7 @@
 {"id":"static:020627C2","en":"End Challenge","ru":"Завершить испытание"}
 {"id":"static:02129BB8","en":"X","ru":"X"}
 {"id":"static:0225BFB9","en":"Viewpoint","ru":"Ракурс"}
-{"id":"static:022BE954","en":"Exploration Level","ru":"Уровень исследования"}
+{"id":"static:022BE954","en":"Level","ru":"Уровень"}
 {"id":"static:025546DD","en":"2h 30m","ru":"2 ч 30 мин"}
 {"id":"static:02574CF1","en":"Obtained","ru":"Получено"}
 {"id":"static:026092E7","en":"Terara's Dorm","ru":"Общежитие Терары"}
@@ -62,7 +62,7 @@
 {"id":"static:03813AE3","en":"Quick Bag","ru":"Быстрая сумка"}
 {"id":"static:039445AE","en":"You can call for Ready again in 23 seconds.","ru":"Снова запросить готовность можно через 23 секунд."}
 {"id":"static:0398B981","en":"Anomalous Star Nest","ru":"Гнездо аномальных звёзд"}
-{"id":"static:03AF8168","en":"The journey is not over yet; the tale of the stars awaits a new chapter……The journey is not over yet; the tale of the stars awaits a new\\\n chapter……","ru":"Путешествие ещё не окончено, история звёзд ждёт новой главы……Путешествие ещё не окончено, история звёзд ждёт новой\\\n главы……"}
+{"id":"static:03AF8168","en":"The journey isn't over. The tale of the stars awaits a new chapter… The journey isn't over. The tale of the stars awaits a new\\\nchapter…","ru":"Путешествие ещё не окончено. Историю звёзд ждёт новая глава… Путешествие ещё не окончено. Историю звёзд ждёт новая\\\nглава…"}
 {"id":"static:03C7C0AC","en":"s","ru":"с"}
 {"id":"static:03F38597","en":"Speed","ru":"Скорость"}
 {"id":"static:04183FF6","en":"Probability Details","ru":"Подробности вероятности"}
@@ -116,7 +116,7 @@
 {"id":"static:08E1F6EE","en":"jp Didada Trial","ru":"jp Испытание Дидады"}
 {"id":"static:08E4CF3D","en":"First Meeting II","ru":"Первая встреча II"}
 {"id":"static:08E64B8E","en":"Test text","ru":"Тестовый текст"}
-{"id":"static:08F1BF0C","en":"Preset Formation","ru":"Готовый отряд"}
+{"id":"static:08F1BF0C","en":"Preset Team","ru":"Готовый отряд"}
 {"id":"static:09086980","en":"Obtainable Rewards","ru":"Доступные награды"}
 {"id":"static:0915B9E5","en":"Solitary Traveler","ru":"Одинокий странник"}
 {"id":"static:093F03A5","en":"Species Filter","ru":"Фильтр по виду"}
@@ -124,7 +124,7 @@
 {"id":"static:096BE24A","en":"The Hunt Shadow Hills Quarry is located in a scenic hilly region blessed with abundant mineral resources.\nThis quarry is committed to efficient and safe stone extraction, supporting local construction and infrastructure, while also dedicating efforts to environmental protection and ecological restoration.","ru":"Каменоломня Тенистой охоты расположена в живописной холмистой местности, богатой минеральными ресурсами.\nЗдесь добывают камень эффективно и безопасно, обеспечивая местное строительство и развитие инфраструктуры, а также уделяют внимание охране окружающей среды и восстановлению экосистемы."}
 {"id":"static:097AA5CC","en":"Pink Button","ru":"Розовая кнопка"}
 {"id":"static:099C4E2C","en":"jp Fat Fat Shrimp","ru":"jp Толстая креветка"}
-{"id":"static:099FAD1C","en":"Next Day","ru":"На следующий день"}
+{"id":"static:099FAD1C","en":"Tomorrow","ru":"Завтра"}
 {"id":"static:09C595B3+1","en":"Device temperature is too high, so graphics quality was adjusted automatically to reduce load.","ru":"Устройство перегрелось, поэтому качество графики было автоматически снижено для уменьшения нагрузки."}
 {"id":"static:09C595B3+2","en":"Device temperature is too high, so graphics quality was adjusted automatically to reduce load.","ru":"Устройство перегрелось, поэтому качество графики было автоматически снижено для уменьшения нагрузки."}
 {"id":"static:0A319857","en":"After Use","ru":"После использования"}
@@ -214,7 +214,7 @@
 {"id":"static:0FDD8415","en":"Current Channel: 1","ru":"Текущий канал: 1"}
 {"id":"static:0FDF0266","en":"Normal Attack","ru":"Обычная атака"}
 {"id":"static:0FE199C5","en":"Switch Selected Equipment","ru":"Сменить выбранное снаряжение"}
-{"id":"static:0FFE9731","en":"Observation ×1","ru":"Наблюдение ×1"}
+{"id":"static:0FFE9731","en":"Observe ×1","ru":"1 раз"}
 {"id":"static:100C2D80","en":"Complete!","ru":"Готово!"}
 {"id":"static:1014AF22","en":"Challenge Rewards","ru":"Награды за испытание"}
 {"id":"static:101E5B21","en":"No comments","ru":"Нет комментариев"}
@@ -236,7 +236,7 @@
 {"id":"static:115A59F3","en":"Details","ru":"Подробности"}
 {"id":"static:116755B8","en":"Unlocks at Level","ru":"Открывается на уровне"}
 {"id":"static:117F5CEF","en":"Gift","ru":"Подарок"}
-{"id":"static:118237F8","en":"Confirm Lineup","ru":"Подтвердить состав"}
+{"id":"static:118237F8","en":"Confirm Team","ru":"Подтвердить отряд"}
 {"id":"static:118C9059","en":"Co-op","ru":"Совместная игра"}
 {"id":"static:11927C89","en":"Requires Star Knowledge Level 20.","ru":"Требуется уровень звёздных знаний 20."}
 {"id":"static:11982DBA","en":"Button volume","ru":"Громкость кнопок"}
@@ -328,12 +328,12 @@
 {"id":"static:169ACB62","en":"Owned:","ru":"В наличии:"}
 {"id":"static:16DA4308","en":"Applied to join the team","ru":"Заявка на вступление в команду отправлена"}
 {"id":"static:16E19306","en":"Deselect All","ru":"Снять все отметки"}
-{"id":"static:16E26777","en":"Team Lineup","ru":"Состав команды"}
+{"id":"static:16E26777","en":"Team Setup","ru":"Состав отряда"}
 {"id":"static:16F9A5F3","en":"Starlink Kibo","ru":"Кибо звёздной связи"}
 {"id":"static:170C8932","en":"Construct 1 Order Post(s)","ru":"Построить заказов: 1"}
 {"id":"static:174F70FF","en":"Lv.10-Lv.30","ru":"Ур.10-Ур.30"}
 {"id":"static:175111AF","en":"Umi's fluid nature perfectly illustrates what it means to \"slip into any opening.\" Leave an empty jar or bottle for a long enough time, and before you know it, an Umi has seeped in... No one can match Umi when it comes to adapting to cramped environments.","ru":"Текучая природа Уми прекрасно показывает, что значит «просочиться в любую щель». Оставьте пустую банку или бутылку на достаточно долгое время — и, глядишь, туда уже просочилась Уми... В умении приспосабливаться к тесным пространствам Уми нет равных."}
-{"id":"static:17541502","en":"Dispatch Conditions","ru":"Условия отправки"}
+{"id":"static:17541502","en":"Criteria","ru":"<size=95%>Условия</size>"}
 {"id":"static:1759E163","en":"Test text","ru":"Тестовый текст"}
 {"id":"static:1759E163_1","en":"Test Period Only","ru":"Только на время теста"}
 {"id":"static:17679125","en":"Plum","ru":"Слива"}
@@ -354,7 +354,7 @@
 {"id":"static:18C59948","en":"Expires in 20 days","ru":"Истекает через 20 д."}
 {"id":"static:18C63459","en":"Default","ru":"По умолчанию"}
 {"id":"static:18CF06E3","en":"Party Leader Reward:","ru":"Награда лидера:"}
-{"id":"static:18D18ADF","en":": It's fine, it's fine. You did well. See you next time around.","ru":"：Всё хорошо, всё хорошо. Ты молодец. Увидимся в следующем круге."}
+{"id":"static:18D18ADF","en":": It's fine, it's fine. You did well. See you next time around.","ru":": Всё хорошо, всё хорошо. Ты молодец. Увидимся в следующем круге."}
 {"id":"static:18DDECDA","en":"Obtained after purchase:","ru":"Получается после покупки:"}
 {"id":"static:18FCEB13","en":"Kibo (No. 2)","ru":"Кибо (№ 2)"}
 {"id":"static:18FE9BB6","en":"Protagonist's Accessory x1\nStamina Potion x3","ru":"Аксессуар главного героя x1\nЗелье выносливости x3"}
@@ -641,7 +641,7 @@
 {"id":"static:2D1D1E24","en":"Selected: 3/3","ru":"Выбрано: 3/3"}
 {"id":"static:2D2DE459","en":"PURCHASE","ru":"КУПИТЬ"}
 {"id":"static:2D3162AE","en":"First Clear Reward","ru":"Награда за первое прохождение"}
-{"id":"static:2D3495F7","en":"WITH YOU,AMONGST THE STARS","ru":"С ТОБОЙ, СРЕДИ ЗВЁЗД"}
+{"id":"static:2D3495F7","en":"WITH YOU, AMONGST THE STARS","ru":"С ТОБОЙ, СРЕДИ ЗВЁЗД"}
 {"id":"static:2D37131C","en":"Insight","ru":"Познания"}
 {"id":"static:2D3987C8","en":"Red Flame Artifact Set (2/4)","ru":"Набор артефактов Красного Флэйма (2/4)"}
 {"id":"static:2D3D48D6","en":"Continue","ru":"Продолжить"}
@@ -675,7 +675,7 @@
 {"id":"static:2F363F9B","en":"Next Level Effect","ru":"Эффект следующего уровня"}
 {"id":"static:2F4AADDD","en":"Delete","ru":"Удалить"}
 {"id":"static:2F5D39D8","en":"Auto-Formation","ru":"Автосоставление"}
-{"id":"static:2F7A37CE","en":"Formation","ru":"Отряд"}
+{"id":"static:2F7A37CE","en":"Team","ru":"Отряд"}
 {"id":"static:2F9DE167","en":"Pet Name","ru":"Имя питомца"}
 {"id":"static:2FA7A132","en":"0","ru":"0"}
 {"id":"static:2FAA93F6","en":"Search","ru":"Поиск"}
@@ -702,7 +702,7 @@
 {"id":"static:30A4B140","en":"Level Difference Suppression","ru":"Подавление из-за разницы уровней"}
 {"id":"static:30AC1A33","en":"EXP Gained:","ru":"Получено опыта:"}
 {"id":"static:30ACC1AC","en":"'MAX\n\n\n'","ru":"'MAX\n\n\n'"}
-{"id":"static:30CF3873","en":"Go to Dispatch","ru":"Отправить в экспедицию"}
+{"id":"static:30CF3873","en":"Assign Kibo","ru":"Назначить кибо"}
 {"id":"static:30D92BC2","en":"Character-exclusive theme scenes and motions","ru":"Эксклюзивные сцены и движения персонажа"}
 {"id":"static:30E2A471","en":"Change the Starborn's appearance in-game","ru":"Изменить внешность Звездорождённого в игре"}
 {"id":"static:30E53E50","en":"Ice Snow Egg","ru":"Ледяное снежное яйцо"}
@@ -794,7 +794,7 @@
 {"id":"static:3752ABF9","en":"Finish Editing","ru":"Завершить редактирование"}
 {"id":"static:3756E452+1","en":"Current","ru":"Текущий"}
 {"id":"static:37A3D1BF","en":"Thanks for Meeting Promilia","ru":"Спасибо за встречу с Промилией"}
-{"id":"static:37AD60BC","en":"Body Type","ru":"Телосложение"}
+{"id":"static:37AD60BC","en":" Size","ru":" размер"}
 {"id":"static:37B80949","en":"Switch Stage","ru":"Сменить этап"}
 {"id":"static:37BE5A59","en":"HP","ru":"HP"}
 {"id":"static:37F465AD","en":"Confirm Target","ru":"Подтвердить цель"}
@@ -811,7 +811,7 @@
 {"id":"static:38DB6801","en":"Not Unlocked","ru":"Не разблокировано"}
 {"id":"static:3902EE7E","en":"WRONG","ru":"WRONG"}
 {"id":"static:391B8FA9","en":"Small","ru":"Малый"}
-{"id":"static:391C0C98","en":"Use the left and right arrows to turn pages; close after reading to the end","ru":"Листайте страницы стрелками влево и вправо; закройте после прочтения до конца"}
+{"id":"static:391C0C98","en":"Use the arrows to turn pages. You can close the guide on the last page.","ru":"Листайте стрелками. Закрыть подсказку можно на последней странице."}
 {"id":"static:3937B8DF","en":"No Kibo currently assigned; remote management unavailable","ru":"Кибо не назначены, удалённое управление недоступно"}
 {"id":"static:3941B255","en":"Unlocked by catching 100 fish in Sprout Valley1 region","ru":"Открывается после ловли рыбы 100 шт. в Долине Ростков1 регион"}
 {"id":"static:394520BC","en":"Lighting Settings","ru":"Настройки освещения"}
@@ -1036,7 +1036,7 @@
 {"id":"static:495204E9","en":"Remaining bonus rewards today:","ru":"Осталось дополнительных наград сегодня:"}
 {"id":"static:49733BD5","en":"Farm","ru":"Ферма"}
 {"id":"static:4978B05A","en":"Complete","ru":"Выполнено"}
-{"id":"static:497A8183","en":"In Formation","ru":"В отряде"}
+{"id":"static:497A8183","en":"On Team","ru":"В отряде"}
 {"id":"static:498B9E95","en":"Lv.40","ru":"Ур.40"}
 {"id":"static:49950770","en":"Rank","ru":"Ранг"}
 {"id":"static:49977264","en":"Tap anywhere to exit","ru":"Нажмите в любом месте, чтобы выйти"}
@@ -1153,7 +1153,7 @@
 {"id":"static:5167F95C","en":"Current Score","ru":"Текущий счёт"}
 {"id":"static:51B3262D","en":"Wolf Strike Power","ru":"Сила волчьего удара"}
 {"id":"static:51BD3D9A","en":"Grilled fish seasoned with a tiny amount of moonwort. The moonwort suppresses the fish's fishiness and adds a crisp, forest-fresh aroma to the grilled fish.","ru":"Жареная рыба, приправленная небольшим количеством лунной травы. Лунная трава убирает рыбный запах и придаёт хрустящей рыбе свежий лесной аромат."}
-{"id":"static:51D0CD28","en":"Adjust Formation","ru":"Настроить отряд"}
+{"id":"static:51D0CD28","en":"Adjust Team","ru":"Настроить отряд"}
 {"id":"static:51D9A26D","en":"Tap food to add it to the Kibo's Snack Pouch","ru":"Нажмите на еду, чтобы добавить её в Мешочек лакомств кибо"}
 {"id":"static:51E5B31A","en":"Item name is very long...","ru":"Название предмета очень длинное..."}
 {"id":"static:5206560A","en":"V","ru":"V"}
@@ -1247,7 +1247,7 @@
 {"id":"static:57F61957","en":"Characters","ru":"Персонажи"}
 {"id":"static:57FB3B0B","en":"666:55:44","ru":"666:55:44"}
 {"id":"static:58184921","en":"x50","ru":"x50"}
-{"id":"static:581D9EE2","en":"Reputation","ru":"Репутация"}
+{"id":"static:581D9EE2","en":"<size=80%>Reputation</size>","ru":"<size=80%>Репутация</size>"}
 {"id":"static:5851F57B","en":"Skip (3s)","ru":"Пропустить (3 с)"}
 {"id":"static:587C3D11","en":"Current Map Level","ru":"Текущий уровень карты"}
 {"id":"static:58ED1F3F","en":"Lorori's General Store","ru":"Лавка Лороли"}
@@ -1267,7 +1267,7 @@
 {"id":"static:599B5A32","en":"Total","ru":"Всего"}
 {"id":"static:59A318F4","en":"Eat","ru":"Съесть"}
 {"id":"static:59B23A94","en":"lv.100 Cabbird","ru":"ур.100 Капустокрыл"}
-{"id":"static:59B4A94F","en":"Select Lead Kibo","ru":"Выбрать ведущего кибо"}
+{"id":"static:59B4A94F","en":"Pick First Kibo","ru":"Выбрать первого кибо"}
 {"id":"static:59C15455","en":"Invited","ru":"Приглашён"}
 {"id":"static:59CF15FE","en":"Template","ru":"Шаблон"}
 {"id":"static:59D29A36","en":"Friend","ru":"Друг"}
@@ -1438,7 +1438,7 @@
 {"id":"static:65DD04A5","en":"Not enough required materials. You can refill all at once","ru":"Недостаточно необходимых материалов. Можно восполнить всё сразу"}
 {"id":"static:65EBF66E","en":"INFORMA   SKILL","ru":"INFORMA   SKILL"}
 {"id":"static:65EF8215","en":"Prologue, Act I","ru":"Пролог, действие I"}
-{"id":"static:65F1664D","en":"Tomorrow's Preview","ru":"Завтрашний анонс"}
+{"id":"static:65F1664D","en":"Coming Tomorrow","ru":"Что будет завтра"}
 {"id":"static:65F28455","en":"Unlocks after clearing the prerequisite stage","ru":"Открывается после прохождения предварительного этапа"}
 {"id":"static:66382D5F","en":"Dispatching a Kibo will begin gathering","ru":"После отправки кибо начнёт собирать ресурсы"}
 {"id":"static:665E69C4","en":"Discard Stage Progress","ru":"Отменить прогресс этапа"}
@@ -1526,7 +1526,7 @@
 {"id":"static:6C2358F0","en":"Howling Plains","ru":"Воющие равнины"}
 {"id":"static:6C2B80E7","en":"Test text","ru":"Тестовый текст"}
 {"id":"static:6C2C8383","en":"Open Insight","ru":"Открыть познания"}
-{"id":"static:6C3427D7","en":"Observe 10 times","ru":"Наблюдение 10 раз"}
+{"id":"static:6C3427D7","en":"Observe ×10","ru":"10 раз"}
 {"id":"static:6C538458","en":"Edit Enemy Heroes","ru":"Настройка вражеских героев"}
 {"id":"static:6C619074","en":"[TBD]","ru":"[Не определено]"}
 {"id":"static:6CCA3ED1","en":"Triggers after hitting an enemy 100 times: summons an attack target on the ground, dealing Synergy damage equal to 160% of ATK to targets within the area. Cooldown: 4 sec.","ru":"Срабатывает после 100 попаданий по врагу: призывает на землю цель атаки, нанося целям в области урона синергии в размере 160% от силы атаки. Время восстановления: 4 сек."}
@@ -1762,7 +1762,7 @@
 {"id":"static:7CDF8D27","en":"Points earned:","ru":"Получено очков:"}
 {"id":"static:7CE1606B","en":"Lv.3%","ru":"Ур. 3%"}
 {"id":"static:7D066543","en":"04","ru":"04"}
-{"id":"static:7D225AD6","en":"Formation One","ru":"Отряд один"}
+{"id":"static:7D225AD6","en":"Team 1","ru":"Отряд 1"}
 {"id":"static:7D32BB78","en":"Not selected","ru":"Не выбрано"}
 {"id":"static:7D35A453","en":"Massive","ru":"Огромный"}
 {"id":"static:7D5FA506","en":"No  ongoing  conversations","ru":"Нет  активных  диалогов"}
@@ -1933,7 +1933,7 @@
 {"id":"static:8AA54BD9","en":"Waiting to join","ru":"Ожидание добавления"}
 {"id":"static:8AB2630A","en":"STAR","ru":"ЗВЕЗДА"}
 {"id":"static:8ACBF057","en":"Character name 7 characters","ru":"Имя персонажа: 7 символов"}
-{"id":"static:8AF1C185","en":"Next Level","ru":"Следующий уровень"}
+{"id":"static:8AF1C185","en":"Next Level","ru":"След. ур."}
 {"id":"static:8B0C4F98","en":"Single Room","ru":"Одноместная комната"}
 {"id":"static:8B1861B8","en":"Current Effect","ru":"Текущий эффект"}
 {"id":"static:8B3D122A","en":"10 shares","ru":"10 акций"}
@@ -1962,7 +1962,7 @@
 {"id":"static:8CA14C77","en":"Lilith","ru":"Лилит"}
 {"id":"static:8CABE40D","en":"A Cute New Companion","ru":"Милая новая спутница"}
 {"id":"static:8CBF72FF","en":"Deploy","ru":"В бой"}
-{"id":"static:8CD69FA7","en":"Switch Formation","ru":"Сменить отряд"}
+{"id":"static:8CD69FA7","en":"Switch Team","ru":"Сменить отряд"}
 {"id":"static:8CD7D5E5","en":"State Machine Name","ru":"Имя конечного автомата"}
 {"id":"static:8CFEEB9F","en":"Finish Editing","ru":"Завершить редактирование"}
 {"id":"static:8D14391C","en":"Skill Level-Up Material","ru":"Материал для повышения уровня навыка"}
@@ -2005,7 +2005,7 @@
 {"id":"static:8F983AA8","en":"Tap to activate the Kibo Puzzle Skill","ru":"Нажмите, чтобы активировать навык головоломки кибо"}
 {"id":"static:8FCADF44","en":"New Factor","ru":"Новый фактор"}
 {"id":"static:8FDAE3AC","en":"The strength of Attunement increases randomly each time.","ru":"Сила настройки увеличивается случайным образом каждый раз."}
-{"id":"static:8FDE9E92","en":"Lv.MAX","ru":"Макс. ур."}
+{"id":"static:8FDE9E92","en":"Lv. MAX","ru":"Макс. ур."}
 {"id":"static:8FE995D7","en":"Not Owned","ru":"Не в наличии"}
 {"id":"static:8FF4E6C2","en":"Reach Star Knowledge Level 20","ru":"Достичь уровня звёздных знаний 20"}
 {"id":"static:9007EFC7","en":"Camera ignore permission settings","ru":"Настройка разрешения игнорирования камеры"}
@@ -2292,7 +2292,7 @@
 {"id":"static:A3F39FDD","en":"Unlocked at Lv.80. Deals 210% damage per hit to 10 enemies. Unlocked at Lv.80. Deals 210% damage per hit to 10 enemies. Unlocked at Lv.80. Deals 210% damage per hit to 10 enemies. Unlocked at Lv.80. Deals 210% damage per hit to 10 enemies","ru":"Открывается на ур.80. Наносит 210% урона за удар по 10 противникам. Открывается на ур.80. Наносит 210% урона за удар по 10 противникам. Открывается на ур.80. Наносит 210% урона за удар по 10 противникам. Открывается на ур.80. Наносит 210% урона за удар по 10 противникам"}
 {"id":"static:A40E9036","en":"n/m","ru":"n/m"}
 {"id":"static:A46075D7","en":"MISSION","ru":"ЗАДАНИЕ"}
-{"id":"static:A46B2717","en":"Recommended Kibo","ru":"Рекомендуемые кибо"}
+{"id":"static:A46B2717","en":"Suggested","ru":"Подходят"}
 {"id":"static:A4717978","en":"Star Vessel","ru":"Звёздный сосуд"}
 {"id":"static:A4B12AEC","en":"This is not your current team's target dungeon.","ru":"Это не целевое подземелье вашей текущей команды."}
 {"id":"static:A4C1E4F9","en":"Countdown: 23 h 59 min","ru":"Обратный отсчет: 23 ч 59 мин"}
@@ -2598,7 +2598,7 @@
 {"id":"static:BA701E43","en":"Initial Ⅰ","ru":"Начальный Ⅰ"}
 {"id":"static:BA89E6FA","en":"Mood","ru":"Настроение"}
 {"id":"static:BA8E1A9A","en":"Surprise","ru":"Сюрприз"}
-{"id":"static:BA8F90C6","en":"Confirm Lineup","ru":"Подтвердить состав"}
+{"id":"static:BA8F90C6","en":"Confirm Team","ru":"Подтвердить отряд"}
 {"id":"static:BA9DC6D2","en":"History","ru":"История"}
 {"id":"static:BA9DFAB0","en":"Threshold (%) for auto-recovering character Satiety","ru":"Порог (%) автоматического восстановления сытости персонажа"}
 {"id":"static:BAA6129C","en":"Claim Rewards","ru":"Получить награды"}
@@ -2703,7 +2703,7 @@
 {"id":"static:C119C87D","en":"Motion","ru":"Движение"}
 {"id":"static:C122F2D3","en":"Shop refresh in: 9h 22m","ru":"Обновление магазина через: 9 ч 22 мин"}
 {"id":"static:C16CCAED","en":"Reward","ru":"Награда"}
-{"id":"static:C17389B3","en":"Strictly Selected Star Product","ru":"Отборный звёздный товар"}
+{"id":"static:C17389B3","en":"Star Picks","ru":"Звёздная подборка"}
 {"id":"static:C17C7C9D","en":"Sprout Valley Exploration - Spot Tour","ru":"Исследование Долины Ростков — тур по местам"}
 {"id":"static:C1904175","en":"Obtain all of the following rewards","ru":"Получите все следующие награды"}
 {"id":"static:C1964E59","en":"Call for Preparation","ru":"Призыв к подготовке"}
@@ -2732,7 +2732,7 @@
 {"id":"static:C2FE6253","en":"Filter","ru":"Фильтр"}
 {"id":"static:C31684DF","en":"Multiplayer","ru":"Мультиплеер"}
 {"id":"static:C33BD9FF","en":"Experience Fruit","ru":"Плод опыта"}
-{"id":"static:C35114A3","en":"Abandon Reward","ru":"Отказаться от награды"}
+{"id":"static:C35114A3","en":"Skip Reward","ru":"Без награды"}
 {"id":"static:C35401CA","en":"Reward Details","ru":"Состав награды"}
 {"id":"static:C3596A72","en":"Remaining Actions Today","ru":"Остаток действий на сегодня"}
 {"id":"static:C360E994","en":"Sort","ru":"Сортировка"}
@@ -2850,7 +2850,7 @@
 {"id":"static:CC42DD31","en":"ON","ru":"ВКЛ"}
 {"id":"static:CC48C360","en":"500/3","ru":"500/3"}
 {"id":"static:CC6AD711","en":"Red Flame Mystic Beast Diagram 111","ru":"Схема багровопламенного чудесного зверя 111"}
-{"id":"static:CC7935DE","en":"Check Formation","ru":"Проверить отряд"}
+{"id":"static:CC7935DE","en":"Review Team","ru":"Проверить отряд"}
 {"id":"static:CC807BDB","en":"Rules","ru":"Правила"}
 {"id":"static:CC890A71","en":"ResVer:1.1.1","ru":"ResVer:1.1.1"}
 {"id":"static:CCAE2AA8","en":"UP attempts left: 3","ru":"Осталось попыток UP: 3"}
@@ -2862,7 +2862,7 @@
 {"id":"static:CD8F40A9","en":"When a Normal Attack hits, ATK increases by 6.5%. Maximum 1 stacks.","ru":"При попадании обычной атакой сила атаки повышается на 6.5%. Максимум 1 стак."}
 {"id":"static:CD986074","en":"Character Name","ru":"Имя персонажа"}
 {"id":"static:CDD2779A","en":"Azur Promilia","ru":"Azur Promilia"}
-{"id":"static:CDDF02EB","en":"Edit Formation","ru":"Изменить отряд"}
+{"id":"static:CDDF02EB","en":"Edit Team","ru":"Изменить отряд"}
 {"id":"static:CDF1544C","en":"Go to Crafting","ru":"Перейти к созданию"}
 {"id":"static:CDF28844","en":"Temporary Save","ru":"Временное сохранение"}
 {"id":"static:CE0CFB3D","en":"Total Owned","ru":"Всего в наличии"}
@@ -3047,7 +3047,7 @@
 {"id":"static:DD92F2C4","en":"Set Bonus (2): Wearer's DEF +15%. Wearer's Effect Hit 1","ru":"Бонус комплекта (2): защита носителя +15%. Точность эффектов носителя 1"}
 {"id":"static:DD97B20D","en":"Invincible Cub","ru":"Неуязвимый медвежонок"}
 {"id":"static:DDDE09AA","en":"Southern Valley · What the Heck","ru":"Южная долина · Какого чёрта"}
-{"id":"static:DDE2861D","en":"Merchant's Notes","ru":"Записки торговца"}
+{"id":"static:DDE2861D","en":"Notes","ru":"Записки"}
 {"id":"static:DDF091CF","en":"Start Recording","ru":"Начать запись"}
 {"id":"static:DDF20B1A","en":"Duelist with Interpretation Level Lv.5","ru":"Дуэлянт с уровнем интерпретации Ур.5"}
 {"id":"static:DDFDBCEE","en":"Repaired damaged parts","ru":"Повреждённые части восстановлены"}
@@ -3083,7 +3083,7 @@
 {"id":"static:E03200A6","en":"Level Up","ru":"Повысить уровень"}
 {"id":"static:E0545759","en":"x 500","ru":"x 500"}
 {"id":"static:E06A970E","en":"Required items:","ru":"Необходимые предметы:"}
-{"id":"static:E077FEF8","en":"Activate Formation","ru":"Активировать отряд"}
+{"id":"static:E077FEF8","en":"Activate Team","ru":"Активировать отряд"}
 {"id":"static:E086AC2A","en":"Radiant Adventurer","ru":"Сияющий искатель приключений"}
 {"id":"static:E08B312E","en":"Select Difficulty","ru":"Выберите сложность"}
 {"id":"static:E08F874E","en":"Waiting for friends to join...","ru":"Ожидание присоединения друзей……"}
@@ -3211,7 +3211,7 @@
 {"id":"static:E83A256E","en":"Confirm","ru":"Подтвердить"}
 {"id":"static:E868DA28","en":"- COMPLETED -'","ru":"- ЗАВЕРШЕНО -'"}
 {"id":"static:E868F29A","en":"77mm","ru":"77мм"}
-{"id":"static:E869E776","en":"Stop Tracking","ru":"Прекратить отслеживание"}
+{"id":"static:E869E776","en":"Stop Tracking","ru":"Не отслеживать"}
 {"id":"static:E8704720","en":"Arrival Date","ru":"Дата прибытия"}
 {"id":"static:E8746583","en":"Buff Construction [Waterwheel]","ru":"Усиление строительства 【Водяное колесо】"}
 {"id":"static:E87EFFDE","en":"Obtained on Clear","ru":"Получено за прохождение"}

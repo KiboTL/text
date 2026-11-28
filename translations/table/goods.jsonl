@@ -440,7 +440,7 @@
 {"id":"goods:5587786811835136","en":"A normal Kibo Egg. It can hatch a Kibo of the same species as its parent.\n A pure life born from the Star Vessel inherits the power of its parent Kibo and awaits the moment it will Starlink with a worthy partner.","ru":"Обычное Яйцо кибо. Из него может вылупиться кибо того же вида, что и родитель.\n Чистая жизнь, рождённая из Звёздного сосуда, наследует силу родителя-кибо и ждёт мгновения, когда вступит в Звёздную связь с достойным напарником."}
 {"id":"goods:5587786811840512","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
 {"id":"goods:5587791106802176","en":"Mofunga's Resonance","ru":"Резонанс Мофунги"}
-{"id":"goods:5587791106802432","en":"Can be used to raise the Source Vein of Mofunga, Easgal, and Fennwolf.","ru":"Можно использовать для развития Исходной жилы Мофунги, Исгаля и Феннвольфа."}
+{"id":"goods:5587791106802432","en":"Can be used to raise the Source Vein of Mofunga, Easgal, and Luporime.","ru":"Можно использовать для развития Исходной жилы Мофунги, Исгаля и Инееволка."}
 {"id":"goods:5587791106807808","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
 {"id":"goods:5587795401769472","en":"Bilibird's Resonance","ru":"Резонанс Билибёрда"}
 {"id":"goods:5587795401769728","en":"Can be used to raise the Source Vein of Bilibird, Weaver, and Mastiva.","ru":"Можно использовать для развития Исходной жилы Билибёрда, Уивера и Мастивы."}
@@ -750,7 +750,7 @@
 {"id":"goods:8762171370504960","en":"Increases a Kibo's EXP by 500.","ru":"Увеличивает опыт кибо на 500."}
 {"id":"goods:8762171370506240","en":"Unlocked at Star Knowledge Level 1","ru":"Открывается на Уровне звёздных знаний 1"}
 {"id":"goods:8762171370510336","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
-{"id":"goods:8762175665472000","en":"Kibo Egg of Starshine Grace","ru":"Яйцо кибо благодати звёздного сияния"}
+{"id":"goods:8762175665472000","en":"Starshine Blessed Egg","ru":"Звёздное яйцо благодати"}
 {"id":"goods:8762175665472256","en":"An egg Lilika found. It can hatch a Starshine Kibo.","ru":"Яйцо, найденное Лиликой. Из него может вылупиться кибо звёздного сияния."}
 {"id":"goods:8762175665473536","en":"Unlocked at Star Knowledge Level 15","ru":"Открывается на Уровне звёздных знаний 15"}
 {"id":"goods:8762175665477632","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
@@ -758,7 +758,7 @@
 {"id":"goods:8762596572267264","en":"Increases a Kibo's EXP by 500.","ru":"Увеличивает опыт кибо на 500."}
 {"id":"goods:8762596572268544","en":"Unlocked at Star Knowledge Level 15","ru":"Открывается на Уровне звёздных знаний 15"}
 {"id":"goods:8762596572272640","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
-{"id":"goods:8762600867234304","en":"Kibo Egg of Starshine Grace","ru":"Яйцо кибо благодати звёздного сияния"}
+{"id":"goods:8762600867234304","en":"Starshine Blessed Egg","ru":"Звёздное яйцо благодати"}
 {"id":"goods:8762600867234560","en":"An egg Lilika found. It can hatch a Starshine Kibo.","ru":"Яйцо, найденное Лиликой. Из него может вылупиться кибо звёздного сияния."}
 {"id":"goods:8762600867235840","en":"Unlocked at Star Knowledge Level 15","ru":"Открывается на Уровне звёздных знаний 15"}
 {"id":"goods:8762600867239936","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
@@ -774,19 +774,19 @@
 {"id":"goods:8763030363964160","en":"Increases a Kibo's EXP by 2000.","ru":"Увеличивает опыт кибо на 2000."}
 {"id":"goods:8763030363965440","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:8763030363969536","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
-{"id":"goods:8763034658931200","en":"Kibo Egg of Rare Grace","ru":"Яйцо кибо редкой благодати"}
+{"id":"goods:8763034658931200","en":"Rare Blessed Egg","ru":"Редкое яйцо благодати"}
 {"id":"goods:8763034658931456","en":"An egg Lilika found. An Unknown Kibo will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится неизвестное кибо."}
 {"id":"goods:8763034658932736","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:8763034658936832","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
-{"id":"goods:8763038953898496","en":"Kibo Egg of Rare Grace","ru":"Яйцо кибо редкой благодати"}
+{"id":"goods:8763038953898496","en":"Rare Blessed Egg","ru":"Редкое яйцо благодати"}
 {"id":"goods:8763038953898752","en":"An egg Lilika found. An Unknown Kibo will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится неизвестное кибо."}
 {"id":"goods:8763038953900032","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:8763038953904128","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
-{"id":"goods:8763043248865792","en":"Kibo Egg of Rare Grace","ru":"Яйцо кибо редкой благодати"}
+{"id":"goods:8763043248865792","en":"Rare Blessed Egg","ru":"Редкое яйцо благодати"}
 {"id":"goods:8763043248866048","en":"An egg Lilika found. An Unknown Kibo will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится неизвестное кибо."}
 {"id":"goods:8763043248867328","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:8763043248871424","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
-{"id":"goods:8763047543833088","en":"Kibo Egg of Rare Grace","ru":"Яйцо кибо редкой благодати"}
+{"id":"goods:8763047543833088","en":"Rare Blessed Egg","ru":"Редкое яйцо благодати"}
 {"id":"goods:8763047543833344","en":"An egg Lilika found. An Unknown Kibo will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится неизвестное кибо."}
 {"id":"goods:8763047543834624","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:8763047543838720","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
@@ -799,7 +799,7 @@
 {"id":"goods:8763056133769216","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:8763056133773312","en":"Daily purchase limit: {0}","ru":"Лимит покупки на сегодня: {0}"}
 {"id":"goods:8763060428734976","en":"Butterfly-Change Mirror","ru":"Зеркало превращения бабочки"}
-{"id":"goods:8763060428735232","en":"An important item required for a Hallusion to grow into a Phantomfly.","ru":"Важный предмет, необходимый для того, чтобы Халлюсион вырос в Призракрыла."}
+{"id":"goods:8763060428735232","en":"An important item required for a Lepidelic to grow into a Phantomfly.","ru":"Важный предмет, необходимый для того, чтобы Лепиделик вырос в Призракрыла."}
 {"id":"goods:8763060428736512","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:8763060428740608","en":"Daily purchase limit: {0}","ru":"Лимит покупки на сегодня: {0}"}
 {"id":"goods:8763064723702272","en":"Battle-Hardened Honor Emblem","ru":"Знак почести ветерана битв"}
@@ -838,23 +838,23 @@
 {"id":"goods:8763103378408192","en":"A dedicated item used in Kibo Potential training.","ru":"Особый предмет, используемый при тренировке потенциала кибо."}
 {"id":"goods:8763103378409472","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:8763103378413568","en":"Remaining this month: {0}","ru":"Осталось в этом месяце: {0}"}
-{"id":"goods:8763455565726208","en":"Kibo Egg of Starshine Grace","ru":"Яйцо кибо благодати звёздного сияния"}
+{"id":"goods:8763455565726208","en":"Starshine Blessed Egg","ru":"Звёздное яйцо благодати"}
 {"id":"goods:8763455565726464","en":"An egg Lilika found. It can hatch a Starshine Kibo.","ru":"Яйцо, найденное Лиликой. Из него может вылупиться кибо звёздного сияния."}
 {"id":"goods:8763455565727744","en":"Unlocks at Star Knowledge Level 40","ru":"Открывается на уровне звёздных знаний 40"}
 {"id":"goods:8763455565731840","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
-{"id":"goods:8763459860693504","en":"Kibo Egg of Healthy Grace","ru":"Яйцо кибо здоровой благодати"}
+{"id":"goods:8763459860693504","en":"Healthy Blessed Egg","ru":"Крепкое яйцо благодати"}
 {"id":"goods:8763459860693760","en":"An egg Lilika found. A Kibo with greater talent will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится кибо с более выдающимися способностями."}
 {"id":"goods:8763459860695040","en":"Unlocks at Star Knowledge Level 40","ru":"Открывается на уровне звёздных знаний 40"}
 {"id":"goods:8763459860699136","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
-{"id":"goods:8763464155660800","en":"Kibo Egg of Healthy Grace","ru":"Яйцо кибо здоровой благодати"}
+{"id":"goods:8763464155660800","en":"Healthy Blessed Egg","ru":"Крепкое яйцо благодати"}
 {"id":"goods:8763464155661056","en":"An egg Lilika found. A Kibo with greater talent will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится кибо с более выдающимися способностями."}
 {"id":"goods:8763464155662336","en":"Unlocks at Star Knowledge Level 40","ru":"Открывается на уровне звёздных знаний 40"}
 {"id":"goods:8763464155666432","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
-{"id":"goods:8763468450628096","en":"Kibo Egg of Healthy Grace","ru":"Яйцо кибо здоровой благодати"}
+{"id":"goods:8763468450628096","en":"Healthy Blessed Egg","ru":"Крепкое яйцо благодати"}
 {"id":"goods:8763468450628352","en":"An egg Lilika found. A Kibo with greater talent will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится кибо с более выдающимися способностями."}
 {"id":"goods:8763468450629632","en":"Unlocks at Star Knowledge Level 40","ru":"Открывается на уровне звёздных знаний 40"}
 {"id":"goods:8763468450633728","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
-{"id":"goods:8763472745595392","en":"Kibo Egg of Healthy Grace","ru":"Яйцо кибо здоровой благодати"}
+{"id":"goods:8763472745595392","en":"Healthy Blessed Egg","ru":"Крепкое яйцо благодати"}
 {"id":"goods:8763472745595648","en":"An egg Lilika found. A Kibo with greater talent will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится кибо с более выдающимися способностями."}
 {"id":"goods:8763472745596928","en":"Unlocks at Star Knowledge Level 40","ru":"Открывается на уровне звёздных знаний 40"}
 {"id":"goods:8763472745601024","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}

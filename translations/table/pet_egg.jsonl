@@ -74,19 +74,19 @@
 {"id":"pet_egg:128866280353565184","en":"An Egg from which a Lifo will hatch.","ru":"Яйцо, из которого вылупится Лифо."}
 {"id":"pet_egg:128866280353565440","en":"A common Kibo Egg. It can hatch into the same kind of Kibo as its parent.\nA pure life born from the Star Vessel inherits the power of its parent Kibo and awaits the time it can Starlink with a suitable Partner.","ru":"Обычное яйцо кибо. Из него может вылупиться кибо того же вида, что и родитель.\nЧистая жизнь, рождённая в Звёздном сосуде, наследует силу родителя-кибо и ждёт времени, когда вступит в Звёздную связь с подходящим Напарником."}
 {"id":"pet_egg:128866280353568768","en":"Kibo Egg","ru":"Яйцо кибо"}
-{"id":"pet_egg:129282814871863552","en":"Rare Kibo Egg of Blessing","ru":"Редкое яйцо кибо благословения"}
+{"id":"pet_egg:129282814871863552","en":"Rare Blessed Egg","ru":"Редкое яйцо благодати"}
 {"id":"pet_egg:129282814871865856","en":"An Egg from which an unknown Kibo will hatch.","ru":"Яйцо, из которого вылупится неизвестное кибо."}
 {"id":"pet_egg:129282814871866112","en":"A mysterious Kibo Egg. A Kibo of one random attribute from among those appearing in this area will hatch from it.\nThe pure life born of the Star Vessel holds unknown natural power within, waiting for the moment it will Starlink with a worthy Partner.","ru":"Таинственное яйцо кибо. Из него случайно вылупится кибо с одним из атрибутов, встречающихся в этой местности.\nЧистая жизнь, рождённая в Звёздном сосуде, хранит в себе неведомую силу природы и ждёт мгновения, когда вступит в Звёздную связь с достойным Напарником."}
 {"id":"pet_egg:129282814871869440","en":"Kibo Egg","ru":"Яйцо кибо"}
-{"id":"pet_egg:129282819166830848","en":"Rare Kibo Egg of Blessing","ru":"Редкое яйцо кибо благословения"}
+{"id":"pet_egg:129282819166830848","en":"Rare Blessed Egg","ru":"Редкое яйцо благодати"}
 {"id":"pet_egg:129282819166833152","en":"An Egg Lilika found. An unknown Kibo will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится неизвестное кибо."}
 {"id":"pet_egg:129282819166833408","en":"A mysterious Kibo Egg. A Kibo of one random attribute from among those appearing in this area will hatch from it.\nThe pure life born of the Star Vessel holds unknown natural power within, waiting for the moment it will Starlink with a worthy Partner.","ru":"Таинственное яйцо кибо. Из него случайно вылупится кибо с одним из атрибутов, встречающихся в этой местности.\nЧистая жизнь, рождённая в Звёздном сосуде, хранит в себе неведомую силу природы и ждёт мгновения, когда вступит в Звёздную связь с достойным Напарником."}
 {"id":"pet_egg:129282819166836736","en":"Kibo Egg","ru":"Яйцо кибо"}
-{"id":"pet_egg:129282823461798144","en":"Healthy Kibo Egg of Blessing","ru":"Здоровое яйцо кибо благословения"}
+{"id":"pet_egg:129282823461798144","en":"Healthy Blessed Egg","ru":"Крепкое яйцо благодати"}
 {"id":"pet_egg:129282823461800448","en":"An Egg Lilika found. A Kibo with greater talent will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится кибо с более выдающимися задатками."}
 {"id":"pet_egg:129282823461800704","en":"A mysterious Kibo Egg. A Kibo of one random attribute from among those appearing in this area will hatch from it.\nThe pure life born of the Star Vessel holds unknown natural power within, waiting for the moment it will Starlink with a worthy Partner.","ru":"Таинственное яйцо кибо. Из него случайно вылупится кибо с одним из атрибутов, встречающихся в этой местности.\nЧистая жизнь, рождённая в Звёздном сосуде, хранит в себе неведомую силу природы и ждёт мгновения, когда вступит в Звёздную связь с достойным Напарником."}
 {"id":"pet_egg:129282823461804032","en":"Kibo Egg","ru":"Яйцо кибо"}
-{"id":"pet_egg:129282827756765440","en":"Starshine Kibo Egg of Blessing","ru":"Яйцо кибо звёздного сияния благословения"}
+{"id":"pet_egg:129282827756765440","en":"Starshine Blessed Egg","ru":"Звёздное яйцо благодати"}
 {"id":"pet_egg:129282827756767744","en":"An Egg Lilika found. A Starshine Kibo will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится кибо звёздного сияния."}
 {"id":"pet_egg:129282827756768000","en":"A mysterious Kibo Egg. A Kibo of one random attribute from among those appearing in this area will hatch from it.\nThe pure life born of the Star Vessel holds unknown natural power within, waiting for the moment it will Starlink with a worthy Partner.","ru":"Таинственное яйцо кибо. Из него случайно вылупится кибо с одним из атрибутов, встречающихся в этой местности.\nЧистая жизнь, рождённая в Звёздном сосуде, хранит в себе неведомую силу природы и ждёт мгновения, когда вступит в Звёздную связь с достойным Напарником."}
 {"id":"pet_egg:129282827756771328","en":"Kibo Egg","ru":"Яйцо кибо"}
@@ -358,11 +358,11 @@
 {"id":"pet_egg:85916607393565184","en":"An Egg that can hatch a Towtow.","ru":"Яйцо, из которого может вылупиться Таутау."}
 {"id":"pet_egg:85916607393565440","en":"A common Kibo Egg. It can hatch into the same kind of Kibo as its parent.\nA pure life born from the Star Vessel inherits the power of its parent Kibo and awaits the time it can Starlink with a suitable Partner.","ru":"Обычное яйцо кибо. Из него может вылупиться кибо того же вида, что и родитель.\nЧистая жизнь, рождённая в Звёздном сосуде, наследует силу родителя-кибо и ждёт времени, когда вступит в Звёздную связь с подходящим Напарником."}
 {"id":"pet_egg:85916607393568768","en":"Kibo Egg","ru":"Яйцо кибо"}
-{"id":"pet_egg:86333141911863552","en":"Ordinary Kibo Egg of Blessing","ru":"Обычное яйцо кибо благословения"}
+{"id":"pet_egg:86333141911863552","en":"Common Blessed Egg","ru":"Обычное яйцо благодати"}
 {"id":"pet_egg:86333141911865856","en":"An Egg from which an unknown Kibo will hatch.","ru":"Яйцо, из которого вылупится неизвестное кибо."}
 {"id":"pet_egg:86333141911866112","en":"A mysterious Kibo Egg. A Kibo of one random attribute from among those appearing in this area will hatch from it.\nThe pure life born of the Star Vessel holds unknown natural power within, waiting for the moment it will Starlink with a worthy Partner.","ru":"Таинственное яйцо кибо. Из него случайно вылупится кибо с одним из атрибутов, встречающихся в этой местности.\nЧистая жизнь, рождённая в Звёздном сосуде, хранит в себе неведомую силу природы и ждёт мгновения, когда вступит в Звёздную связь с достойным Напарником."}
 {"id":"pet_egg:86333141911869440","en":"Kibo Egg","ru":"Яйцо кибо"}
-{"id":"pet_egg:86333146206830848","en":"Starshine Kibo Egg of Blessing","ru":"Яйцо кибо звёздного сияния благословения"}
+{"id":"pet_egg:86333146206830848","en":"Starshine Blessed Egg","ru":"Звёздное яйцо благодати"}
 {"id":"pet_egg:86333146206833152","en":"An Egg Lilika found. A Starshine Kibo will hatch from it.","ru":"Яйцо, найденное Лиликой. Из него вылупится кибо звёздного сияния."}
 {"id":"pet_egg:86333146206833408","en":"A mysterious Kibo Egg. A Kibo of one random attribute from among those appearing in this area will hatch from it.\nThe pure life born of the Star Vessel holds unknown natural power within, waiting for the moment it will Starlink with a worthy Partner.","ru":"Таинственное яйцо кибо. Из него случайно вылупится кибо с одним из атрибутов, встречающихся в этой местности.\nЧистая жизнь, рождённая в Звёздном сосуде, хранит в себе неведомую силу природы и ждёт мгновения, когда вступит в Звёздную связь с достойным Напарником."}
 {"id":"pet_egg:86333146206836736","en":"Kibo Egg","ru":"Яйцо кибо"}

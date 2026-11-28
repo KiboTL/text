@@ -1,10 +1,10 @@
 {"id":"home_labor_type:12884902144","en":"Logging","ru":"Лесозаготовка"}
 {"id":"home_labor_type:12884902656","en":"Gathering efficiency increases by {0}.","ru":"Эффективность сбора повышается на {0}."}
 {"id":"home_labor_type:12884902912","en":"When assigned to a matching gathering facility, product gathering efficiency increases by <color=#767770>{0}</color>.","ru":"При назначении на соответствующее сооружение для сбора эффективность сбора продукции повышается на <color=#767770>{0}</color>."}
-{"id":"home_labor_type:12884904448","en":"Orchard","ru":"Фруктовый сад"}
-{"id":"home_labor_type:12884904960","en":"Orchard","ru":"Фруктовый сад"}
-{"id":"home_labor_type:12884905472","en":"Orchard","ru":"Фруктовый сад"}
-{"id":"home_labor_type:12884905984","en":"Orchard","ru":"Фруктовый сад"}
+{"id":"home_labor_type:12884904448","en":"Orchard","ru":"Плодовый сад"}
+{"id":"home_labor_type:12884904960","en":"Orchard","ru":"Плодовый сад"}
+{"id":"home_labor_type:12884905472","en":"Orchard","ru":"Плодовый сад"}
+{"id":"home_labor_type:12884905984","en":"Orchard","ru":"Плодовый сад"}
 {"id":"home_labor_type:12884906240","en":"Gathering Efficiency","ru":"Эффективность сбора"}
 {"id":"home_labor_type:12884906752","en":"Efficiency +{0}","ru":"Эффективность +{0}"}
 {"id":"home_labor_type:12884906753","en":"Efficiency +{0}","ru":"Эффективность +{0}"}

@@ -265,9 +265,9 @@
 {"id":"skill:214757401411192064","en":"Easgal's Slash","ru":"Разрез Исгаля"}
 {"id":"skill:214757405706159360","en":"Ice Blade","ru":"Ледяной клинок"}
 {"id":"skill:214757818023019776","en":"Frost Blade","ru":"Морозный клинок"}
-{"id":"skill:214757830907921664","en":"Fennwolf's Slash","ru":"Разрез Феннвольфа"}
+{"id":"skill:214757830907921664","en":"Luporime's Slash","ru":"Разрез Инееволка"}
 {"id":"skill:214757848087790848","en":"Frost Blade","ru":"Морозный клинок"}
-{"id":"skill:214757852382758144","en":"Fennwolf's Howl","ru":"Вой Феннвольфа"}
+{"id":"skill:214757852382758144","en":"Luporime's Howl","ru":"Вой Инееволка"}
 {"id":"skill:214757869562627328","en":"Farm-Mining","ru":"Ферма-Добыча"}
 {"id":"skill:214757873857594624","en":"Farm-Placement","ru":"Ферма-Размещение"}
 {"id":"skill:214757878152561920","en":"Farm-Work Complete","ru":"Ферма-Работа завершена"}
@@ -332,9 +332,9 @@
 {"id":"skill:214767266951070976","en":"Harshee's Scales","ru":"Чешуйки Харши"}
 {"id":"skill:214767279835972864","en":"Harshee's Dance","ru":"Танец Харши"}
 {"id":"skill:214767284130940160","en":"Harshee's Scales","ru":"Чешуйки Харши"}
-{"id":"skill:214767696447800576","en":"Hallusion's Scales","ru":"Чешуйки Халлюсиона"}
-{"id":"skill:214767709332702464","en":"Hallusion's Dance","ru":"Танец Халлюсиона"}
-{"id":"skill:2147677389679756544","en":"Hallusion's Scales","ru":"Чешуйки Халлюсиона"}
+{"id":"skill:214767696447800576","en":"Lepidelic's Scales","ru":"Чешуйки Лепиделика"}
+{"id":"skill:214767709332702464","en":"Lepidelic's Dance","ru":"Танец Лепиделика"}
+{"id":"skill:2147677389679756544","en":"Lepidelic's Scales","ru":"Чешуйки Лепиделика"}
 {"id":"skill:214768130239497472","en":"Tsumo's Charge","ru":"Атака Цумо"}
 {"id":"skill:214768138829432064","en":"Tsumo's Sprouting","ru":"Ростки Цумо"}
 {"id":"skill:214768156009301248","en":"Tsumo's Sprouting","ru":"Ростки Цумо"}
@@ -399,7 +399,7 @@
 {"id":"skill:214778446750942464","en":"Shock Whirlwind","ru":"Вихрь Электрошока"}
 {"id":"skill:214779292859499776","en":"Frost Dash","ru":"Морозный рывок"}
 {"id":"skill:214779305744401664","en":"Ur's Slash","ru":"Разрез Ура"}
-{"id":"skill:214779310039368960","en":"Fennwolf Charge","ru":"Натиск Феннвольфа"}
+{"id":"skill:214779310039368960","en":"Luporime Charge","ru":"Натиск Инееволка"}
 {"id":"skill:214779331514205440","en":"Frost Dash","ru":"Морозный рывок"}
 {"id":"skill:214779726651196672","en":"Peach Blossom Dance","ru":"Танец персикового цвета"}
 {"id":"skill:214779730946163968","en":"Xiaotao Ram","ru":"Таран Сяотао"}

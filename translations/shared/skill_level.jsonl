@@ -2313,7 +2313,7 @@
 {"id":"shared:skill_level:1038980:4708:skillName","en":"Homestead — Comms Station","ru":"Поместье — станция связи"}
 {"id":"shared:skill_level:1038986:4709:skillName","en":"Homestead — Pasture Management","ru":"Поместье — управление пастбищем"}
 {"id":"shared:skill_level:1038992:4710:skillName","en":"Homestead — Strike","ru":"Поместье — забастовка"}
-{"id":"shared:skill_level:1038997:4711:skillName","en":"Homestead — Orchard","ru":"Поместье — фруктовый сад"}
+{"id":"shared:skill_level:1038997:4711:skillName","en":"Homestead — Orchard","ru":"Поместье — плодовый сад"}
 {"id":"shared:skill_level:1039003:4712:skillName","en":"Homestead — Combined Mine","ru":"Поместье — сводная шахта"}
 {"id":"shared:skill_level:1039009:4713:skillName","en":"Homestead — Starshine Mine","ru":"Поместье — шахта звёздного света"}
 {"id":"shared:skill_level:1039015:4714:skillName","en":"Homestead — Element Altar","ru":"Поместье — алтарь элемента"}
@@ -7478,86 +7478,86 @@
 {"id":"shared:skill_level:1068258:9934:skillName","en":"Passive Skill - Energy Recovery","ru":"Пассивный навык - Восстановление энергии"}
 {"id":"shared:skill_level:1068263:9935:skillName","en":"Hero_Shining Starlight","ru":"Герой_Сияние звёзд"}
 {"id":"shared:skill_level:1068269:9936:skillName","en":"Hero_Starlight Bloom","ru":"Герой_Звёздное цветение"}
-{"id":"shared:skill_level:1068275:9937:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068282:9938:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068288:9939:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068294:9940:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068300:9941:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068306:9942:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068312:9943:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068318:9944:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068324:9945:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068330:9946:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068336:9947:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
-{"id":"shared:skill_level:1068342:9948:skillName","en":"Falanta_Normal Attack","ru":"Фаланта_Обычная атака"}
+{"id":"shared:skill_level:1068275:9937:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068282:9938:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068288:9939:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068294:9940:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068300:9941:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068306:9942:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068312:9943:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068318:9944:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068324:9945:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068330:9946:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068336:9947:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
+{"id":"shared:skill_level:1068342:9948:skillName","en":"Faridah_Normal Attack","ru":"Фарида_Обычная атака"}
 {"id":"shared:skill_level:1068348:9949:skillName","en":"Normal Attack2","ru":"Обычная атака2"}
 {"id":"shared:skill_level:1068353:9950:skillName","en":"Normal Attack3","ru":"Обычная атака3"}
 {"id":"shared:skill_level:1068358:9951:skillName","en":"Normal Attack4","ru":"Обычная атака4"}
 {"id":"shared:skill_level:1068363:9952:skillName","en":"Normal Attack5","ru":"Обычная атака5"}
-{"id":"shared:skill_level:1068368:9953:skillName","en":"Falanta_Flame Devour","ru":"Фаланта_Пожирание пламени"}
-{"id":"shared:skill_level:1068374:9954:skillName","en":"Falanta_Life Skill","ru":"Фаланта_Жизненный навык"}
-{"id":"shared:skill_level:1068380:9955:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068387:9956:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068393:9957:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068399:9958:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068405:9959:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068411:9960:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068417:9961:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068423:9962:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068429:9963:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068435:9964:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068441:9965:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068447:9966:skillName","en":"Falanta_Star Echo Skill","ru":"Фаланта_Звёздное эхо"}
-{"id":"shared:skill_level:1068453:9967:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068460:9968:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068466:9969:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068472:9970:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068478:9971:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068484:9972:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068490:9973:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068496:9974:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068502:9975:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068508:9976:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068514:9977:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
-{"id":"shared:skill_level:1068520:9978:skillName","en":"Falanta_Star Decree Skill","ru":"Фаланта_Звёздный приговор"}
+{"id":"shared:skill_level:1068368:9953:skillName","en":"Faridah_Flame Devour","ru":"Фарида_Пожирание пламени"}
+{"id":"shared:skill_level:1068374:9954:skillName","en":"Faridah_Life Skill","ru":"Фарида_Жизненный навык"}
+{"id":"shared:skill_level:1068380:9955:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068387:9956:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068393:9957:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068399:9958:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068405:9959:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068411:9960:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068417:9961:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068423:9962:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068429:9963:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068435:9964:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068441:9965:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068447:9966:skillName","en":"Faridah_Star Echo Skill","ru":"Фарида_Звёздное эхо"}
+{"id":"shared:skill_level:1068453:9967:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068460:9968:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068466:9969:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068472:9970:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068478:9971:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068484:9972:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068490:9973:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068496:9974:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068502:9975:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068508:9976:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068514:9977:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
+{"id":"shared:skill_level:1068520:9978:skillName","en":"Faridah_Star Decree Skill","ru":"Фарида_Звёздный приговор"}
 {"id":"shared:skill_level:1068526:9979:skillName","en":"Dodge","ru":"Уклонение"}
 {"id":"shared:skill_level:1068531:9980:skillName","en":"Dodge A","ru":"Рывок A"}
 {"id":"shared:skill_level:1068536:9981:skillName","en":"Skill5 - [Command Pet]","ru":"Навык 5 - [Команда питомцу]"}
 {"id":"shared:skill_level:1068541:9982:skillName","en":"Double Jump","ru":"Двойной прыжок"}
-{"id":"shared:skill_level:1068546:9983:skillName","en":"Falanta_Entry Skill","ru":"Фаланта_Навык входа"}
-{"id":"shared:skill_level:1068553:9984:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068560:9985:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068566:9986:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068572:9987:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068578:9988:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068584:9989:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068590:9990:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068596:9991:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068602:9992:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068608:9993:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068614:9994:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068620:9995:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068625:9996:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068630:9997:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068635:9998:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068640:9999:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068645:10000:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068650:10001:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068655:10002:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068660:10003:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068665:10004:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068670:10005:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
-{"id":"shared:skill_level:1068675:10006:skillName","en":"Falanta_Field Skill","ru":"Фаланта_Навык присутствия"}
+{"id":"shared:skill_level:1068546:9983:skillName","en":"Faridah_Entry Skill","ru":"Фарида_Навык входа"}
+{"id":"shared:skill_level:1068553:9984:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068560:9985:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068566:9986:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068572:9987:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068578:9988:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068584:9989:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068590:9990:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068596:9991:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068602:9992:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068608:9993:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068614:9994:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068620:9995:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068625:9996:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068630:9997:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068635:9998:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068640:9999:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068645:10000:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068650:10001:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068655:10002:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068660:10003:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068665:10004:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068670:10005:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
+{"id":"shared:skill_level:1068675:10006:skillName","en":"Faridah_Field Skill","ru":"Фарида_Навык присутствия"}
 {"id":"shared:skill_level:1068680:10007:skillName","en":"Dodge","ru":"Уклонение"}
 {"id":"shared:skill_level:1068685:10008:skillName","en":"Extreme Counter","ru":"Предельное контратакование"}
 {"id":"shared:skill_level:1068690:10009:skillName","en":"Combined Attack Skill","ru":"Совместный навык атаки"}
-{"id":"shared:skill_level:1068695:10010:skillName","en":"Falanta Counter Skill","ru":"Фаланта_Навык контрмер"}
-{"id":"shared:skill_level:1068701:10011:skillName","en":"Falanta - Tuning1","ru":"Фаланта — Настройка1"}
-{"id":"shared:skill_level:1068707:10012:skillName","en":"Falanta - Tuning2","ru":"Фаланта — Настройка2"}
-{"id":"shared:skill_level:1068713:10013:skillName","en":"Falanta - Tuning3","ru":"Фаланта — Настройка3"}
-{"id":"shared:skill_level:1068719:10014:skillName","en":"Falanta - Tuning4","ru":"Фаланта — Настройка4"}
-{"id":"shared:skill_level:1068725:10015:skillName","en":"Falanta - Tuning5","ru":"Фаланта — Настройка5"}
-{"id":"shared:skill_level:1068731:10016:skillName","en":"Falanta - Tuning6","ru":"Фаланта — Настройка6"}
+{"id":"shared:skill_level:1068695:10010:skillName","en":"Faridah Counter Skill","ru":"Фарида_Навык контрмер"}
+{"id":"shared:skill_level:1068701:10011:skillName","en":"Faridah - Tuning1","ru":"Фарида — Настройка1"}
+{"id":"shared:skill_level:1068707:10012:skillName","en":"Faridah - Tuning2","ru":"Фарида — Настройка2"}
+{"id":"shared:skill_level:1068713:10013:skillName","en":"Faridah - Tuning3","ru":"Фарида — Настройка3"}
+{"id":"shared:skill_level:1068719:10014:skillName","en":"Faridah - Tuning4","ru":"Фарида — Настройка4"}
+{"id":"shared:skill_level:1068725:10015:skillName","en":"Faridah - Tuning5","ru":"Фарида — Настройка5"}
+{"id":"shared:skill_level:1068731:10016:skillName","en":"Faridah - Tuning6","ru":"Фарида — Настройка6"}
 {"id":"shared:skill_level:1068737:10017:skillName","en":"Reserve Skill1","ru":"Резервный навык1"}
 {"id":"shared:skill_level:1068742:10018:skillName","en":"Reserve Skill2","ru":"Резервный навык2"}
 {"id":"shared:skill_level:1068747:10019:skillName","en":"Reserve Skill3","ru":"Резервный навык3"}
@@ -7951,7 +7951,7 @@
 {"id":"shared:skill_level:1071148:10440:skillName","en":"Nono Floating Cannon Rapid Fire","ru":"Быстрый огонь плавучей пушки Ноно"}
 {"id":"shared:skill_level:1071154:10441:skillName","en":"Nono Floating Cannon Laser","ru":"Лазер плавучей пушки Ноно"}
 {"id":"shared:skill_level:1071160:10442:skillName","en":"Nono Floating Cannon Explosion","ru":"Взрыв плавучей пушки Ноно"}
-{"id":"shared:skill_level:1071166:10443:skillName","en":"Faranta Ultimate - Ground Effect","ru":"Ультимативный навык Фаранты - Эффект земли"}
+{"id":"shared:skill_level:1071166:10443:skillName","en":"Faridah Ultimate - Ground Effect","ru":"Ультимативный навык Фариды - Эффект земли"}
 {"id":"shared:skill_level:1071172:10444:skillName","en":"Lili On-Field Skill1","ru":"Навык Лили на поле1"}
 {"id":"shared:skill_level:1071178:10445:skillName","en":"Lili On-Field Skill2","ru":"Навык Лили на поле2"}
 {"id":"shared:skill_level:1071184:10446:skillName","en":"Han Youyou Charged Attack - Bomb","ru":"Заряженная атака Хань Юю - Бомба"}
@@ -8270,16 +8270,16 @@
 {"id":"shared:skill_level:1072829:10759:skillName","en":"Anais: It Doesn't Hurt at All","ru":"Анаис: совсем не больно"}
 {"id":"shared:skill_level:1072834:10760:skillName","en":"Anais: It Doesn't Hurt at All","ru":"Анаис: совсем не больно"}
 {"id":"shared:skill_level:1072839:10761:skillName","en":"Anais: It Doesn't Hurt at All","ru":"Анаис: совсем не больно"}
-{"id":"shared:skill_level:1072844:10762:skillName","en":"Faranta: Beneath the Blue Sky","ru":"Фаранта: под голубым небом"}
-{"id":"shared:skill_level:1072851:10763:skillName","en":"Faranta: Beneath the Blue Sky","ru":"Фаранта: под голубым небом"}
-{"id":"shared:skill_level:1072857:10764:skillName","en":"Faranta: Beneath the Blue Sky","ru":"Фаранта: под голубым небом"}
-{"id":"shared:skill_level:1072863:10765:skillName","en":"Faranta: Beneath the Blue Sky","ru":"Фаранта: под голубым небом"}
-{"id":"shared:skill_level:1072868:10766:skillName","en":"Faranta: Beneath the Blue Sky","ru":"Фаранта: под голубым небом"}
-{"id":"shared:skill_level:1072873:10767:skillName","en":"Faranta: Return","ru":"Фаранта: возвращение"}
-{"id":"shared:skill_level:1072880:10768:skillName","en":"Faranta: Return","ru":"Фаранта: возвращение"}
-{"id":"shared:skill_level:1072885:10769:skillName","en":"Faranta: Return","ru":"Фаранта: возвращение"}
-{"id":"shared:skill_level:1072891:10770:skillName","en":"Faranta: Return","ru":"Фаранта: возвращение"}
-{"id":"shared:skill_level:1072897:10771:skillName","en":"Faranta: Return","ru":"Фаранта: возвращение"}
+{"id":"shared:skill_level:1072844:10762:skillName","en":"Faridah: Beneath the Blue Sky","ru":"Фарида: под голубым небом"}
+{"id":"shared:skill_level:1072851:10763:skillName","en":"Faridah: Beneath the Blue Sky","ru":"Фарида: под голубым небом"}
+{"id":"shared:skill_level:1072857:10764:skillName","en":"Faridah: Beneath the Blue Sky","ru":"Фарида: под голубым небом"}
+{"id":"shared:skill_level:1072863:10765:skillName","en":"Faridah: Beneath the Blue Sky","ru":"Фарида: под голубым небом"}
+{"id":"shared:skill_level:1072868:10766:skillName","en":"Faridah: Beneath the Blue Sky","ru":"Фарида: под голубым небом"}
+{"id":"shared:skill_level:1072873:10767:skillName","en":"Faridah: Return","ru":"Фарида: возвращение"}
+{"id":"shared:skill_level:1072880:10768:skillName","en":"Faridah: Return","ru":"Фарида: возвращение"}
+{"id":"shared:skill_level:1072885:10769:skillName","en":"Faridah: Return","ru":"Фарида: возвращение"}
+{"id":"shared:skill_level:1072891:10770:skillName","en":"Faridah: Return","ru":"Фарида: возвращение"}
+{"id":"shared:skill_level:1072897:10771:skillName","en":"Faridah: Return","ru":"Фарида: возвращение"}
 {"id":"shared:skill_level:1072902:10772:skillName","en":"Han Youyou: Out-of-Control Flight","ru":"Хань Юю: неуправляемый полёт"}
 {"id":"shared:skill_level:1072908:10773:skillName","en":"Han Youyou: Out-of-Control Flight","ru":"Хань Юю: неуправляемый полёт"}
 {"id":"shared:skill_level:1072914:10774:skillName","en":"Han Youyou: Out-of-Control Flight","ru":"Хань Юю: неуправляемый полёт"}

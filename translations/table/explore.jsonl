@@ -6,7 +6,7 @@
 {"id":"explore:429501896445660160","en":"Elemental Altar","ru":"Элементальный алтарь"}
 {"id":"explore:429501896445660416","en":"Increases the daily output of <color=#3f892e>Elemental Particles</color>.","ru":"Увеличивает ежедневное производство <color=#3f892e>элементарных частиц</color>."}
 {"id":"explore:429501900740627456","en":"Gathering Hut","ru":"Хижина сбора"}
-{"id":"explore:429501900740627712","en":"Unlocks production of <color=#3f892e>Moonberries</color> at the <color=#3f892e>Orchard</color>.","ru":"Открывает производство <color=#3f892e>лунных ягод</color> <color=#3f892e>во фруктовом саду</color>."}
+{"id":"explore:429501900740627712","en":"Unlocks production of <color=#3f892e>Moonberries</color> at the <color=#3f892e>Orchard</color>.","ru":"Открывает производство <color=#3f892e>лунных ягод</color> <color=#3f892e>в плодовом саду</color>."}
 {"id":"explore:429501905035594752","en":"Starlight Mine","ru":"Шахта звёздного сияния"}
 {"id":"explore:429501905035595008","en":"Increases daily output of <color=#3f892e>Cracked Starlight Ore</color> at the <color=#3f892e>Starlight Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>треснувшей звёздной руды</color> <color=#3f892e>в шахте звёздного сияния</color>."}
 {"id":"explore:429502317352455168","en":"Giganshaura","ru":"Гигансёура"}
@@ -26,11 +26,11 @@
 {"id":"explore:429504894332832768","en":"Starlink","ru":"Звёздная связь"}
 {"id":"explore:429505753326291968","en":"Starvein Node","ru":"Узел звёздного потока"}
 {"id":"explore:429506182823021568","en":"Lumberyard","ru":"Лесопилка"}
-{"id":"explore:429506182823021824","en":"Increases daily output of <color=#3f892e>Softwood</color> and <color=#3f892e>Fiber</color> at the <color=#3f892e>Orchard</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>мягкой древесины</color> и <color=#3f892e>волокна</color> <color=#3f892e>во фруктовом саду</color>."}
+{"id":"explore:429506182823021824","en":"Increases daily output of <color=#3f892e>Softwood</color> and <color=#3f892e>Fiber</color> at the <color=#3f892e>Orchard</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>мягкой древесины</color> и <color=#3f892e>волокна</color> <color=#3f892e>в плодовом саду</color>."}
 {"id":"explore:429506187117988864","en":"Elemental Altar","ru":"Элементальный алтарь"}
 {"id":"explore:429506187117989120","en":"Increases the daily output of <color=#3f892e>Elemental Particles</color>.","ru":"Увеличивает ежедневное производство <color=#3f892e>элементарных частиц</color>."}
 {"id":"explore:429506191412956160","en":"Gathering Hut","ru":"Хижина сбора"}
-{"id":"explore:429506191412956416","en":"Unlocks production of <color=#3f892e>Youthberries</color> at the <color=#3f892e>Orchard</color>.","ru":"Открывает производство <color=#3f892e>ягод юности</color> <color=#3f892e>во фруктовом саду</color>."}
+{"id":"explore:429506191412956416","en":"Unlocks production of <color=#3f892e>Youthberries</color> at the <color=#3f892e>Orchard</color>.","ru":"Открывает производство <color=#3f892e>ягод юности</color> <color=#3f892e>в плодовом саду</color>."}
 {"id":"explore:429506195707923456","en":"Feeding Ground","ru":"Кормушка"}
 {"id":"explore:429506195707923712","en":"Additionally unlocks Kibo Egg production at <color=#3f892e>the Feeding Ground</color>.","ru":"Дополнительно открывает производство яиц кибо в <color=#3f892e>кормушке</color>."}
 {"id":"explore:429506612319751168","en":"Phantomfly","ru":"Призракрыл"}
@@ -51,11 +51,11 @@
 {"id":"explore:429509189300128768","en":"Starlink","ru":"Звёздная связь"}
 {"id":"explore:429510048293587968","en":"Starvein Node","ru":"Узел звёздного потока"}
 {"id":"explore:429510477790317568","en":"Gathering Hut","ru":"Хижина сбора"}
-{"id":"explore:429510477790317824","en":"Unlocks production of <color=#3f892e>Rich Peaches</color> at the <color=#3f892e>Orchard</color>.","ru":"Открывает производство <color=#3f892e>сочных персиков</color> <color=#3f892e>во фруктовом саду</color>."}
+{"id":"explore:429510477790317824","en":"Unlocks production of <color=#3f892e>Rich Peaches</color> at the <color=#3f892e>Orchard</color>.","ru":"Открывает производство <color=#3f892e>сочных персиков</color> <color=#3f892e>в плодовом саду</color>."}
 {"id":"explore:429510482085284864","en":"Starlight Mine","ru":"Шахта звёздного сияния"}
 {"id":"explore:429510482085285120","en":"Increases daily output of <color=#3f892e>Cracked Starlight Ore</color> at the <color=#3f892e>Starlight Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>треснувшей звёздной руды</color> <color=#3f892e>в шахте звёздного сияния</color>."}
 {"id":"explore:429510486380252160","en":"Feeding Ground","ru":"Кормушка"}
-{"id":"explore:429510486380252416","en":"<color=#3f892e>Feeding Ground</color>: <color=#3f892e>Beast Meat</color> and <color=#3f892e>Poultry</color> daily yield increased1","ru":"<color=#3f892e>Кормушка</color>: суточный прирост <color=#3f892e>мяса зверя</color> и <color=#3f892e>мяса птицы</color>1"}
+{"id":"explore:429510486380252416","en":"Increases daily output of <color=#3f892e>Beast Meat</color> and <color=#3f892e>Poultry</color> at the <color=#3f892e>Feeding Ground</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>мяса зверя</color> и <color=#3f892e>мяса птицы</color> <color=#3f892e>у кормушки</color>."}
 {"id":"explore:429510907287047168","en":"Spitehorn","ru":"Спайтхорн"}
 {"id":"explore:429510907287047424","en":"A giant bird of prey with vicious horns and thorns. It spreads its wings to summon fierce winds and biting frost. Its harsh cry and gloomy appearance have made it a symbol of ill omen, bringing decay and ruin.","ru":"Огромная хищная птица со злобными рогами и шипами. Раскинув крылья, она призывает яростные ветры и лютый мороз. Из-за резкого крика и мрачного облика её считают зловещим знаком, несущим упадок и гибель."}
 {"id":"explore:429510907287047680","en":"Progress the main story.","ru":"Продвиньтесь по основной сюжетной линии."}
@@ -72,11 +72,11 @@
 {"id":"explore:429513484267424768","en":"Starlink","ru":"Звёздная связь"}
 {"id":"explore:429514343260883968","en":"Starvein Node","ru":"Узел звёздного потока"}
 {"id":"explore:429514772757613568","en":"Lumberyard","ru":"Лесопилка"}
-{"id":"explore:429514772757613824","en":"Increases daily output of <color=#3f892e>Softwood</color> and <color=#3f892e>Fiber</color> at the <color=#3f892e>Orchard</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>мягкой древесины</color> и <color=#3f892e>волокна</color> <color=#3f892e>во фруктовом саду</color>."}
+{"id":"explore:429514772757613824","en":"Increases daily output of <color=#3f892e>Softwood</color> and <color=#3f892e>Fiber</color> at the <color=#3f892e>Orchard</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>мягкой древесины</color> и <color=#3f892e>волокна</color> <color=#3f892e>в плодовом саду</color>."}
 {"id":"explore:429514777052580864","en":"Quarry","ru":"Каменоломня"}
-{"id":"explore:429514777052581120","en":"<color=#3f892e>Windcopper Mine</color>: <color=#3f892e>Duststone</color> and <color=#3f892e>Topaz</color> daily yield increased1","ru":"<color=#3f892e>Рудник ветрокорицы</color>: суточный прирост <color=#3f892e>камня пыли</color> и <color=#3f892e>Топаза</color>1"}
+{"id":"explore:429514777052581120","en":"Increases daily output of <color=#3f892e>Duststone</color> and <color=#3f892e>Topaz</color> at the <color=#3f892e>Wind Copper Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>пыльного камня</color> и <color=#3f892e>топаза</color> <color=#3f892e>на медном руднике ветра</color>."}
 {"id":"explore:429514781347548160","en":"Mine","ru":"Шахта"}
-{"id":"explore:429514781347548416","en":"<color=#3f892e>Windcopper Mine</color>: <color=#3f892e>Windcopper</color> daily yield increased1","ru":"<color=#3f892e>Рудник ветрокорицы</color>: суточный прирост <color=#3f892e>ветрокорицы</color>1"}
+{"id":"explore:429514781347548416","en":"Increases daily output of <color=#3f892e>Wind Copper</color> at the <color=#3f892e>Wind Copper Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>ветряной меди</color> <color=#3f892e>на медном руднике ветра</color>."}
 {"id":"explore:429514785642515456","en":"Elemental Altar","ru":"Элементальный алтарь"}
 {"id":"explore:429514785642515712","en":"Increases the storage limit for <color=#3f892e>Elemental Particles</color>.","ru":"Увеличивает предел хранения <color=#3f892e>элементарных частиц</color>."}
 {"id":"explore:429515202254343168","en":"Kinglaraga","ru":"Кинглага"}
@@ -133,7 +133,7 @@
 {"id":"explore:429519072019876864","en":"Gathering Hut","ru":"Хижина сбора"}
 {"id":"explore:429519072019877120","en":"<color=#3f892e>Orchard</color>: daily fruit yield increased","ru":"<color=#3f892e>Сад</color>: увеличен ежедневный сбор фруктов"}
 {"id":"explore:429519076314844160","en":"Feeding Ground","ru":"Кормушка"}
-{"id":"explore:429519076314844416","en":"<color=#3f892e>Feeding Ground</color>: <color=#3f892e>Tattered Beast Hide</color> and <color=#3f892e>Fine Beast Hide</color> daily yield increased1","ru":"<color=#3f892e>Кормушка</color>: суточный прирост <color=#3f892e>изодранной звериной шкуры</color> и <color=#3f892e>чистой звериной шкуры</color>1"}
+{"id":"explore:429519076314844416","en":"Increases daily output of <color=#3f892e>Tattered Beast Hide</color> and <color=#3f892e>Fine Beast Hide</color> at the <color=#3f892e>Feeding Ground</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>изодранной звериной шкуры</color> и <color=#3f892e>чистой звериной шкуры</color> <color=#3f892e>у кормушки</color>."}
 {"id":"explore:429519926718368768","en":"Scenic Spot","ru":"Живописное место"}
 {"id":"explore:429519931013336064","en":"Scenic Spot","ru":"Живописное место"}
 {"id":"explore:429519935308303360","en":"Scenic Spot","ru":"Живописное место"}
@@ -154,7 +154,7 @@
 {"id":"explore:433796855151725568","en":"Lumberyard","ru":"Лесопилка"}
 {"id":"explore:433796855151725824","en":"<color=#3f892e>Orchard</color>: unlocks <color=#3f892e>Hardwood</color> production","ru":"<color=#3f892e>Сад</color>: открывает добычу <color=#3f892e>твёрдой древесины</color>"}
 {"id":"explore:433796859446692864","en":"Mine","ru":"Шахта"}
-{"id":"explore:433796859446693120","en":"<color=#3f892e>Mirror Iron Mine</color>: <color=#3f892e>Mirror Iron</color> daily yield increased","ru":"<color=#3f892e>Рудник зеркального железа</color>: суточный прирост <color=#3f892e>зеркального железа</color>1"}
+{"id":"explore:433796859446693120","en":"Increases daily output of <color=#3f892e>Mirror Iron</color> at the <color=#3f892e>Mirror Iron Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>зеркального железа</color> <color=#3f892e>на руднике зеркального железа</color>."}
 {"id":"explore:433796863741660160","en":"Elemental Altar","ru":"Элементальный алтарь"}
 {"id":"explore:433796863741660416","en":"Increases the storage limit for <color=#3f892e>Elemental Particles</color>.","ru":"Увеличивает предел хранения <color=#3f892e>элементарных частиц</color>."}
 {"id":"explore:433796868036627456","en":"Gathering Hut","ru":"Хижина сбора"}
@@ -197,7 +197,7 @@
 {"id":"explore:433801150119021568","en":"Quarry","ru":"Каменоломня"}
 {"id":"explore:433801150119021824","en":"Increases daily output of <color=#3f892e>Hardrock</color> and <color=#3f892e>Azure Crystals</color> at the <color=#3f892e>Mirror Iron Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>крепкого камня</color> и <color=#3f892e>лазурных кристаллов</color> <color=#3f892e>на руднике зеркального железа</color>."}
 {"id":"explore:433801154413988864","en":"Mine","ru":"Шахта"}
-{"id":"explore:433801154413989120","en":"<color=#3f892e>Mirror Iron Mine</color>: <color=#3f892e>Mirror Iron</color> daily yield increased","ru":"<color=#3f892e>Рудник зеркального железа</color>: суточный прирост <color=#3f892e>зеркального железа</color>1"}
+{"id":"explore:433801154413989120","en":"Increases daily output of <color=#3f892e>Mirror Iron</color> at the <color=#3f892e>Mirror Iron Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>зеркального железа</color> <color=#3f892e>на руднике зеркального железа</color>."}
 {"id":"explore:433801158708956160","en":"Elemental Altar","ru":"Элементальный алтарь"}
 {"id":"explore:433801158708956416","en":"Increases the daily output of <color=#3f892e>Elemental Particles</color>.","ru":"Увеличивает ежедневное производство <color=#3f892e>элементарных частиц</color>."}
 {"id":"explore:433801163003923456","en":"Starlight Mine","ru":"Шахта звёздного сияния"}
@@ -239,13 +239,13 @@
 {"id":"explore:433804156596128768","en":"Starlink","ru":"Звёздная связь"}
 {"id":"explore:433805015589587968","en":"Starvein Node","ru":"Узел звёздного потока"}
 {"id":"explore:433805445086317568","en":"Lumberyard","ru":"Лесопилка"}
-{"id":"explore:433805445086317824","en":"Increases daily output of <color=#3f892e>Hardwood</color> at the <color=#3f892e>Orchard</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>твёрдой древесины</color> <color=#3f892e>во фруктовом саду</color>."}
+{"id":"explore:433805445086317824","en":"Increases daily output of <color=#3f892e>Hardwood</color> at the <color=#3f892e>Orchard</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>твёрдой древесины</color> <color=#3f892e>в плодовом саду</color>."}
 {"id":"explore:433805449381284864","en":"Mine","ru":"Шахта"}
 {"id":"explore:433805449381285120","en":"Increases daily output of <color=#3f892e>Sky Iron</color> at the <color=#3f892e>Sky Iron Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>небесного железа</color> <color=#3f892e>на руднике небесного железа</color>."}
 {"id":"explore:433805453676252160","en":"Starlight Mine","ru":"Шахта звёздного сияния"}
 {"id":"explore:433805453676252416","en":"Increases daily output of <color=#3f892e>Cracked Starlight Ore</color> at the <color=#3f892e>Starlight Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>треснувшей звёздной руды</color> <color=#3f892e>в шахте звёздного сияния</color>."}
 {"id":"explore:433805457971219456","en":"Feeding Ground","ru":"Кормушка"}
-{"id":"explore:433805457971219712","en":"<color=#3f892e>Feeding Ground</color>: <color=#3f892e>Beast Meat</color> and <color=#3f892e>Poultry</color> daily yield increased1","ru":"<color=#3f892e>Кормушка</color>: суточный прирост <color=#3f892e>мяса зверя</color> и <color=#3f892e>мяса птицы</color>1"}
+{"id":"explore:433805457971219712","en":"Increases daily output of <color=#3f892e>Beast Meat</color> and <color=#3f892e>Poultry</color> at the <color=#3f892e>Feeding Ground</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>мяса зверя</color> и <color=#3f892e>мяса птицы</color> <color=#3f892e>у кормушки</color>."}
 {"id":"explore:433805874583047168","en":"Flamraga","ru":"Фламрага"}
 {"id":"explore:433805874583047424","en":"Fierce as raging fire, savage as raging fire, radiant as raging fire!","ru":"Свиреп, как яростное пламя, буен, как яростное пламя, ослепителен, как яростное пламя!"}
 {"id":"explore:433805874583047680","en":"Progress the main story.","ru":"Продвиньтесь по основной сюжетной линии."}
@@ -287,7 +287,7 @@
 {"id":"explore:433809744348580864","en":"Mine","ru":"Шахта"}
 {"id":"explore:433809744348581120","en":"Increases daily output of <color=#3f892e>Sky Iron</color> at the <color=#3f892e>Sky Iron Mine</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>небесного железа</color> <color=#3f892e>на руднике небесного железа</color>."}
 {"id":"explore:433809748643548160","en":"Feeding Ground","ru":"Кормушка"}
-{"id":"explore:433809748643548416","en":"<color=#3f892e>Feeding Ground</color>: <color=#3f892e>Tattered Beast Hide</color> and <color=#3f892e>Fine Beast Hide</color> daily yield increased1","ru":"<color=#3f892e>Кормушка</color>: суточный прирост <color=#3f892e>изодранной звериной шкуры</color> и <color=#3f892e>чистой звериной шкуры</color>1"}
+{"id":"explore:433809748643548416","en":"Increases daily output of <color=#3f892e>Tattered Beast Hide</color> and <color=#3f892e>Fine Beast Hide</color> at the <color=#3f892e>Feeding Ground</color>.","ru":"Увеличивает суточную добычу <color=#3f892e>изодранной звериной шкуры</color> и <color=#3f892e>чистой звериной шкуры</color> <color=#3f892e>у кормушки</color>."}
 {"id":"explore:433810599047072768","en":"Scenic Spot","ru":"Живописное место"}
 {"id":"explore:433810603342040064","en":"Scenic Spot","ru":"Живописное место"}
 {"id":"explore:433811028543802368","en":"Starlink","ru":"Звёздная связь"}

@@ -19,9 +19,9 @@
 {"id":"guide_words:12887912660075520","en":"Press <actionkey>MainInput/MainOpenGacha</actionkey> to <color={highlight}>observe</color>.","ru":"Нажмите <actionkey>MainInput/MainOpenGacha</actionkey>, чтобы <color={highlight}>провести Наблюдение</color>."}
 {"id":"guide_words:12887912660075776","en":"Press <color={highlight}>Observation</color>.","ru":"Нажмите <color={highlight}>Наблюдение</color>."}
 {"id":"guide_words:12887912660076032","en":"Press <actionkey>GamepadUI/PageControllerQuickRoulette_ButtonNorth</actionkey> to open <color={highlight}>Observation</color>.","ru":"Нажмите <actionkey>GamepadUI/PageControllerQuickRoulette_ButtonNorth</actionkey>, чтобы открыть <color={highlight}>Наблюдение</color>."}
-{"id":"guide_words:12887916955042816","en":"Press <color={highlight}>1x Observation</color>.","ru":"Нажмите <color={highlight}>Наблюдение ×1</color>."}
-{"id":"guide_words:12887916955043072","en":"Press <color={highlight}>1x Observation</color>.","ru":"Нажмите <color={highlight}>Наблюдение ×1</color>."}
-{"id":"guide_words:12887916955043328","en":"Press <actionkey>GamepadUI/GamepadUI_West</actionkey> to <color={highlight}>observe once</color>.","ru":"Нажмите <actionkey>GamepadUI/GamepadUI_West</actionkey>, чтобы <color={highlight}>провести Наблюдение 1 раз</color>."}
+{"id":"guide_words:12887916955042816","en":"Press <color={highlight}>Observe ×1</color>.","ru":"Нажмите «<color={highlight}>1 раз</color>»."}
+{"id":"guide_words:12887916955043072","en":"Press <color={highlight}>Observe ×1</color>.","ru":"Нажмите «<color={highlight}>1 раз</color>»."}
+{"id":"guide_words:12887916955043328","en":"Press <actionkey>GamepadUI/GamepadUI_West</actionkey> to <color={highlight}>observe once</color>.","ru":"Нажмите <actionkey>GamepadUI/GamepadUI_West</actionkey>, чтобы <color={highlight}>провести одно наблюдение</color>."}
 {"id":"guide_words:12888342156805120","en":"Press <actionkey>MainInput/MainSwitchHero2</actionkey> to switch the character you control.","ru":"Нажмите <actionkey>MainInput/MainSwitchHero2</actionkey>, чтобы сменить управляемого персонажа."}
 {"id":"guide_words:12888342156805376","en":"Press to switch the character you control.","ru":"Нажмите, чтобы сменить управляемого персонажа."}
 {"id":"guide_words:12888342156805632","en":"<actionkey>MainInput/MainSwitchHero2</actionkey> Switch controlled character","ru":"<actionkey>MainInput/MainSwitchHero2</actionkey> Сменить управляемого персонажа"}
@@ -442,9 +442,9 @@
 {"id":"guide_words:12917122732655616","en":"Daily Quests...\nComplete them to earn rewards.","ru":"Ежедневные задания...\nЗа их выполнение можно получить награды."}
 {"id":"guide_words:12917122732655872","en":"Daily Quests...\nComplete them to earn rewards.","ru":"Ежедневные задания...\nЗа их выполнение можно получить награды."}
 {"id":"guide_words:12917122732656128","en":"Daily Quests...\nComplete them to earn rewards.","ru":"Ежедневные задания...\nЗа их выполнение можно получить награды."}
-{"id":"guide_words:12917127027622912","en":"Press <color={highlight}>Weekly</color>","ru":"Нажмите <color={highlight}>Неделя</color>"}
-{"id":"guide_words:12917127027623168","en":"Press <color={highlight}>Weekly</color>","ru":"Нажмите <color={highlight}>Неделя</color>"}
-{"id":"guide_words:12917127027623424","en":"Switch to <actionkey>Weekly</actionkey> with <color={highlight}>GamepadUI/GamepadUI_R1</color>","ru":"Переключитесь на <actionkey>Неделю</actionkey> с помощью <color={highlight}>GamepadUI/GamepadUI_R1</color>"}
+{"id":"guide_words:12917127027622912","en":"Open the <color={highlight}>Weekly</color> tab","ru":"Откройте вкладку «<color={highlight}>Еженедельные</color>»"}
+{"id":"guide_words:12917127027623168","en":"Open the <color={highlight}>Weekly</color> tab","ru":"Откройте вкладку «<color={highlight}>Еженедельные</color>»"}
+{"id":"guide_words:12917127027623424","en":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Switch to the <color={highlight}>Weekly</color> tab","ru":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Перейти на вкладку «<color={highlight}>Еженедельные</color>»"}
 {"id":"guide_words:12917131322590208","en":"Weekly Quests have even better rewards...","ru":"Еженедельные задания дают ещё более щедрые награды..."}
 {"id":"guide_words:12917131322590464","en":"Weekly Quests have even better rewards...","ru":"Еженедельные задания дают ещё более щедрые награды..."}
 {"id":"guide_words:12917131322590720","en":"Weekly Quests have even better rewards...","ru":"Еженедельные задания дают ещё более щедрые награды..."}
@@ -860,9 +860,9 @@
 {"id":"guide_words:12945894718571520","en":"Training consumes <color={highlight}>stamina</color>. You can check your current stamina and mood on the Stamina Gauge at the top of the screen, meow.","ru":"Тренировка расходует <color={highlight}>выносливость</color>. Текущую выносливость и настроение можно проверить на шкале выносливости в верхней части экрана, мяу."}
 {"id":"guide_words:12945894718571776","en":"Training consumes <color={highlight}>stamina</color>. You can check your current stamina and mood on the Stamina Gauge at the top of the screen, meow.","ru":"Тренировка расходует <color={highlight}>выносливость</color>. Текущую выносливость и настроение можно проверить на шкале выносливости в верхней части экрана, мяу."}
 {"id":"guide_words:12945894718572032","en":"Training consumes <color={highlight}>stamina</color>. You can check your current stamina and mood on the Stamina Gauge at the top of the screen, meow.","ru":"Тренировка расходует <color={highlight}>выносливость</color>. Текущую выносливость и настроение можно проверить на шкале выносливости в верхней части экрана, мяу."}
-{"id":"guide_words:12945899013538816","en":"When stamina is low, the chance of getting \"Groping in the Dark\" during training goes up.","ru":"При низкой выносливости повышается вероятность получить «Поиск в потёмках» во время тренировки."}
-{"id":"guide_words:12945899013539072","en":"When stamina is low, the chance of getting \"Groping in the Dark\" during training goes up.","ru":"При низкой выносливости повышается вероятность получить «Поиск в потёмках» во время тренировки."}
-{"id":"guide_words:12945899013539328","en":"When stamina is low, the chance of getting \"Groping in the Dark\" during training goes up.","ru":"При низкой выносливости повышается вероятность получить «Поиск в потёмках» во время тренировки."}
+{"id":"guide_words:12945899013538816","en":"With low stamina, you’re more likely to get \"Trial and Error\" in training.","ru":"При низкой выносливости на тренировке чаще выпадает результат «Пробы и ошибки»."}
+{"id":"guide_words:12945899013539072","en":"With low stamina, you’re more likely to get \"Trial and Error\" in training.","ru":"При низкой выносливости на тренировке чаще выпадает результат «Пробы и ошибки»."}
+{"id":"guide_words:12945899013539328","en":"With low stamina, you’re more likely to get \"Trial and Error\" in training.","ru":"При низкой выносливости на тренировке чаще выпадает результат «Пробы и ошибки»."}
 {"id":"guide_words:12945903308506112","en":"When that happens, let Xiaoyu get a good <color={highlight}>Rest</color>, meow!","ru":"В таком случае дайте Сяоюй хорошенько <color={highlight}>отдохнуть</color>, мяу!"}
 {"id":"guide_words:12945903308506368","en":"When that happens, let Xiaoyu get a good <color={highlight}>Rest</color>, meow!","ru":"В таком случае дайте Сяоюй хорошенько <color={highlight}>отдохнуть</color>, мяу!"}
 {"id":"guide_words:12945903308506624","en":"When that happens, let Xiaoyu get a good <color={highlight}>Rest</color>, meow!","ru":"В таком случае дайте Сяоюй хорошенько <color={highlight}>отдохнуть</color>, мяу!"}
@@ -1071,9 +1071,9 @@
 {"id":"guide_words:133143987200","en":"Press the <color={highlight}>Equipment</color> tab","ru":"Нажмите вкладку <color={highlight}>Снаряжение</color>"}
 {"id":"guide_words:133143987456","en":"Press the <color={highlight}>Equipment</color> tab","ru":"Нажмите вкладку <color={highlight}>Снаряжение</color>"}
 {"id":"guide_words:133143987712","en":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Switch to the <color={highlight}>Equipment</color> tab","ru":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Перейти на вкладку «<color={highlight}>Снаряжение</color>»"}
-{"id":"guide_words:137438954496","en":"Press the <color={highlight}>Star Blessing</color> tab","ru":"Нажмите вкладку <color={highlight}>Звёздное благословение</color>"}
-{"id":"guide_words:137438954752","en":"Press the <color={highlight}>Star Blessing</color> tab","ru":"Нажмите вкладку <color={highlight}>Звёздное благословение</color>"}
-{"id":"guide_words:137438955008","en":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Switch to the <color={highlight}>Star Blessing</color> tab","ru":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Перейти на вкладку «<color={highlight}>Звёздное благословение</color>»"}
+{"id":"guide_words:137438954496","en":"Press the <color={highlight}>Star Blessing</color> tab","ru":"Нажмите на вкладку «<color={highlight}>Благословение</color>»"}
+{"id":"guide_words:137438954752","en":"Press the <color={highlight}>Star Blessing</color> tab","ru":"Нажмите на вкладку «<color={highlight}>Благословение</color>»"}
+{"id":"guide_words:137438955008","en":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Switch to the <color={highlight}>Star Blessing</color> tab","ru":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Перейти на вкладку «<color={highlight}>Благословение</color>»"}
 {"id":"guide_words:163208758272","en":"Press the <color={highlight}>Back</color> button","ru":"Нажмите кнопку <color={highlight}>Назад</color>"}
 {"id":"guide_words:163208758528","en":"Press the <color={highlight}>Back</color> button","ru":"Нажмите кнопку <color={highlight}>Назад</color>"}
 {"id":"guide_words:163208758784","en":"<actionkey>UI/Cancel</actionkey> <color={highlight}>Back</color>","ru":"<actionkey>UI/Cancel</actionkey> <color={highlight}>Назад</color>"}
@@ -1395,9 +1395,9 @@
 {"id":"guide_words:236223202304","en":"Press <actionkey>MainInput/MainOpenMap</actionkey> <color={highlight}>Map</color> to open","ru":"Нажмите <actionkey>MainInput/MainOpenMap</actionkey> <color={highlight}>Карта</color>, чтобы открыть"}
 {"id":"guide_words:236223202560","en":"Press <color={highlight}>Map</color> to open","ru":"Нажмите <color={highlight}>Карта</color>, чтобы открыть"}
 {"id":"guide_words:236223202816","en":"<actionkey>MainInput/MainOpenMap</actionkey> Open <color={highlight}>Map</color>","ru":"<actionkey>MainInput/MainOpenMap</actionkey> Открыть <color={highlight}>карту</color>"}
-{"id":"guide_words:240518169600","en":"Press the <color={highlight}>Star Alliance Assembly</color> tab","ru":"Нажмите вкладку <color={highlight}>Собрание звёздного союза</color>"}
-{"id":"guide_words:240518169856","en":"Press the <color={highlight}>Star Alliance Assembly</color> tab","ru":"Нажмите вкладку <color={highlight}>Собрание звёздного союза</color>"}
-{"id":"guide_words:240518170112","en":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Switch to the <color={highlight}>Star Alliance Assembly</color> tab","ru":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Перейти на вкладку «<color={highlight}>Собрание звёздного союза</color>»"}
+{"id":"guide_words:240518169600","en":"Select the <color={highlight}>Star Alliance</color> tab","ru":"Нажмите на вкладку «<color={highlight}>Звёздный союз</color>»"}
+{"id":"guide_words:240518169856","en":"Select the <color={highlight}>Star Alliance</color> tab","ru":"Нажмите на вкладку «<color={highlight}>Звёздный союз</color>»"}
+{"id":"guide_words:240518170112","en":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Switch to the <color={highlight}>Star Alliance</color> tab","ru":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> Перейти на вкладку «<color={highlight}>Звёздный союз</color>»"}
 {"id":"guide_words:244813137408","en":"Hold <actionkey>GamepadUI/MainInput_ControllerQuickRoulette</actionkey> to open the Wheel","ru":"Удерживайте <actionkey>GamepadUI/MainInput_ControllerQuickRoulette</actionkey>, чтобы открыть Колесо"}
 {"id":"guide_words:25769804800","en":"Press the <actionkey>MainInput/MainOpenEntrustTask</actionkey> <color={highlight}>Commission</color> button","ru":"Нажмите кнопку <actionkey>MainInput/MainOpenEntrustTask</actionkey> <color={highlight}>Поручение</color>"}
 {"id":"guide_words:25769805056","en":"Press the <color={highlight}>Commission</color> button","ru":"Нажмите кнопку <color={highlight}>Поручение</color>"}
@@ -1417,11 +1417,11 @@
 {"id":"guide_words:4294968320","en":"Press <actionkey>MainInput/MainBack</actionkey> <color={highlight}>Main Menu</color>","ru":"Нажмите <actionkey>MainInput/MainBack</actionkey>, чтобы открыть <color={highlight}>главное меню</color>"}
 {"id":"guide_words:4294968576","en":"Press the <color={highlight}>Main Menu</color> button","ru":"Нажмите кнопку <color={highlight}>главного меню</color>"}
 {"id":"guide_words:4294968832","en":"Use <actionkey>MainInput/MainBack</actionkey> to open the <color={highlight}>Main Menu</color>","ru":"С помощью <actionkey>MainInput/MainBack</actionkey> откройте <color={highlight}>главное меню</color>"}
-{"id":"guide_words:430368607962112","en":"Press to edit formation","ru":"Нажмите, чтобы изменить состав"}
-{"id":"guide_words:430368607962368","en":"Press to edit formation","ru":"Нажмите, чтобы изменить состав"}
-{"id":"guide_words:430368607962624","en":"Edit formation with <actionkey>UI/Submit</actionkey>","ru":"Измените состав с помощью <actionkey>UI/Submit</actionkey>"}
-{"id":"guide_words:430372902929920","en":"Press <actionkey>GamepadUI/GamepadUI_DpadRight</actionkey> to switch to formation 1","ru":"Нажмите <actionkey>GamepadUI/GamepadUI_DpadRight</actionkey>, чтобы переключиться на состав 1"}
-{"id":"guide_words:430377197897216","en":"Press <actionkey>GamepadUI/GamepadUI_DpadRight</actionkey> to switch to formation 2","ru":"Нажмите <actionkey>GamepadUI/GamepadUI_DpadRight</actionkey>, чтобы переключиться на состав 2"}
+{"id":"guide_words:430368607962112","en":"Press to edit your team","ru":"Нажмите, чтобы изменить отряд"}
+{"id":"guide_words:430368607962368","en":"Tap to edit your team","ru":"Нажмите, чтобы изменить отряд"}
+{"id":"guide_words:430368607962624","en":"Edit your team with <actionkey>UI/Submit</actionkey>","ru":"Измените отряд с помощью <actionkey>UI/Submit</actionkey>"}
+{"id":"guide_words:430372902929920","en":"Press <actionkey>GamepadUI/GamepadUI_DpadRight</actionkey> to switch to Team 1","ru":"Нажмите <actionkey>GamepadUI/GamepadUI_DpadRight</actionkey>, чтобы перейти на отряд 1"}
+{"id":"guide_words:430377197897216","en":"Press <actionkey>GamepadUI/GamepadUI_DpadRight</actionkey> to switch to Team 2","ru":"Нажмите <actionkey>GamepadUI/GamepadUI_DpadRight</actionkey>, чтобы перейти на отряд 2"}
 {"id":"guide_words:430385787831296","en":"Select Terara","ru":"Выберите Терару"}
 {"id":"guide_words:430385787831552","en":"Select Terara","ru":"Выберите Терару"}
 {"id":"guide_words:430385787831808","en":"Select Terara with <actionkey>UI/Submit</actionkey>","ru":"Выберите Терару с помощью <actionkey>UI/Submit</actionkey>"}
@@ -1548,15 +1548,15 @@
 {"id":"guide_words:8590381268599808","en":"You can tell each one apart by its <color={highlight}>Fight Tag</color>!","ru":"Каждую из них можно различить по <color={highlight}>Боевому тегу</color>!"}
 {"id":"guide_words:8590381268600064","en":"You can tell each one apart by its <color={highlight}>Fight Tag</color>!","ru":"Каждую из них можно различить по <color={highlight}>Боевому тегу</color>!"}
 {"id":"guide_words:8590381268600320","en":"You can tell each one apart by its <color={highlight}>Fight Tag</color>!","ru":"Каждую из них можно различить по <color={highlight}>Боевому тегу</color>!"}
-{"id":"guide_words:8590385563567104","en":"By combining Kibos with different tags well, you can raise your win rate in Kibo Fights.","ru":"Умело сочетая кибо с разными тегами, можно повысить шансы на победу в Бою кибо."}
-{"id":"guide_words:8590385563567360","en":"By combining Kibos with different tags well, you can raise your win rate in Kibo Fights.","ru":"Умело сочетая кибо с разными тегами, можно повысить шансы на победу в Бою кибо."}
-{"id":"guide_words:8590385563567616","en":"By combining Kibos with different tags well, you can raise your win rate in Kibo Fights.","ru":"Умело сочетая кибо с разными тегами, можно повысить шансы на победу в Бою кибо."}
+{"id":"guide_words:8590385563567104","en":"Mix Kibo with different tags to improve your chances of winning Kibo Fights.","ru":"Сочетайте кибо с разными тегами, чтобы чаще побеждать в боях кибо."}
+{"id":"guide_words:8590385563567360","en":"Mix Kibo with different tags to improve your chances of winning Kibo Fights.","ru":"Сочетайте кибо с разными тегами, чтобы чаще побеждать в боях кибо."}
+{"id":"guide_words:8590385563567616","en":"Mix Kibo with different tags to improve your chances of winning Kibo Fights.","ru":"Сочетайте кибо с разными тегами, чтобы чаще побеждать в боях кибо."}
 {"id":"guide_words:8590389858534400","en":"Pick your first Kibo from the cards you have and send it into battle!","ru":"Выбери первого кибо из своих карт и отправь его в бой!"}
 {"id":"guide_words:8590389858534656","en":"Pick your first Kibo from the cards you have and send it into battle!","ru":"Выбери первого кибо из своих карт и отправь его в бой!"}
 {"id":"guide_words:8590389858534912","en":"Pick your first Kibo from the cards you have and send it into battle!","ru":"Выбери первого кибо из своих карт и отправь его в бой!"}
-{"id":"guide_words:8590394153501696","en":"Press <color={highlight}>Select Lead Kibo</color>","ru":"Нажмите <color={highlight}>Выбрать первого кибо</color>"}
-{"id":"guide_words:8590394153501952","en":"<color={highlight}>Select a starting Kibo</color>Press","ru":"<color={highlight}>Выберите стартовое кибо</color>Нажмите"}
-{"id":"guide_words:8590394153502208","en":"<actionkey>UI/Submit</actionkey> to <color={highlight}>select a starting Kibo</color>","ru":"<actionkey>UI/Submit</actionkey>, чтобы <color={highlight}>выбрать стартовое кибо</color>"}
+{"id":"guide_words:8590394153501696","en":"Press <color={highlight}>Pick First Kibo</color>","ru":"Нажмите «<color={highlight}>Выбрать первого кибо</color>»"}
+{"id":"guide_words:8590394153501952","en":"Press <color={highlight}>Pick First Kibo</color>","ru":"Нажмите «<color={highlight}>Выбрать первого кибо</color>»"}
+{"id":"guide_words:8590394153502208","en":"<actionkey>UI/Submit</actionkey> <color={highlight}>Pick First Kibo</color>","ru":"<actionkey>UI/Submit</actionkey> <color={highlight}>Выбрать первого кибо</color>"}
 {"id":"guide_words:8591227377157120","en":"The winner of a Fight is decided by <color={highlight}>Fight Points</color>.","ru":"Победитель Боя решается по <color={highlight}>Боевым очкам</color>."}
 {"id":"guide_words:8591227377157376","en":"The winner of a Fight is decided by <color={highlight}>Fight Points</color>.","ru":"Победитель Боя решается по <color={highlight}>Боевым очкам</color>."}
 {"id":"guide_words:8591227377157632","en":"The winner of a Fight is decided by <color={highlight}>Fight Points</color>.","ru":"Победитель Боя решается по <color={highlight}>Боевым очкам</color>."}

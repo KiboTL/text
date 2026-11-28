@@ -1188,8 +1188,8 @@
 {"id":"common_item:2143192975674368","en":"Kibo Growth Item","ru":"Предмет роста кибо"}
 {"id":"common_item:2143192975677440","en":"Farm - Dazzling Curios","ru":"Ферма — ослепительные диковины"}
 {"id":"common_item:2143197270638848","en":"Butterfly Transformation Mirror","ru":"Зеркало превращения бабочки"}
-{"id":"common_item:2143197270639104","en":"A vital item for a Hallusion to grow into a Phantomfly.","ru":"Важный предмет, позволяющий Халлюсиону вырасти в Призракрыла."}
-{"id":"common_item:2143197270639360","en":"The Phantomfly houses its own spirit within the mirror. A Hallusion that gazes straight into it answers its call and nurtures within its heart the seed that will grow into a Phantomfly.","ru":"Призракрыл хранит собственный дух в этом зеркале. Халлюсион, заглянувший прямо в него, отвечает на его зов и взращивает в сердце семя, из которого вырастет Призракрыл."}
+{"id":"common_item:2143197270639104","en":"A vital item for a Lepidelic to grow into a Phantomfly.","ru":"Важный предмет, позволяющий Лепиделику вырасти в Призракрыла."}
+{"id":"common_item:2143197270639360","en":"The Phantomfly houses its own spirit within the mirror. A Lepidelic that gazes straight into it answers its call and nurtures within its heart the seed that will grow into a Phantomfly.","ru":"Призракрыл хранит собственный дух в этом зеркале. Лепиделик, заглянувший прямо в него, отвечает на его зов и взращивает в сердце семя, из которого вырастет Призракрыл."}
 {"id":"common_item:2143197270641664","en":"Kibo Growth Item","ru":"Предмет роста кибо"}
 {"id":"common_item:2143197270644736","en":"Farm - Dazzling Curios","ru":"Ферма — ослепительные диковины"}
 {"id":"common_item:2143201565606144","en":"Battle-Hardened Emblem of Honor","ru":"Знак чести, закалённый в боях"}
@@ -1236,23 +1236,23 @@
 {"id":"common_item:2151778615296512","en":"A trace of memory whose direction is not yet set. Can be used as a Medium for Beginner Observation, Standard Character Observation, and Standard Anima Observation.","ru":"След памяти, ещё не обретший направления. Может использоваться как Проводник для наблюдения новичка, стандартного наблюдения персонажей и стандартного наблюдения анимы."}
 {"id":"common_item:2151778615296768","en":"A fragment yet untouched, frozen in a moment that was never allowed to unfold.","ru":"Фрагмент, к которому ещё не прикоснулись, застывший в мгновении, которому так и не довелось раскрыться."}
 {"id":"common_item:2151778615299072","en":"Draw Ticket","ru":"Билет розыгрыша"}
-{"id":"common_item:2151778615302144","en":"Obtained in Shop - Star Track Exchange","ru":"Получается в магазине — обмен звёздных путей"}
+{"id":"common_item:2151778615302144","en":"Available in the shop under Stellar Exchange.","ru":"Можно получить в магазине в разделе «Звёздный обмен»."}
 {"id":"common_item:2151782910263552","en":"Sparkling Trace","ru":"Мерцающий след"}
 {"id":"common_item:2151782910263808","en":"A trace of memory that surfaced from between the sparkle of light and shadow. Can be used as a catalyst for Starstring Observation.","ru":"След памяти, поднявшийся из мерцания между светом и тенью. Может использоваться как катализатор наблюдения звёздной струны."}
 {"id":"common_item:2151782910264064","en":"Radiance accumulates slowly within it, like a moment about to overflow.","ru":"Сияние медленно копится внутри, словно мгновение готово перелиться через край."}
 {"id":"common_item:2151782910266368","en":"Draw Ticket","ru":"Билет розыгрыша"}
-{"id":"common_item:2151782910269440","en":"Obtained in Shop - Star Track Exchange","ru":"Получается в магазине — обмен звёздных путей"}
+{"id":"common_item:2151782910269440","en":"Available in the shop under Stellar Exchange.","ru":"Можно получить в магазине в разделе «Звёздный обмен»."}
 {"id":"common_item:2151787205230848","en":"Light-Refracting Trace","ru":"След преломления света"}
 {"id":"common_item:2151787205231104","en":"A trace of memory formed where light and shadow converge. Can be used as a catalyst for Bondheart Observation.","ru":"След памяти, возникший там, где сходятся свет и тень. Может использоваться как катализатор наблюдения сердца уза."}
 {"id":"common_item:2151787205231360","en":"Radiance lingers within, reflecting light and shadow. It looks almost close enough to touch.","ru":"Сияние задерживается внутри, отражая свет и тень. Кажется, до него почти можно дотянуться рукой."}
 {"id":"common_item:2151787205233664","en":"Draw Ticket","ru":"Билет розыгрыша"}
-{"id":"common_item:2151787205236736","en":"Obtained in Shop - Star Track Exchange","ru":"Получается в магазине — обмен звёздных путей"}
-{"id":"common_item:2156073582592256","en":"Drifting Star Trail","ru":"Дрейфующий звёздный путь"}
+{"id":"common_item:2151787205236736","en":"Available in the shop under Stellar Exchange.","ru":"Можно получить в магазине в разделе «Звёздный обмен»."}
+{"id":"common_item:2156073582592256","en":"Drifting Orbit","ru":"Орбита дрейфа"}
 {"id":"common_item:2156073582592512","en":"Currency exchangeable for precious items in the shop.","ru":"Валюта, которую можно обменять на ценные предметы в магазине."}
 {"id":"common_item:2156073582592768","en":"A ripple born when fates intertwine drifts through the air around it.","ru":"Волна, рождённая пересечением судеб, плывёт в воздухе вокруг."}
 {"id":"common_item:2156073582595072","en":"Currency","ru":"Валюта"}
 {"id":"common_item:2156073582598144","en":"Obtained through Observation","ru":"Получается при наблюдении"}
-{"id":"common_item:2156077877559552","en":"Returning Star Trail","ru":"Возвращающийся звёздный путь"}
+{"id":"common_item:2156077877559552","en":"Returning Orbit","ru":"Орбита возврата"}
 {"id":"common_item:2156077877559808","en":"Currency exchangeable for precious items in the shop.","ru":"Валюта, которую можно обменять на ценные предметы в магазине."}
 {"id":"common_item:2156077877560064","en":"Scattered fates will one day return, woven anew into fresh possibilities.","ru":"Рассыпавшиеся судьбы однажды вернутся, сплетаясь в новые возможности."}
 {"id":"common_item:2156077877562368","en":"Currency","ru":"Валюта"}
@@ -1290,7 +1290,7 @@
 {"id":"common_item:2598931955450624","en":"A pattern book detailing the specifications and motifs of a particular set. When fed into the weaving forge, it can be used to produce the corresponding set's equipment on demand.","ru":"Свиток с описанием характеристик и узоров определённого комплекта. Если поместить его в ткацкую кузницу, можно получить снаряжение соответствующего комплекта по выбору."}
 {"id":"common_item:2598931955452928","en":"Equipment Material","ru":"Материал снаряжения"}
 {"id":"common_item:2598931955456000","en":"Farm - Dazzling Curios","ru":"Ферма — ослепительные диковины"}
-{"id":"common_item:2598931955456001","en":"Starlight Reunion","ru":"Звёздное сияние: воссоединение"}
+{"id":"common_item:2598931955456001","en":"Starlight Reunion","ru":"Звёздное воссоединение"}
 {"id":"common_item:2598936250417408","en":"Crafting Material","ru":"Материал для изготовления"}
 {"id":"common_item:2598936250417664","en":"Usable at the Farm's Weapon Workshop. Can be used to forge equipment.","ru":"Можно использовать в Оружейной мастерской на Ферме. Применяется для ковки снаряжения."}
 {"id":"common_item:2598936250417920","en":"A common base material after initial processing. Extremely malleable, it is an essential basic resource when synthesizing all kinds of equipment.","ru":"Обработанный базовый материал общего назначения. Обладает исключительной пластичностью и незаменим при синтезе всевозможного снаряжения."}
@@ -1304,31 +1304,31 @@
 {"id":"common_item:38654705664512","en":"After purchasing \"Traveler's Trunk: Light Pack,\" you can receive rewards based on the number of days for a total of 3 days of login.\nDay 1: \"Travel Companion's Invitation: Star Crown\" ×1, \"Beautiful Star Vessel Crystal\" ×5\nDay 2: \"Skyward Flight\" ×1, \"Gleaming Stella Card\" ×5\nDay 3: \"Secret Rainbow Crystal\" ×300, \"Yuni\" ×30000","ru":"После покупки «Дорожного сундука: лёгкого набора» вы можете получать награды в зависимости от количества дней за суммарные 3 дней входа в игру.\nДень первый: «Приглашение спутника странствий: звёздная корона» ×1, «Прекрасный кристалл звёздного сосуда» ×5\nДень второй: «Полёт в небесах» ×1, «Сияющая карта звёзд» ×5\nДень третий: «Кристалл тайной радуги» ×300, «Юни» ×30000"}
 {"id":"common_item:38654705667072","en":"Pack","ru":"Набор"}
 {"id":"common_item:38655139455697152","en":"Plain Goldwheat Bread","ru":"Обычный хлеб из золотой пшеницы"}
-{"id":"common_item:38655139455697408","en":"Increases the whole team's DEF40 (duration: 300 sec).","ru":"Повышает защиту всего отряда40 (длительность: 300 сек.)."}
+{"id":"common_item:38655139455697408","en":"Increases the whole team's DEF by 40 for 300 sec.","ru":"Повышает защиту всего отряда на 40 (300 с)."}
 {"id":"common_item:38655139455697664","en":"Bread made from milled Goldwheat. It carries the simple fragrance of grain.\nA common staple on the Promilia Continent, often served alongside other dishes.","ru":"Хлеб, испечённый из молотой золотой пшеницы. От него веет простым ароматом зерна.\nОбычная основа рациона на континенте Промилия, которую часто подают вместе с другими блюдами."}
 {"id":"common_item:38655139455699968","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655139455703040","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655139455703041","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38655143750664448","en":"Fine Goldwheat Bread","ru":"Качественный хлеб из золотой пшеницы"}
-{"id":"common_item:38655143750664704","en":"Increases the whole team's DEF40 (duration: 325 sec).","ru":"Повышает защиту всего отряда40 (длительность: 325 сек.)."}
+{"id":"common_item:38655143750664704","en":"Increases the whole team's DEF by 40 for 325 sec.","ru":"Повышает защиту всего отряда на 40 (325 с)."}
 {"id":"common_item:38655143750664960","en":"Bread made from milled Goldwheat. It carries the simple fragrance of grain.\nA common staple on the Promilia Continent, often served alongside other dishes.","ru":"Хлеб, испечённый из молотой золотой пшеницы. От него веет простым ароматом зерна.\nОбычная основа рациона на континенте Промилия, которую часто подают вместе с другими блюдами."}
 {"id":"common_item:38655143750667264","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655143750670336","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655143750670337","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38655148045631744","en":"Superb Goldwheat Bread","ru":"Отличный хлеб из золотой пшеницы"}
-{"id":"common_item:38655148045632000","en":"Increases the whole team's DEF40 (duration: 350 sec).","ru":"Повышает защиту всего отряда40 (длительность: 350 сек.)."}
+{"id":"common_item:38655148045632000","en":"Increases the whole team's DEF by 40 for 350 sec.","ru":"Повышает защиту всего отряда на 40 (350 с)."}
 {"id":"common_item:38655148045632256","en":"Bread made from milled Goldwheat. It carries the simple fragrance of grain.\nA common staple on the Promilia Continent, often served alongside other dishes.","ru":"Хлеб, испечённый из молотой золотой пшеницы. От него веет простым ароматом зерна.\nОбычная основа рациона на континенте Промилия, которую часто подают вместе с другими блюдами."}
 {"id":"common_item:38655148045634560","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655148045637632","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655148045637633","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38655152340599040","en":"Exquisite Goldwheat Bread","ru":"Изысканный хлеб из золотой пшеницы"}
-{"id":"common_item:38655152340599296","en":"Increases the whole team's DEF40 (duration: 375 sec).","ru":"Повышает защиту всего отряда40 (длительность: 375 сек.)."}
+{"id":"common_item:38655152340599296","en":"Increases the whole team's DEF by 40 for 375 sec.","ru":"Повышает защиту всего отряда на 40 (375 с)."}
 {"id":"common_item:38655152340599552","en":"Bread made from milled Goldwheat. It carries the simple fragrance of grain.\nA common staple on the Promilia Continent, often served alongside other dishes.","ru":"Хлеб, испечённый из молотой золотой пшеницы. От него веет простым ароматом зерна.\nОбычная основа рациона на континенте Промилия, которую часто подают вместе с другими блюдами."}
 {"id":"common_item:38655152340601856","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655152340604928","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655152340604929","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38655156635566336","en":"Supreme Goldwheat Bread","ru":"Великолепный хлеб из золотой пшеницы"}
-{"id":"common_item:38655156635566592","en":"Increases the whole team's DEF40 (duration: 400 sec).","ru":"Повышает защиту всего отряда40 (длительность: 400 сек.)."}
+{"id":"common_item:38655156635566592","en":"Increases the whole team's DEF by 40 for 400 sec.","ru":"Повышает защиту всего отряда на 40 (400 с)."}
 {"id":"common_item:38655156635566848","en":"Bread made from milled Goldwheat. It carries the simple fragrance of grain.\nA common staple on the Promilia Continent, often served alongside other dishes.","ru":"Хлеб, испечённый из молотой золотой пшеницы. От него веет простым ароматом зерна.\nОбычная основа рациона на континенте Промилия, которую часто подают вместе с другими блюдами."}
 {"id":"common_item:38655156635569152","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655156635572224","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
@@ -1354,132 +1354,132 @@
 {"id":"common_item:3865534990910208","en":"Tossing the shell away after drinking fresh Chishiki juice is bad manners!","ru":"Выпить свежий сок тисики и бросить скорлупу где попало — это дурной тон!"}
 {"id":"common_item:3865534990912512","en":"Trash","ru":"Хлам"}
 {"id":"common_item:38655568952426752","en":"Plain Corn Cracker","ru":"Обычная кукурузная лепёшка"}
-{"id":"common_item:38655568952427008","en":"Increases the whole team's DEF30 (duration: 300 sec).","ru":"Повышает защиту всего отряда30 (длительность: 300 сек.)."}
+{"id":"common_item:38655568952427008","en":"Increases the whole team's DEF by 30 for 300 sec.","ru":"Повышает защиту всего отряда на 30 (300 с)."}
 {"id":"common_item:38655568952427264","en":"A corn cracker of modest thickness with a fluffy texture.\nThe fragrance of Goldwheat mingles with the sweetness of Full-Belly Corn, making the most homely dish on the Promilia Continent all the more delicious.","ru":"Кукурузная лепёшка умеренной толщины с воздушной текстурой.\nАромат золотой пшеницы смешивается со сладостью сытной кукурузы, делая самое домашнее блюдо на континенте Промилия ещё вкуснее."}
 {"id":"common_item:38655568952429568","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655568952432640","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655568952432641","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38655573247394048","en":"Fine Corn Cracker","ru":"Качественная кукурузная лепёшка"}
-{"id":"common_item:38655573247394304","en":"Increases the whole team's DEF30 (duration: 325 sec).","ru":"Повышает защиту всего отряда30 (длительность: 325 сек.)."}
+{"id":"common_item:38655573247394304","en":"Increases the whole team's DEF by 30 for 325 sec.","ru":"Повышает защиту всего отряда на 30 (325 с)."}
 {"id":"common_item:38655573247394560","en":"A corn cracker of modest thickness with a fluffy texture.\nThe fragrance of Goldwheat mingles with the sweetness of Full-Belly Corn, making the most homely dish on the Promilia Continent all the more delicious.","ru":"Кукурузная лепёшка умеренной толщины с воздушной текстурой.\nАромат золотой пшеницы смешивается со сладостью сытной кукурузы, делая самое домашнее блюдо на континенте Промилия ещё вкуснее."}
 {"id":"common_item:38655573247396864","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655573247399936","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655573247399937","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38655577542361344","en":"Superb Corn Cracker","ru":"Отличная кукурузная лепёшка"}
-{"id":"common_item:38655577542361600","en":"Increases the whole team's DEF30 (duration: 350 sec).","ru":"Повышает защиту всего отряда30 (длительность: 350 сек.)."}
+{"id":"common_item:38655577542361600","en":"Increases the whole team's DEF by 30 for 350 sec.","ru":"Повышает защиту всего отряда на 30 (350 с)."}
 {"id":"common_item:38655577542361856","en":"A corn cracker of modest thickness with a fluffy texture.\nThe fragrance of Goldwheat mingles with the sweetness of Full-Belly Corn, making the most homely dish on the Promilia Continent all the more delicious.","ru":"Кукурузная лепёшка умеренной толщины с воздушной текстурой.\nАромат золотой пшеницы смешивается со сладостью сытной кукурузы, делая самое домашнее блюдо на континенте Промилия ещё вкуснее."}
 {"id":"common_item:38655577542364160","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655577542367232","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655577542367233","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38655581837328640","en":"Exquisite Corn Cracker","ru":"Изысканная кукурузная лепёшка"}
-{"id":"common_item:38655581837328896","en":"Increases the whole team's DEF30 (duration: 375 sec).","ru":"Повышает защиту всего отряда30 (длительность: 375 сек.)."}
+{"id":"common_item:38655581837328896","en":"Increases the whole team's DEF by 30 for 375 sec.","ru":"Повышает защиту всего отряда на 30 (375 с)."}
 {"id":"common_item:38655581837329152","en":"A corn cracker of modest thickness with a fluffy texture.\nThe fragrance of Goldwheat mingles with the sweetness of Full-Belly Corn, making the most homely dish on the Promilia Continent all the more delicious.","ru":"Кукурузная лепёшка умеренной толщины с воздушной текстурой.\nАромат золотой пшеницы смешивается со сладостью сытной кукурузы, делая самое домашнее блюдо на континенте Промилия ещё вкуснее."}
 {"id":"common_item:38655581837331456","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655581837334528","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655581837334529","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38655586132295936","en":"Supreme Corn Cracker","ru":"Великолепная кукурузная лепёшка"}
-{"id":"common_item:38655586132296192","en":"Increases the whole team's DEF30 (duration: 400 sec).","ru":"Повышает защиту всего отряда30 (длительность: 400 сек.)."}
+{"id":"common_item:38655586132296192","en":"Increases the whole team's DEF by 30 for 400 sec.","ru":"Повышает защиту всего отряда на 30 (400 с)."}
 {"id":"common_item:38655586132296448","en":"A corn cracker of modest thickness with a fluffy texture.\nThe fragrance of Goldwheat mingles with the sweetness of Full-Belly Corn, making the most homely dish on the Promilia Continent all the more delicious.","ru":"Кукурузная лепёшка умеренной толщины с воздушной текстурой.\nАромат золотой пшеницы смешивается со сладостью сытной кукурузы, делая самое домашнее блюдо на континенте Промилия ещё вкуснее."}
 {"id":"common_item:38655586132298752","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655586132301824","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655586132301825","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38655998449156352","en":"Plain Popping Surprise Corn","ru":"Обычная хлопающая сюрприз-кукуруза"}
-{"id":"common_item:38655998449156608","en":"Increases the whole team's DEF20 (duration: 300 sec).","ru":"Повышает защиту всего отряда20 (длительность: 300 сек.)."}
+{"id":"common_item:38655998449156608","en":"Increases the whole team's DEF by 20 for 300 sec.","ru":"Повышает защиту всего отряда на 20 (300 с)."}
 {"id":"common_item:38655998449156864","en":"Shell the Full-Belly Corn kernels into a cooking pot and seal the lid tight; amid a lively popping sound, a heaping pile of fragrant Popping Surprise Corn is ready. With a slight change in the mix, you can create all sorts of flavors.\nMany children of Promilia spent a wonderful childhood with Popping Surprise Corn.","ru":"Облущите зёрна сытной кукурузы в котелок и плотно закройте крышку — под весёлое потрескивание получится целая гора ароматной хлопающей сюрприз-кукурузы. Немного изменив состав, можно создать самые разные вкусы.\nМногие дети Промилии провели чудесное детство вместе с хлопающей сюрприз-кукурузой."}
 {"id":"common_item:38655998449159168","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38655998449162240","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38655998449162241","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38656002744123648","en":"Fine Popping Surprise Corn","ru":"Качественная хлопающая сюрприз-кукуруза"}
-{"id":"common_item:38656002744123904","en":"Increases the whole team's DEF20 (duration: 325 sec).","ru":"Повышает защиту всего отряда20 (длительность: 325 сек.)."}
+{"id":"common_item:38656002744123904","en":"Increases the whole team's DEF by 20 for 325 sec.","ru":"Повышает защиту всего отряда на 20 (325 с)."}
 {"id":"common_item:38656002744124160","en":"Shell the Full-Belly Corn kernels into a cooking pot and seal the lid tight; amid a lively popping sound, a heaping pile of fragrant Popping Surprise Corn is ready. With a slight change in the mix, you can create all sorts of flavors.\nMany children of Promilia spent a wonderful childhood with Popping Surprise Corn.","ru":"Облущите зёрна сытной кукурузы в котелок и плотно закройте крышку — под весёлое потрескивание получится целая гора ароматной хлопающей сюрприз-кукурузы. Немного изменив состав, можно создать самые разные вкусы.\nМногие дети Промилии провели чудесное детство вместе с хлопающей сюрприз-кукурузой."}
 {"id":"common_item:38656002744126464","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38656002744129536","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38656002744129537","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38656007039090944","en":"Superb Popping Surprise Corn","ru":"Отличная хлопающая сюрприз-кукуруза"}
-{"id":"common_item:38656007039091200","en":"Increases the whole team's DEF20 (duration: 350 sec).","ru":"Повышает защиту всего отряда20 (длительность: 350 сек.)."}
+{"id":"common_item:38656007039091200","en":"Increases the whole team's DEF by 20 for 350 sec.","ru":"Повышает защиту всего отряда на 20 (350 с)."}
 {"id":"common_item:38656007039091456","en":"Shell the Full-Belly Corn kernels into a cooking pot and seal the lid tight; amid a lively popping sound, a heaping pile of fragrant Popping Surprise Corn is ready. With a slight change in the mix, you can create all sorts of flavors.\nMany children of Promilia spent a wonderful childhood with Popping Surprise Corn.","ru":"Облущите зёрна сытной кукурузы в котелок и плотно закройте крышку — под весёлое потрескивание получится целая гора ароматной хлопающей сюрприз-кукурузы. Немного изменив состав, можно создать самые разные вкусы.\nМногие дети Промилии провели чудесное детство вместе с хлопающей сюрприз-кукурузой."}
 {"id":"common_item:38656007039093760","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38656007039096832","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38656007039096833","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38656011334058240","en":"Exquisite Popping Surprise Corn","ru":"Изысканная хлопающая сюрприз-кукуруза"}
-{"id":"common_item:38656011334058496","en":"Increases the whole team's DEF20 (duration: 375 sec).","ru":"Повышает защиту всего отряда20 (длительность: 375 сек.)."}
+{"id":"common_item:38656011334058496","en":"Increases the whole team's DEF by 20 for 375 sec.","ru":"Повышает защиту всего отряда на 20 (375 с)."}
 {"id":"common_item:38656011334058752","en":"Shell the Full-Belly Corn kernels into a cooking pot and seal the lid tight; amid a lively popping sound, a heaping pile of fragrant Popping Surprise Corn is ready. With a slight change in the mix, you can create all sorts of flavors.\nMany children of Promilia spent a wonderful childhood with Popping Surprise Corn.","ru":"Облущите зёрна сытной кукурузы в котелок и плотно закройте крышку — под весёлое потрескивание получится целая гора ароматной хлопающей сюрприз-кукурузы. Немного изменив состав, можно создать самые разные вкусы.\nМногие дети Промилии провели чудесное детство вместе с хлопающей сюрприз-кукурузой."}
 {"id":"common_item:38656011334061056","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38656011334064128","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38656011334064129","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38656015629025536","en":"Supreme Popping Surprise Corn","ru":"Великолепная хлопающая сюрприз-кукуруза"}
-{"id":"common_item:38656015629025792","en":"Increases the whole team's DEF20 (duration: 400 sec).","ru":"Повышает защиту всего отряда20 (длительность: 400 сек.)."}
+{"id":"common_item:38656015629025792","en":"Increases the whole team's DEF by 20 for 400 sec.","ru":"Повышает защиту всего отряда на 20 (400 с)."}
 {"id":"common_item:38656015629026048","en":"Shell the Full-Belly Corn kernels into a cooking pot and seal the lid tight; amid a lively popping sound, a heaping pile of fragrant Popping Surprise Corn is ready. With a slight change in the mix, you can create all sorts of flavors.\nMany children of Promilia spent a wonderful childhood with Popping Surprise Corn.","ru":"Облущите зёрна сытной кукурузы в котелок и плотно закройте крышку — под весёлое потрескивание получится целая гора ароматной хлопающей сюрприз-кукурузы. Немного изменив состав, можно создать самые разные вкусы.\nМногие дети Промилии провели чудесное детство вместе с хлопающей сюрприз-кукурузой."}
 {"id":"common_item:38656015629028352","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38656015629031424","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38656015629031425","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38656427945885952","en":"Plain Young Fowl Burrito","ru":"Обычный буррито с молодым цыплёнком"}
-{"id":"common_item:38656427945886208","en":"Increases the whole team's ATK70 (duration: 300 sec).","ru":"Повышает атаку всего отряда70 (длительность: 300 сек.)."}
+{"id":"common_item:38656427945886208","en":"Increases the whole team's ATK by 70 for 300 sec.","ru":"Повышает силу атаки всего отряда на 70 (300 с)."}
 {"id":"common_item:38656427945886464","en":"A roll of tender chicken wrapped in a Full-Belly Corn dough. A home-style dish beloved across the Promilia Continent that fills the stomach and satisfies the appetite.","ru":"Рулет из нежной курятины, завёрнутый в тесто из сытной кукурузы. Любимое по всему континенту Промилия домашнее блюдо, что утоляет голод и радует аппетит."}
 {"id":"common_item:38656427945888768","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38656427945891840","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38656427945891841","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38656432240853248","en":"Fine Young Fowl Burrito","ru":"Качественный буррито с молодым цыплёнком"}
-{"id":"common_item:38656432240853504","en":"Increases the whole team's ATK70 (duration: 325 sec).","ru":"Повышает атаку всего отряда70 (длительность: 325 сек.)."}
+{"id":"common_item:38656432240853504","en":"Increases the whole team's ATK by 70 for 325 sec.","ru":"Повышает силу атаки всего отряда на 70 (325 с)."}
 {"id":"common_item:38656432240853760","en":"A roll of tender chicken wrapped in a Full-Belly Corn dough. A home-style dish beloved across the Promilia Continent that fills the stomach and satisfies the appetite.","ru":"Рулет из нежной курятины, завёрнутый в тесто из сытной кукурузы. Любимое по всему континенту Промилия домашнее блюдо, что утоляет голод и радует аппетит."}
 {"id":"common_item:38656432240856064","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38656432240859136","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38656432240859137","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38656436535820544","en":"Superb Young Fowl Burrito","ru":"Отличный буррито с молодым цыплёнком"}
-{"id":"common_item:38656436535820800","en":"Increases the whole team's ATK70 (duration: 350 sec).","ru":"Повышает атаку всего отряда70 (длительность: 350 сек.)."}
+{"id":"common_item:38656436535820800","en":"Increases the whole team's ATK by 70 for 350 sec.","ru":"Повышает силу атаки всего отряда на 70 (350 с)."}
 {"id":"common_item:38656436535821056","en":"A roll of tender chicken wrapped in a Full-Belly Corn dough. A home-style dish beloved across the Promilia Continent that fills the stomach and satisfies the appetite.","ru":"Рулет из нежной курятины, завёрнутый в тесто из сытной кукурузы. Любимое по всему континенту Промилия домашнее блюдо, что утоляет голод и радует аппетит."}
 {"id":"common_item:38656436535823360","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38656436535826432","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38656436535826433","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38656440830787840","en":"Exquisite Young Fowl Burrito","ru":"Изысканный буррито с молодым цыплёнком"}
-{"id":"common_item:38656440830788096","en":"Increases the whole team's ATK70 (duration: 375 sec).","ru":"Повышает атаку всего отряда70 (длительность: 375 сек.)."}
+{"id":"common_item:38656440830788096","en":"Increases the whole team's ATK by 70 for 375 sec.","ru":"Повышает силу атаки всего отряда на 70 (375 с)."}
 {"id":"common_item:38656440830788352","en":"A roll of tender chicken wrapped in a Full-Belly Corn dough. A home-style dish beloved across the Promilia Continent that fills the stomach and satisfies the appetite.","ru":"Рулет из нежной курятины, завёрнутый в тесто из сытной кукурузы. Любимое по всему континенту Промилия домашнее блюдо, что утоляет голод и радует аппетит."}
 {"id":"common_item:38656440830790656","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38656440830793728","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38656440830793729","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38656445125755136","en":"Supreme Young Fowl Burrito","ru":"Великолепный буррито с молодым цыплёнком"}
-{"id":"common_item:38656445125755392","en":"Increases the whole team's ATK70 (duration: 400 sec).","ru":"Повышает атаку всего отряда70 (длительность: 400 сек.)."}
+{"id":"common_item:38656445125755392","en":"Increases the whole team's ATK by 70 for 400 sec.","ru":"Повышает силу атаки всего отряда на 70 (400 с)."}
 {"id":"common_item:38656445125755648","en":"A roll of tender chicken wrapped in a Full-Belly Corn dough. A home-style dish beloved across the Promilia Continent that fills the stomach and satisfies the appetite.","ru":"Рулет из нежной курятины, завёрнутый в тесто из сытной кукурузы. Любимое по всему континенту Промилия домашнее блюдо, что утоляет голод и радует аппетит."}
 {"id":"common_item:38656445125757952","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38656445125761024","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38656445125761025","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38657286939345152","en":"Plain Hearty Charcoal-Grilled Meat","ru":"Обычное сытное мясо на углях"}
-{"id":"common_item:38657286939345408","en":"Increases the whole team's ATK80 (duration: 300 sec).","ru":"Повышает атаку всего отряда80 (длительность: 300 сек.)."}
+{"id":"common_item:38657286939345408","en":"Increases the whole team's ATK by 80 for 300 sec.","ru":"Повышает силу атаки всего отряда на 80 (300 с)."}
 {"id":"common_item:38657286939345664","en":"Grilled meat roasted on a rotating spit from a huge bone-in cut; just watching it cook brings great satisfaction.\nAt festivals in Charlulu Village, they haul out large grills and roast plenty of hearty charcoal-grilled meat to serve the villagers.","ru":"Мясо на кости, зажаренное на вращающемся вертеле, — уже один вид его приготовления приносит огромное удовольствие.\nНа праздниках в деревне Шарлулу выкатывают большие жаровни и зажаривают вдоволь сытного мяса на углях, чтобы угостить всех селян."}
 {"id":"common_item:38657286939347968","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38657286939351040","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38657286939351041","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38657291234312448","en":"Fine Hearty Charcoal-Grilled Meat","ru":"Качественное сытное мясо на углях"}
-{"id":"common_item:38657291234312704","en":"Increases the whole team's ATK80 (duration: 325 sec).","ru":"Повышает атаку всего отряда80 (длительность: 325 сек.)."}
+{"id":"common_item:38657291234312704","en":"Increases the whole team's ATK by 80 for 325 sec.","ru":"Повышает силу атаки всего отряда на 80 (325 с)."}
 {"id":"common_item:38657291234312960","en":"Grilled meat roasted on a rotating spit from a huge bone-in cut; just watching it cook brings great satisfaction.\nAt festivals in Charlulu Village, they haul out large grills and roast plenty of hearty charcoal-grilled meat to serve the villagers.","ru":"Мясо на кости, зажаренное на вращающемся вертеле, — уже один вид его приготовления приносит огромное удовольствие.\nНа праздниках в деревне Шарлулу выкатывают большие жаровни и зажаривают вдоволь сытного мяса на углях, чтобы угостить всех селян."}
 {"id":"common_item:38657291234315264","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38657291234318336","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38657291234318337","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38657295529279744","en":"Superb Hearty Charcoal-Grilled Meat","ru":"Отличное сытное мясо на углях"}
-{"id":"common_item:38657295529280000","en":"Increases the whole team's ATK80 (duration: 350 sec).","ru":"Повышает атаку всего отряда80 (длительность: 350 сек.)."}
+{"id":"common_item:38657295529280000","en":"Increases the whole team's ATK by 80 for 350 sec.","ru":"Повышает силу атаки всего отряда на 80 (350 с)."}
 {"id":"common_item:38657295529280256","en":"Grilled meat roasted on a rotating spit from a huge bone-in cut; just watching it cook brings great satisfaction.\nAt festivals in Charlulu Village, they haul out large grills and roast plenty of hearty charcoal-grilled meat to serve the villagers.","ru":"Мясо на кости, зажаренное на вращающемся вертеле, — уже один вид его приготовления приносит огромное удовольствие.\nНа праздниках в деревне Шарлулу выкатывают большие жаровни и зажаривают вдоволь сытного мяса на углях, чтобы угостить всех селян."}
 {"id":"common_item:38657295529282560","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38657295529285632","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38657295529285633","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38657299824247040","en":"Exquisite Hearty Charcoal-Grilled Meat","ru":"Изысканное сытное мясо на углях"}
-{"id":"common_item:38657299824247296","en":"Increases the whole team's ATK80 (duration: 375 sec).","ru":"Повышает атаку всего отряда80 (длительность: 375 сек.)."}
+{"id":"common_item:38657299824247296","en":"Increases the whole team's ATK by 80 for 375 sec.","ru":"Повышает силу атаки всего отряда на 80 (375 с)."}
 {"id":"common_item:38657299824247552","en":"Grilled meat roasted on a rotating spit from a huge bone-in cut; just watching it cook brings great satisfaction.\nAt festivals in Charlulu Village, they haul out large grills and roast plenty of hearty charcoal-grilled meat to serve the villagers.","ru":"Мясо на кости, зажаренное на вращающемся вертеле, — уже один вид его приготовления приносит огромное удовольствие.\nНа праздниках в деревне Шарлулу выкатывают большие жаровни и зажаривают вдоволь сытного мяса на углях, чтобы угостить всех селян."}
 {"id":"common_item:38657299824249856","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38657299824252928","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38657299824252929","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38657304119214336","en":"Supreme Hearty Charcoal-Grilled Meat","ru":"Великолепное сытное мясо на углях"}
-{"id":"common_item:38657304119214592","en":"Increases the whole team's ATK80 (duration: 400 sec).","ru":"Повышает атаку всего отряда80 (длительность: 400 сек.)."}
+{"id":"common_item:38657304119214592","en":"Increases the whole team's ATK by 80 for 400 sec.","ru":"Повышает силу атаки всего отряда на 80 (400 с)."}
 {"id":"common_item:38657304119214848","en":"Grilled meat roasted on a rotating spit from a huge bone-in cut; just watching it cook brings great satisfaction.\nAt festivals in Charlulu Village, they haul out large grills and roast plenty of hearty charcoal-grilled meat to serve the villagers.","ru":"Мясо на кости, зажаренное на вращающемся вертеле, — уже один вид его приготовления приносит огромное удовольствие.\nНа праздниках в деревне Шарлулу выкатывают большие жаровни и зажаривают вдоволь сытного мяса на углях, чтобы угостить всех селян."}
 {"id":"common_item:38657304119217152","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38657304119220224","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38657304119220225","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38657716436074752","en":"Plain Egg Roll-Ups","ru":"Обычный рулет из яйца"}
-{"id":"common_item:38657716436075008","en":"Increases the whole team's DEF50 (duration: 300 sec).","ru":"Повышает защиту всего отряда50 (длительность: 300 сек.)."}
+{"id":"common_item:38657716436075008","en":"Increases the whole team's DEF by 50 for 300 sec.","ru":"Повышает защиту всего отряда на 50 (300 с)."}
 {"id":"common_item:38657716436075264","en":"A fresh, tasty omelet made from thin fried egg sheets, sliced and rolled, then tossed in meat sauce.\nIt seems to taste even better for being rolled up snugly.","ru":"Свежий вкусный омлет из тонких жареных яичных листов, нарезанных и свёрнутых, перемешанный с мясным соусом.\nКажется, оттого что он так аккуратно свёрнут, он ещё вкуснее."}
 {"id":"common_item:38657716436077568","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38657716436080640","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38657720731042048","en":"Fine Egg Roll-Ups","ru":"Качественный рулет из яйца"}
-{"id":"common_item:38657720731042304","en":"Increases the whole team's DEF50 (duration: 325 sec).","ru":"Повышает защиту всего отряда50 (длительность: 325 сек.)."}
+{"id":"common_item:38657720731042304","en":"Increases the whole team's DEF by 50 for 325 sec.","ru":"Повышает защиту всего отряда на 50 (325 с)."}
 {"id":"common_item:38657720731042560","en":"A fresh, tasty omelet made from thin fried egg sheets, sliced and rolled, then tossed in meat sauce.\nIt seems to taste even better for being rolled up snugly.","ru":"Свежий вкусный омлет из тонких жареных яичных листов, нарезанных и свёрнутых, перемешанный с мясным соусом.\nКажется, оттого что он так аккуратно свёрнут, он ещё вкуснее."}
 {"id":"common_item:38657720731044864","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38657720731047936","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
@@ -1752,252 +1752,252 @@
 {"id":"common_item:38662458079975424","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38662458079975425","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38663729390289152","en":"Common Honeyed Pickles","ru":"Обычные медовые маринованные овощи"}
-{"id":"common_item:38663729390289408","en":"Increases the team's healing effect8% (duration: 300 sec.)","ru":"Повышает эффект лечения отряда8% (длительность: 300 сек.)"}
+{"id":"common_item:38663729390289408","en":"Increases the whole team's healing effect by 8% for 300 sec.","ru":"Повышает эффект лечения всего отряда на 8% (300 с)."}
 {"id":"common_item:38663729390289664","en":"Simple pickles are a small dish the people of Promilia happened to discover. In time they became a delicious partner indispensable to daily life, adding rich flavor to the table.","ru":"Простые маринованные овощи — незатейливое блюдо, которое жители Промилии открыли случайно. Со временем они стали вкусным партнёром, незаменимым в повседневной жизни, и добавляют столу насыщенный вкус."}
 {"id":"common_item:38663729390291968","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38663729390295040","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38663729390295041","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38663733685256448","en":"Fine Honeyed Pickles","ru":"Качественные медовые маринованные овощи"}
-{"id":"common_item:38663733685256704","en":"Increases the team's healing effect8% (duration: 325 sec.)","ru":"Повышает эффект лечения отряда8% (длительность: 325 сек.)"}
+{"id":"common_item:38663733685256704","en":"Increases the whole team's healing effect by 8% for 325 sec.","ru":"Повышает эффект лечения всего отряда на 8% (325 с)."}
 {"id":"common_item:38663733685256960","en":"Simple pickles are a small dish the people of Promilia happened to discover. In time they became a delicious partner indispensable to daily life, adding rich flavor to the table.","ru":"Простые маринованные овощи — незатейливое блюдо, которое жители Промилии открыли случайно. Со временем они стали вкусным партнёром, незаменимым в повседневной жизни, и добавляют столу насыщенный вкус."}
 {"id":"common_item:38663733685259264","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38663733685262336","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38663733685262337","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38663737980223744","en":"Superb Honeyed Pickles","ru":"Отборные медовые маринованные овощи"}
-{"id":"common_item:38663737980224000","en":"Increases the team's healing effect8% (duration: 350 sec.)","ru":"Повышает эффект лечения отряда8% (длительность: 350 сек.)"}
+{"id":"common_item:38663737980224000","en":"Increases the whole team's healing effect by 8% for 350 sec.","ru":"Повышает эффект лечения всего отряда на 8% (350 с)."}
 {"id":"common_item:38663737980224256","en":"Simple pickles are a small dish the people of Promilia happened to discover. In time they became a delicious partner indispensable to daily life, adding rich flavor to the table.","ru":"Простые маринованные овощи — незатейливое блюдо, которое жители Промилии открыли случайно. Со временем они стали вкусным партнёром, незаменимым в повседневной жизни, и добавляют столу насыщенный вкус."}
 {"id":"common_item:38663737980226560","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38663737980229632","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38663737980229633","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38663742275191040","en":"Exquisite Honeyed Pickles","ru":"Изысканные медовые маринованные овощи"}
-{"id":"common_item:38663742275191296","en":"Increases the team's healing effect8% (duration: 375 sec.)","ru":"Повышает эффект лечения отряда8% (длительность: 375 сек.)"}
+{"id":"common_item:38663742275191296","en":"Increases the whole team's healing effect by 8% for 375 sec.","ru":"Повышает эффект лечения всего отряда на 8% (375 с)."}
 {"id":"common_item:38663742275191552","en":"Simple pickles are a small dish the people of Promilia happened to discover. In time they became a delicious partner indispensable to daily life, adding rich flavor to the table.","ru":"Простые маринованные овощи — незатейливое блюдо, которое жители Промилии открыли случайно. Со временем они стали вкусным партнёром, незаменимым в повседневной жизни, и добавляют столу насыщенный вкус."}
 {"id":"common_item:38663742275193856","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38663742275196928","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38663742275196929","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38663746570158336","en":"Supreme Honeyed Pickles","ru":"Великолепные медовые маринованные овощи"}
-{"id":"common_item:38663746570158592","en":"Increases the team's healing effect8% (duration: 400 sec.)","ru":"Повышает эффект лечения отряда8% (длительность: 400 сек.)"}
+{"id":"common_item:38663746570158592","en":"Increases the whole team's healing effect by 8% for 400 sec.","ru":"Повышает эффект лечения всего отряда на 8% (400 с)."}
 {"id":"common_item:38663746570158848","en":"Simple pickles are a small dish the people of Promilia happened to discover. In time they became a delicious partner indispensable to daily life, adding rich flavor to the table.","ru":"Простые маринованные овощи — незатейливое блюдо, которое жители Промилии открыли случайно. Со временем они стали вкусным партнёром, незаменимым в повседневной жизни, и добавляют столу насыщенный вкус."}
 {"id":"common_item:38663746570161152","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38663746570164224","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38663746570164225","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665017880477952","en":"Common Rich Tomato Pasta","ru":"Обычная паста с насыщенным томатным соусом"}
-{"id":"common_item:38665017880478208","en":"Increases the team's DEF40, increases DEF20% (duration: 300 sec.)","ru":"Повышает защиту отряда40, повышает защиту20% (длительность: 300 сек.)"}
+{"id":"common_item:38665017880478208","en":"Grants the whole team +40 DEF and +20% DEF for 300 sec.","ru":"Защита всего отряда: +40 ед. и +20% (300 с)."}
 {"id":"common_item:38665017880478464","en":"Thick, juicy tomato sauce and mellow milk twine perfectly around smooth noodles, spreading an unforgettable taste with every bite.","ru":"Густой соус из сочных томатов и мягкое молоко идеально обволакивают гладкую пасту, и каждый кусочек дарит незабываемый вкус."}
 {"id":"common_item:38665017880480768","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665017880483840","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665022175445248","en":"Fine Rich Tomato Pasta","ru":"Качественная паста с насыщенным томатным соусом"}
-{"id":"common_item:38665022175445504","en":"Increases the team's DEF40, increases DEF20% (duration: 325 sec.)","ru":"Повышает защиту отряда40, повышает защиту20% (длительность: 325 сек.)"}
+{"id":"common_item:38665022175445504","en":"Grants the whole team +40 DEF and +20% DEF for 325 sec.","ru":"Защита всего отряда: +40 ед. и +20% (325 с)."}
 {"id":"common_item:38665022175445760","en":"Thick, juicy tomato sauce and mellow milk twine perfectly around smooth noodles, spreading an unforgettable taste with every bite.","ru":"Густой соус из сочных томатов и мягкое молоко идеально обволакивают гладкую пасту, и каждый кусочек дарит незабываемый вкус."}
 {"id":"common_item:38665022175448064","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665022175451136","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665026470412544","en":"Superb Rich Tomato Pasta","ru":"Отборная паста с насыщенным томатным соусом"}
-{"id":"common_item:38665026470412800","en":"Increases the team's DEF40, increases DEF20% (duration: 350 sec.)","ru":"Повышает защиту отряда40, повышает защиту20% (длительность: 350 сек.)"}
+{"id":"common_item:38665026470412800","en":"Grants the whole team +40 DEF and +20% DEF for 350 sec.","ru":"Защита всего отряда: +40 ед. и +20% (350 с)."}
 {"id":"common_item:38665026470413056","en":"Thick, juicy tomato sauce and mellow milk twine perfectly around smooth noodles, spreading an unforgettable taste with every bite.","ru":"Густой соус из сочных томатов и мягкое молоко идеально обволакивают гладкую пасту, и каждый кусочек дарит незабываемый вкус."}
 {"id":"common_item:38665026470415360","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665026470418432","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665030765379840","en":"Exquisite Rich Tomato Pasta","ru":"Изысканная паста с насыщенным томатным соусом"}
-{"id":"common_item:38665030765380096","en":"Increases the team's DEF40, increases DEF20% (duration: 375 sec.)","ru":"Повышает защиту отряда40, повышает защиту20% (длительность: 375 сек.)"}
+{"id":"common_item:38665030765380096","en":"Grants the whole team +40 DEF and +20% DEF for 375 sec.","ru":"Защита всего отряда: +40 ед. и +20% (375 с)."}
 {"id":"common_item:38665030765380352","en":"Thick, juicy tomato sauce and mellow milk twine perfectly around smooth noodles, spreading an unforgettable taste with every bite.","ru":"Густой соус из сочных томатов и мягкое молоко идеально обволакивают гладкую пасту, и каждый кусочек дарит незабываемый вкус."}
 {"id":"common_item:38665030765382656","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665030765385728","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665035060347136","en":"Supreme Rich Tomato Pasta","ru":"Великолепная паста с насыщенным томатным соусом"}
-{"id":"common_item:38665035060347392","en":"Increases the team's DEF40, increases DEF20% (duration: 400 sec.)","ru":"Повышает защиту отряда40, повышает защиту20% (длительность: 400 сек.)"}
+{"id":"common_item:38665035060347392","en":"Grants the whole team +40 DEF and +20% DEF for 400 sec.","ru":"Защита всего отряда: +40 ед. и +20% (400 с)."}
 {"id":"common_item:38665035060347648","en":"Thick, juicy tomato sauce and mellow milk twine perfectly around smooth noodles, spreading an unforgettable taste with every bite.","ru":"Густой соус из сочных томатов и мягкое молоко идеально обволакивают гладкую пасту, и каждый кусочек дарит незабываемый вкус."}
 {"id":"common_item:38665035060349952","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665035060353024","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665447377207552","en":"Common Crimson Sweet Consommé","ru":"Обычный бульон из красного сладкого редиса"}
-{"id":"common_item:38665447377207808","en":"Increases the team's CRIT Rate4% (duration: 300 sec.)","ru":"Повышает шанс крита отряда4% (длительность: 300 сек.)"}
+{"id":"common_item:38665447377207808","en":"Increases the whole team's CRIT Rate by 4% for 300 sec.","ru":"Повышает шанс крита всего отряда на 4% (300 с)."}
 {"id":"common_item:38665447377208064","en":"A rich consommé made by carefully simmering crimson sweet radish with beast meat. The clear broth is sweet as a mountain stream and refreshes the palate of all who eat it.","ru":"Насыщенный бульон, сваренный из красного сладкого редиса и мяса зверя. Прозрачный бульон сладок, как горный ручей, и освежает вкус каждого, кто его отведает."}
 {"id":"common_item:38665447377210368","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665447377213440","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38665447377213441","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665451672174848","en":"Fine Crimson Sweet Consommé","ru":"Качественный бульон из красного сладкого редиса"}
-{"id":"common_item:38665451672175104","en":"Increases the team's CRIT Rate4% (duration: 325 sec.)","ru":"Повышает шанс крита отряда4% (длительность: 325 сек.)"}
+{"id":"common_item:38665451672175104","en":"Increases the whole team's CRIT Rate by 4% for 325 sec.","ru":"Повышает шанс крита всего отряда на 4% (325 с)."}
 {"id":"common_item:38665451672175360","en":"A rich consommé made by carefully simmering crimson sweet radish with beast meat. The clear broth is sweet as a mountain stream and refreshes the palate of all who eat it.","ru":"Насыщенный бульон, сваренный из красного сладкого редиса и мяса зверя. Прозрачный бульон сладок, как горный ручей, и освежает вкус каждого, кто его отведает."}
 {"id":"common_item:38665451672177664","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665451672180736","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38665451672180737","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665455967142144","en":"Superb Crimson Sweet Consommé","ru":"Отборный бульон из красного сладкого редиса"}
-{"id":"common_item:38665455967142400","en":"Increases the team's CRIT Rate4% (duration: 350 sec.)","ru":"Повышает шанс крита отряда4% (длительность: 350 сек.)"}
+{"id":"common_item:38665455967142400","en":"Increases the whole team's CRIT Rate by 4% for 350 sec.","ru":"Повышает шанс крита всего отряда на 4% (350 с)."}
 {"id":"common_item:38665455967142656","en":"A rich consommé made by carefully simmering crimson sweet radish with beast meat. The clear broth is sweet as a mountain stream and refreshes the palate of all who eat it.","ru":"Насыщенный бульон, сваренный из красного сладкого редиса и мяса зверя. Прозрачный бульон сладок, как горный ручей, и освежает вкус каждого, кто его отведает."}
 {"id":"common_item:38665455967144960","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665455967148032","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38665455967148033","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665460262109440","en":"Exquisite Crimson Sweet Consommé","ru":"Изысканный бульон из красного сладкого редиса"}
-{"id":"common_item:38665460262109696","en":"Increases the team's CRIT Rate4% (duration: 375 sec.)","ru":"Повышает шанс крита отряда4% (длительность: 375 сек.)"}
+{"id":"common_item:38665460262109696","en":"Increases the whole team's CRIT Rate by 4% for 375 sec.","ru":"Повышает шанс крита всего отряда на 4% (375 с)."}
 {"id":"common_item:38665460262109952","en":"A rich consommé made by carefully simmering crimson sweet radish with beast meat. The clear broth is sweet as a mountain stream and refreshes the palate of all who eat it.","ru":"Насыщенный бульон, сваренный из красного сладкого редиса и мяса зверя. Прозрачный бульон сладок, как горный ручей, и освежает вкус каждого, кто его отведает."}
 {"id":"common_item:38665460262112256","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665460262115328","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38665460262115329","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665464557076736","en":"Supreme Crimson Sweet Consommé","ru":"Великолепный бульон из красного сладкого редиса"}
-{"id":"common_item:38665464557076992","en":"Increases the team's CRIT Rate4% (duration: 400 sec.)","ru":"Повышает шанс крита отряда4% (длительность: 400 сек.)"}
+{"id":"common_item:38665464557076992","en":"Increases the whole team's CRIT Rate by 4% for 400 sec.","ru":"Повышает шанс крита всего отряда на 4% (400 с)."}
 {"id":"common_item:38665464557077248","en":"A rich consommé made by carefully simmering crimson sweet radish with beast meat. The clear broth is sweet as a mountain stream and refreshes the palate of all who eat it.","ru":"Насыщенный бульон, сваренный из красного сладкого редиса и мяса зверя. Прозрачный бульон сладок, как горный ручей, и освежает вкус каждого, кто его отведает."}
 {"id":"common_item:38665464557079552","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665464557082624","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38665464557082625","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665876873937152","en":"Common Goldwheat Ham Sandwich","ru":"Обычный сэндвич с золотой пшеницей и ветчиной"}
-{"id":"common_item:38665876873937408","en":"Increases the team's EX Intensity100, increases EX CRIT Rate8% (duration: 300 sec.)","ru":"Повышает интенсивность EX отряда100, повышает шанс крита EX8% (длительность: 300 сек.)"}
+{"id":"common_item:38665876873937408","en":"Increases the whole team's EX Intensity by 100 and EX CRIT Rate by 8% for 300 sec.","ru":"Повышает интенсивность EX всего отряда на 100, а шанс крита EX — на 8% (300 с)."}
 {"id":"common_item:38665876873937664","en":"Sandwiching fresh vegetables and fine meat in whole-wheat bread layers healthy goodness and deliciousness many times over. One supplies a day's worth of Energy and makes a dependable traveling companion for adventurers.","ru":"Свежие овощи и отборное мясо между ломтями цельнозернового хлеба многократно умножают и пользу, и вкус. Одного такого сэндвича хватает, чтобы восполнить запас Энергии на день, — надёжный спутник в пути для любого искателя приключений."}
 {"id":"common_item:38665876873939968","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665876873943040","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665881168904448","en":"Fine Goldwheat Ham Sandwich","ru":"Качественный сэндвич с золотой пшеницей и ветчиной"}
-{"id":"common_item:38665881168904704","en":"Increases the team's EX Intensity100, increases EX CRIT Rate8% (duration: 325 sec.)","ru":"Повышает интенсивность EX отряда100, повышает шанс крита EX8% (длительность: 325 сек.)"}
+{"id":"common_item:38665881168904704","en":"Increases the whole team's EX Intensity by 100 and EX CRIT Rate by 8% for 325 sec.","ru":"Повышает интенсивность EX всего отряда на 100, а шанс крита EX — на 8% (325 с)."}
 {"id":"common_item:38665881168904960","en":"Sandwiching fresh vegetables and fine meat in whole-wheat bread layers healthy goodness and deliciousness many times over. One supplies a day's worth of Energy and makes a dependable traveling companion for adventurers.","ru":"Свежие овощи и отборное мясо между ломтями цельнозернового хлеба многократно умножают и пользу, и вкус. Одного такого сэндвича хватает, чтобы восполнить запас Энергии на день, — надёжный спутник в пути для любого искателя приключений."}
 {"id":"common_item:38665881168907264","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665881168910336","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665885463871744","en":"Superb Goldwheat Ham Sandwich","ru":"Отборный сэндвич с золотой пшеницей и ветчиной"}
-{"id":"common_item:38665885463872000","en":"Increases the team's EX Intensity100, increases EX CRIT Rate8% (duration: 350 sec.)","ru":"Повышает интенсивность EX отряда100, повышает шанс крита EX8% (длительность: 350 сек.)"}
+{"id":"common_item:38665885463872000","en":"Increases the whole team's EX Intensity by 100 and EX CRIT Rate by 8% for 350 sec.","ru":"Повышает интенсивность EX всего отряда на 100, а шанс крита EX — на 8% (350 с)."}
 {"id":"common_item:38665885463872256","en":"Sandwiching fresh vegetables and fine meat in whole-wheat bread layers healthy goodness and deliciousness many times over. One supplies a day's worth of Energy and makes a dependable traveling companion for adventurers.","ru":"Свежие овощи и отборное мясо между ломтями цельнозернового хлеба многократно умножают и пользу, и вкус. Одного такого сэндвича хватает, чтобы восполнить запас Энергии на день, — надёжный спутник в пути для любого искателя приключений."}
 {"id":"common_item:38665885463874560","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665885463877632","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665889758839040","en":"Exquisite Goldwheat Ham Sandwich","ru":"Изысканный сэндвич с золотой пшеницей и ветчиной"}
-{"id":"common_item:38665889758839296","en":"Increases the team's EX Intensity100, increases EX CRIT Rate8% (duration: 375 sec.)","ru":"Повышает интенсивность EX отряда100, повышает шанс крита EX8% (длительность: 375 сек.)"}
+{"id":"common_item:38665889758839296","en":"Increases the whole team's EX Intensity by 100 and EX CRIT Rate by 8% for 375 sec.","ru":"Повышает интенсивность EX всего отряда на 100, а шанс крита EX — на 8% (375 с)."}
 {"id":"common_item:38665889758839552","en":"Sandwiching fresh vegetables and fine meat in whole-wheat bread layers healthy goodness and deliciousness many times over. One supplies a day's worth of Energy and makes a dependable traveling companion for adventurers.","ru":"Свежие овощи и отборное мясо между ломтями цельнозернового хлеба многократно умножают и пользу, и вкус. Одного такого сэндвича хватает, чтобы восполнить запас Энергии на день, — надёжный спутник в пути для любого искателя приключений."}
 {"id":"common_item:38665889758841856","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665889758844928","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38665894053806336","en":"Supreme Goldwheat Ham Sandwich","ru":"Великолепный сэндвич с золотой пшеницей и ветчиной"}
-{"id":"common_item:38665894053806592","en":"Increases the team's EX Intensity100, increases EX CRIT Rate8% (duration: 400 sec.)","ru":"Повышает интенсивность EX отряда100, повышает шанс крита EX8% (длительность: 400 сек.)"}
+{"id":"common_item:38665894053806592","en":"Increases the whole team's EX Intensity by 100 and EX CRIT Rate by 8% for 400 sec.","ru":"Повышает интенсивность EX всего отряда на 100, а шанс крита EX — на 8% (400 с)."}
 {"id":"common_item:38665894053806848","en":"Sandwiching fresh vegetables and fine meat in whole-wheat bread layers healthy goodness and deliciousness many times over. One supplies a day's worth of Energy and makes a dependable traveling companion for adventurers.","ru":"Свежие овощи и отборное мясо между ломтями цельнозернового хлеба многократно умножают и пользу, и вкус. Одного такого сэндвича хватает, чтобы восполнить запас Энергии на день, — надёжный спутник в пути для любого искателя приключений."}
 {"id":"common_item:38665894053809152","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38665894053812224","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38666306370666752","en":"Common Loaded Egg Toast","ru":"Обычный хлеб с яйцом"}
-{"id":"common_item:38666306370667008","en":"Increases the team's Wind Attribute DMG10% (duration: 300 sec.)","ru":"Повышает урон ветряного атрибута отряда10% (длительность: 300 сек.)"}
+{"id":"common_item:38666306370667008","en":"Increases the whole team's Wind DMG by 10% for 300 sec.","ru":"Повышает урон стихии ветра всего отряда на 10% (300 с)."}
 {"id":"common_item:38666306370667264","en":"The rich aroma rising from bread wrapped in layer after layer of egg awakens the day's vitality. Its popularity comes from how quick and easy it is to make, even when busy.","ru":"Насыщенный аромат, поднимающийся от хлеба, укрытого слоями яйца, пробуждает бодрость на весь день. Его любят за то, что его можно быстро и просто приготовить, даже когда очень занят."}
 {"id":"common_item:38666306370669568","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38666306370672640","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38666306370672641","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38666310665634048","en":"Fine Loaded Egg Toast","ru":"Качественный хлеб с яйцом"}
-{"id":"common_item:38666310665634304","en":"Increases the team's Wind Attribute DMG10% (duration: 325 sec.)","ru":"Повышает урон ветряного атрибута отряда10% (длительность: 325 сек.)"}
+{"id":"common_item:38666310665634304","en":"Increases the whole team's Wind DMG by 10% for 325 sec.","ru":"Повышает урон стихии ветра всего отряда на 10% (325 с)."}
 {"id":"common_item:38666310665634560","en":"The rich aroma rising from bread wrapped in layer after layer of egg awakens the day's vitality. Its popularity comes from how quick and easy it is to make, even when busy.","ru":"Насыщенный аромат, поднимающийся от хлеба, укрытого слоями яйца, пробуждает бодрость на весь день. Его любят за то, что его можно быстро и просто приготовить, даже когда очень занят."}
 {"id":"common_item:38666310665636864","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38666310665639936","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38666310665639937","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38666314960601344","en":"Superb Loaded Egg Toast","ru":"Отборный хлеб с яйцом"}
-{"id":"common_item:38666314960601600","en":"Increases the team's Wind Attribute DMG10% (duration: 350 sec.)","ru":"Повышает урон ветряного атрибута отряда10% (длительность: 350 сек.)"}
+{"id":"common_item:38666314960601600","en":"Increases the whole team's Wind DMG by 10% for 350 sec.","ru":"Повышает урон стихии ветра всего отряда на 10% (350 с)."}
 {"id":"common_item:38666314960601856","en":"The rich aroma rising from bread wrapped in layer after layer of egg awakens the day's vitality. Its popularity comes from how quick and easy it is to make, even when busy.","ru":"Насыщенный аромат, поднимающийся от хлеба, укрытого слоями яйца, пробуждает бодрость на весь день. Его любят за то, что его можно быстро и просто приготовить, даже когда очень занят."}
 {"id":"common_item:38666314960604160","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38666314960607232","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38666314960607233","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38666319255568640","en":"Exquisite Loaded Egg Toast","ru":"Изысканный хлеб с яйцом"}
-{"id":"common_item:38666319255568896","en":"Increases the team's Wind Attribute DMG10% (duration: 375 sec.)","ru":"Повышает урон ветряного атрибута отряда10% (длительность: 375 сек.)"}
+{"id":"common_item:38666319255568896","en":"Increases the whole team's Wind DMG by 10% for 375 sec.","ru":"Повышает урон стихии ветра всего отряда на 10% (375 с)."}
 {"id":"common_item:38666319255569152","en":"The rich aroma rising from bread wrapped in layer after layer of egg awakens the day's vitality. Its popularity comes from how quick and easy it is to make, even when busy.","ru":"Насыщенный аромат, поднимающийся от хлеба, укрытого слоями яйца, пробуждает бодрость на весь день. Его любят за то, что его можно быстро и просто приготовить, даже когда очень занят."}
 {"id":"common_item:38666319255571456","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38666319255574528","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38666319255574529","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38666323550535936","en":"Supreme Loaded Egg Toast","ru":"Великолепный хлеб с яйцом"}
-{"id":"common_item:38666323550536192","en":"Increases the team's Wind Attribute DMG10% (duration: 400 sec.)","ru":"Повышает урон ветряного атрибута отряда10% (длительность: 400 сек.)"}
+{"id":"common_item:38666323550536192","en":"Increases the whole team's Wind DMG by 10% for 400 sec.","ru":"Повышает урон стихии ветра всего отряда на 10% (400 с)."}
 {"id":"common_item:38666323550536448","en":"The rich aroma rising from bread wrapped in layer after layer of egg awakens the day's vitality. Its popularity comes from how quick and easy it is to make, even when busy.","ru":"Насыщенный аромат, поднимающийся от хлеба, укрытого слоями яйца, пробуждает бодрость на весь день. Его любят за то, что его можно быстро и просто приготовить, даже когда очень занят."}
 {"id":"common_item:38666323550538752","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38666323550541824","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38666323550541825","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667165364125952","en":"Common Popo Cookie (Small)","ru":"Обычное печенье попо (малое)"}
-{"id":"common_item:38667165364126208","en":"Increases the team's healing effect3% (duration: 300 sec.)","ru":"Повышает эффект лечения отряда3% (длительность: 300 сек.)"}
+{"id":"common_item:38667165364126208","en":"Increases the whole team's healing effect by 3% for 300 sec.","ru":"Повышает эффект лечения всего отряда на 3% (300 с)."}
 {"id":"common_item:38667165364126464","en":"A cookie made especially for kibo. It carries the scent of grain and flowers. Because it is unseasoned, it tastes too bland to the intelligent races, but kibo prefer the flavor of nature as it is.\nA Popo Cookie (Small) serves as a quick bite for a hungry kibo.","ru":"Печенье, приготовленное специально для кибо. Оно пахнет зерном и цветами. Из-за отсутствия приправ оно кажется разумным расам слишком пресным, но кибо любят естественный вкус природы как есть.\nПеченье попо (малое) — небольшой перекус для проголодавшегося кибо."}
 {"id":"common_item:38667165364128768","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667165364131840","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667165364131841","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667169659093248","en":"Fine Popo Cookie (Small)","ru":"Качественное печенье попо (малое)"}
-{"id":"common_item:38667169659093504","en":"Increases the team's healing effect3% (duration: 325 sec.)","ru":"Повышает эффект лечения отряда3% (длительность: 325 сек.)"}
+{"id":"common_item:38667169659093504","en":"Increases the whole team's healing effect by 3% for 325 sec.","ru":"Повышает эффект лечения всего отряда на 3% (325 с)."}
 {"id":"common_item:38667169659093760","en":"A cookie made especially for kibo. It carries the scent of grain and flowers. Because it is unseasoned, it tastes too bland to the intelligent races, but kibo prefer the flavor of nature as it is.\nA Popo Cookie (Small) serves as a quick bite for a hungry kibo.","ru":"Печенье, приготовленное специально для кибо. Оно пахнет зерном и цветами. Из-за отсутствия приправ оно кажется разумным расам слишком пресным, но кибо любят естественный вкус природы как есть.\nПеченье попо (малое) — небольшой перекус для проголодавшегося кибо."}
 {"id":"common_item:38667169659096064","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667169659099136","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667169659099137","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667173954060544","en":"Superb Popo Cookie (Small)","ru":"Отборное печенье попо (малое)"}
-{"id":"common_item:38667173954060800","en":"Increases the team's healing effect3% (duration: 350 sec.)","ru":"Повышает эффект лечения отряда3% (длительность: 350 сек.)"}
+{"id":"common_item:38667173954060800","en":"Increases the whole team's healing effect by 3% for 350 sec.","ru":"Повышает эффект лечения всего отряда на 3% (350 с)."}
 {"id":"common_item:38667173954061056","en":"A cookie made especially for kibo. It carries the scent of grain and flowers. Because it is unseasoned, it tastes too bland to the intelligent races, but kibo prefer the flavor of nature as it is.\nA Popo Cookie (Small) serves as a quick bite for a hungry kibo.","ru":"Печенье, приготовленное специально для кибо. Оно пахнет зерном и цветами. Из-за отсутствия приправ оно кажется разумным расам слишком пресным, но кибо любят естественный вкус природы как есть.\nПеченье попо (малое) — небольшой перекус для проголодавшегося кибо."}
 {"id":"common_item:38667173954063360","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667173954066432","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667173954066433","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667178249027840","en":"Exquisite Popo Cookie (Small)","ru":"Изысканное печенье попо (малое)"}
-{"id":"common_item:38667178249028096","en":"Increases the team's healing effect3% (duration: 375 sec.)","ru":"Повышает эффект лечения отряда3% (длительность: 375 сек.)"}
+{"id":"common_item:38667178249028096","en":"Increases the whole team's healing effect by 3% for 375 sec.","ru":"Повышает эффект лечения всего отряда на 3% (375 с)."}
 {"id":"common_item:38667178249028352","en":"A cookie made especially for kibo. It carries the scent of grain and flowers. Because it is unseasoned, it tastes too bland to the intelligent races, but kibo prefer the flavor of nature as it is.\nA Popo Cookie (Small) serves as a quick bite for a hungry kibo.","ru":"Печенье, приготовленное специально для кибо. Оно пахнет зерном и цветами. Из-за отсутствия приправ оно кажется разумным расам слишком пресным, но кибо любят естественный вкус природы как есть.\nПеченье попо (малое) — небольшой перекус для проголодавшегося кибо."}
 {"id":"common_item:38667178249030656","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667178249033728","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667178249033729","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667182543995136","en":"Supreme Popo Cookie (Small)","ru":"Великолепное печенье попо (малое)"}
-{"id":"common_item:38667182543995392","en":"Increases the team's healing effect3% (duration: 400 sec.)","ru":"Повышает эффект лечения отряда3% (длительность: 400 сек.)"}
+{"id":"common_item:38667182543995392","en":"Increases the whole team's healing effect by 3% for 400 sec.","ru":"Повышает эффект лечения всего отряда на 3% (400 с)."}
 {"id":"common_item:38667182543995648","en":"A cookie made especially for kibo. It carries the scent of grain and flowers. Because it is unseasoned, it tastes too bland to the intelligent races, but kibo prefer the flavor of nature as it is.\nA Popo Cookie (Small) serves as a quick bite for a hungry kibo.","ru":"Печенье, приготовленное специально для кибо. Оно пахнет зерном и цветами. Из-за отсутствия приправ оно кажется разумным расам слишком пресным, но кибо любят естественный вкус природы как есть.\nПеченье попо (малое) — небольшой перекус для проголодавшегося кибо."}
 {"id":"common_item:38667182543997952","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667182544001024","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667182544001025","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667594860855552","en":"Common Refreshing Leaf Salad","ru":"Обычный освежающий салат из листьев"}
-{"id":"common_item:38667594860855808","en":"Increases the whole team's ATK80 (duration: 300 sec).","ru":"Повышает атаку всего отряда80 (длительность: 300 сек.)."}
+{"id":"common_item:38667594860855808","en":"Increases the whole team's ATK by 80 for 300 sec.","ru":"Повышает силу атаки всего отряда на 80 (300 с)."}
 {"id":"common_item:38667594860856064","en":"A salad made with fresh sweetcabbage.\nSimply cutting the sweetcabbage leaves into easy-to-eat pieces makes a tasty dish. The leaf in the middle looks somehow familiar...","ru":"Салат из свежей сладкой капусты.\nДостаточно нарезать листья сладкой капусты на удобные кусочки, и блюдо уже вкусное. Лист в середине кажется отчего-то знакомым..."}
 {"id":"common_item:38667594860858368","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667594860861440","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667594860861441","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667599155822848","en":"Fine Refreshing Leaf Salad","ru":"Качественный освежающий салат из листьев"}
-{"id":"common_item:38667599155823104","en":"Increases the whole team's ATK80 (duration: 325 sec).","ru":"Повышает атаку всего отряда80 (длительность: 325 сек.)."}
+{"id":"common_item:38667599155823104","en":"Increases the whole team's ATK by 80 for 325 sec.","ru":"Повышает силу атаки всего отряда на 80 (325 с)."}
 {"id":"common_item:38667599155823360","en":"A salad made with fresh sweetcabbage.\nSimply cutting the sweetcabbage leaves into easy-to-eat pieces makes a tasty dish. The leaf in the middle looks somehow familiar...","ru":"Салат из свежей сладкой капусты.\nДостаточно нарезать листья сладкой капусты на удобные кусочки, и блюдо уже вкусное. Лист в середине кажется отчего-то знакомым..."}
 {"id":"common_item:38667599155825664","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667599155828736","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667599155828737","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667603450790144","en":"Superb Refreshing Leaf Salad","ru":"Отборный освежающий салат из листьев"}
-{"id":"common_item:38667603450790400","en":"Increases the whole team's ATK80 (duration: 350 sec).","ru":"Повышает атаку всего отряда80 (длительность: 350 сек.)."}
+{"id":"common_item:38667603450790400","en":"Increases the whole team's ATK by 80 for 350 sec.","ru":"Повышает силу атаки всего отряда на 80 (350 с)."}
 {"id":"common_item:38667603450790656","en":"A salad made with fresh sweetcabbage.\nSimply cutting the sweetcabbage leaves into easy-to-eat pieces makes a tasty dish. The leaf in the middle looks somehow familiar...","ru":"Салат из свежей сладкой капусты.\nДостаточно нарезать листья сладкой капусты на удобные кусочки, и блюдо уже вкусное. Лист в середине кажется отчего-то знакомым..."}
 {"id":"common_item:38667603450792960","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667603450796032","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667603450796033","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667607745757440","en":"Exquisite Refreshing Leaf Salad","ru":"Изысканный освежающий салат из листьев"}
-{"id":"common_item:38667607745757696","en":"Increases the whole team's ATK80 (duration: 375 sec).","ru":"Повышает атаку всего отряда80 (длительность: 375 сек.)."}
+{"id":"common_item:38667607745757696","en":"Increases the whole team's ATK by 80 for 375 sec.","ru":"Повышает силу атаки всего отряда на 80 (375 с)."}
 {"id":"common_item:38667607745757952","en":"A salad made with fresh sweetcabbage.\nSimply cutting the sweetcabbage leaves into easy-to-eat pieces makes a tasty dish. The leaf in the middle looks somehow familiar...","ru":"Салат из свежей сладкой капусты.\nДостаточно нарезать листья сладкой капусты на удобные кусочки, и блюдо уже вкусное. Лист в середине кажется отчего-то знакомым..."}
 {"id":"common_item:38667607745760256","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667607745763328","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667607745763329","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38667612040724736","en":"Supreme Refreshing Leaf Salad","ru":"Великолепный освежающий салат из листьев"}
-{"id":"common_item:38667612040724992","en":"Increases the whole team's ATK80 (duration: 400 sec).","ru":"Повышает атаку всего отряда80 (длительность: 400 сек.)."}
+{"id":"common_item:38667612040724992","en":"Increases the whole team's ATK by 80 for 400 sec.","ru":"Повышает силу атаки всего отряда на 80 (400 с)."}
 {"id":"common_item:38667612040725248","en":"A salad made with fresh sweetcabbage.\nSimply cutting the sweetcabbage leaves into easy-to-eat pieces makes a tasty dish. The leaf in the middle looks somehow familiar...","ru":"Салат из свежей сладкой капусты.\nДостаточно нарезать листья сладкой капусты на удобные кусочки, и блюдо уже вкусное. Лист в середине кажется отчего-то знакомым..."}
 {"id":"common_item:38667612040727552","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38667612040730624","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38667612040730625","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38668024357585152","en":"Common Windfeel Pie","ru":"Обычный пирог «Вкус ветра»"}
-{"id":"common_item:38668024357585408","en":"Increases the team's EX CRIT Rate5% (duration: 300 sec.)","ru":"Повышает шанс крита EX отряда5% (длительность: 300 сек.)"}
+{"id":"common_item:38668024357585408","en":"Increases the whole team's EX CRIT Rate by 5% for 300 sec.","ru":"Повышает шанс крита EX всего отряда на 5% (300 с)."}
 {"id":"common_item:38668024357585664","en":"A pie carefully crafted to evoke Fleece's rustic countryside.\nDelicate patterns like wheat ears are etched into the golden, flaky crust, making it look like a bountiful wheat field. A little windmill flag stands in the center of the pie, nostalgically bringing Fleece's rural scenery to life.","ru":"Пирог, заботливо созданный в честь простого сельского пейзажа Флиса.\nНа золотистой хрустящей корочке вырезаны тонкие узоры, похожие на колосья, — пирог словно раскинувшееся плодородное пшеничное поле. В центре стоит маленький флажок-мельница, и сельские виды Флиса с ностальгией оживают в памяти."}
 {"id":"common_item:38668024357587968","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38668024357591040","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38668024357591041","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38668028652552448","en":"Fine Windfeel Pie","ru":"Качественный пирог «Вкус ветра»"}
-{"id":"common_item:38668028652552704","en":"Increases the team's EX CRIT Rate5% (duration: 325 sec.)","ru":"Повышает шанс крита EX отряда5% (длительность: 325 сек.)"}
+{"id":"common_item:38668028652552704","en":"Increases the whole team's EX CRIT Rate by 5% for 325 sec.","ru":"Повышает шанс крита EX всего отряда на 5% (325 с)."}
 {"id":"common_item:38668028652552960","en":"A pie carefully crafted to evoke Fleece's rustic countryside.\nDelicate patterns like wheat ears are etched into the golden, flaky crust, making it look like a bountiful wheat field. A little windmill flag stands in the center of the pie, nostalgically bringing Fleece's rural scenery to life.","ru":"Пирог, заботливо созданный в честь простого сельского пейзажа Флиса.\nНа золотистой хрустящей корочке вырезаны тонкие узоры, похожие на колосья, — пирог словно раскинувшееся плодородное пшеничное поле. В центре стоит маленький флажок-мельница, и сельские виды Флиса с ностальгией оживают в памяти."}
 {"id":"common_item:38668028652555264","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38668028652558336","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38668028652558337","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38668032947519744","en":"Superb Windfeel Pie","ru":"Отборный пирог «Вкус ветра»"}
-{"id":"common_item:38668032947520000","en":"Increases the team's EX CRIT Rate5% (duration: 350 sec.)","ru":"Повышает шанс крита EX отряда5% (длительность: 350 сек.)"}
+{"id":"common_item:38668032947520000","en":"Increases the whole team's EX CRIT Rate by 5% for 350 sec.","ru":"Повышает шанс крита EX всего отряда на 5% (350 с)."}
 {"id":"common_item:38668032947520256","en":"A pie carefully crafted to evoke Fleece's rustic countryside.\nDelicate patterns like wheat ears are etched into the golden, flaky crust, making it look like a bountiful wheat field. A little windmill flag stands in the center of the pie, nostalgically bringing Fleece's rural scenery to life.","ru":"Пирог, заботливо созданный в честь простого сельского пейзажа Флиса.\nНа золотистой хрустящей корочке вырезаны тонкие узоры, похожие на колосья, — пирог словно раскинувшееся плодородное пшеничное поле. В центре стоит маленький флажок-мельница, и сельские виды Флиса с ностальгией оживают в памяти."}
 {"id":"common_item:38668032947522560","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38668032947525632","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38668032947525633","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38668037242487040","en":"Exquisite Windfeel Pie","ru":"Изысканный пирог «Вкус ветра»"}
-{"id":"common_item:38668037242487296","en":"Increases the team's EX CRIT Rate5% (duration: 375 sec.)","ru":"Повышает шанс крита EX отряда5% (длительность: 375 сек.)"}
+{"id":"common_item:38668037242487296","en":"Increases the whole team's EX CRIT Rate by 5% for 375 sec.","ru":"Повышает шанс крита EX всего отряда на 5% (375 с)."}
 {"id":"common_item:38668037242487552","en":"A pie carefully crafted to evoke Fleece's rustic countryside.\nDelicate patterns like wheat ears are etched into the golden, flaky crust, making it look like a bountiful wheat field. A little windmill flag stands in the center of the pie, nostalgically bringing Fleece's rural scenery to life.","ru":"Пирог, заботливо созданный в честь простого сельского пейзажа Флиса.\nНа золотистой хрустящей корочке вырезаны тонкие узоры, похожие на колосья, — пирог словно раскинувшееся плодородное пшеничное поле. В центре стоит маленький флажок-мельница, и сельские виды Флиса с ностальгией оживают в памяти."}
 {"id":"common_item:38668037242489856","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38668037242492928","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38668037242492929","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38668041537454336","en":"Supreme Windfeel Pie","ru":"Великолепный пирог «Вкус ветра»"}
-{"id":"common_item:38668041537454592","en":"Increases the team's EX CRIT Rate5% (duration: 400 sec.)","ru":"Повышает шанс крита EX отряда5% (длительность: 400 сек.)"}
+{"id":"common_item:38668041537454592","en":"Increases the whole team's EX CRIT Rate by 5% for 400 sec.","ru":"Повышает шанс крита EX всего отряда на 5% (400 с)."}
 {"id":"common_item:38668041537454848","en":"A pie carefully crafted to evoke Fleece's rustic countryside.\nDelicate patterns like wheat ears are etched into the golden, flaky crust, making it look like a bountiful wheat field. A little windmill flag stands in the center of the pie, nostalgically bringing Fleece's rural scenery to life.","ru":"Пирог, заботливо созданный в честь простого сельского пейзажа Флиса.\nНа золотистой хрустящей корочке вырезаны тонкие узоры, похожие на колосья, — пирог словно раскинувшееся плодородное пшеничное поле. В центре стоит маленький флажок-мельница, и сельские виды Флиса с ностальгией оживают в памяти."}
 {"id":"common_item:38668041537457152","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38668041537460224","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38668041537460225","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38668453854314752","en":"Common Harvest Grill","ru":"Обычное праздничное жаркое"}
-{"id":"common_item:38668453854315008","en":"Increases the team's CRIT Rate5%, increases Crit DMG10% (duration: 300 sec.)","ru":"Повышает шанс крита отряда5%, повышает крит. урон10% (длительность: 300 сек.)"}
+{"id":"common_item:38668453854315008","en":"Increases the whole team's CRIT Rate by 5% and CRIT DMG by 10% for 300 sec.","ru":"Повышает шанс крита всего отряда на 5%, а крит. урон — на 10% (300 с)."}
 {"id":"common_item:38668453854315264","en":"A feast made with poultry is perfect for a festival. It is a traditional celebratory dish the people of Fleece make during the Goldwheat Festival, carrying gratitude to the Goddess of Abundance and hopes for a better future.","ru":"Угощение из птицы — идеальное блюдо для праздника. Это традиционное праздничное кушанье, которое жители Флиса готовят во время Праздника золотой пшеницы; в нём — благодарность Богине изобилия и надежда на лучшее будущее."}
 {"id":"common_item:38668453854317568","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38668453854320640","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38668458149282048","en":"Fine Harvest Grill","ru":"Качественное праздничное жаркое"}
-{"id":"common_item:38668458149282304","en":"Increases the team's CRIT Rate5%, increases Crit DMG10% (duration: 325 sec.)","ru":"Повышает шанс крита отряда5%, повышает крит. урон10% (длительность: 325 сек.)"}
+{"id":"common_item:38668458149282304","en":"Increases the whole team's CRIT Rate by 5% and CRIT DMG by 10% for 325 sec.","ru":"Повышает шанс крита всего отряда на 5%, а крит. урон — на 10% (325 с)."}
 {"id":"common_item:38668458149282560","en":"A feast made with poultry is perfect for a festival. It is a traditional celebratory dish the people of Fleece make during the Goldwheat Festival, carrying gratitude to the Goddess of Abundance and hopes for a better future.","ru":"Угощение из птицы — идеальное блюдо для праздника. Это традиционное праздничное кушанье, которое жители Флиса готовят во время Праздника золотой пшеницы; в нём — благодарность Богине изобилия и надежда на лучшее будущее."}
 {"id":"common_item:38668458149284864","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38668458149287936","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38668462444249344","en":"Superb Harvest Grill","ru":"Отборное праздничное жаркое"}
-{"id":"common_item:38668462444249600","en":"Increases the team's CRIT Rate5%, increases Crit DMG10% (duration: 350 sec.)","ru":"Повышает шанс крита отряда5%, повышает крит. урон10% (длительность: 350 сек.)"}
+{"id":"common_item:38668462444249600","en":"Increases the whole team's CRIT Rate by 5% and CRIT DMG by 10% for 350 sec.","ru":"Повышает шанс крита всего отряда на 5%, а крит. урон — на 10% (350 с)."}
 {"id":"common_item:38668462444249856","en":"A feast made with poultry is perfect for a festival. It is a traditional celebratory dish the people of Fleece make during the Goldwheat Festival, carrying gratitude to the Goddess of Abundance and hopes for a better future.","ru":"Угощение из птицы — идеальное блюдо для праздника. Это традиционное праздничное кушанье, которое жители Флиса готовят во время Праздника золотой пшеницы; в нём — благодарность Богине изобилия и надежда на лучшее будущее."}
 {"id":"common_item:38668462444252160","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38668462444255232","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38668466739216640","en":"Exquisite Harvest Grill","ru":"Изысканное праздничное жаркое"}
-{"id":"common_item:38668466739216896","en":"Increases the team's CRIT Rate5%, increases Crit DMG10% (duration: 375 sec.)","ru":"Повышает шанс крита отряда5%, повышает крит. урон10% (длительность: 375 сек.)"}
+{"id":"common_item:38668466739216896","en":"Increases the whole team's CRIT Rate by 5% and CRIT DMG by 10% for 375 sec.","ru":"Повышает шанс крита всего отряда на 5%, а крит. урон — на 10% (375 с)."}
 {"id":"common_item:38668466739217152","en":"A feast made with poultry is perfect for a festival. It is a traditional celebratory dish the people of Fleece make during the Goldwheat Festival, carrying gratitude to the Goddess of Abundance and hopes for a better future.","ru":"Угощение из птицы — идеальное блюдо для праздника. Это традиционное праздничное кушанье, которое жители Флиса готовят во время Праздника золотой пшеницы; в нём — благодарность Богине изобилия и надежда на лучшее будущее."}
 {"id":"common_item:38668466739219456","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38668466739222528","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
@@ -2122,31 +2122,31 @@
 {"id":"common_item:38670189021108224","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38670189021108225","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38671460331421952","en":"Common Two-toned Pepeame","ru":"Обычный двухцветный пепеам"}
-{"id":"common_item:38671460331422208","en":"Increases the whole team's DEF30 (duration: 300 sec).","ru":"Повышает защиту всего отряда30 (длительность: 300 сек.)."}
+{"id":"common_item:38671460331422208","en":"Increases the whole team's DEF by 30 for 300 sec.","ru":"Повышает защиту всего отряда на 30 (300 с)."}
 {"id":"common_item:38671460331422464","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671460331424768","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671460331427840","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38671460331427841","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38671464626389248","en":"Fine Two-toned Pepeame","ru":"Хороший двухцветный пепеам"}
-{"id":"common_item:38671464626389504","en":"Increases the whole team's DEF30 (duration: 325 sec).","ru":"Повышает защиту всего отряда30 (длительность: 325 сек.)."}
+{"id":"common_item:38671464626389504","en":"Increases the whole team's DEF by 30 for 325 sec.","ru":"Повышает защиту всего отряда на 30 (325 с)."}
 {"id":"common_item:38671464626389760","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671464626392064","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671464626395136","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38671464626395137","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38671468921356544","en":"Exquisite Two-toned Pepeame","ru":"Превосходный двухцветный пепеам"}
-{"id":"common_item:38671468921356800","en":"Increases the whole team's DEF30 (duration: 350 sec).","ru":"Повышает защиту всего отряда30 (длительность: 350 сек.)."}
+{"id":"common_item:38671468921356800","en":"Increases the whole team's DEF by 30 for 350 sec.","ru":"Повышает защиту всего отряда на 30 (350 с)."}
 {"id":"common_item:38671468921357056","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671468921359360","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671468921362432","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38671468921362433","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38671473216323840","en":"Superior Two-toned Pepeame","ru":"Отборный двухцветный пепеам"}
-{"id":"common_item:38671473216324096","en":"Increases the whole team's DEF30 (duration: 375 sec).","ru":"Повышает защиту всего отряда30 (длительность: 375 сек.)."}
+{"id":"common_item:38671473216324096","en":"Increases the whole team's DEF by 30 for 375 sec.","ru":"Повышает защиту всего отряда на 30 (375 с)."}
 {"id":"common_item:38671473216324352","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671473216326656","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671473216329728","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38671473216329729","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38671477511291136","en":"Supreme Two-toned Pepeame","ru":"Безупречный двухцветный пепеам"}
-{"id":"common_item:38671477511291392","en":"Increases the whole team's DEF30 (duration: 400 sec).","ru":"Повышает защиту всего отряда30 (длительность: 400 сек.)."}
+{"id":"common_item:38671477511291392","en":"Increases the whole team's DEF by 30 for 400 sec.","ru":"Повышает защиту всего отряда на 30 (400 с)."}
 {"id":"common_item:38671477511291648","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671477511293952","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671477511297024","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
@@ -2188,31 +2188,31 @@
 {"id":"common_item:38672336504756224","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38672336504756225","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38672748821610752","en":"Common Starborn's Vegetable Meatballs","ru":"Обычные овощные тефтели Звездорождённого"}
-{"id":"common_item:38672748821611008","en":"Increases the whole team's DEF20 (duration: 300 sec).","ru":"Повышает защиту всего отряда20 (длительность: 300 сек.)."}
+{"id":"common_item:38672748821611008","en":"Increases the whole team's DEF by 20 for 300 sec.","ru":"Повышает защиту всего отряда на 20 (300 с)."}
 {"id":"common_item:38672748821611264","en":"Made by the Starborn themself—! A dish of New Moon Potatoes mixed with other vegetables. It recreates the texture of meat so convincingly that even Furrians praise it highly. At long last, it's possible to \"grow meat\" in the earth.","ru":"Приготовлено самим Звездорождённым —! Блюдо из картофеля новолуния вперемешку с другими овощами. Оно настолько убедительно воспроизводит мясную текстуру, что даже фурриане высоко его оценили. Наконец-то стало возможным «выращивать мясо» в земле."}
 {"id":"common_item:38672748821613568","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38672748821616640","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38672748821616641","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38672753116578048","en":"Fine Starborn's Vegetable Meatballs","ru":"Хорошие овощные тефтели Звездорождённого"}
-{"id":"common_item:38672753116578304","en":"Increases the whole team's DEF20 (duration: 325 sec).","ru":"Повышает защиту всего отряда20 (длительность: 325 сек.)."}
+{"id":"common_item:38672753116578304","en":"Increases the whole team's DEF by 20 for 325 sec.","ru":"Повышает защиту всего отряда на 20 (325 с)."}
 {"id":"common_item:38672753116578560","en":"Made by the Starborn themself—! A dish of New Moon Potatoes mixed with other vegetables. It recreates the texture of meat so convincingly that even Furrians praise it highly. At long last, it's possible to \"grow meat\" in the earth.","ru":"Приготовлено самим Звездорождённым —! Блюдо из картофеля новолуния вперемешку с другими овощами. Оно настолько убедительно воспроизводит мясную текстуру, что даже фурриане высоко его оценили. Наконец-то стало возможным «выращивать мясо» в земле."}
 {"id":"common_item:38672753116580864","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38672753116583936","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38672753116583937","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38672757411545344","en":"Exquisite Starborn's Vegetable Meatballs","ru":"Превосходные овощные тефтели Звездорождённого"}
-{"id":"common_item:38672757411545600","en":"Increases the whole team's DEF20 (duration: 350 sec).","ru":"Повышает защиту всего отряда20 (длительность: 350 сек.)."}
+{"id":"common_item:38672757411545600","en":"Increases the whole team's DEF by 20 for 350 sec.","ru":"Повышает защиту всего отряда на 20 (350 с)."}
 {"id":"common_item:38672757411545856","en":"Made by the Starborn themself—! A dish of New Moon Potatoes mixed with other vegetables. It recreates the texture of meat so convincingly that even Furrians praise it highly. At long last, it's possible to \"grow meat\" in the earth.","ru":"Приготовлено самим Звездорождённым —! Блюдо из картофеля новолуния вперемешку с другими овощами. Оно настолько убедительно воспроизводит мясную текстуру, что даже фурриане высоко его оценили. Наконец-то стало возможным «выращивать мясо» в земле."}
 {"id":"common_item:38672757411548160","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38672757411551232","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38672757411551233","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38672761706512640","en":"Superior Starborn's Vegetable Meatballs","ru":"Отборные овощные тефтели Звездорождённого"}
-{"id":"common_item:38672761706512896","en":"Increases the whole team's DEF20 (duration: 375 sec).","ru":"Повышает защиту всего отряда20 (длительность: 375 сек.)."}
+{"id":"common_item:38672761706512896","en":"Increases the whole team's DEF by 20 for 375 sec.","ru":"Повышает защиту всего отряда на 20 (375 с)."}
 {"id":"common_item:38672761706513152","en":"Made by the Starborn themself—! A dish of New Moon Potatoes mixed with other vegetables. It recreates the texture of meat so convincingly that even Furrians praise it highly. At long last, it's possible to \"grow meat\" in the earth.","ru":"Приготовлено самим Звездорождённым —! Блюдо из картофеля новолуния вперемешку с другими овощами. Оно настолько убедительно воспроизводит мясную текстуру, что даже фурриане высоко его оценили. Наконец-то стало возможным «выращивать мясо» в земле."}
 {"id":"common_item:38672761706515456","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38672761706518528","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38672761706518529","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
 {"id":"common_item:38672766001479936","en":"Supreme Starborn's Vegetable Meatballs","ru":"Безупречные овощные тефтели Звездорождённого"}
-{"id":"common_item:38672766001480192","en":"Increases the whole team's DEF20 (duration: 400 sec).","ru":"Повышает защиту всего отряда20 (длительность: 400 сек.)."}
+{"id":"common_item:38672766001480192","en":"Increases the whole team's DEF by 20 for 400 sec.","ru":"Повышает защиту всего отряда на 20 (400 с)."}
 {"id":"common_item:38672766001480448","en":"Made by the Starborn themself—! A dish of New Moon Potatoes mixed with other vegetables. It recreates the texture of meat so convincingly that even Furrians praise it highly. At long last, it's possible to \"grow meat\" in the earth.","ru":"Приготовлено самим Звездорождённым —! Блюдо из картофеля новолуния вперемешку с другими овощами. Оно настолько убедительно воспроизводит мясную текстуру, что даже фурриане высоко его оценили. Наконец-то стало возможным «выращивать мясо» в земле."}
 {"id":"common_item:38672766001482752","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38672766001485824","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
@@ -2779,7 +2779,7 @@
 {"id":"common_item:472450697527552","en":"Cabbeco Plush","ru":"Плюшевый каббеко"}
 {"id":"common_item:4724506975276032","en":"Tuning","ru":"Настройка"}
 {"id":"common_item:472450697527808","en":"A fluffy plush modeled after a Cabbeco. Giving it to a companion increases affinity.","ru":"Пушистая игрушка в виде каббеко. Подарок спутнику повышает расположение."}
-{"id":"common_item:472450697528064","en":"Cabbeccos are one of the most common kinds of Kibo in Promilia. No one can resist this cute plush.","ru":"Каббеко — один из самых распространённых видов кибо в Промилии. Никто не устоит перед этой милой игрушкой."}
+{"id":"common_item:472450697528064","en":"Cabbecos are one of the most common kinds of Kibo in Promilia. No one can resist this cute plush.","ru":"Каббеко — один из самых распространённых видов кибо в Промилии. Никто не устоит перед этой милой игрушкой."}
 {"id":"common_item:472450697530368","en":"Bond Gift","ru":"Подарок для связи"}
 {"id":"common_item:472450697533440","en":"Farm - Sparkle Curios","ru":"Ферма — блестящие диковины"}
 {"id":"common_item:4724515565207808","en":"Rubina's String Note","ru":"Струнный звук Руби"}
@@ -3014,10 +3014,10 @@
 {"id":"common_item:481130826435584","en":"Keepsake","ru":"Памятный подарок"}
 {"id":"common_item:481130826438656","en":"Obtained at Lan Xiangzi's Bond Level 10","ru":"Получается при уровне связи Лань Сянцзы 10"}
 {"id":"common_item:481135121400064","en":"Kitty Wind Chime","ru":"Ветряной колокольчик «мяу-мяу»"}
-{"id":"common_item:481135121400320","en":"A small, cute wind chime. Maple's taste shows at a glance.","ru":"Маленький милый ветряной колокольчик. Вкус Мэйпл виден с первого взгляда."}
-{"id":"common_item:481135121400576","en":"Swaying in the wind, it brings to mind Maple's brisk and lively figure.","ru":"Покачиваясь на ветру, он напоминает о лёгкой и живой походке Мэйпл."}
+{"id":"common_item:481135121400320","en":"A small, cute wind chime. Maple's taste shows at a glance.","ru":"Маленький милый ветряной колокольчик. Вкус Мейпл виден с первого взгляда."}
+{"id":"common_item:481135121400576","en":"Swaying in the wind, it brings to mind Maple's brisk and lively figure.","ru":"Покачиваясь на ветру, он напоминает о лёгкой и живой походке Мейпл."}
 {"id":"common_item:481135121402880","en":"Keepsake","ru":"Памятный подарок"}
-{"id":"common_item:481135121405952","en":"Obtained at Maple's Bond Level 10","ru":"Получается при уровне связи Мэйпл 10"}
+{"id":"common_item:481135121405952","en":"Obtained at Maple's Bond Level 10","ru":"Получается при уровне связи Мейпл 10"}
 {"id":"common_item:481139416367360","en":"Squishy Zhupao","ru":"Мягкий Чжубао"}
 {"id":"common_item:481139416367616","en":"A curious accessory shaped like an ink-black bamboo tube. If you peek inside from the end, you might see something...","ru":"Любопытное украшение в форме чернильно-чёрного бамбукового тубуса. Если заглянуть внутрь с торца, можно что-то увидеть..."}
 {"id":"common_item:481139416367872","en":"Peipei insists that if you squeeze hard, a head like Zhupao's pops out from inside—but just how much strength would that take?","ru":"Пэйпэй настаивает, что если крепко сжать, изнутри выскочит голова, похожая на Чжубао, — но сколько же силы для этого нужно?"}
@@ -3368,7 +3368,7 @@
 {"id":"common_item:6532215760486912","en":"You can obtain 1 Anima from the following ★5 Anima.","ru":"Можно получить 1 Аним из числа следующих Аним ★5."}
 {"id":"common_item:6532215760487168","en":"Past, present, and future intertwine before your eyes. The threads of memory weave into a song that lingers in your ears, keeping you company as you journey through Promilia.","ru":"Прошлое, настоящее и будущее сплетаются перед вашими глазами. Нити воспоминаний вплетаются в песню, что звучит непрестанно, сопровождая вас в странствии по Промилии."}
 {"id":"common_item:6532215760489472","en":"Pack","ru":"Набор"}
-{"id":"common_item:6532220055453952","en":"Vow to Weave Time","ru":"Обет, что ткёт время"}
+{"id":"common_item:6532220055453952","en":"Vow of Time","ru":"Обет времён"}
 {"id":"common_item:6532220055454208","en":"You can obtain 1 Anima from the following ★5 Anima.","ru":"Можно получить 1 Аним из числа следующих Аним ★5."}
 {"id":"common_item:6532220055454464","en":"Keep past, present, and future close to your heart. The threads of memory weave into an unending song, keeping you company as you roam across Promilia.","ru":"Храните прошлое, настоящее и будущее в своём сердце. Нити воспоминаний сплетаются в непрестанно звучащую песню, сопровождая вас в странствии по Промилии."}
 {"id":"common_item:6532220055456768","en":"Pack","ru":"Набор"}
@@ -3858,8 +3858,8 @@
 {"id":"common_item:6588479832064768","en":"Beyond the azure sky, a brilliant star that never falls points the way forward, as if by fate.","ru":"За лазурным небосводом блистающая звезда, которой не суждено упасть, словно сама судьба указует путь вперёд."}
 {"id":"common_item:6588479832067072","en":"Star Blessing","ru":"Звёздное благословение"}
 {"id":"common_item:6588479832070144","en":"Traces of the Heavenly Dao: Exchange Shop","ru":"Следы небесного пути: обменный магазин"}
-{"id":"common_item:6588479832070145","en":"Star Trail Return","ru":"Возвращение звёздной тропы"}
-{"id":"common_item:6588479832070146","en":"Starlight Reunion","ru":"Звёздное сияние: воссоединение"}
+{"id":"common_item:6588479832070145","en":"Stellar Return","ru":"Звёздное возвращение"}
+{"id":"common_item:6588479832070146","en":"Starlight Reunion","ru":"Звёздное воссоединение"}
 {"id":"common_item:6588484127031552","en":"Golden Harvest: Brilliance","ru":"Золотой урожай: Сияние"}
 {"id":"common_item:6588484127031808","en":"When granted through Star Blessing, the following stats increase.\nNormal Attack Level+2\nHP+60\nATK+8","ru":"При даровании через Звёздное благословение повышаются следующие характеристики.\nУровень обычной атаки+2\nHP+60\nСила атаки+8"}
 {"id":"common_item:6588484127032064","en":"The long days of tilling are distilled into a single gift, filling one with the power of growth like a granary overflowing with a bountiful harvest.","ru":"Долгие дни пахоты сжимаются в единый дар, наполняя силой роста, словно амбар, полный щедрого урожая."}
@@ -4677,7 +4677,7 @@
 {"id":"common_item:9448936641140737","en":"Farm — Kibo Egg Incubator","ru":"Ферма — инкубатор яиц кибо"}
 {"id":"common_item:9448936641140738","en":"Obtained by completing Kibo Compendium research tasks","ru":"Выдаётся за выполнение исследовательских заданий Компендиума кибо"}
 {"id":"common_item:9448940936102144","en":"Mofunga's Resonance","ru":"Резонанс Мофунги"}
-{"id":"common_item:9448940936102400","en":"Used to nurture the Source Vein of Mofunga, Easgal, and Fennwolf.","ru":"Используется для развития Исходной жилы Мофунги, Исгаля и Феннвольфа."}
+{"id":"common_item:9448940936102400","en":"Used to nurture the Source Vein of Mofunga, Easgal, and Luporime.","ru":"Используется для развития Исходной жилы Мофунги, Исгаля и Инееволка."}
 {"id":"common_item:9448940936102656","en":"Holding it always brings back the joy of Starlink.","ru":"Когда держишь его в руке, всегда вспоминаешь радость Звёздной связи."}
 {"id":"common_item:9448940936104960","en":"Kibo Resonance Material","ru":"Материал резонанса кибо"}
 {"id":"common_item:9448940936108032","en":"Chance to obtain after Starlink with a Kibo","ru":"Иногда выдаётся за Звёздную связь с кибо"}
@@ -4712,7 +4712,7 @@
 {"id":"common_item:9448958115977217","en":"Farm — Kibo Egg Incubator","ru":"Ферма — инкубатор яиц кибо"}
 {"id":"common_item:9448958115977218","en":"Obtained by completing Kibo Compendium research tasks","ru":"Выдаётся за выполнение исследовательских заданий Компендиума кибо"}
 {"id":"common_item:9448962410938624","en":"Haru's Resonance","ru":"Резонанс Хару"}
-{"id":"common_item:9448962410938880","en":"Used to nurture the Source Vein of Haru, Harshee, Hallusion, and Phantomfly.","ru":"Используется для развития Исходной жилы Хару, Харши, Халлюсиона и Призракрыла."}
+{"id":"common_item:9448962410938880","en":"Used to nurture the Source Vein of Haru, Harshee, Lepidelic, and Phantomfly.","ru":"Используется для развития Исходной жилы Хару, Харши, Лепиделика и Призракрыла."}
 {"id":"common_item:9448962410939136","en":"Holding it always brings back the joy of Starlink.","ru":"Когда держишь его в руке, всегда вспоминаешь радость Звёздной связи."}
 {"id":"common_item:9448962410941440","en":"Kibo Resonance Material","ru":"Материал резонанса кибо"}
 {"id":"common_item:9448962410944512","en":"Chance to obtain after Starlink with a Kibo","ru":"Иногда выдаётся за Звёздную связь с кибо"}
@@ -4733,7 +4733,7 @@
 {"id":"common_item:9448971000879105","en":"Farm — Kibo Egg Incubator","ru":"Ферма — инкубатор яиц кибо"}
 {"id":"common_item:9448971000879106","en":"Obtained by completing Kibo Compendium research tasks","ru":"Выдаётся за выполнение исследовательских заданий Компендиума кибо"}
 {"id":"common_item:9448975295840512","en":"Grifa's Resonance","ru":"Резонанс Грифы"}
-{"id":"common_item:9448975295840768","en":"Used to nurture the Source Vein of Grifa, Griffon, and Wingrif.","ru":"Используется для развития Исходной жилы Грифы, Грифона и Вингрifа."}
+{"id":"common_item:9448975295840768","en":"Used to nurture the Source Vein of Grifa, Griffon, and Wingrif.","ru":"Используется для развития Исходной жилы Грифы, Грифона и Вингрифа."}
 {"id":"common_item:9448975295841024","en":"Holding it always brings back the joy of Starlink.","ru":"Когда держишь его в руке, всегда вспоминаешь радость Звёздной связи."}
 {"id":"common_item:9448975295843328","en":"Kibo Resonance Material","ru":"Материал резонанса кибо"}
 {"id":"common_item:9448975295846400","en":"Chance to obtain after Starlink with a Kibo","ru":"Иногда выдаётся за Звёздную связь с кибо"}

@@ -130,7 +130,7 @@
 {"id":"game_events_cul_assistlevel:236223204096","en":"Training effect increases by 12%\nBond Support trigger chance increases by 60%\nBond Support training effect increases by 15%\nEach training session grants an additional 1 point of Bondweaving.","ru":"Эффект тренировок повышается на 12%\nШанс срабатывания поддержки связи повышается на 60%\nЭффект тренировок поддержки связи повышается на 15%\nЗа каждую тренировку дополнительно начисляется 1 ед. плетения уз."}
 {"id":"game_events_cul_assistlevel:240518169856","en":"Xiaocui","ru":"Сяоцуй"}
 {"id":"game_events_cul_assistlevel:240518170112","en":"Xiaocui, who happened to form a bond with Xiaoyu, has also decided to lend Xiaoyu her power in training!","ru":"Сяоцуй, случайно связавшая судьбу с Сяоюй, тоже решила помочь ей с тренировками!"}
-{"id":"game_events_cul_assistlevel:240518171392","en":"Training effect increases by 4%. When Bond Level increases\n, gain the Fated Encounter \"Xiaocui's Cooperation,\" reducing the chance of \"Groping in the Dark\" during training.","ru":"Эффект тренировок повышается на 4%. При повышении уровня связи\n вы получаете Судьбоносную встречу «Содействие Сяоцуй», которая снижает шанс получить «Поиск в потёмках» во время тренировки."}
+{"id":"game_events_cul_assistlevel:240518171392","en":"Training effect increases by 4%.\nWhen Bond Level increases, gain the Fated Encounter \"Xiaocui's Help,\" which reduces the chance of getting \"Trial and Error\" in training.","ru":"Эффект тренировок повышается на 4%.\nПри повышении уровня связи открывается судьбоносная встреча «Помощь Сяоцуй», снижающая вероятность результата «Пробы и ошибки» на тренировке."}
 {"id":"game_events_cul_assistlevel:244813137152","en":"Xiaocui","ru":"Сяоцуй"}
 {"id":"game_events_cul_assistlevel:244813137408","en":"Xiaocui solved many of the difficult challenges Xiaoyu faced, deepening the bond between the two!","ru":"Сяоцуй помогла решить множество трудных задач, с которыми столкнулась Сяоюй, и узы между ними стали ещё крепче!"}
 {"id":"game_events_cul_assistlevel:244813137664","en":"\"Immortal Fox, I brought back some new sweets from Jinghua Cape!\"","ru":"«Бессмертная лиса, я принесла новые сладости с мыса Цзинхуа!»"}
@@ -167,8 +167,8 @@
 {"id":"game_events_cul_assistlevel:279172875520","en":"Starmy","ru":"Старми"}
 {"id":"game_events_cul_assistlevel:279172875776","en":"Through her efforts, Xiaoyu formed a bond with a new Kibo, Starmy!","ru":"Благодаря своим стараниям Сяоюй связала судьбу с новым кибо — Старми!"}
 {"id":"game_events_cul_assistlevel:279172877056","en":"Training Effect 3%increased\nEach training session grants an additional 1 Insight points.","ru":"Эффект тренировки 3%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Прозорливости»."}
-{"id":"game_events_cul_assistlevel:283467842816","en":"Starmy Lv.Max","ru":"Старми Ур.макс"}
-{"id":"game_events_cul_assistlevel:283467843072","en":"Inspired by Xiaoyu, Starmy grew into Starmy Lv.Max!","ru":"Вдохновлённый Сяоюй, Старми вырос до Старми Ур.макс!"}
+{"id":"game_events_cul_assistlevel:283467842816","en":"Starmy Lv. Max","ru":"Старми Ур. макс."}
+{"id":"game_events_cul_assistlevel:283467843072","en":"Inspired by Xiaoyu, Starmy grew into Starmy Lv. Max!","ru":"Вдохновлённый Сяоюй, Старми вырос до Старми Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:283467844352","en":"Training Effect 6%increased\nEach training session grants an additional 1 Insight points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Прозорливости»."}
 {"id":"game_events_cul_assistlevel:287762810112","en":"Karabekko","ru":"Карабекко"}
 {"id":"game_events_cul_assistlevel:287762810368","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Karabekko!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Карабекко!"}
@@ -176,8 +176,8 @@
 {"id":"game_events_cul_assistlevel:292057777408","en":"Karabad","ru":"Карабад"}
 {"id":"game_events_cul_assistlevel:292057777664","en":"Inspired by Xiaoyu, Karabekko grew into Karabad!","ru":"Вдохновлённый Сяоюй, Карабекко вырос до Карабада!"}
 {"id":"game_events_cul_assistlevel:292057778944","en":"Training Effect 6%increased\nEach training session grants an additional 2 Bondweaving points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Плетения уз»."}
-{"id":"game_events_cul_assistlevel:296352744704","en":"Karabad Lv.Max","ru":"Карабад Ур.макс"}
-{"id":"game_events_cul_assistlevel:296352744960","en":"Inspired by Xiaoyu, Karabad grew into Karabad Lv.Max!","ru":"Вдохновлённый Сяоюй, Карабад вырос до Карабада Ур.макс!"}
+{"id":"game_events_cul_assistlevel:296352744704","en":"Karabad Lv. Max","ru":"Карабад Ур. макс."}
+{"id":"game_events_cul_assistlevel:296352744960","en":"Inspired by Xiaoyu, Karabad grew into Karabad Lv. Max!","ru":"Вдохновлённый Сяоюй, Карабад вырос до Карабада Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:296352746240","en":"Training Effect 9%increased\nEach training session grants an additional 2 Bondweaving points.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Плетения уз»."}
 {"id":"game_events_cul_assistlevel:300647712000","en":"Otamit","ru":"Отамит"}
 {"id":"game_events_cul_assistlevel:300647712256","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Otamit!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Отамитом!"}
@@ -186,8 +186,8 @@
 {"id":"game_events_cul_assistlevel:30064772608","en":"\"That's us all right! Let's keep charging ahead!\"","ru":"«Вот это по-нашему! Так и рвёмся вперёд!»"}
 {"id":"game_events_cul_assistlevel:30064772864","en":"\"Hey there! This time I'm training with you!\"","ru":"«Привет! На этот раз я потренируюсь вместе с тобой!»"}
 {"id":"game_events_cul_assistlevel:30064773888","en":"Training effect increased by 13%.\nBond Support trigger rate increased by 20%.\nBond Support training effect increased by 20%.\nEach training session grants an additional 1 Courage.","ru":"Эффект тренировки повышен на 13%.\nШанс срабатывания поддержки связи повышен на 20%.\nЭффект тренировки от поддержки связи повышен на 20%.\nЗа каждую тренировку дополнительно начисляется 1 ед. отваги."}
-{"id":"game_events_cul_assistlevel:304942679296","en":"Otamit Lv.Max","ru":"Отамит Ур.макс"}
-{"id":"game_events_cul_assistlevel:304942679552","en":"Inspired by Xiaoyu, Otamit grew into Otamit Lv.Max!","ru":"Вдохновлённый Сяоюй, Отамит вырос до Отамита Ур.макс!"}
+{"id":"game_events_cul_assistlevel:304942679296","en":"Otamit Lv. Max","ru":"Отамит Ур. макс."}
+{"id":"game_events_cul_assistlevel:304942679552","en":"Inspired by Xiaoyu, Otamit grew into Otamit Lv. Max!","ru":"Вдохновлённый Сяоюй, Отамит вырос до Отамита Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:304942680832","en":"Training Effect 6%increased\nEach training session grants an additional 1 Bondweaving points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Плетения уз»."}
 {"id":"game_events_cul_assistlevel:313532613888","en":"Flogure","ru":"Флогур"}
 {"id":"game_events_cul_assistlevel:313532614144","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Flogure!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Флогуром!"}
@@ -195,20 +195,20 @@
 {"id":"game_events_cul_assistlevel:317827581184","en":"Frogremi","ru":"Фрогреми"}
 {"id":"game_events_cul_assistlevel:317827581440","en":"Inspired by Xiaoyu, Flogure grew into Frogremi!","ru":"Вдохновлённый Сяоюй, Флогур вырос до Фрогреми!"}
 {"id":"game_events_cul_assistlevel:317827582720","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны»."}
-{"id":"game_events_cul_assistlevel:322122548480","en":"Frogremi Lv.Max","ru":"Фрогреми Ур.макс"}
-{"id":"game_events_cul_assistlevel:322122548736","en":"Inspired by Xiaoyu, Frogremi grew into Frogremi Lv.Max!","ru":"Вдохновлённый Сяоюй, Фрогреми вырос до Фрогреми Ур.макс!"}
+{"id":"game_events_cul_assistlevel:322122548480","en":"Frogremi Lv. Max","ru":"Фрогреми Ур. макс."}
+{"id":"game_events_cul_assistlevel:322122548736","en":"Inspired by Xiaoyu, Frogremi grew into Frogremi Lv. Max!","ru":"Вдохновлённый Сяоюй, Фрогреми вырос до Фрогреми Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:322122550016","en":"Training Effect 9%increased\nEach training session grants an additional 2 Mana points.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны»."}
 {"id":"game_events_cul_assistlevel:326417515776","en":"Clodime","ru":"Клодиме"}
 {"id":"game_events_cul_assistlevel:326417516032","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Clodime!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Клодиме!"}
 {"id":"game_events_cul_assistlevel:326417517312","en":"Training Effect 3%increased\nEach training session grants an additional 1 Courage points.","ru":"Эффект тренировки 3%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Смелости»."}
-{"id":"game_events_cul_assistlevel:330712483072","en":"Clodime Lv.Max","ru":"Клодиме Ур.макс"}
-{"id":"game_events_cul_assistlevel:330712483328","en":"Inspired by Xiaoyu, Clodime grew into Clodime Lv.Max!","ru":"Вдохновлённый Сяоюй, Клодиме вырос до Клодиме Ур.макс!"}
+{"id":"game_events_cul_assistlevel:330712483072","en":"Clodime Lv. Max","ru":"Клодиме Ур. макс."}
+{"id":"game_events_cul_assistlevel:330712483328","en":"Inspired by Xiaoyu, Clodime grew into Clodime Lv. Max!","ru":"Вдохновлённый Сяоюй, Клодиме вырос до Клодиме Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:330712484608","en":"Training Effect 6%increased\nEach training session grants an additional 1 Courage points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Смелости»."}
 {"id":"game_events_cul_assistlevel:335007450368","en":"Ponyro","ru":"Пониро"}
 {"id":"game_events_cul_assistlevel:335007450624","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Ponyro!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Пониро!"}
 {"id":"game_events_cul_assistlevel:335007451904","en":"Training Effect 3%increased\nEach training session grants an additional 1 Insight points.","ru":"Эффект тренировки 3%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Прозорливости»."}
-{"id":"game_events_cul_assistlevel:339302417664","en":"Heavyro Lv.Max","ru":"Хэвиро Ур.макс"}
-{"id":"game_events_cul_assistlevel:339302417920","en":"Inspired by Xiaoyu, Ponyro grew into Heavyro Lv.Max!","ru":"Вдохновлённый Сяоюй, Пониро вырос до Хэвиро Ур.макс!"}
+{"id":"game_events_cul_assistlevel:339302417664","en":"Heavyro Lv. Max","ru":"Хэвиро Ур. макс."}
+{"id":"game_events_cul_assistlevel:339302417920","en":"Inspired by Xiaoyu, Ponyro grew into Heavyro Lv. Max!","ru":"Вдохновлённый Сяоюй, Пониро вырос до Хэвиро Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:339302419200","en":"Training Effect 6%increased\nEach training session grants an additional 1 Insight points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Прозорливости»."}
 {"id":"game_events_cul_assistlevel:343597384960","en":"Homie","ru":"Хоми"}
 {"id":"game_events_cul_assistlevel:343597385216","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Homie!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Хоми!"}
@@ -220,8 +220,8 @@
 {"id":"game_events_cul_assistlevel:347892352256","en":"Wowky","ru":"Вауки"}
 {"id":"game_events_cul_assistlevel:347892352512","en":"Inspired by Xiaoyu, Homie grew into Wowky!","ru":"Вдохновлённый Сяоюй, Хоми вырос до Вауки!"}
 {"id":"game_events_cul_assistlevel:347892353792","en":"Training Effect 6%increased\nEach training session grants an additional 2 Insight points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Прозорливости»."}
-{"id":"game_events_cul_assistlevel:352187319552","en":"Gourmank Lv.Max","ru":"Гурманк Ур.макс"}
-{"id":"game_events_cul_assistlevel:352187319808","en":"Inspired by Xiaoyu, Wowky grew into Gourmank Lv.Max!","ru":"Вдохновлённый Сяоюй, Вауки вырос до Гурманка Ур.макс!"}
+{"id":"game_events_cul_assistlevel:352187319552","en":"Gourmank Lv. Max","ru":"Гурманк Ур. макс."}
+{"id":"game_events_cul_assistlevel:352187319808","en":"Inspired by Xiaoyu, Wowky grew into Gourmank Lv. Max!","ru":"Вдохновлённый Сяоюй, Вауки вырос до Гурманка Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:352187321088","en":"Training Effect 9%increased\nEach training session grants an additional 2 Insight points.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Прозорливости»."}
 {"id":"game_events_cul_assistlevel:356482286848","en":"Bomark","ru":"Бомарк"}
 {"id":"game_events_cul_assistlevel:356482287104","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Bomark!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Бомарком!"}
@@ -229,8 +229,8 @@
 {"id":"game_events_cul_assistlevel:360777254144","en":"Rajark","ru":"Райарк"}
 {"id":"game_events_cul_assistlevel:360777254400","en":"Inspired by Xiaoyu, Bomark grew into Rajark!","ru":"Вдохновлённый Сяоюй, Бомарк вырос до Райарка!"}
 {"id":"game_events_cul_assistlevel:360777255680","en":"Training Effect 6%increased\nEach training session grants an additional 2 Courage points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Смелости»."}
-{"id":"game_events_cul_assistlevel:365072221440","en":"Maeljark Lv.Max","ru":"Мэйлджарк Ур.макс"}
-{"id":"game_events_cul_assistlevel:365072221696","en":"Inspired by Xiaoyu, Rajark grew into Maeljark Lv.Max!","ru":"Вдохновлённый Сяоюй, Райарк вырос до Мэйлджарка Ур.макс!"}
+{"id":"game_events_cul_assistlevel:365072221440","en":"Maeljark Lv. Max","ru":"Мэйлджарк Ур. макс."}
+{"id":"game_events_cul_assistlevel:365072221696","en":"Inspired by Xiaoyu, Rajark grew into Maeljark Lv. Max!","ru":"Вдохновлённый Сяоюй, Райарк вырос до Мэйлджарка Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:365072222976","en":"Training Effect 9%increased\nEach training session grants an additional 2 Courage points.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Смелости»."}
 {"id":"game_events_cul_assistlevel:369367188736","en":"Monya","ru":"Моня"}
 {"id":"game_events_cul_assistlevel:369367188992","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Monya!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Моней!"}
@@ -238,8 +238,8 @@
 {"id":"game_events_cul_assistlevel:373662156032","en":"Melalied","ru":"Мелэлид"}
 {"id":"game_events_cul_assistlevel:373662156288","en":"Inspired by Xiaoyu, Monya grew into Melalied!","ru":"Вдохновлённый Сяоюй, Моня вырос до Мелэлида!"}
 {"id":"game_events_cul_assistlevel:373662157568","en":"Training Effect 6%increased\nEach training session grants an additional 2 Courage points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Смелости»."}
-{"id":"game_events_cul_assistlevel:377957123328","en":"Leoburnd Lv.Max","ru":"Леобёрнд Ур.макс"}
-{"id":"game_events_cul_assistlevel:377957123584","en":"Inspired by Xiaoyu, Melalied grew into Leoburnd Lv.Max!","ru":"Вдохновлённый Сяоюй, Мелэлид вырос до Леобёрнда Ур.макс!"}
+{"id":"game_events_cul_assistlevel:377957123328","en":"Leoburnd Lv. Max","ru":"Леобёрнд Ур. макс."}
+{"id":"game_events_cul_assistlevel:377957123584","en":"Inspired by Xiaoyu, Melalied grew into Leoburnd Lv. Max!","ru":"Вдохновлённый Сяоюй, Мелэлид вырос до Леобёрнда Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:377957124864","en":"Training Effect 9%increased\nEach training session grants an additional 2 Courage points.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Смелости»."}
 {"id":"game_events_cul_assistlevel:382252090624","en":"Momo","ru":"Момо"}
 {"id":"game_events_cul_assistlevel:382252090880","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Momo!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Момо!"}
@@ -251,8 +251,8 @@
 {"id":"game_events_cul_assistlevel:38654707200","en":"\"That's us all right! Let's keep charging ahead!\"","ru":"«Вот это по-нашему! Так и рвёмся вперёд!»"}
 {"id":"game_events_cul_assistlevel:38654707456","en":"\"Hey there! This time I'm training with you!\"","ru":"«Привет! На этот раз я потренируюсь вместе с тобой!»"}
 {"id":"game_events_cul_assistlevel:38654708480","en":"Training effect increased by 35%.\nBond Support trigger rate increased by 60%.\nBond Support training effect increased by 40%.\nEach training session grants an additional 2 Courage.","ru":"Эффект тренировки повышен на 35%.\nШанс срабатывания поддержки связи повышен на 60%.\nЭффект тренировки от поддержки связи повышен на 40%.\nЗа каждую тренировку дополнительно начисляется 2 ед. отваги."}
-{"id":"game_events_cul_assistlevel:390842025216","en":"Taurik Lv.Max","ru":"Таурик Ур.макс"}
-{"id":"game_events_cul_assistlevel:390842025472","en":"Inspired by Xiaoyu, Flaimo grew into Taurik Lv.Max!","ru":"Вдохновлённый Сяоюй, Флаймо вырос до Таурика Ур.макс!"}
+{"id":"game_events_cul_assistlevel:390842025216","en":"Taurik Lv. Max","ru":"Таурик Ур. макс."}
+{"id":"game_events_cul_assistlevel:390842025472","en":"Inspired by Xiaoyu, Flaimo grew into Taurik Lv. Max!","ru":"Вдохновлённый Сяоюй, Флаймо вырос до Таурика Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:390842026752","en":"Training Effect 9%increased\nEach training session grants an additional 2 Mana points.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны»."}
 {"id":"game_events_cul_assistlevel:395136992512","en":"Bilibird","ru":"Билибёрд"}
 {"id":"game_events_cul_assistlevel:395136992768","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Bilibird!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Билибёрдом!"}
@@ -260,8 +260,8 @@
 {"id":"game_events_cul_assistlevel:399431959808","en":"Weaver","ru":"Уивер"}
 {"id":"game_events_cul_assistlevel:399431960064","en":"Inspired by Xiaoyu, Bilibird grew into Weaver!","ru":"Вдохновлённый Сяоюй, Билибёрд вырос до Уивера!"}
 {"id":"game_events_cul_assistlevel:399431961344","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны»."}
-{"id":"game_events_cul_assistlevel:403726927104","en":"Mastiva Lv.Max","ru":"Мастива Ур.макс"}
-{"id":"game_events_cul_assistlevel:403726927360","en":"Inspired by Xiaoyu, Weaver grew into Mastiva Lv.Max!","ru":"Вдохновлённый Сяоюй, Уивер вырос до Мастивы Ур.макс!"}
+{"id":"game_events_cul_assistlevel:403726927104","en":"Mastiva Lv. Max","ru":"Мастива Ур. макс."}
+{"id":"game_events_cul_assistlevel:403726927360","en":"Inspired by Xiaoyu, Weaver grew into Mastiva Lv. Max!","ru":"Вдохновлённый Сяоюй, Уивер вырос до Мастивы Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:403726928640","en":"Training Effect 9%increased\nEach training session grants an additional 2 Mana points.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны»."}
 {"id":"game_events_cul_assistlevel:408021894400","en":"Lifo","ru":"Лифо"}
 {"id":"game_events_cul_assistlevel:408021894656","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Lifo!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Лифо!"}
@@ -269,14 +269,14 @@
 {"id":"game_events_cul_assistlevel:412316861696","en":"Fratel","ru":"Фратель"}
 {"id":"game_events_cul_assistlevel:412316861952","en":"Inspired by Xiaoyu, Lifo grew into Fratel!","ru":"Вдохновлённый Сяоюй, Лифо вырос до Фрателя!"}
 {"id":"game_events_cul_assistlevel:412316863232","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны»."}
-{"id":"game_events_cul_assistlevel:416611828992","en":"Kronneck Lv.Max","ru":"Кроннек Ур.макс"}
-{"id":"game_events_cul_assistlevel:416611829248","en":"Inspired by Xiaoyu, Fratel grew into Kronneck Lv.Max!","ru":"Вдохновлённый Сяоюй, Фратель вырос до Кроннека Ур.макс!"}
+{"id":"game_events_cul_assistlevel:416611828992","en":"Kronneck Lv. Max","ru":"Кроннек Ур. макс."}
+{"id":"game_events_cul_assistlevel:416611829248","en":"Inspired by Xiaoyu, Fratel grew into Kronneck Lv. Max!","ru":"Вдохновлённый Сяоюй, Фратель вырос до Кроннека Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:416611830528","en":"Training Effect 9%increased\nEach training session grants an additional 2 Mana points.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны»."}
 {"id":"game_events_cul_assistlevel:420906796288","en":"Radiant Starmy","ru":"Сияющий Старми"}
 {"id":"game_events_cul_assistlevel:420906796544","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Radiant Starmy!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Сияющим Старми!"}
 {"id":"game_events_cul_assistlevel:420906797824","en":"Training Effect 3%increased\nEach training session grants an additional 1 Insight points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 3%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Прозорливости».\nПовышает вероятность помощи с тренировкой."}
-{"id":"game_events_cul_assistlevel:425201763584","en":"Radiant Starmy Lv.Max","ru":"Сияющий Старми Ур.макс"}
-{"id":"game_events_cul_assistlevel:425201763840","en":"Inspired by Xiaoyu, Radiant Starmy grew into Radiant Starmy Lv.Max!","ru":"Вдохновлённый Сяоюй, Сияющий Старми вырос до Сияющего Старми Ур.макс!"}
+{"id":"game_events_cul_assistlevel:425201763584","en":"Radiant Starmy Lv. Max","ru":"Сияющий Старми Ур. макс."}
+{"id":"game_events_cul_assistlevel:425201763840","en":"Inspired by Xiaoyu, Radiant Starmy grew into Radiant Starmy Lv. Max!","ru":"Вдохновлённый Сяоюй, Сияющий Старми вырос до Сияющего Старми Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:425201765120","en":"Training Effect 6%increased\nEach training session grants an additional 1 Insight points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Прозорливости».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:429496730880","en":"Radiant Karabekko","ru":"Сияющий Карабекко"}
 {"id":"game_events_cul_assistlevel:429496731136","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Radiant Karabekko!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Сияющим Карабекко!"}
@@ -366,14 +366,14 @@
 {"id":"game_events_cul_assistlevel:4380866643456","en":"Shalle gradually came to understand Chiyo's habits, and in later training sessions the two grew even more in sync.","ru":"Шалль постепенно поняла привычки Тиё, и на последующих тренировках обе действовали ещё слаженнее."}
 {"id":"game_events_cul_assistlevel:4380866643712","en":"\"If you'll have me, I'll keep accompanying you in your training the whole way, Miss Chiyo!\"","ru":"«Если позволите, я буду сопровождать вас на тренировках до самого конца, госпожа Тиё!»"}
 {"id":"game_events_cul_assistlevel:4380866644736","en":"Status gain from training +35%.\nBond Support activation chance +80%.\nBond Support effect +35%.\nAdditional \"Counter Slash\" status gain from training +3.\n\"Counter Slash\" status gain from training +20%.\nSlightly increases the chance of receiving help with training.","ru":"Прирост характеристик во время тренировки +35%.\nШанс срабатывания поддержки связи +80%.\nЭффект поддержки связи +35%.\nДополнительный прирост характеристик «Ответный разрез» во время тренировки +3.\nПрирост характеристик «Ответный разрез» во время тренировки +20%.\nНемного повышает шанс получить помощь с тренировкой."}
-{"id":"game_events_cul_assistlevel:438086665472","en":"Radiant Karabad Lv.Max","ru":"Сияющий Карабад Ур.макс"}
-{"id":"game_events_cul_assistlevel:438086665728","en":"Inspired by Xiaoyu, Radiant Karabad grew into Radiant Karabad Lv.Max!","ru":"Вдохновлённый Сяоюй, Сияющий Карабад вырос до Сияющего Карабада Ур.макс!"}
+{"id":"game_events_cul_assistlevel:438086665472","en":"Radiant Karabad Lv. Max","ru":"Сияющий Карабад Ур. макс."}
+{"id":"game_events_cul_assistlevel:438086665728","en":"Inspired by Xiaoyu, Radiant Karabad grew into Radiant Karabad Lv. Max!","ru":"Вдохновлённый Сяоюй, Сияющий Карабад вырос до Сияющего Карабада Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:438086667008","en":"Training Effect 9%increased\nEach training session grants an additional 2 Bondweaving points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Плетения уз».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:4385161610496","en":"Shiroro","ru":"Сироро"}
-{"id":"game_events_cul_assistlevel:4385161610752","en":"With the help of Sheriff Shilolo of Fleece, Chiyo's training is sure to improve by leaps and bounds!","ru":"С помощью шерифа Шилоло из Флиса тренировки Тиё непременно продвинутся семимильными шагами!"}
+{"id":"game_events_cul_assistlevel:4385161610752","en":"With the help of Sheriff Shiroro of Fleece, Chiyo's training is sure to improve by leaps and bounds!","ru":"С помощью шерифа Сироро из Флиса тренировки Тиё непременно продвинутся семимильными шагами!"}
 {"id":"game_events_cul_assistlevel:4385161612032","en":"Status gains during training +10%.\n Additional「Mind's Eye」status gains during training +1.\n Raising the Bond Level grants the Destiny Bond「Sheriff's Keen Eye」, increasing「Mind's Eye」status gains during training.","ru":"Объём получаемых характеристик во время тренировки +10%.\n Дополнительный объём характеристик «Внутреннее око» во время тренировки +1.\n При повышении уровня связи можно получить узы судьбы «Острый взгляд шерифа», которые увеличивают объём характеристик «Внутреннее око» во время тренировки."}
 {"id":"game_events_cul_assistlevel:4389456577792","en":"Shiroro","ru":"Сироро"}
-{"id":"game_events_cul_assistlevel:4389456578048","en":"Through repeated observation practice in the streets of Fleece, Shilolo and Chiyo's coordination has grown even better.","ru":"После многократных тренировок наблюдательности на улицах Флиса Шилоло и Тиё стали ещё лучше понимать друг друга."}
+{"id":"game_events_cul_assistlevel:4389456578048","en":"Through repeated observation practice in the streets of Fleece, Shiroro and Chiyo's coordination has grown even better.","ru":"После многократных тренировок наблюдательности на улицах Флиса Сироро и Тиё стали ещё лучше понимать друг друга."}
 {"id":"game_events_cul_assistlevel:4389456578304","en":"\"Looking good. Keep it up, Miss Chiyo!\"","ru":"«Отлично. Продолжайте в том же духе, госпожа Тиё!»"}
 {"id":"game_events_cul_assistlevel:4389456579328","en":"Status gain from training +15%.\nBond Support activation chance +20%.\nBond Support effect +20%.\nAdditional \"Mind's Eye\" status gain from training +1.\nSlightly increases the chance of receiving help with training.\nWhen Bond Level increases, you can obtain the Destiny Bond \"Sheriff's Keen Eye,\" increasing \"Mind's Eye\" status gain from training.","ru":"Прирост характеристик во время тренировки +15%.\nШанс срабатывания поддержки связи +20%.\nЭффект поддержки связи +20%.\nДополнительный прирост характеристик «Внутреннее око» во время тренировки +1.\nНемного повышает шанс получить помощь с тренировкой.\nПри повышении уровня связи можно получить узы судьбы «Острый взгляд шерифа», что увеличивает прирост характеристик «Внутреннее око» во время тренировки."}
 {"id":"game_events_cul_assistlevel:4393751545088","en":"Shiroro","ru":"Сироро"}
@@ -381,7 +381,7 @@
 {"id":"game_events_cul_assistlevel:4393751545600","en":"\"Looking good. Keep it up, Miss Chiyo!\"","ru":"«Отлично. Продолжайте в том же духе, госпожа Тиё!»"}
 {"id":"game_events_cul_assistlevel:4393751546624","en":"Status gain from training +20%.\nBond Support activation chance +40%.\nBond Support effect +25%.\nAdditional \"Mind's Eye\" status gain from training +2.\nSlightly increases the chance of receiving help with training.\nWhen Bond Level increases, you can obtain the Destiny Bond \"Sheriff's Keen Eye,\" increasing \"Mind's Eye\" status gain from training.","ru":"Прирост характеристик во время тренировки +20%.\nШанс срабатывания поддержки связи +40%.\nЭффект поддержки связи +25%.\nДополнительный прирост характеристик «Внутреннее око» во время тренировки +2.\nНемного повышает шанс получить помощь с тренировкой.\nПри повышении уровня связи можно получить узы судьбы «Острый взгляд шерифа», что увеличивает прирост характеристик «Внутреннее око» во время тренировки."}
 {"id":"game_events_cul_assistlevel:4398046512384","en":"Shiroro","ru":"Сироро"}
-{"id":"game_events_cul_assistlevel:4398046512640","en":"Through repeated observation practice in the streets of Fleece, Shilolo and Chiyo's coordination has grown even better.","ru":"После многократных тренировок наблюдательности на улицах Флиса Шилоло и Тиё стали ещё лучше понимать друг друга."}
+{"id":"game_events_cul_assistlevel:4398046512640","en":"Through repeated observation practice in the streets of Fleece, Shiroro and Chiyo's coordination has grown even better.","ru":"После многократных тренировок наблюдательности на улицах Флиса Сироро и Тиё стали ещё лучше понимать друг друга."}
 {"id":"game_events_cul_assistlevel:4398046512896","en":"\"Stay focused! The moment your opponent lets their guard down is hidden in their little gestures. Don't miss it!\"","ru":"«Сосредоточьтесь! Момент, когда противник теряет бдительность, скрыт в его мелких движениях. Не упустите его!»"}
 {"id":"game_events_cul_assistlevel:4398046513920","en":"Status gain from training +28%.\nBond Support activation chance +60%.\nBond Support effect +30%.\nAdditional \"Mind's Eye\" status gain from training +2.\nAdditional \"Mind's Eye\" status gain from training +1.\nSlightly increases the chance of receiving help with training.","ru":"Прирост характеристик во время тренировки +28%.\nШанс срабатывания поддержки связи +60%.\nЭффект поддержки связи +30%.\nДополнительный прирост характеристик «Внутреннее око» во время тренировки +2.\nДополнительный прирост характеристик «Внутреннее око» во время тренировки +1.\nНемного повышает шанс получить помощь с тренировкой."}
 {"id":"game_events_cul_assistlevel:4402341479680","en":"Shiroro","ru":"Сироро"}
@@ -446,8 +446,8 @@
 {"id":"game_events_cul_assistlevel:4466765989376","en":"Komugi came to understand Chiyo more and more, and she also grew to clearly see how she should help her.","ru":"Комуги всё лучше понимала Тиё и всё яснее видела, как именно ей следует помогать."}
 {"id":"game_events_cul_assistlevel:4466765989632","en":"\"Leave the training to me! I'll help out properly!\"","ru":"«Тренировки предоставь мне! Я как следует помогу!»"}
 {"id":"game_events_cul_assistlevel:4466765990656","en":"Status gain from training +16%. Bond Support activation chance +60%.\nBond Support effect +15%.\nYuni consumption during training -15%.\nSlightly increases the chance of receiving help with training.","ru":"Прирост характеристик во время тренировки +16%. Шанс срабатывания поддержки связи +60%.\nЭффект поддержки связи +15%.\nРасход юни во время тренировки -15%.\nНемного повышает шанс получить помощь с тренировкой."}
-{"id":"game_events_cul_assistlevel:446676600064","en":"Radiant Otamit Lv.Max","ru":"Сияющий Отамит Ур.макс"}
-{"id":"game_events_cul_assistlevel:446676600320","en":"Inspired by Xiaoyu, Radiant Otamit grew into Radiant Otamit Lv.Max!","ru":"Вдохновлённый Сяоюй, Сияющий Отамит вырос до Сияющего Отамита Ур.макс!"}
+{"id":"game_events_cul_assistlevel:446676600064","en":"Radiant Otamit Lv. Max","ru":"Сияющий Отамит Ур. макс."}
+{"id":"game_events_cul_assistlevel:446676600320","en":"Inspired by Xiaoyu, Radiant Otamit grew into Radiant Otamit Lv. Max!","ru":"Вдохновлённый Сяоюй, Сияющий Отамит вырос до Сияющего Отамита Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:446676601600","en":"Training Effect 6%increased\nEach training session grants an additional 1 Bondweaving points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Плетения уз».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:4471060956416","en":"Pariri","ru":"Парири"}
 {"id":"game_events_cul_assistlevel:4471060956672","en":"Pariri, who formed a bond with Chiyo through her crystal ball, has also decided to lend her strength for Chiyo's victory!","ru":"Парири, связавшая свою судьбу с Тиё через хрустальный шар, тоже решила помочь ей одержать победу!"}
@@ -557,26 +557,26 @@
 {"id":"game_events_cul_assistlevel:4587025073408","en":"Hakukin Oni","ru":"Они Хакукин"}
 {"id":"game_events_cul_assistlevel:4587025073664","en":"\"Hakukin Oni\" won't silently stand by while Chiyo faces hardship. If it's training... even Hakukin Oni can help!","ru":"«Они Хакукин» не станет молча смотреть, как Тиё сталкивается с трудностями. Если это тренировка… Хакукин тоже может помочь!"}
 {"id":"game_events_cul_assistlevel:4587025074944","en":"Status gained during training: +6%.\nRaising the Bond Level grants the Destiny Bond \"Hakukin Oni's Support,\" increasing the status gained during journeys.","ru":"Получаемые за тренировки характеристики: +6%.\nПри повышении Уровня связи можно получить Узы судьбы «Поддержка Хакукин», увеличивающие характеристики, получаемые в странствиях."}
-{"id":"game_events_cul_assistlevel:4591320040704","en":"Hakukin Oni Lv.Max","ru":"Они Хакукин ур. макс."}
-{"id":"game_events_cul_assistlevel:4591320040960","en":"Inspired by Chiyo's earnest training, \"Hakukin Oni\" has grown into \"Hakukin Oni Lv.Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Они Хакукин» вырос до «Они Хакукин ур. макс.»!"}
+{"id":"game_events_cul_assistlevel:4591320040704","en":"Hakukin Oni Lv. Max","ru":"Они Хакукин ур. макс."}
+{"id":"game_events_cul_assistlevel:4591320040960","en":"Inspired by Chiyo's earnest training, \"Hakukin Oni\" has grown into \"Hakukin Oni Lv. Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Они Хакукин» вырос до «Они Хакукин ур. макс.»!"}
 {"id":"game_events_cul_assistlevel:4591320042240","en":"Status gained during training: +9%.\nStatus gained during journeys: +5%.","ru":"Получаемые за тренировки характеристики: +9%.\nПолучаемые в странствиях характеристики: +5%."}
 {"id":"game_events_cul_assistlevel:4595615008000","en":"Karabekko","ru":"Карабекко"}
 {"id":"game_events_cul_assistlevel:4595615008256","en":"After seriously studying kibo habits, Chiyo has become friends with \"Karabekko\"!","ru":"Серьёзно изучив повадки кибо, Тиё подружилась с «Карабекко»!"}
 {"id":"game_events_cul_assistlevel:4595615009536","en":"Status gained during training: +6%.\nRaising the Bond Level grants the Destiny Bond \"Karabad's Support,\" increasing the extra status gained during training.","ru":"Получаемые за тренировки характеристики: +6%.\nПри повышении Уровня связи можно получить Узы судьбы «Поддержка Карабада», увеличивающие дополнительные характеристики, получаемые за тренировки."}
-{"id":"game_events_cul_assistlevel:459561501952","en":"Radiant Frogremi Lv.Max","ru":"Сияющий Фрогреми Ур.макс"}
-{"id":"game_events_cul_assistlevel:459561502208","en":"Inspired by Xiaoyu, Radiant Frogremi grew into Radiant Frogremi Lv.Max!","ru":"Вдохновлённый Сяоюй, Сияющий Фрогреми вырос до Сияющего Фрогреми Ур.макс!"}
+{"id":"game_events_cul_assistlevel:459561501952","en":"Radiant Frogremi Lv. Max","ru":"Сияющий Фрогреми Ур. макс."}
+{"id":"game_events_cul_assistlevel:459561502208","en":"Inspired by Xiaoyu, Radiant Frogremi grew into Radiant Frogremi Lv. Max!","ru":"Вдохновлённый Сяоюй, Сияющий Фрогреми вырос до Сияющего Фрогреми Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:459561503488","en":"Training Effect 9%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:4599909975296","en":"Karabad","ru":"Карабад"}
 {"id":"game_events_cul_assistlevel:4599909975552","en":"Inspired by Chiyo's earnest training, \"Karabekko\" has grown into \"Karabad\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Карабекко» вырос до «Карабада»!"}
 {"id":"game_events_cul_assistlevel:4599909976832","en":"Status gained during training: +9%.\nRaising the Bond Level grants the Destiny Bond \"Karabad's Support,\" increasing the extra status gained during training.","ru":"Получаемые за тренировки характеристики: +9%.\nПри повышении Уровня связи можно получить Узы судьбы «Поддержка Карабада», увеличивающие дополнительные характеристики, получаемые за тренировки."}
-{"id":"game_events_cul_assistlevel:4604204942592","en":"Karabad Lv.Max","ru":"Карабад ур. макс."}
-{"id":"game_events_cul_assistlevel:4604204942848","en":"Inspired by Chiyo's earnest training, \"Karabad\" has grown into \"Karabad Lv.Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Карабад» вырос до «Карабад ур. макс.»!"}
+{"id":"game_events_cul_assistlevel:4604204942592","en":"Karabad Lv. Max","ru":"Карабад ур. макс."}
+{"id":"game_events_cul_assistlevel:4604204942848","en":"Inspired by Chiyo's earnest training, \"Karabad\" has grown into \"Karabad Lv. Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Карабад» вырос до «Карабад ур. макс.»!"}
 {"id":"game_events_cul_assistlevel:4604204944128","en":"Status gained during training: +12%.\nAdditionally, status gained during training increases by +3%.","ru":"Получаемые за тренировки характеристики: +12%.\nК тому же получаемые за тренировки характеристики дополнительно увеличиваются на +3%."}
 {"id":"game_events_cul_assistlevel:4608499909888","en":"Howapo","ru":"Ховапо"}
 {"id":"game_events_cul_assistlevel:4608499910144","en":"After seriously studying kibo habits, Chiyo has become friends with \"Howapo\"!","ru":"Серьёзно изучив повадки кибо, Тиё подружилась с «Ховапо»!"}
 {"id":"game_events_cul_assistlevel:4608499911424","en":"Status gained during training: +6%.","ru":"Получаемые за тренировки характеристики: +6%."}
-{"id":"game_events_cul_assistlevel:4612794877184","en":"Howapo Lv.Max","ru":"Ховапо ур. макс."}
-{"id":"game_events_cul_assistlevel:4612794877440","en":"Inspired by Chiyo's earnest training, \"Howapo\" has grown into \"Howapo Lv.Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Ховапо» вырос до «Ховапо ур. макс.»!"}
+{"id":"game_events_cul_assistlevel:4612794877184","en":"Howapo Lv. Max","ru":"Ховапо ур. макс."}
+{"id":"game_events_cul_assistlevel:4612794877440","en":"Inspired by Chiyo's earnest training, \"Howapo\" has grown into \"Howapo Lv. Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Ховапо» вырос до «Ховапо ур. макс.»!"}
 {"id":"game_events_cul_assistlevel:4612794878720","en":"Status gained during training: +9%.\nGreatly increases the chance of helping with training.","ru":"Получаемые за тренировки характеристики: +9%.\nЗначительно повышает шанс помощи с тренировками."}
 {"id":"game_events_cul_assistlevel:4617089844480","en":"Mephon","ru":"Мефон"}
 {"id":"game_events_cul_assistlevel:4617089844736","en":"After seriously studying kibo habits, Chiyo has become friends with \"Mephon\"!","ru":"Серьёзно изучив повадки кибо, Тиё подружилась с «Мефоном»!"}
@@ -584,14 +584,14 @@
 {"id":"game_events_cul_assistlevel:4621384811776","en":"Mewolf","ru":"Мьювольф"}
 {"id":"game_events_cul_assistlevel:4621384812032","en":"Inspired by Chiyo's earnest training, \"Mephon\" has grown into \"Mewolf\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Мефон» вырос до «Мьювольфа»!"}
 {"id":"game_events_cul_assistlevel:4621384813312","en":"Status gained during training +9%.\nRaising the Bond Level grants the Destiny Bond \"Mewolf's Aid,\" increasing status gained during expeditions.","ru":"Прирост характеристик во время тренировки +9%.\nПовышение уровня связи даёт узы судьбы «Содействие Мьювольфа», увеличивая прирост характеристик в походах."}
-{"id":"game_events_cul_assistlevel:4625679779072","en":"Mewolf Lv.Max","ru":"Мьювольф ур. макс."}
-{"id":"game_events_cul_assistlevel:4625679779328","en":"Inspired by Chiyo's earnest training, \"Mewolf\" has grown into \"Mewolf Lv.Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Мьювольф» вырос до «Мьювольф ур. макс.»!"}
+{"id":"game_events_cul_assistlevel:4625679779072","en":"Mewolf Lv. Max","ru":"Мьювольф ур. макс."}
+{"id":"game_events_cul_assistlevel:4625679779328","en":"Inspired by Chiyo's earnest training, \"Mewolf\" has grown into \"Mewolf Lv. Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Мьювольф» вырос до «Мьювольф ур. макс.»!"}
 {"id":"game_events_cul_assistlevel:4625679780608","en":"Status gained during training: +12%.\nStatus gained during expeditions: +10%.","ru":"Получаемые за тренировки характеристики: +12%.\nПолучаемые в походах характеристики: +10%."}
 {"id":"game_events_cul_assistlevel:4629974746368","en":"Gururu","ru":"Гуруру"}
 {"id":"game_events_cul_assistlevel:4629974746624","en":"After seriously studying kibo habits, Chiyo has become friends with \"Gururu\"!","ru":"Серьёзно изучив повадки кибо, Тиё подружилась с «Гуруру»!"}
 {"id":"game_events_cul_assistlevel:4629974747904","en":"Status gained during training: +6%.","ru":"Получаемые за тренировки характеристики: +6%."}
-{"id":"game_events_cul_assistlevel:4634269713664","en":"Gururu Lv.Max","ru":"Гуруру ур. макс."}
-{"id":"game_events_cul_assistlevel:4634269713920","en":"Inspired by Chiyo's earnest training, \"Gururu\" has grown into \"Gururu Lv.Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Гуруру» вырос до «Гуруру ур. макс.»!"}
+{"id":"game_events_cul_assistlevel:4634269713664","en":"Gururu Lv. Max","ru":"Гуруру ур. макс."}
+{"id":"game_events_cul_assistlevel:4634269713920","en":"Inspired by Chiyo's earnest training, \"Gururu\" has grown into \"Gururu Lv. Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Гуруру» вырос до «Гуруру ур. макс.»!"}
 {"id":"game_events_cul_assistlevel:4634269715200","en":"Status gained during training: +9%.\nGreatly increases the chance of helping with training.","ru":"Получаемые за тренировки характеристики: +9%.\nЗначительно повышает шанс помощи с тренировками."}
 {"id":"game_events_cul_assistlevel:4638564680960","en":"Ponyro","ru":"Пониро"}
 {"id":"game_events_cul_assistlevel:4638564681216","en":"After seriously studying kibo habits, Chiyo has become friends with \"Ponyro\"!","ru":"Серьёзно изучив повадки кибо, Тиё подружилась с «Пониро»!"}
@@ -602,8 +602,8 @@
 {"id":"game_events_cul_assistlevel:4642859648256","en":"Heavyro","ru":"Хэвиро"}
 {"id":"game_events_cul_assistlevel:4642859648512","en":"Inspired by Chiyo's earnest training, \"Ponyro\" has grown into \"Heavyro\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Пониро» вырос до «Хэвиро»!"}
 {"id":"game_events_cul_assistlevel:4642859649792","en":"Status gained during training: +9%.","ru":"Получаемые за тренировки характеристики: +9%."}
-{"id":"game_events_cul_assistlevel:4647154615552","en":"Heavyro Lv.Max","ru":"Хэвиро ур. макс."}
-{"id":"game_events_cul_assistlevel:4647154615808","en":"Inspired by Chiyo's earnest training, \"Heavyro\" has grown into \"Heavyro Lv.Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Хэвиро» вырос до «Хэвиро ур. макс.»!"}
+{"id":"game_events_cul_assistlevel:4647154615552","en":"Heavyro Lv. Max","ru":"Хэвиро ур. макс."}
+{"id":"game_events_cul_assistlevel:4647154615808","en":"Inspired by Chiyo's earnest training, \"Heavyro\" has grown into \"Heavyro Lv. Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Хэвиро» вырос до «Хэвиро ур. макс.»!"}
 {"id":"game_events_cul_assistlevel:4647154617088","en":"Status gained during training: +12%.\nGreatly increases the chance of helping with training.","ru":"Получаемые за тренировки характеристики: +12%.\nЗначительно повышает шанс помощи с тренировками."}
 {"id":"game_events_cul_assistlevel:4651449582848","en":"Wowky","ru":"Вауки"}
 {"id":"game_events_cul_assistlevel:4651449583104","en":"After seriously studying kibo habits, Chiyo has become friends with \"Wowky\"!","ru":"Серьёзно изучив повадки кибо, Тиё подружилась с «Вауки»!"}
@@ -611,8 +611,8 @@
 {"id":"game_events_cul_assistlevel:4655744550144","en":"Gourmank","ru":"Гурманк"}
 {"id":"game_events_cul_assistlevel:4655744550400","en":"Inspired by Chiyo's earnest training, \"Wowky\" has grown into \"Gourmank\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Вауки» вырос до «Гурманка»!"}
 {"id":"game_events_cul_assistlevel:4655744551680","en":"Status gained during training: +9%.","ru":"Получаемые за тренировки характеристики: +9%."}
-{"id":"game_events_cul_assistlevel:4660039517440","en":"Gourmank Lv.Max","ru":"Гурманк ур. макс."}
-{"id":"game_events_cul_assistlevel:4660039517696","en":"Inspired by Chiyo's earnest training, \"Gourmank\" has grown into \"Gourmank Lv.Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Гурманк» вырос до «Гурманк ур. макс.»!"}
+{"id":"game_events_cul_assistlevel:4660039517440","en":"Gourmank Lv. Max","ru":"Гурманк ур. макс."}
+{"id":"game_events_cul_assistlevel:4660039517696","en":"Inspired by Chiyo's earnest training, \"Gourmank\" has grown into \"Gourmank Lv. Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Гурманк» вырос до «Гурманк ур. макс.»!"}
 {"id":"game_events_cul_assistlevel:4660039518976","en":"Status gained during training: +12%.\nGreatly increases the chance of helping with training.","ru":"Получаемые за тренировки характеристики: +12%.\nЗначительно повышает шанс помощи с тренировками."}
 {"id":"game_events_cul_assistlevel:4664334484736","en":"Bomark","ru":"Бомарк"}
 {"id":"game_events_cul_assistlevel:4664334484992","en":"After seriously studying kibo habits, Chiyo has become friends with \"Bomark\"!","ru":"Серьёзно изучив повадки кибо, Тиё подружилась с «Бомарком»!"}
@@ -620,8 +620,8 @@
 {"id":"game_events_cul_assistlevel:4668629452032","en":"Rajark","ru":"Райарк"}
 {"id":"game_events_cul_assistlevel:4668629452288","en":"Inspired by Chiyo's earnest training, \"Bomark\" has grown into \"Rajark\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Бомарк» вырос до «Райарка»!"}
 {"id":"game_events_cul_assistlevel:4668629453568","en":"Status gained during training: +9%.\nRaising the Bond Level grants the Destiny Bond \"Maeljark's Support,\" increasing the extra status gained during training.","ru":"Получаемые за тренировки характеристики: +9%.\nПри повышении Уровня связи можно получить Узы судьбы «Поддержка Мэйлджарка», увеличивающие дополнительные характеристики, получаемые за тренировки."}
-{"id":"game_events_cul_assistlevel:4672924419328","en":"Maeljark Lv.Max","ru":"Мэйлджарк ур. макс."}
-{"id":"game_events_cul_assistlevel:4672924419584","en":"Inspired by Chiyo's earnest training, \"Rajark\" has grown into \"Maeljark Lv.Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Райарк» вырос до «Мэйлджарк ур. макс.»!"}
+{"id":"game_events_cul_assistlevel:4672924419328","en":"Maeljark Lv. Max","ru":"Мэйлджарк ур. макс."}
+{"id":"game_events_cul_assistlevel:4672924419584","en":"Inspired by Chiyo's earnest training, \"Rajark\" has grown into \"Maeljark Lv. Max\"!","ru":"Вдохновлённый усердными тренировками Тиё, «Райарк» вырос до «Мэйлджарк ур. макс.»!"}
 {"id":"game_events_cul_assistlevel:4672924420864","en":"Status gained during training: +12%.\nAdditionally, status gained during training increases by +3%.","ru":"Получаемые за тренировки характеристики: +12%.\nК тому же получаемые за тренировки характеристики дополнительно увеличиваются на +3%."}
 {"id":"game_events_cul_assistlevel:4677219386624","en":"Monya","ru":"Моня"}
 {"id":"game_events_cul_assistlevel:4677219386880","en":"Chiyo studied Kibo behavior in earnest and became friends with Monya!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Моней!"}
@@ -629,11 +629,11 @@
 {"id":"game_events_cul_assistlevel:4681514353920","en":"Melalied","ru":"Мелэлид"}
 {"id":"game_events_cul_assistlevel:4681514354176","en":"Inspired by Chiyo's diligent training, Monya grew into Melalied!","ru":"Вдохновлённая усердными тренировками Тиё, Моня выросла в Мелэлида!"}
 {"id":"game_events_cul_assistlevel:4681514355456","en":"Stat gain during training +9%.\nRaising Bond Level grants the Destiny Bond \"Leoburnd's Aid,\" increasing stat gain during Expeditions.","ru":"Прирост характеристик во время тренировки +9%.\nПовышение уровня связи даёт узы судьбы «Содействие Леобёрнда», увеличивая прирост характеристик в походах."}
-{"id":"game_events_cul_assistlevel:468151436544","en":"Radiant Clodime Lv.Max","ru":"Сияющая Клодиме Ур.макс."}
-{"id":"game_events_cul_assistlevel:468151436800","en":"Inspired by Xiaoyu, the Radiant Clodime grew into the Radiant Clodime Lv.Max!","ru":"Вдохновлённая Сяоюй, сияющая Клодиме выросла до сияющей Клодиме Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:468151436544","en":"Radiant Clodime Lv. Max","ru":"Сияющая Клодиме Ур. макс."}
+{"id":"game_events_cul_assistlevel:468151436800","en":"Inspired by Xiaoyu, the Radiant Clodime grew into the Radiant Clodime Lv. Max!","ru":"Вдохновлённая Сяоюй, сияющая Клодиме выросла до сияющей Клодиме Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:468151438080","en":"Training Effect 6%increased\nEach training session grants an additional 1 Courage points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Смелости».\nПовышает вероятность помощи с тренировкой."}
-{"id":"game_events_cul_assistlevel:4685809321216","en":"Leoburnd Lv.Max","ru":"Леобёрнд ур. макс."}
-{"id":"game_events_cul_assistlevel:4685809321472","en":"Inspired by Chiyo's diligent training, Melalied grew into Leoburnd Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Мелэлид вырос в Леобёрнда ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4685809321216","en":"Leoburnd Lv. Max","ru":"Леобёрнд ур. макс."}
+{"id":"game_events_cul_assistlevel:4685809321472","en":"Inspired by Chiyo's diligent training, Melalied grew into Leoburnd Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Мелэлид вырос в Леобёрнда ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4685809322752","en":"Status gained during training: +12%.\nStatus gained during expeditions: +10%.","ru":"Получаемые за тренировки характеристики: +12%.\nПолучаемые в походах характеристики: +10%."}
 {"id":"game_events_cul_assistlevel:4690104288512","en":"Scarecrow Kibo","ru":"Кибо-пугало"}
 {"id":"game_events_cul_assistlevel:4690104288768","en":"Chiyo studied Kibo behavior in earnest and became friends with Scarecrow Kibo!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Кибо-пугалом!"}
@@ -641,8 +641,8 @@
 {"id":"game_events_cul_assistlevel:4694399255808","en":"Otamit","ru":"Отамит"}
 {"id":"game_events_cul_assistlevel:4694399256064","en":"Inspired by Chiyo's diligent training, Scarecrow Kibo grew into Otamit!","ru":"Вдохновлённое усердными тренировками Тиё, Кибо-пугало выросло в Отамита!"}
 {"id":"game_events_cul_assistlevel:4694399257344","en":"Stat gain during training +9%.\nRaising Bond Level grants the Destiny Bond \"Otamit's Aid,\" reducing Focus consumption during training.","ru":"Прирост характеристик во время тренировки +9%.\nПовышение уровня связи даёт узы судьбы «Содействие Отамита», снижая расход сосредоточения во время тренировки."}
-{"id":"game_events_cul_assistlevel:4698694223104","en":"Otamit Lv.Max","ru":"Отамит ур. макс."}
-{"id":"game_events_cul_assistlevel:4698694223360","en":"Inspired by Chiyo's diligent training, Otamit grew into Otamit Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Отамит вырос в Отамита ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4698694223104","en":"Otamit Lv. Max","ru":"Отамит ур. макс."}
+{"id":"game_events_cul_assistlevel:4698694223360","en":"Inspired by Chiyo's diligent training, Otamit grew into Otamit Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Отамит вырос в Отамита ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4698694224640","en":"Stat gain during training +12%.\nFocus consumption during training -5%.","ru":"Прирост характеристик во время тренировки +12%.\nРасход сосредоточения во время тренировки -5%."}
 {"id":"game_events_cul_assistlevel:4702989190400","en":"Piadd","ru":"Пиадд"}
 {"id":"game_events_cul_assistlevel:4702989190656","en":"Chiyo studied Kibo behavior in earnest and became friends with Piadd!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Пиаддом!"}
@@ -650,8 +650,8 @@
 {"id":"game_events_cul_assistlevel:4707284157696","en":"Flogure","ru":"Флогур"}
 {"id":"game_events_cul_assistlevel:4707284157952","en":"Inspired by Chiyo's diligent training, Piadd grew into Flogure!","ru":"Вдохновлённый усердными тренировками Тиё, Пиадд вырос во Флогура!"}
 {"id":"game_events_cul_assistlevel:4707284159232","en":"Stat gain during training +9%.\nRaising Bond Level grants the Destiny Bond \"Frogremi's Aid,\" reducing Focus consumption during training.","ru":"Прирост характеристик во время тренировки +9%.\nПовышение уровня связи даёт узы судьбы «Содействие Фрогреми», снижая расход сосредоточения во время тренировки."}
-{"id":"game_events_cul_assistlevel:4711579124992","en":"Frogremi Lv.Max","ru":"Фрогреми ур. макс."}
-{"id":"game_events_cul_assistlevel:4711579125248","en":"Inspired by Chiyo's diligent training, Flogure grew into Frogremi Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Флогур вырос во Фрогреми ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4711579124992","en":"Frogremi Lv. Max","ru":"Фрогреми ур. макс."}
+{"id":"game_events_cul_assistlevel:4711579125248","en":"Inspired by Chiyo's diligent training, Flogure grew into Frogremi Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Флогур вырос во Фрогреми ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4711579126528","en":"Stat gain during training +12%.\nFocus consumption during training -5%.","ru":"Прирост характеристик во время тренировки +12%.\nРасход сосредоточения во время тренировки -5%."}
 {"id":"game_events_cul_assistlevel:4715874092288","en":"Chofko","ru":"Тёфуко"}
 {"id":"game_events_cul_assistlevel:4715874092544","en":"Chiyo studied Kibo behavior in earnest and became friends with Chofko!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Тёфуко!"}
@@ -659,20 +659,20 @@
 {"id":"game_events_cul_assistlevel:4720169059584","en":"Fielarga","ru":"Фиеларга"}
 {"id":"game_events_cul_assistlevel:4720169059840","en":"Inspired by Chiyo's diligent training, Chofko grew into Fielarga!","ru":"Вдохновлённая усердными тренировками Тиё, Тёфуко выросла в Фиеларгу!"}
 {"id":"game_events_cul_assistlevel:4720169061120","en":"Stat gain during training +9%.\nRaising Bond Level grants the Destiny Bond \"Flamraga's Aid,\" increasing stat gain during Roaming.","ru":"Прирост характеристик во время тренировки +9%.\nПовышение уровня связи даёт узы судьбы «Содействие Фламраги», увеличивая прирост характеристик в странствиях."}
-{"id":"game_events_cul_assistlevel:4724464026880","en":"Flamraga Lv.Max","ru":"Фламрага ур. макс."}
-{"id":"game_events_cul_assistlevel:4724464027136","en":"Inspired by Chiyo's diligent training, Fielarga grew into Flamraga Lv.Max!","ru":"Вдохновлённая усердными тренировками Тиё, Фиеларга выросла во Фламрагу ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4724464026880","en":"Flamraga Lv. Max","ru":"Фламрага ур. макс."}
+{"id":"game_events_cul_assistlevel:4724464027136","en":"Inspired by Chiyo's diligent training, Fielarga grew into Flamraga Lv. Max!","ru":"Вдохновлённая усердными тренировками Тиё, Фиеларга выросла во Фламрагу ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4724464028416","en":"Stat gain during training +12%.\nStat gain during Roaming +5%.","ru":"Прирост характеристик во время тренировки +12%.\nПрирост характеристик в странствиях +5%."}
 {"id":"game_events_cul_assistlevel:472446403840","en":"Radiant Ponyro","ru":"Сияющий Пониро"}
 {"id":"game_events_cul_assistlevel:472446404096","en":"Through sheer effort, Xiaoyu formed a bond with a new Kibo: the Radiant Ponyro!","ru":"Благодаря упорным стараниям Сяоюй заключила узы с новым кибо — сияющим Пониро!"}
 {"id":"game_events_cul_assistlevel:472446405376","en":"Training Effect 3%increased\nEach training session grants an additional 1 Insight points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 3%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Прозорливости».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:47244641536","en":"Symphoria","ru":"Симфория"}
 {"id":"game_events_cul_assistlevel:47244641792","en":"\"I'll do my best training together with Xiaoyu!\"","ru":"«На этой тренировке я буду стараться вместе с Сяоюй!»"}
-{"id":"game_events_cul_assistlevel:47244643072","en":"Training effect increased by 5%.\nEach training session grants an additional 1 Insight.\nRaising the bond level grants the Fated Encounter \"Symphoria's Guidance,\" reducing the chance of Groping in the Dark during training.","ru":"Эффект тренировки повышен на 5%.\nЗа каждую тренировку дополнительно начисляется 1 ед. проницательности.\nПри повышении уровня связи открывается судьбоносная встреча «Наставления Симфории», снижающая шанс получить «Поиск в потёмках» во время тренировки."}
+{"id":"game_events_cul_assistlevel:47244643072","en":"Training effect increases by 5%.\nEach training session grants 1 additional Insight.\nRaising the Bond Level unlocks the Fated Encounter \"Symphoria's Guidance,\" which reduces the chance of getting \"Trial and Error\" in training.","ru":"Эффект тренировок повышается на 5%.\nЗа каждую тренировку начисляется 1 дополнительное очко проницательности.\nПри повышении уровня связи открывается судьбоносная встреча «Наставление Симфории», снижающая вероятность результата «Пробы и ошибки» на тренировке."}
 {"id":"game_events_cul_assistlevel:4728758994176","en":"Shining Hakukin Oni","ru":"Сияющий Они Хакукин"}
 {"id":"game_events_cul_assistlevel:4728758994432","en":"Shining Hakukin Oni will not quietly overlook the troubles Chiyo faces. When it comes to training... even an Oni can help!","ru":"Сияющий Они Хакукин не станет молча смотреть на трудности Тиё. А уж в тренировке... и они способны помочь!"}
 {"id":"game_events_cul_assistlevel:4728758995712","en":"Stat gain during training +6%.\nIncreases the chance of help during training.\nRaising Bond Level grants the Destiny Bond \"Hakukin Oni's Aid,\" increasing stat gain during Roaming.","ru":"Прирост характеристик во время тренировки +6%.\nПовышает шанс помощи во время тренировки.\nПовышение уровня связи даёт узы судьбы «Содействие Они Хакукин», увеличивая прирост характеристик в странствиях."}
-{"id":"game_events_cul_assistlevel:4733053961472","en":"Shining Hakukin Oni Lv.Max","ru":"Сияющий Они Хакукин ур. макс."}
-{"id":"game_events_cul_assistlevel:4733053961728","en":"Inspired by Chiyo's diligent training, Shining Hakukin Oni grew into Shining Hakukin Oni Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Они Хакукин достиг Сияющего Они Хакукин ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4733053961472","en":"Shining Hakukin Oni Lv. Max","ru":"Сияющий Они Хакукин ур. макс."}
+{"id":"game_events_cul_assistlevel:4733053961728","en":"Inspired by Chiyo's diligent training, Shining Hakukin Oni grew into Shining Hakukin Oni Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Они Хакукин достиг Сияющего Они Хакукин ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4733053963008","en":"Stat gain during training +9%.\nStat gain during Roaming +5%.\nIncreases the chance of help during training.","ru":"Прирост характеристик во время тренировки +9%.\nПрирост характеристик в странствиях +5%.\nПовышает шанс помощи во время тренировки."}
 {"id":"game_events_cul_assistlevel:4737348928768","en":"Shining Karabekko","ru":"Сияющий Карабекко"}
 {"id":"game_events_cul_assistlevel:4737348929024","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Karabekko!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Сияющим Карабекко!"}
@@ -680,14 +680,14 @@
 {"id":"game_events_cul_assistlevel:4741643896064","en":"Shining Karabad","ru":"Сияющий Карабад"}
 {"id":"game_events_cul_assistlevel:4741643896320","en":"Inspired by Chiyo's diligent training, Shining Karabekko grew into Shining Karabad!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Карабекко вырос в Сияющего Карабада!"}
 {"id":"game_events_cul_assistlevel:4741643897600","en":"Stat gain during training +9%.\nIncreases the chance of help during training.\nRaising Bond Level grants the Destiny Bond \"Karabad's Aid,\" increasing the extra stat gain during training.","ru":"Прирост характеристик во время тренировки +9%.\nПовышает шанс помощи во время тренировки.\nПовышение уровня связи даёт узы судьбы «Содействие Карабада», увеличивая дополнительный прирост характеристик во время тренировки."}
-{"id":"game_events_cul_assistlevel:4745938863360","en":"Shining Karabad Lv.Max","ru":"Сияющий Карабад ур. макс."}
-{"id":"game_events_cul_assistlevel:4745938863616","en":"Inspired by Chiyo's diligent training, Shining Karabad grew into Shining Karabad Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Карабад достиг Сияющего Карабада ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4745938863360","en":"Shining Karabad Lv. Max","ru":"Сияющий Карабад ур. макс."}
+{"id":"game_events_cul_assistlevel:4745938863616","en":"Inspired by Chiyo's diligent training, Shining Karabad grew into Shining Karabad Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Карабад достиг Сияющего Карабада ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4745938864896","en":"Stat gain during training +12%.\nIncreases the chance of help during training.\nAdditionally, stat gain during training +3%.","ru":"Прирост характеристик во время тренировки +12%.\nПовышает шанс помощи во время тренировки.\nКроме того, прирост характеристик во время тренировки +3%."}
 {"id":"game_events_cul_assistlevel:4750233830656","en":"Shining Howapo","ru":"Сияющий Ховапо"}
 {"id":"game_events_cul_assistlevel:4750233830912","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Howapo!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Сияющим Ховапо!"}
 {"id":"game_events_cul_assistlevel:4750233832192","en":"Stat gain during training +6%.\nIncreases the chance of help during training.","ru":"Прирост характеристик во время тренировки +6%.\nПовышает шанс помощи во время тренировки."}
-{"id":"game_events_cul_assistlevel:4754528797952","en":"Shining Howapo Lv.Max","ru":"Сияющий Ховапо ур. макс."}
-{"id":"game_events_cul_assistlevel:4754528798208","en":"Inspired by Chiyo's diligent training, Shining Howapo grew into Shining Howapo Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Ховапо достиг Сияющего Ховапо ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4754528797952","en":"Shining Howapo Lv. Max","ru":"Сияющий Ховапо ур. макс."}
+{"id":"game_events_cul_assistlevel:4754528798208","en":"Inspired by Chiyo's diligent training, Shining Howapo grew into Shining Howapo Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Ховапо достиг Сияющего Ховапо ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4754528799488","en":"Status gained during training: +9%.\nGreatly increases the chance of helping with training.","ru":"Получаемые за тренировки характеристики: +9%.\nЗначительно повышает шанс помощи с тренировками."}
 {"id":"game_events_cul_assistlevel:4758823765248","en":"Shining Mephon","ru":"Сияющий Мефон"}
 {"id":"game_events_cul_assistlevel:4758823765504","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Mephon!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Сияющим Мефоном!"}
@@ -695,17 +695,17 @@
 {"id":"game_events_cul_assistlevel:4763118732544","en":"Shining Mewolf","ru":"Сияющий Мьювольф"}
 {"id":"game_events_cul_assistlevel:4763118732800","en":"Inspired by Chiyo's diligent training, Shining Mephon grew into Shining Mewolf!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Мефон вырос в Сияющего Мьювольфа!"}
 {"id":"game_events_cul_assistlevel:4763118734080","en":"Stat gain during training +9%.\nIncreases the chance of help during training.\nRaising Bond Level grants the Destiny Bond \"Mewolf's Aid,\" increasing stat gain during Expeditions.","ru":"Прирост характеристик во время тренировки +9%.\nПовышает шанс помощи во время тренировки.\nПовышение уровня связи даёт узы судьбы «Содействие Мьювольфа», увеличивая прирост характеристик в походах."}
-{"id":"game_events_cul_assistlevel:4767413699840","en":"Shining Mewolf Lv.Max","ru":"Сияющий Мьювольф ур. макс."}
-{"id":"game_events_cul_assistlevel:4767413700096","en":"Inspired by Chiyo's diligent training, Shining Mewolf grew into Shining Mewolf Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Мьювольф достиг Сияющего Мьювольфа ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4767413699840","en":"Shining Mewolf Lv. Max","ru":"Сияющий Мьювольф ур. макс."}
+{"id":"game_events_cul_assistlevel:4767413700096","en":"Inspired by Chiyo's diligent training, Shining Mewolf grew into Shining Mewolf Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Мьювольф достиг Сияющего Мьювольфа ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4767413701376","en":"Stat gain during training +12%.\nIncreases the chance of help during training.\nStat gain during Expeditions +10%.","ru":"Прирост характеристик во время тренировки +12%.\nПовышает шанс помощи во время тренировки.\nПрирост характеристик в походах +10%."}
-{"id":"game_events_cul_assistlevel:476741371136","en":"Radiant Heavyro Lv.Max","ru":"Сияющий Хэвиро Ур.макс."}
-{"id":"game_events_cul_assistlevel:476741371392","en":"Inspired by Xiaoyu, the Radiant Ponyro grew into the Radiant Heavyro Lv.Max!","ru":"Вдохновлённый Сяоюй, сияющий Пониро вырос до сияющего Хэвиро Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:476741371136","en":"Radiant Heavyro Lv. Max","ru":"Сияющий Хэвиро Ур. макс."}
+{"id":"game_events_cul_assistlevel:476741371392","en":"Inspired by Xiaoyu, the Radiant Ponyro grew into the Radiant Heavyro Lv. Max!","ru":"Вдохновлённый Сяоюй, сияющий Пониро вырос до сияющего Хэвиро Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:476741372672","en":"Training Effect 6%increased\nEach training session grants an additional 1 Insight points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Прозорливости».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:4771708667136","en":"Shining Gururu","ru":"Сияющий Гуруру"}
 {"id":"game_events_cul_assistlevel:4771708667392","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Gururu!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Сияющим Гуруру!"}
 {"id":"game_events_cul_assistlevel:4771708668672","en":"Stat gain during training +6%.\nIncreases the chance of help during training.","ru":"Прирост характеристик во время тренировки +6%.\nПовышает шанс помощи во время тренировки."}
-{"id":"game_events_cul_assistlevel:4776003634432","en":"Shining Gururu Lv.Max","ru":"Сияющий Гуруру ур. макс."}
-{"id":"game_events_cul_assistlevel:4776003634688","en":"Inspired by Chiyo's diligent training, Shining Gururu grew into Shining Gururu Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Гуруру достиг Сияющего Гуруру ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4776003634432","en":"Shining Gururu Lv. Max","ru":"Сияющий Гуруру ур. макс."}
+{"id":"game_events_cul_assistlevel:4776003634688","en":"Inspired by Chiyo's diligent training, Shining Gururu grew into Shining Gururu Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Гуруру достиг Сияющего Гуруру ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4776003635968","en":"Status gained during training: +9%.\nGreatly increases the chance of helping with training.","ru":"Получаемые за тренировки характеристики: +9%.\nЗначительно повышает шанс помощи с тренировками."}
 {"id":"game_events_cul_assistlevel:4780298601728","en":"Shining Ponyro","ru":"Сияющий Пониро"}
 {"id":"game_events_cul_assistlevel:4780298601984","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Ponyro!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Сияющим Пониро!"}
@@ -713,8 +713,8 @@
 {"id":"game_events_cul_assistlevel:4784593569024","en":"Shining Heavyro","ru":"Сияющий Хэвиро"}
 {"id":"game_events_cul_assistlevel:4784593569280","en":"Inspired by Chiyo's diligent training, Shining Ponyro grew into Shining Heavyro!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Пониро вырос в Сияющего Хэвиро!"}
 {"id":"game_events_cul_assistlevel:4784593570560","en":"Stat gain during training +9%.\nIncreases the chance of help during training.","ru":"Прирост характеристик во время тренировки +9%.\nПовышает шанс помощи во время тренировки."}
-{"id":"game_events_cul_assistlevel:4788888536320","en":"Shining Heavyro Lv.Max","ru":"Сияющий Хэвиро ур. макс."}
-{"id":"game_events_cul_assistlevel:4788888536576","en":"Inspired by Chiyo's diligent training, Shining Heavyro grew into Shining Heavyro Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Хэвиро достиг Сияющего Хэвиро ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4788888536320","en":"Shining Heavyro Lv. Max","ru":"Сияющий Хэвиро ур. макс."}
+{"id":"game_events_cul_assistlevel:4788888536576","en":"Inspired by Chiyo's diligent training, Shining Heavyro grew into Shining Heavyro Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Хэвиро достиг Сияющего Хэвиро ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4788888537856","en":"Status gained during training: +12%.\nGreatly increases the chance of helping with training.","ru":"Получаемые за тренировки характеристики: +12%.\nЗначительно повышает шанс помощи с тренировками."}
 {"id":"game_events_cul_assistlevel:4793183503616","en":"Shining Wowky","ru":"Сияющий Вауки"}
 {"id":"game_events_cul_assistlevel:4793183503872","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Wowky!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Сияющим Вауки!"}
@@ -722,8 +722,8 @@
 {"id":"game_events_cul_assistlevel:4797478470912","en":"Shining Gourmank","ru":"Сияющий Гурманк"}
 {"id":"game_events_cul_assistlevel:4797478471168","en":"Inspired by Chiyo's diligent training, Shining Wowky grew into Shining Gourmank!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Вауки вырос в Сияющего Гурманка!"}
 {"id":"game_events_cul_assistlevel:4797478472448","en":"Stat gain during training +9%.\nIncreases the chance of help during training.","ru":"Прирост характеристик во время тренировки +9%.\nПовышает шанс помощи во время тренировки."}
-{"id":"game_events_cul_assistlevel:4801773438208","en":"Shining Gourmank Lv.Max","ru":"Сияющий Гурманк ур. макс."}
-{"id":"game_events_cul_assistlevel:4801773438464","en":"Inspired by Chiyo's diligent training, Shining Gourmank grew into Shining Gourmank Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Гурманк достиг Сияющего Гурманка ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4801773438208","en":"Shining Gourmank Lv. Max","ru":"Сияющий Гурманк ур. макс."}
+{"id":"game_events_cul_assistlevel:4801773438464","en":"Inspired by Chiyo's diligent training, Shining Gourmank grew into Shining Gourmank Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Гурманк достиг Сияющего Гурманка ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4801773439744","en":"Status gained during training: +12%.\nGreatly increases the chance of helping with training.","ru":"Получаемые за тренировки характеристики: +12%.\nЗначительно повышает шанс помощи с тренировками."}
 {"id":"game_events_cul_assistlevel:4806068405504","en":"Shining Bomark","ru":"Сияющий Бомарк"}
 {"id":"game_events_cul_assistlevel:4806068405760","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Bomark!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Сияющим Бомарком!"}
@@ -734,8 +734,8 @@
 {"id":"game_events_cul_assistlevel:481036338432","en":"Radiant Homie","ru":"Сияющий Хоми"}
 {"id":"game_events_cul_assistlevel:481036338688","en":"Through sheer effort, Xiaoyu formed a bond with a new Kibo: the Radiant Homie!","ru":"Благодаря упорным стараниям Сяоюй заключила узы с новым кибо — сияющим Хоми!"}
 {"id":"game_events_cul_assistlevel:481036339968","en":"Training Effect 3%increased\nEach training session grants an additional 1 Insight points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 3%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Прозорливости».\nПовышает вероятность помощи с тренировкой."}
-{"id":"game_events_cul_assistlevel:4814658340096","en":"Shining Maeljark Lv.Max","ru":"Сияющий Мэйлджарк ур. макс."}
-{"id":"game_events_cul_assistlevel:4814658340352","en":"Inspired by Chiyo's diligent training, Shining Rajark grew into Shining Maeljark Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Райарк вырос в Сияющего Мэйлджарка ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4814658340096","en":"Shining Maeljark Lv. Max","ru":"Сияющий Мэйлджарк ур. макс."}
+{"id":"game_events_cul_assistlevel:4814658340352","en":"Inspired by Chiyo's diligent training, Shining Rajark grew into Shining Maeljark Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Райарк вырос в Сияющего Мэйлджарка ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4814658341632","en":"Stat gain during training +12%.\nIncreases the chance of help during training.\nAdditionally, stat gain during training +3%.","ru":"Прирост характеристик во время тренировки +12%.\nПовышает шанс помощи во время тренировки.\nКроме того, прирост характеристик во время тренировки +3%."}
 {"id":"game_events_cul_assistlevel:4818953307392","en":"Shining Monya","ru":"Сияющая Моня"}
 {"id":"game_events_cul_assistlevel:4818953307648","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Monya!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Сияющей Моней!"}
@@ -743,8 +743,8 @@
 {"id":"game_events_cul_assistlevel:4823248274688","en":"Shining Melalied","ru":"Сияющий Мелэлид"}
 {"id":"game_events_cul_assistlevel:4823248274944","en":"Inspired by Chiyo's diligent training, Shining Monya grew into Shining Melalied!","ru":"Вдохновлённая усердными тренировками Тиё, Сияющая Моня выросла в Сияющего Мелэлида!"}
 {"id":"game_events_cul_assistlevel:4823248276224","en":"Stat gain during training +9%.\nIncreases the chance of help during training.\nRaising Bond Level grants the Destiny Bond \"Leoburnd's Aid,\" increasing stat gain during Expeditions.","ru":"Прирост характеристик во время тренировки +9%.\nПовышает шанс помощи во время тренировки.\nПовышение уровня связи даёт узы судьбы «Содействие Леобёрнда», увеличивая прирост характеристик в походах."}
-{"id":"game_events_cul_assistlevel:4827543241984","en":"Shining Leoburnd Lv.Max","ru":"Сияющий Леобёрнд ур. макс."}
-{"id":"game_events_cul_assistlevel:4827543242240","en":"Inspired by Chiyo's diligent training, Shining Melalied grew into Shining Leoburnd Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Мелэлид вырос в Сияющего Леобёрнда ур. макс.!"}
+{"id":"game_events_cul_assistlevel:4827543241984","en":"Shining Leoburnd Lv. Max","ru":"Сияющий Леобёрнд ур. макс."}
+{"id":"game_events_cul_assistlevel:4827543242240","en":"Inspired by Chiyo's diligent training, Shining Melalied grew into Shining Leoburnd Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, Сияющий Мелэлид вырос в Сияющего Леобёрнда ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4827543243520","en":"Stat gain during training +12%.\nIncreases the chance of help during training.\nStat gain during Expeditions +10%.","ru":"Прирост характеристик во время тренировки +12%.\nПовышает шанс помощи во время тренировки.\nПрирост характеристик в походах +10%."}
 {"id":"game_events_cul_assistlevel:4831838209280","en":"Shining Scarecrow Kibo","ru":"Сияющий Кибо-пугало"}
 {"id":"game_events_cul_assistlevel:4831838209536","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Scarecrow Kibo!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с сияющим Кибо-пугалом!"}
@@ -752,8 +752,8 @@
 {"id":"game_events_cul_assistlevel:4836133176576","en":"Shining Otamit","ru":"Сияющий Отамит"}
 {"id":"game_events_cul_assistlevel:4836133176832","en":"Inspired by Chiyo's diligent training, Shining Scarecrow Kibo grew into Shining Otamit!","ru":"Вдохновлённый усердными тренировками Тиё, сияющий Кибо-пугало вырос в сияющего Отамита!"}
 {"id":"game_events_cul_assistlevel:4836133178112","en":"Stat gains during training +9%.\nIncreases the chance of receiving help with training.\nRaising the Bond Level grants the Destiny Bond \"Otamit's Assistance,\" reducing Focus consumed during training.","ru":"Прирост характеристик во время тренировок +9%.\nПовышает вероятность помощи в тренировках.\nПри повышении уровня связи даёт узы судьбы «Помощь Отамита», снижая расход сосредоточения во время тренировок."}
-{"id":"game_events_cul_assistlevel:4840428143872","en":"Shining Otamit Lv.Max","ru":"Сияющий Отамит Ур.макс."}
-{"id":"game_events_cul_assistlevel:4840428144128","en":"Inspired by Chiyo's diligent training, Shining Otamit grew into Shining Otamit Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, сияющий Отамит вырос в сияющего Отамита Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:4840428143872","en":"Shining Otamit Lv. Max","ru":"Сияющий Отамит Ур. макс."}
+{"id":"game_events_cul_assistlevel:4840428144128","en":"Inspired by Chiyo's diligent training, Shining Otamit grew into Shining Otamit Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, сияющий Отамит вырос в сияющего Отамита Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4840428145408","en":"Stat gains during training +12%.\nIncreases the chance of receiving help with training.\nFocus consumed during training -5%.","ru":"Прирост характеристик во время тренировок +12%.\nПовышает вероятность помощи в тренировках.\nРасход сосредоточения во время тренировок -5%."}
 {"id":"game_events_cul_assistlevel:4844723111168","en":"Shining Piadd","ru":"Сияющий Пиадд"}
 {"id":"game_events_cul_assistlevel:4844723111424","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Piadd!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с сияющим Пиаддом!"}
@@ -761,8 +761,8 @@
 {"id":"game_events_cul_assistlevel:4849018078464","en":"Shining Flogure","ru":"Сияющий флогур"}
 {"id":"game_events_cul_assistlevel:4849018078720","en":"Inspired by Chiyo's diligent training, Shining Piadd grew into Shining Flogure!","ru":"Вдохновлённый усердными тренировками Тиё, сияющий Пиадд вырос в сияющего флогура!"}
 {"id":"game_events_cul_assistlevel:4849018080000","en":"Stat gains during training +9%.\nIncreases the chance of receiving help with training.\nRaising the Bond Level grants the Destiny Bond \"Frogremi's Assistance,\" reducing Focus consumed during training.","ru":"Прирост характеристик во время тренировок +9%.\nПовышает вероятность помощи в тренировках.\nПри повышении уровня связи даёт узы судьбы «Помощь фрогреми», снижая расход сосредоточения во время тренировок."}
-{"id":"game_events_cul_assistlevel:4853313045760","en":"Shining Frogremi Lv.Max","ru":"Сияющий фрогреми Ур.макс."}
-{"id":"game_events_cul_assistlevel:4853313046016","en":"Inspired by Chiyo's diligent training, Shining Flogure grew into Shining Frogremi Lv.Max!","ru":"Вдохновлённый усердными тренировками Тиё, сияющий флогур вырос в сияющего фрогреми Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:4853313045760","en":"Shining Frogremi Lv. Max","ru":"Сияющий фрогреми Ур. макс."}
+{"id":"game_events_cul_assistlevel:4853313046016","en":"Inspired by Chiyo's diligent training, Shining Flogure grew into Shining Frogremi Lv. Max!","ru":"Вдохновлённый усердными тренировками Тиё, сияющий флогур вырос в сияющего фрогреми Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4853313047296","en":"Stat gains during training +12%.\nIncreases the chance of receiving help with training.\nFocus consumed during training -5%.","ru":"Прирост характеристик во время тренировок +12%.\nПовышает вероятность помощи в тренировках.\nРасход сосредоточения во время тренировок -5%."}
 {"id":"game_events_cul_assistlevel:485331305728","en":"Radiant Wowky","ru":"Сияющий Вауки"}
 {"id":"game_events_cul_assistlevel:485331305984","en":"Inspired by Xiaoyu, the Radiant Homie grew into the Radiant Wowky!","ru":"Вдохновлённый Сяоюй, сияющий Хоми вырос до сияющего Вауки!"}
@@ -773,20 +773,20 @@
 {"id":"game_events_cul_assistlevel:4861902980352","en":"Shining Fielarga","ru":"Сияющая Фиеларга"}
 {"id":"game_events_cul_assistlevel:4861902980608","en":"Inspired by Chiyo's diligent training, Shining Chofko grew into Shining Fielarga!","ru":"Вдохновлённый усердными тренировками Тиё, сияющий Тёфуко вырос в сияющую Фиеларгу!"}
 {"id":"game_events_cul_assistlevel:4861902981888","en":"Stat gains during training +9%.\nIncreases the chance of receiving help with training.\nRaising the Bond Level grants the Destiny Bond \"Flamraga's Assistance,\" increasing stat gains while exploring.","ru":"Прирост характеристик во время тренировок +9%.\nПовышает вероятность помощи в тренировках.\nПри повышении уровня связи даёт узы судьбы «Помощь Фламраги», увеличивая прирост характеристик во время странствий."}
-{"id":"game_events_cul_assistlevel:4866197947648","en":"Shining Flamraga Lv.Max","ru":"Сияющая Фламрага Ур.макс."}
-{"id":"game_events_cul_assistlevel:4866197947904","en":"Inspired by Chiyo's diligent training, Shining Fielarga grew into Shining Flamraga Lv.Max!","ru":"Вдохновлённая усердными тренировками Тиё, сияющая Фиеларга выросла в сияющую Фламрагу Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:4866197947648","en":"Shining Flamraga Lv. Max","ru":"Сияющая Фламрага Ур. макс."}
+{"id":"game_events_cul_assistlevel:4866197947904","en":"Inspired by Chiyo's diligent training, Shining Fielarga grew into Shining Flamraga Lv. Max!","ru":"Вдохновлённая усердными тренировками Тиё, сияющая Фиеларга выросла в сияющую Фламрагу Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4866197949184","en":"Stat gains during training +12%.\nIncreases the chance of receiving help with training.\nStat gains while exploring +5%.","ru":"Прирост характеристик во время тренировок +12%.\nПовышает вероятность помощи в тренировках.\nПрирост характеристик во время странствий +5%."}
 {"id":"game_events_cul_assistlevel:4870492914944","en":"Downybrinny","ru":"Пухобринни"}
 {"id":"game_events_cul_assistlevel:4870492915200","en":"Chiyo studied Kibo behavior in earnest and became friends with Downybrinny!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с Пухобринни!"}
 {"id":"game_events_cul_assistlevel:4870492916480","en":"Stat gains during training +6%.\nRaising the Bond Level grants the Destiny Bond \"Downybrinny's Assistance,\" increasing Yuni gains.","ru":"Прирост характеристик во время тренировок +6%.\nПри повышении уровня связи даёт узы судьбы «Помощь Пухобринни», увеличивая получение юни."}
-{"id":"game_events_cul_assistlevel:4874787882240","en":"Downybrinny Lv.Max","ru":"Пухобринни Ур.макс."}
-{"id":"game_events_cul_assistlevel:4874787882496","en":"Inspired by Chiyo's diligent training, Downybrinny grew into Downybrinny Lv.Max!","ru":"Вдохновлённая усердными тренировками Тиё, Пухобринни выросла в Пухобринни Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:4874787882240","en":"Downybrinny Lv. Max","ru":"Пухобринни Ур. макс."}
+{"id":"game_events_cul_assistlevel:4874787882496","en":"Inspired by Chiyo's diligent training, Downybrinny grew into Downybrinny Lv. Max!","ru":"Вдохновлённая усердными тренировками Тиё, Пухобринни выросла в Пухобринни Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4874787883776","en":"Stat gains during training +9%.\nYuni gains +3%.","ru":"Прирост характеристик во время тренировок +9%.\nПолучение юни +3%."}
 {"id":"game_events_cul_assistlevel:4879082849536","en":"Shining Downybrinny","ru":"Сияющая Пухобринни"}
 {"id":"game_events_cul_assistlevel:4879082849792","en":"Chiyo studied Kibo behavior in earnest and became friends with Shining Downybrinny!","ru":"Тиё всерьёз изучила повадки кибо и подружилась с сияющей Пухобринни!"}
 {"id":"game_events_cul_assistlevel:4879082851072","en":"Stat gains during training +6%.\nIncreases the chance of receiving help with training.\nRaising the Bond Level grants the Destiny Bond \"Downybrinny's Assistance,\" increasing Yuni gains.","ru":"Прирост характеристик во время тренировок +6%.\nПовышает вероятность помощи в тренировках.\nПри повышении уровня связи даёт узы судьбы «Помощь Пухобринни», увеличивая получение юни."}
-{"id":"game_events_cul_assistlevel:4883377816832","en":"Shining Downybrinny Lv.Max","ru":"Сияющая Пухобринни Ур.макс."}
-{"id":"game_events_cul_assistlevel:4883377817088","en":"Inspired by Chiyo's diligent training, Shining Downybrinny grew into Shining Downybrinny Lv.Max!","ru":"Вдохновлённая усердными тренировками Тиё, сияющая Пухобринни выросла в сияющую Пухобринни Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:4883377816832","en":"Shining Downybrinny Lv. Max","ru":"Сияющая Пухобринни Ур. макс."}
+{"id":"game_events_cul_assistlevel:4883377817088","en":"Inspired by Chiyo's diligent training, Shining Downybrinny grew into Shining Downybrinny Lv. Max!","ru":"Вдохновлённая усердными тренировками Тиё, сияющая Пухобринни выросла в сияющую Пухобринни Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:4883377818368","en":"Stat gains during training +9%.\nIncreases the chance of receiving help with training.\nYuni gains +3%.","ru":"Прирост характеристик во время тренировок +9%.\nПовышает вероятность помощи в тренировках.\nПолучение юни +3%."}
 {"id":"game_events_cul_assistlevel:4887672784128","en":"Starborn","ru":"Звездорождённый"}
 {"id":"game_events_cul_assistlevel:4887672785664","en":"Stat gain during training +10%.\nExtra \"Mind's Eye\" stat gain during training +1.\nRaising the Bond Level grants the Destiny Bonds \"Master's Teachings\" and \"Master's Compassion,\" increasing stat and Yuni gain during expeditions.","ru":"Прирост характеристик во время тренировки +10%.\nДополнительный прирост «Внутреннего ока» во время тренировки +1.\nПовышение уровня связи даёт узы судьбы «Наставления мастера» и «Доброта мастера», увеличивая прирост характеристик и количество юни в походах."}
@@ -798,8 +798,8 @@
 {"id":"game_events_cul_assistlevel:4896262718976","en":"As training continued, the master and Chiyo became ever more in sync.","ru":"С каждой тренировкой мастер и Тиё действовали всё слаженнее."}
 {"id":"game_events_cul_assistlevel:4896262719232","en":"\"No need to rush. Just keep up this pace.\"","ru":"«Не спеши. Продолжай в том же темпе»."}
 {"id":"game_events_cul_assistlevel:4896262720256","en":"Status gain from training+20%.\nDestiny Bond Support activation chance+40%.\nDestiny Bond Support effect+25%.\nAdditional \"Mind's Eye\" status gain from training+2.\nYuni gain from Expeditions+20%.\nWhen Bond Level increases, you can obtain the Destiny Bond \"The Master's Compassion,\" increasing status gain from Expeditions.","ru":"Прирост характеристик во время тренировки+20%.\nШанс срабатывания поддержки связи судьбы+40%.\nЭффект поддержки связи судьбы+25%.\nДополнительный прирост характеристик «Внутреннее око» во время тренировки+2.\nПрирост юни во время похода+20%.\nПри повышении уровня связи можно получить узы судьбы «Милосердие мастера», что увеличивает прирост характеристик во время похода."}
-{"id":"game_events_cul_assistlevel:489626273024","en":"Radiant Gourmank Lv.Max","ru":"Сияющий Гурманк Ур.макс."}
-{"id":"game_events_cul_assistlevel:489626273280","en":"Inspired by Xiaoyu, the Radiant Wowky grew into the Radiant Gourmank Lv.Max!","ru":"Вдохновлённый Сяоюй, сияющий Вауки вырос до сияющего Гурманка Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:489626273024","en":"Radiant Gourmank Lv. Max","ru":"Сияющий Гурманк Ур. макс."}
+{"id":"game_events_cul_assistlevel:489626273280","en":"Inspired by Xiaoyu, the Radiant Wowky grew into the Radiant Gourmank Lv. Max!","ru":"Вдохновлённый Сяоюй, сияющий Вауки вырос до сияющего Гурманка Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:489626274560","en":"Training Effect 9%increased\nEach training session grants an additional 2 Insight.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 ед. проницательности.\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:4900557686016","en":"Starborn","ru":"Звездорождённый"}
 {"id":"game_events_cul_assistlevel:4900557686272","en":"Through countless swings of the blade and repeated guidance, the bond between Chiyo and her master deepened.","ru":"С каждым взмахом клинка и новым наставлением узы между Тиё и её мастером крепли."}
@@ -819,8 +819,8 @@
 {"id":"game_events_cul_assistlevel:498216207616","en":"Radiant Rajark","ru":"Сияющий Райарк"}
 {"id":"game_events_cul_assistlevel:498216207872","en":"Inspired by Xiaoyu, the Radiant Bomark grew into the Radiant Rajark!","ru":"Вдохновлённый Сяоюй, сияющий Бомарк вырос до сияющего Райарка!"}
 {"id":"game_events_cul_assistlevel:498216209152","en":"Training Effect 6%increased\nEach training session grants an additional 2 Courage points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Смелости».\nПовышает вероятность помощи с тренировкой."}
-{"id":"game_events_cul_assistlevel:502511174912","en":"Radiant Maeljark Lv.Max","ru":"Сияющий Мэйлджарк Ур.макс."}
-{"id":"game_events_cul_assistlevel:502511175168","en":"Inspired by Xiaoyu, the Radiant Rajark grew into the Radiant Maeljark Lv.Max!","ru":"Вдохновлённый Сяоюй, сияющий Райарк вырос до сияющего Мэйлджарка Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:502511174912","en":"Radiant Maeljark Lv. Max","ru":"Сияющий Мэйлджарк Ур. макс."}
+{"id":"game_events_cul_assistlevel:502511175168","en":"Inspired by Xiaoyu, the Radiant Rajark grew into the Radiant Maeljark Lv. Max!","ru":"Вдохновлённый Сяоюй, сияющий Райарк вырос до сияющего Мэйлджарка Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:502511176448","en":"Training Effect 9%increased\nEach training session grants an additional 2 Courage points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Смелости».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:506806142208","en":"Radiant Monya","ru":"Сияющая Моня"}
 {"id":"game_events_cul_assistlevel:506806142464","en":"Through sheer effort, Xiaoyu formed a bond with a new Kibo: the Radiant Monya!","ru":"Благодаря упорным стараниям Сяоюй заключила узы с новым кибо — сияющей Моней!"}
@@ -828,8 +828,8 @@
 {"id":"game_events_cul_assistlevel:511101109504","en":"Radiant Melalied","ru":"Сияющий Мелэлид"}
 {"id":"game_events_cul_assistlevel:511101109760","en":"Inspired by Xiaoyu, the Radiant Monya grew into the Radiant Melalied!","ru":"Вдохновлённая Сяоюй, сияющая Моня выросла до сияющего Мелэлида!"}
 {"id":"game_events_cul_assistlevel:511101111040","en":"Training Effect 6%increased\nEach training session grants an additional 2 Courage points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Смелости».\nПовышает вероятность помощи с тренировкой."}
-{"id":"game_events_cul_assistlevel:515396076800","en":"Radiant Leoburnd Lv.Max","ru":"Сияющий Леобёрнд Ур.макс."}
-{"id":"game_events_cul_assistlevel:515396077056","en":"Inspired by Xiaoyu, the Radiant Melalied grew into the Radiant Leoburnd Lv.Max!","ru":"Вдохновлённый Сяоюй, сияющий Мелэлид вырос до сияющего Леобёрнда Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:515396076800","en":"Radiant Leoburnd Lv. Max","ru":"Сияющий Леобёрнд Ур. макс."}
+{"id":"game_events_cul_assistlevel:515396077056","en":"Inspired by Xiaoyu, the Radiant Melalied grew into the Radiant Leoburnd Lv. Max!","ru":"Вдохновлённый Сяоюй, сияющий Мелэлид вырос до сияющего Леобёрнда Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:515396078336","en":"Training Effect 9%increased\nEach training session grants an additional 2 Courage points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Смелости».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:51539608832","en":"Symphoria","ru":"Симфория"}
 {"id":"game_events_cul_assistlevel:51539609088","en":"\"Without realizing it, Xiaoyu and I have become quite in sync. Let's keep working together like this!\"","ru":"«Незаметно мы с Сяоюй стали отлично понимать друг друга. Давайте и дальше стараться вместе!»"}
@@ -841,8 +841,8 @@
 {"id":"game_events_cul_assistlevel:523986011392","en":"Radiant Flaimo","ru":"Сияющий Флаймо"}
 {"id":"game_events_cul_assistlevel:523986011648","en":"Inspired by Xiaoyu, the Radiant Momo grew into the Radiant Flaimo!","ru":"Вдохновлённое Сяоюй, сияющее Момо выросло до сияющего Флаймо!"}
 {"id":"game_events_cul_assistlevel:523986012928","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
-{"id":"game_events_cul_assistlevel:528280978688","en":"Radiant Taurik Lv.Max","ru":"Сияющий Таурик Ур.макс."}
-{"id":"game_events_cul_assistlevel:528280978944","en":"Inspired by Xiaoyu, the Radiant Flaimo grew into the Radiant Taurik Lv.Max!","ru":"Вдохновлённый Сяоюй, сияющий Флаймо вырос до сияющего Таурика Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:528280978688","en":"Radiant Taurik Lv. Max","ru":"Сияющий Таурик Ур. макс."}
+{"id":"game_events_cul_assistlevel:528280978944","en":"Inspired by Xiaoyu, the Radiant Flaimo grew into the Radiant Taurik Lv. Max!","ru":"Вдохновлённый Сяоюй, сияющий Флаймо вырос до сияющего Таурика Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:528280980224","en":"Training Effect 9%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:532575945984","en":"Radiant Bilibird","ru":"Сияющий Билибёрд"}
 {"id":"game_events_cul_assistlevel:532575946240","en":"Through sheer effort, Xiaoyu formed a bond with a new Kibo: the Radiant Bilibird!","ru":"Благодаря упорным стараниям Сяоюй заключила узы с новым кибо — сияющим Билибёрдом!"}
@@ -850,8 +850,8 @@
 {"id":"game_events_cul_assistlevel:536870913280","en":"Radiant Weaver","ru":"Сияющий Уивер"}
 {"id":"game_events_cul_assistlevel:536870913536","en":"Inspired by Xiaoyu, the Radiant Bilibird grew into the Radiant Weaver!","ru":"Вдохновлённый Сяоюй, сияющий Билибёрд вырос до сияющего Уивера!"}
 {"id":"game_events_cul_assistlevel:536870914816","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
-{"id":"game_events_cul_assistlevel:541165880576","en":"Radiant Mastiva Lv.Max","ru":"Сияющая Мастива Ур.макс."}
-{"id":"game_events_cul_assistlevel:541165880832","en":"Inspired by Xiaoyu, the Radiant Weaver grew into the Radiant Mastiva Lv.Max!","ru":"Вдохновлённый Сяоюй, сияющий Уивер вырос до сияющей Мастивы Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:541165880576","en":"Radiant Mastiva Lv. Max","ru":"Сияющая Мастива Ур. макс."}
+{"id":"game_events_cul_assistlevel:541165880832","en":"Inspired by Xiaoyu, the Radiant Weaver grew into the Radiant Mastiva Lv. Max!","ru":"Вдохновлённый Сяоюй, сияющий Уивер вырос до сияющей Мастивы Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:541165882112","en":"Training Effect 9%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:545460847872","en":"Radiant Lifo","ru":"Сияющий Лифо"}
 {"id":"game_events_cul_assistlevel:545460848128","en":"Through sheer effort, Xiaoyu formed a bond with a new Kibo: the Radiant Lifo!","ru":"Благодаря упорным стараниям Сяоюй заключила узы с новым кибо — сияющим Лифо!"}
@@ -859,8 +859,8 @@
 {"id":"game_events_cul_assistlevel:549755815168","en":"Radiant Fratel","ru":"Сияющий Фратель"}
 {"id":"game_events_cul_assistlevel:549755815424","en":"Inspired by Xiaoyu, the Radiant Lifo grew into the Radiant Fratel!","ru":"Вдохновлённый Сяоюй, сияющий Лифо вырос до сияющего Фрателя!"}
 {"id":"game_events_cul_assistlevel:549755816704","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
-{"id":"game_events_cul_assistlevel:554050782464","en":"Radiant Kronneck Lv.Max","ru":"Сияющий Кроннек Ур.макс."}
-{"id":"game_events_cul_assistlevel:554050782720","en":"Inspired by Xiaoyu, the Radiant Fratel grew into the Radiant Kronneck Lv.Max!","ru":"Вдохновлённый Сяоюй, сияющий Фратель вырос до сияющего Кроннека Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:554050782464","en":"Radiant Kronneck Lv. Max","ru":"Сияющий Кроннек Ур. макс."}
+{"id":"game_events_cul_assistlevel:554050782720","en":"Inspired by Xiaoyu, the Radiant Fratel grew into the Radiant Kronneck Lv. Max!","ru":"Вдохновлённый Сяоюй, сияющий Фратель вырос до сияющего Кроннека Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:554050784000","en":"Training Effect 9%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:558345749760","en":"Downybrinny","ru":"Пухобринни"}
 {"id":"game_events_cul_assistlevel:558345750016","en":"Through sheer effort, Xiaoyu formed a bond with a new Kibo: Downybrinny!","ru":"Благодаря упорным стараниям Сяоюй заключила узы с новым кибо — Пухобринни!"}
@@ -870,13 +870,13 @@
 {"id":"game_events_cul_assistlevel:55834576640","en":"\"I'll do my best training together with Xiaoyu!\"","ru":"«На этой тренировке я буду стараться вместе с Сяоюй!»"}
 {"id":"game_events_cul_assistlevel:55834577664","en":"Training effect increased by 20%.\nBond Support trigger rate increased by 40%.\nBond Support training effect increased by 30%.\nEach training session grants an additional 2 Insight.","ru":"Эффект тренировки повышен на 20%.\nШанс срабатывания поддержки связи повышен на 40%.\nЭффект тренировки от поддержки связи повышен на 30%.\nЗа каждую тренировку дополнительно начисляется 2 ед. проницательности."}
 {"id":"game_events_cul_assistlevel:562640717056","en":"Downybrinny","ru":"Пухобринни"}
-{"id":"game_events_cul_assistlevel:562640717312","en":"Inspired by Xiaoyu, Downybrinny grew into Downybrinny Lv.Max!","ru":"Вдохновлённая Сяоюй, Пухобринни выросла до Пухобринни Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:562640717312","en":"Inspired by Xiaoyu, Downybrinny grew into Downybrinny Lv. Max!","ru":"Вдохновлённая Сяоюй, Пухобринни выросла до Пухобринни Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:562640718592","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:571230651648","en":"Radiant Downybrinny","ru":"Сияющая Пухобринни"}
 {"id":"game_events_cul_assistlevel:571230651904","en":"Through sheer effort, Xiaoyu formed a bond with a new Kibo: the Radiant Downybrinny!","ru":"Благодаря упорным стараниям Сяоюй заключила узы с новым кибо — сияющей Пухобринни!"}
 {"id":"game_events_cul_assistlevel:571230653184","en":"Training Effect 3%increased\nEach training session grants an additional 1 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 3%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:575525618944","en":"Radiant Downybrinny","ru":"Сияющая Пухобринни"}
-{"id":"game_events_cul_assistlevel:575525619200","en":"Inspired by Xiaoyu, the Radiant Downybrinny grew into the Radiant Downybrinny Lv.Max!","ru":"Вдохновлённая Сяоюй, сияющая Пухобринни выросла до сияющей Пухобринни Ур.макс.!"}
+{"id":"game_events_cul_assistlevel:575525619200","en":"Inspired by Xiaoyu, the Radiant Downybrinny grew into the Radiant Downybrinny Lv. Max!","ru":"Вдохновлённая Сяоюй, сияющая Пухобринни выросла до сияющей Пухобринни Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:575525620480","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:584115553536","en":"Starborn","ru":"Звездорождённый"}
 {"id":"game_events_cul_assistlevel:584115553792","en":"\"No matter what happens, we face it together. Come on, Xiaoyu! Let's give this training our all!\"","ru":"«Что бы ни случилось, мы справимся вместе. Давай, Сяоюй! Выложимся на тренировке по полной!»"}

@@ -320,7 +320,7 @@
 {"id":"world_spawner:214967408132352","en":"Dark Chest","ru":"Тёмный сундук"}
 {"id":"world_spawner:215006062838016","en":"Silver Treasure Chest Mimic_Sprout Valley1-4Area","ru":"Серебряный сундук с сокровищами, мимик_Долина Ростков1-4зона"}
 {"id":"world_spawner:215010357805312","en":"Silver Treasure Chest Mimic_Sprout Valley5Area","ru":"Серебряный сундук с сокровищами, мимик_Долина Ростков5зона"}
-{"id":"world_spawner:2150125052887296","en":"Elder Zakh","ru":"Старейшина Закх"}
+{"id":"world_spawner:2150125052887296","en":"Zach, Elder of the Wingfolk","ru":"Закх, старейшина крылатых"}
 {"id":"world_spawner:215014652772608","en":"Silver Treasure Chest Mimic_Fleece","ru":"Серебряный сундук с сокровищами, мимик_Флис"}
 {"id":"world_spawner:215177861529856","en":"Silver Treasure Chest","ru":"Серебряный сундук с сокровищами"}
 {"id":"world_spawner:215182156497152","en":"Silver Treasure Chest","ru":"Серебряный сундук с сокровищами"}
@@ -333,8 +333,8 @@
 {"id":"world_spawner:2276345551782144","en":"Suspicious Peddler","ru":"Подозрительный коробейник"}
 {"id":"world_spawner:2276349846749440","en":"Red Scorpion Member","ru":"Член «Красного скорпиона»"}
 {"id":"world_spawner:2362232012800256","en":"Decorative Egg","ru":"Декоративное яйцо"}
-{"id":"world_spawner:2362236307767552","en":"Common Blessed Kibo Egg","ru":"Яйцо кибо обычного благословения"}
-{"id":"world_spawner:2362240602734848","en":"Unique Blessed Kibo Egg","ru":"Яйцо кибо редкого благословения"}
+{"id":"world_spawner:2362236307767552","en":"Common Blessed Egg","ru":"Обычное яйцо благодати"}
+{"id":"world_spawner:2362240602734848","en":"Special Blessed Egg","ru":"Особое яйцо благодати"}
 {"id":"world_spawner:2362244897702144","en":"Common Kibo Egg - Fire","ru":"Яйцо кибо - огонь"}
 {"id":"world_spawner:2362249192669440","en":"Common Kibo Egg - Water","ru":"Яйцо кибо - вода"}
 {"id":"world_spawner:2362253487636736","en":"Common Kibo Egg - Ice","ru":"Яйцо кибо - лёд"}
@@ -944,7 +944,7 @@
 {"id":"world_spawner:301403624964352","en":"Ietta","ru":"Иетта"}
 {"id":"world_spawner:301407919931648","en":"Itai","ru":"Итай"}
 {"id":"world_spawner:301412214898944","en":"Vikki","ru":"Викки"}
-{"id":"world_spawner:301416509866240","en":"Chata","ru":"Чатa"}
+{"id":"world_spawner:301416509866240","en":"Chata","ru":"Чата"}
 {"id":"world_spawner:301420804833536","en":"Balp","ru":"Балп"}
 {"id":"world_spawner:301425099800832","en":"Perna","ru":"Перна"}
 {"id":"world_spawner:301429394768128","en":"Noma","ru":"Нома"}
@@ -1281,7 +1281,7 @@
 {"id":"world_spawner:45827301048576","en":"Weathered Starlight Ore","ru":"Выветренная звёздная руда"}
 {"id":"world_spawner:45831596015872","en":"Weathered Starlight Ore","ru":"Выветренная звёздная руда"}
 {"id":"world_spawner:45835890983168","en":"Weathered Starlight Vein","ru":"Выветренная звёздная жила"}
-{"id":"world_spawner:4599909974272","en":"Hallusion","ru":"Халлюсион"}
+{"id":"world_spawner:4599909974272","en":"Lepidelic","ru":"Лепиделик"}
 {"id":"world_spawner:4642859647232","en":"Chesha Bat","ru":"Чеша-бат"}
 {"id":"world_spawner:4681514352896","en":"Frif","ru":"Фриф"}
 {"id":"world_spawner:468151435520","en":"Duru","ru":"Дуру"}
@@ -1474,10 +1474,10 @@
 {"id":"world_spawner:854698492160","en":"Wolf","ru":"Вольф"}
 {"id":"world_spawner:854719966740736","en":"Sigrid","ru":"Сигрид"}
 {"id":"world_spawner:854724261708032","en":"Cathbelle","ru":"Кэтбелль"}
-{"id":"world_spawner:858993459456","en":"Ral's Finnwolf","ru":"Финнвольф Раль"}
+{"id":"world_spawner:858993459456","en":"Ral's Luporime","ru":"Инееволк Раль"}
 {"id":"world_spawner:859805208019200","en":"Tsumo","ru":"Цумо"}
 {"id":"world_spawner:859809502986496","en":"Wood Petals","ru":"Лесные лепестки"}
-{"id":"world_spawner:863288426752","en":"Fennwolf","ru":"Феннвольф"}
+{"id":"world_spawner:863288426752","en":"Luporime","ru":"Инееволк"}
 {"id":"world_spawner:867583394048","en":"Ur","ru":"Ур"}
 {"id":"world_spawner:871878361344","en":"Tana","ru":"Тана"}
 {"id":"world_spawner:876173328640","en":"Ur","ru":"Ур"}

@@ -13,7 +13,7 @@
 {"id":"system_filtercontent:34359738624","en":"Water","ru":"Вода"}
 {"id":"system_filtercontent:38654705920","en":"Diving","ru":"Погружение"}
 {"id":"system_filtercontent:42949673216","en":"All Stables","ru":"Все стойла"}
-{"id":"system_filtercontent:4294967552","en":"Lv.MAX","ru":"Ур. МАКС"}
+{"id":"system_filtercontent:4294967552","en":"Lv. MAX","ru":"Ур. МАКС"}
 {"id":"system_filtercontent:47244640512","en":"Shiny Only","ru":"Только сияющие"}
 {"id":"system_filtercontent:51539607808","en":"Standard Only","ru":"Только обычные"}
 {"id":"system_filtercontent:55834575104","en":"Locked","ru":"Заблокировано"}
@@ -24,7 +24,7 @@
 {"id":"system_filtercontent:77309411584","en":"Current Stable","ru":"Текущее стойло"}
 {"id":"system_filtercontent:81604378880","en":"All Stables","ru":"Все стойла"}
 {"id":"system_filtercontent:85899346176","en":"Common","ru":"Обычный"}
-{"id":"system_filtercontent:8589934848","en":"Below Lv.MAX","ru":"Ниже Ур. МАКС"}
+{"id":"system_filtercontent:8589934848","en":"Below Lv. MAX","ru":"Ниже Ур. МАКС"}
 {"id":"system_filtercontent:90194313472","en":"Promising","ru":"Перспективный"}
 {"id":"system_filtercontent:94489280768","en":"Gifted","ru":"Одарённый"}
 {"id":"system_filtercontent:98784248064","en":"Exceptional","ru":"Исключительный"}
