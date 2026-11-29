@@ -158,7 +158,7 @@
 {"id":"static:0C30262F","en":"Claim","ru":"Получить"}
 {"id":"static:0C3CFBB4","en":"No eligible friends.","ru":"Нет подходящих друзей."}
 {"id":"static:0C841931","en":"Waterwheel (Built)","ru":"Водяное колесо (построено)"}
-{"id":"static:0CB0D328","en":"jp<color=#76777D>(Friendship reaches </color><color=#FF7E6D>2550</color><color=#76777D>)</color>","ru":"jp<color=#76777D>(дружба достигает </color><color=#FF7E6D>2550</color><color=#76777D>)</color>"}
+{"id":"static:0CB0D328","en":"jp <color=#76777D>(Friendship reaches </color><color=#FF7E6D>2550</color><color=#76777D>)</color>","ru":"jp <color=#76777D>(дружба достигает </color><color=#FF7E6D>2550</color><color=#76777D>)</color>"}
 {"id":"static:0CB1BEF5","en":"Test text","ru":"Тестовый текст"}
 {"id":"static:0CB9C7DD","en":"No Recipes","ru":"Нет рецептов"}
 {"id":"static:0CBA8490","en":"Industry","ru":"Промышленность"}

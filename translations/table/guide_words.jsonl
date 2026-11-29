@@ -125,7 +125,7 @@
 {"id":"guide_words:12896932091397376","en":"Press <actionkey>MainInput/MainJump</actionkey> to <color={highlight}>jump</color>.","ru":"Нажмите <actionkey>MainInput/MainJump</actionkey>, чтобы <color={highlight}>прыгнуть</color>."}
 {"id":"guide_words:12896932091397632","en":"Press <actionkey>MainInput/MainJump</actionkey> to <color={highlight}>jump</color>.","ru":"Нажмите <actionkey>MainInput/MainJump</actionkey>, чтобы <color={highlight}>прыгнуть</color>."}
 {"id":"guide_words:12896936386364416","en":"Press to <color={highlight}>jump</color>","ru":"Нажмите, чтобы <color={highlight}>прыгнуть</color>"}
-{"id":"guide_words:12896936386364672","en":"Tap<color={highlight}>Jump</color>","ru":"Нажмите, чтобы<color={highlight}>прыгнуть</color>"}
+{"id":"guide_words:12896936386364672","en":"Tap <color={highlight}>Jump</color>","ru":"Нажмите, чтобы <color={highlight}>прыгнуть</color>"}
 {"id":"guide_words:12896936386364928","en":"Use <actionkey>MainInput/MainJump</actionkey> to <color={highlight}>Jump</color>","ru":"Используйте <actionkey>MainInput/MainJump</actionkey> для <color={highlight}>прыжка</color>"}
 {"id":"guide_words:12897361588126720","en":"Some skills consume <color={highlight}>Sigils</color> to greatly increase damage.","ru":"Некоторые навыки расходуют <color={highlight}>Печати</color>, чтобы значительно повысить урон."}
 {"id":"guide_words:12897361588126976","en":"Some skills consume <color={highlight}>Sigils</color> to greatly increase damage.","ru":"Некоторые навыки расходуют <color={highlight}>Печати</color>, чтобы значительно повысить урон."}
@@ -596,8 +596,8 @@
 {"id":"guide_words:12924896623461632","en":"Press <color={highlight}>Track Quest</color>","ru":"Нажмите <color={highlight}>Отслеживать задание</color>"}
 {"id":"guide_words:12924896623461888","en":"Press <color={highlight}>Track Quest</color>","ru":"Нажмите <color={highlight}>Отслеживать задание</color>"}
 {"id":"guide_words:12924900918428672","en":"Press <color={highlight}>Go to Quest</color>","ru":"Нажмите <color={highlight}>Перейти к заданию</color>"}
-{"id":"guide_words:12924900918428928","en":"<color={highlight}>Head to Quest</color>Press","ru":"<color={highlight}>К заданию</color>Нажмите"}
-{"id":"guide_words:12924900918429184","en":"<color={highlight}>Head to Quest</color>Press","ru":"<color={highlight}>К заданию</color>Нажмите"}
+{"id":"guide_words:12924900918428928","en":"Press <color={highlight}>Go to Quest</color>","ru":"Нажмите <color={highlight}>Перейти к заданию</color>"}
+{"id":"guide_words:12924900918429184","en":"Press <color={highlight}>Go to Quest</color>","ru":"Нажмите <color={highlight}>Перейти к заданию</color>"}
 {"id":"guide_words:12926137869009920","en":"Press <actionkey>MainInput/MainEvade</actionkey> to <color={highlight}>Evade</color>.","ru":"Нажмите <actionkey>MainInput/MainEvade</actionkey>, чтобы выполнить <color={highlight}>Уклонение</color>."}
 {"id":"guide_words:12926137869010176","en":"Press to <color={highlight}>Evade</color>.","ru":"Нажмите, чтобы выполнить <color={highlight}>Уклонение</color>."}
 {"id":"guide_words:12926137869010432","en":"Press <actionkey>MainInput/MainEvade</actionkey> to <color={highlight}>Evade</color>.","ru":"Нажмите <actionkey>MainInput/MainEvade</actionkey>, чтобы выполнить <color={highlight}>Уклонение</color>."}
@@ -1479,8 +1479,8 @@
 {"id":"guide_words:438090959160320","en":"Use a Kibo with <actionkey>MainInput/MainPetSkill</actionkey> to solve the <color={highlight}>mysterious mechanism</color>.","ru":"Используйте кибо с помощью <actionkey>MainInput/MainPetSkill</actionkey>, чтобы разгадать <color={highlight}>таинственный механизм</color>."}
 {"id":"guide_words:438090959160576","en":"Use a Kibo of the matching attribute to solve the mysterious mechanism.","ru":"Используйте кибо подходящего атрибута, чтобы разгадать таинственный механизм."}
 {"id":"guide_words:438090959160832","en":"Use a Kibo with <actionkey>MainInput/MainPetSkill</actionkey> to solve the <color={highlight}>mysterious mechanism</color>.","ru":"Используйте кибо с помощью <actionkey>MainInput/MainPetSkill</actionkey>, чтобы разгадать <color={highlight}>таинственный механизм</color>."}
-{"id":"guide_words:438103844062208","en":"Use Kibo to<color={highlight}>solve the mysterious mechanism","ru":"Используйте кибо, чтобы<color={highlight}>разгадать таинственный механизм"}
-{"id":"guide_words:438103844062464","en":"Use Kibo to<color={highlight}>solve the mysterious mechanism","ru":"Используйте кибо, чтобы<color={highlight}>разгадать таинственный механизм"}
+{"id":"guide_words:438103844062208","en":"Use Kibo to <color={highlight}>solve the mysterious mechanism","ru":"Используйте кибо, чтобы <color={highlight}>разгадать таинственный механизм"}
+{"id":"guide_words:438103844062464","en":"Use Kibo to <color={highlight}>solve the mysterious mechanism","ru":"Используйте кибо, чтобы <color={highlight}>разгадать таинственный механизм"}
 {"id":"guide_words:438103844062720","en":"Use a Kibo with <actionkey>MainInput/MainPetSkill</actionkey> to solve the <color={highlight}>mysterious mechanism</color>.","ru":"Используйте кибо с помощью <actionkey>MainInput/MainPetSkill</actionkey>, чтобы разгадать <color={highlight}>таинственный механизм</color>."}
 {"id":"guide_words:438949952619520","en":"Press <actionkey>MainInput/MainScanning</actionkey> to use <color={highlight}>Focus</color> and spot gatherables instantly.","ru":"Нажмите <actionkey>MainInput/MainScanning</actionkey>, чтобы применить <color={highlight}>Сосредоточение</color> и сразу находить объекты сбора."}
 {"id":"guide_words:438949952619776","en":"Use <color={highlight}>Focus</color> to spot gatherables instantly.","ru":"Примените <color={highlight}>Сосредоточение</color>, чтобы сразу находить объекты сбора."}

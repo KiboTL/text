@@ -2730,20 +2730,20 @@
 {"id":"common_item:4295358138027008","en":"Stella Card","ru":"Карта звёзд"}
 {"id":"common_item:4295358138030080","en":"Farm - Dazzling Curios","ru":"Ферма — ослепительные диковины"}
 {"id":"common_item:429539679273216","en":"Condensed Primordial Droplet","ru":"Сгущённая первозданная капля"}
-{"id":"common_item:429539679273472","en":"Restores 60 Primordial Tide.\nNote that this item disappears after a certain time.","ru":"Восстанавливает 60 первозданного прилива.\nУчтите, что этот предмет исчезает по истечении определённого времени."}
-{"id":"common_item:429539679273728","en":"A primordial droplet sealed by a special technique. Pure, and therefore fleeting. Use it wisely.","ru":"Первозданная капля, запечатанная особой техникой. Чистая, а потому недолговечная. Используйте её с умом."}
+{"id":"common_item:429539679273472","en":"Restores 60 Primordial Tide.\nThis item disappears when the timer runs out.","ru":"Восстанавливает 60 ед. первозданного прилива.\nПредмет исчезнет, когда истечёт его срок действия."}
+{"id":"common_item:429539679273728","en":"A primordial droplet sealed using a special technique. Its purity makes it fleeting. Use it wisely.","ru":"Первозданная капля, запечатанная особой техникой. Чистая, а потому недолговечная. Используйте её с умом."}
 {"id":"common_item:429539679276032","en":"Primordial Tide","ru":"Первозданный прилив"}
 {"id":"common_item:4295401087697152","en":"Gathering Hall Multiplayer Quest Ticket","ru":"Билет на многопользовательское задание Зала собраний"}
 {"id":"common_item:4295401087697408","en":"Gathering Hall Multiplayer Quest Ticket","ru":"Билет на многопользовательское задание Зала собраний"}
 {"id":"common_item:4295401087697664","en":"Gathering Hall Multiplayer Quest Ticket","ru":"Билет на многопользовательское задание Зала собраний"}
 {"id":"common_item:4295401087699968","en":"Ticket","ru":"Билет"}
 {"id":"common_item:429543974240512","en":"Condensed Primordial Droplet","ru":"Сгущённая первозданная капля"}
-{"id":"common_item:429543974240768","en":"Restores 60 Primordial Tide.\nNote that this item disappears after a certain time.","ru":"Восстанавливает 60 первозданного прилива.\nУчтите, что этот предмет исчезает по истечении определённого времени."}
-{"id":"common_item:429543974241024","en":"A primordial droplet sealed by a special technique. Pure, and therefore fleeting. Use it wisely.","ru":"Первозданная капля, запечатанная особой техникой. Чистая, а потому недолговечная. Используйте её с умом."}
+{"id":"common_item:429543974240768","en":"Restores 60 Primordial Tide.\nThis item disappears when the timer runs out.","ru":"Восстанавливает 60 ед. первозданного прилива.\nПредмет исчезнет, когда истечёт его срок действия."}
+{"id":"common_item:429543974241024","en":"A primordial droplet sealed using a special technique. Its purity makes it fleeting. Use it wisely.","ru":"Первозданная капля, запечатанная особой техникой. Чистая, а потому недолговечная. Используйте её с умом."}
 {"id":"common_item:429543974243328","en":"Primordial Tide","ru":"Первозданный прилив"}
 {"id":"common_item:429548269207808","en":"Condensed Primordial Droplet","ru":"Сгущённая первозданная капля"}
-{"id":"common_item:429548269208064","en":"Restores 60 Primordial Tide.\nNote that this item disappears after a certain time.","ru":"Восстанавливает 60 первозданного прилива.\nУчтите, что этот предмет исчезает по истечении определённого времени."}
-{"id":"common_item:429548269208320","en":"A primordial droplet sealed by a special technique. Pure, and therefore fleeting. Use it wisely.","ru":"Первозданная капля, запечатанная особой техникой. Чистая, а потому недолговечная. Используйте её с умом."}
+{"id":"common_item:429548269208064","en":"Restores 60 Primordial Tide.\nThis item disappears when the timer runs out.","ru":"Восстанавливает 60 ед. первозданного прилива.\nПредмет исчезнет, когда истечёт его срок действия."}
+{"id":"common_item:429548269208320","en":"A primordial droplet sealed using a special technique. Its purity makes it fleeting. Use it wisely.","ru":"Первозданная капля, запечатанная особой техникой. Чистая, а потому недолговечная. Используйте её с умом."}
 {"id":"common_item:429548269210624","en":"Primordial Tide","ru":"Первозданный прилив"}
 {"id":"common_item:429552564175104","en":"Rhythm of Stars: Sprout Valley","ru":"Ритм звёзд: Долина Ростков"}
 {"id":"common_item:429552564175360","en":"A principle for maintaining the balance of Starvein Energy distribution.","ru":"Принцип поддержания баланса распределения энергии звёздного потока."}

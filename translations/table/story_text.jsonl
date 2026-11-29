@@ -7143,7 +7143,7 @@
 {"id":"story_text:189109170979472128","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
 {"id":"story_text:189109170979472384","en":"So after asking around a lot,\nI found out that the place the bond points to...\n\"Juxia Pass\" is right here in Fleece!","ru":"Так вот, после долгих расспросов\nя выяснила, что место, куда ведут узы...\n«Цзюйсяский перевал» находится прямо здесь, во Флисе!"}
 {"id":"story_text:189109175274439424","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
-{"id":"story_text:189109175274439680","en":"But judging from Maple's reaction,\nthe people of Fleece don't seem to know much about Juxia Pass...\nSo I was thinking we could just go to<color=#fed196>Renyang Pass</color>and ask there...","ru":"Но судя по реакции Мейпл,\nжители Флиса не очень-то знают о Цзюйсяском перевале...\nВот я и думаю: может, просто пойти на<color=#fed196>Перевал Жэньян</color>и расспросить там..."}
+{"id":"story_text:189109175274439680","en":"But judging from Maple's reaction,\nthe people of Fleece don't seem to know much about Juxia Pass...\nSo I was thinking we could just go to <color=#fed196>Renyang Pass</color> and ask there...","ru":"Но судя по реакции Мейпл,\nжители Флиса не очень-то знают о Цзюйсяском перевале...\nВот я и думаю: может, просто пойти на <color=#fed196>Перевал Жэньян</color> и расспросить там..."}
 {"id":"story_text:189109179569406720","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:189109179569406976","en":"I see. Then let's go.","ru":"Понятно. Тогда идём."}
 {"id":"story_text:189109183864374016","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
@@ -7186,7 +7186,7 @@
 {"id":"story_text:189110008498094848","en":"Pass Guard","ru":"Стражник заставы"}
 {"id":"story_text:189110008498095104","en":"Juxia Pass, you say... I don't know much about it.\nI hear Juxia Pass was once a rear supply base the Chen Dynasty built to counter the aftermath of the Calamity Tide,\nused for storing and transporting food and for training soldiers.","ru":"Цзюйсяский перевал... О нём я знаю немного.\nГоворят, когда-то Цзюйсяский перевал был тыловой базой снабжения, которую Династия Чэнь построила, чтобы противостоять последствиям Волны бедствий,\nеё использовали для хранения и перевозки продовольствия, а также для подготовки солдат."}
 {"id":"story_text:189110012793062144","en":"Pass Guard","ru":"Стражник заставы"}
-{"id":"story_text:189110012793062400","en":"But roughly Fifty Shuo Ago...\nthe <color=#fed196>calamity of the Calamity Tide</color>suddenly returned, and the front line collapsed under Dire Beast attacks.\nJuxia Pass too was swallowed by the Calamity Tide...","ru":"Но около Пятидесяти шо назад...\nвнезапно <color=#fed196>бедствие Волны бедствий</color>вернулось, и фронт рухнул под ударами лютых зверей.\nЦзюйсяский перевал тоже поглотила Волна бедствий..."}
+{"id":"story_text:189110012793062400","en":"But roughly Fifty Shuo Ago...\nthe <color=#fed196>calamity of the Calamity Tide</color> suddenly returned, and the front line collapsed under Dire Beast attacks.\nJuxia Pass too was swallowed by the Calamity Tide...","ru":"Но около Пятидесяти шо назад...\nвнезапно <color=#fed196>бедствие Волны бедствий</color> вернулось, и фронт рухнул под ударами лютых зверей.\nЦзюйсяский перевал тоже поглотила Волна бедствий..."}
 {"id":"story_text:189110017088029440","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:189110017088029696","en":"(Fifty Shuo Ago? That's...)","ru":"(Пятьдесят шо назад? Это же...)"}
 {"id":"story_text:189110021382996736","en":"Pass Guard","ru":"Стражник заставы"}
@@ -7471,9 +7471,9 @@
 {"id":"story_text:189113538961212160","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:189113538961212416","en":"Three stages...? Is love really that simple?","ru":"Три ступени?.. Разве любовь так проста?"}
 {"id":"story_text:189113543256179456","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
-{"id":"story_text:189113543256179712","en":"Oh, stop it! That's what the books say!\nTwo strangers fated to be together first need a chance to<color=#fed196>meet,</color>\nand after that, they talk again and again and grow closer!","ru":"Ой, перестань! Так написано в книжках!\nДвум незнакомцам, которым суждено быть вместе, сначала нужен повод, <color=#fed196>чтобы познакомиться,</color>\nа потом они много разговаривают и их чувства крепнут!"}
+{"id":"story_text:189113543256179712","en":"Oh, stop it! That's what the books say!\nTwo strangers fated to be together first need a chance to <color=#fed196>meet,</color>\nand after that, they talk again and again and grow closer!","ru":"Ой, перестань! Так написано в книжках!\nДвум незнакомцам, которым суждено быть вместе, сначала нужен повод, <color=#fed196>чтобы познакомиться,</color>\nа потом они много разговаривают и их чувства крепнут!"}
 {"id":"story_text:189113547551146752","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
-{"id":"story_text:189113547551147008","en":"Through all those days spent together, they come to understand each other deeply.\nTwo people who once knew nothing of each other<color=#fed196>grow even closer</color>...","ru":"Через все эти дни, проведённые вместе, они глубоко узнают друг друга.\nДвое, что когда-то совсем не знали друг друга, <color=#fed196>становятся ещё ближе</color>…"}
+{"id":"story_text:189113547551147008","en":"Through all those days spent together, they come to understand each other deeply.\nTwo people who once knew nothing of each other <color=#fed196>grow even closer</color>...","ru":"Через все эти дни, проведённые вместе, они глубоко узнают друг друга.\nДвое, что когда-то совсем не знали друг друга, <color=#fed196>становятся ещё ближе</color>…"}
 {"id":"story_text:189113551846114048","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
 {"id":"story_text:189113551846114304","en":"And then! When the peach blossoms are in full bloom, at the perfect moment of flowers, birds, wind, and moon!\nThe two find themselves in perfect accord, confess their feelings, <color=#fed196>fall in love,</color> and drown in the river of love!","ru":"А потом! Когда персиковые деревья пышно цветут, в самый подходящий миг цветов, птиц, ветра и луны!\nОни проникаются друг другом, открывают свои чувства, <color=#fed196>влюбляются</color> и тонут в реке любви!"}
 {"id":"story_text:189113551846114816","en":"That's a textbook romance.","ru":"Любовь как по учебнику."}
@@ -8322,7 +8322,7 @@
 {"id":"story_text:189127179777344256","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
 {"id":"story_text:189127179777344512","en":"Right? When I went to Juxia Pass, it immediately reminded me of this place.","ru":"Правда? Когда я побывала у Цзюйсяского перевала, то сразу вспомнила это место."}
 {"id":"story_text:189127184072311552","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
-{"id":"story_text:189127184072311808","en":"This place is called<color=#fed196>\"Homesickness Marsh.\"</color>\nIt's said that soldiers who once guarded the frontier would recite poetry here\nand let their thoughts wander to their homeland.","ru":"Это место называется<color=#fed196>«Топь тоски по дому».</color>\nГоворят, воины, что когда-то охраняли границы, читали здесь стихи\nи мыслями устремлялись к родным краям."}
+{"id":"story_text:189127184072311808","en":"This place is called <color=#fed196>\"Homesickness Marsh.\"</color>\nIt's said that soldiers who once guarded the frontier would recite poetry here\nand let their thoughts wander to their homeland.","ru":"Это место называется <color=#fed196>«Топь тоски по дому».</color>\nГоворят, воины, что когда-то охраняли границы, читали здесь стихи\nи мыслями устремлялись к родным краям."}
 {"id":"story_text:189127188367278848","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
 {"id":"story_text:189127188367279104","en":"To mourn the soldiers who fell outside Renyang Pass,\nthe Chen Dynasty borrowed this land from Fleece and planted peach trees from Jinghua Cape.\nSo that the souls of the soldiers could return home.","ru":"Чтобы почтить павших за стенами Перевала Жэньян воинов,\nдинастия Чэнь взяла эту землю у Флиса в аренду и посадила здесь персиковые деревья с мыса Цзинхуа.\nЧтобы души воинов могли вернуться домой."}
 {"id":"story_text:189127192662246144","en":"Tushan Xiaoyu","ru":"Тушань Сяоюй"}
@@ -16447,7 +16447,7 @@
 {"id":"story_text:43176468708066048","en":"Symphoria","ru":"Симфория"}
 {"id":"story_text:43176468708066304","en":"If you understand each one's traits and abilities and raise them well,\nthey'll become good partners and help you with all sorts of things.","ru":"Если понимать особенности и способности каждого и хорошо их растить,\nони станут нашими добрыми партнёрами и помогут во многом."}
 {"id":"story_text:43176473003033344","en":"Symphoria","ru":"Симфория"}
-{"id":"story_text:43176473003033600","en":"The best way to cooperate with Kibo is to use a Stella Card and<color=#fed196>Starlink</color> with them.\nIf you house a Kibo in a Stella Card, you can call on it as an ally anytime.","ru":"Лучший способ сотрудничать с кибо — использовать Карту звёзд и установить<color=#fed196>Звёздную связь</color>.\nЕсли поместить кибо в Карту звёзд, его можно будет в любой момент призвать как союзника."}
+{"id":"story_text:43176473003033600","en":"The best way to cooperate with Kibo is to use a Stella Card and <color=#fed196>Starlink</color> with them.\nIf you house a Kibo in a Stella Card, you can call on it as an ally anytime.","ru":"Лучший способ сотрудничать с кибо — использовать Карту звёзд и установить <color=#fed196>Звёздную связь</color>.\nЕсли поместить кибо в Карту звёзд, его можно будет в любой момент призвать как союзника."}
 {"id":"story_text:43176477298000640","en":"Symphoria","ru":"Симфория"}
 {"id":"story_text:43176477298000896","en":"But you're supposed to spend some time with a Kibo before forming a <ruby=Starlink>Starlink</ruby>...\nYour hearts need to connect before the Stella Card can resonate.","ru":"Но <ruby=звёздная связь>звёздную связь</ruby> обычно устанавливают, уже проведя какое-то время с кибо...\nКарта звёзд откликается, когда вы понимаете друг друга сердцем."}
 {"id":"story_text:43176481592967936","en":"Symphoria","ru":"Симфория"}
@@ -17163,7 +17163,7 @@
 {"id":"story_text:43385732399629056","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:43385732399629312","en":"Thank you, Luruka.","ru":"Спасибо, Лурука."}
 {"id":"story_text:43385736694596352","en":"Terara","ru":"Терара"}
-{"id":"story_text:43385736694596608","en":"For now, just remember this.\nBeyond Karmana there's a place called<color=#fed196>'Shadowblight Cliff.'</color>\nThe village considers it a Forbidden Zone.","ru":"Пока что запомни только это.\nЗа Карманой есть место под названием<color=#fed196>«Утёс Теневой скверны».</color>\nДеревня считает его Запретной зоной."}
+{"id":"story_text:43385736694596608","en":"For now, just remember this.\nBeyond Karmana there's a place called <color=#fed196>'Shadowblight Cliff.'</color>\nThe village considers it a Forbidden Zone.","ru":"Пока что запомни только это.\nЗа Карманой есть место под названием <color=#fed196>«Утёс Теневой скверны».</color>\nДеревня считает его Запретной зоной."}
 {"id":"story_text:43385740989563648","en":"Terara","ru":"Терара"}
 {"id":"story_text:43385740989563904","en":"When I was little, Grandpa used to scare me about it.\nHe'd say, 'Don't go near there — a terrible monster sleeps there!'","ru":"В детстве дедуля часто меня пугал.\nГоворил: «Не подходи туда — там спит ужасное чудовище!»"}
 {"id":"story_text:43385745284530944","en":"Terara","ru":"Терара"}
@@ -28986,11 +28986,11 @@
 {"id":"story_text:43627912720548608","en":"Terara","ru":"Терара"}
 {"id":"story_text:43627912720548864","en":"Yeah! Let's go home!","ru":"Ага! Пошли домой!"}
 {"id":"story_text:43628282087736064","en":"Wolf King Ur","ru":"Король волков Ур"}
-{"id":"story_text:43628282087736320","en":"Wong!","ru":"Вон!"}
+{"id":"story_text:43628282087736320","en":"Woof!","ru":"Гав!"}
 {"id":"story_text:43628286382703360","en":"Lumi","ru":"Луми"}
 {"id":"story_text:43628286382703616","en":"Ur? Where are you going?","ru":"Ур? Куда ты?"}
 {"id":"story_text:43628290677670656","en":"Wolf King Ur","ru":"Король волков Ур"}
-{"id":"story_text:43628290677670912","en":"Wong!","ru":"Вон!"}
+{"id":"story_text:43628290677670912","en":"Woof!","ru":"Гав!"}
 {"id":"story_text:43628711584465664","en":"Evolution Cult Bishop","ru":"Епископ культа эволюции"}
 {"id":"story_text:43628711584465920","en":"Shhh, there there, good boy. Don't move now.","ru":"Ш-ш-ш, хороший мальчик, хороший. Не двигайся."}
 {"id":"story_text:43628715879432960","en":"Ur","ru":"Ур"}
@@ -30708,7 +30708,7 @@
 {"id":"story_text:43809963499324160","en":"Ur","ru":"Ур"}
 {"id":"story_text:43809963499324416","en":"Woof!","ru":"Гав!"}
 {"id":"story_text:43809967794291456","en":"Lumi","ru":"Луми"}
-{"id":"story_text:43809967794291712","en":"Indeed! We're already in<color=#fed196>Fleece</color>now.","ru":"Ага! Мы уже<color=#fed196>во Флисе</color>, между прочим."}
+{"id":"story_text:43809967794291712","en":"Indeed! We're already in <color=#fed196>Fleece</color> now.","ru":"Ага! Мы уже <color=#fed196>во Флисе</color>, между прочим."}
 {"id":"story_text:43809972089258752","en":"Terara","ru":"Терара"}
 {"id":"story_text:43809972089259008","en":"Amazing, Ur!\nThe outside world is so huge!","ru":"Потрясающе, Ур!\nВнешний мир такой огромный!"}
 {"id":"story_text:43809976384226048","en":"Ur","ru":"Ур"}
@@ -30718,7 +30718,7 @@
 {"id":"story_text:43809980679194112","en":"I feel the same way.|I feel the same way.","ru":"Я чувствую то же самое.|Я чувствую то же самое."}
 {"id":"story_text:43809980679194624","en":"I can't wait to start adventuring.","ru":"Поскорее бы отправиться в приключение."}
 {"id":"story_text:43809984974160640","en":"Symphoria","ru":"Симфория"}
-{"id":"story_text:43809984974160896","en":"You can see the Dragon King Era ruins in the distance, right?\nBeneath them lies<color=#fed196>the city of Fleece</color>.\nIf we keep going like this, we should arrive before sunset.","ru":"Видите вдалеке руины эпохи драконьих королей?\nПод ними находится<color=#fed196>город Флис</color>.\nЕсли и дальше так пойдём, мы должны добраться до заката."}
+{"id":"story_text:43809984974160896","en":"You can see the Dragon King Era ruins in the distance, right?\nBeneath them lies <color=#fed196>the city of Fleece</color>.\nIf we keep going like this, we should arrive before sunset.","ru":"Видите вдалеке руины эпохи драконьих королей?\nПод ними находится <color=#fed196>город Флис</color>.\nЕсли и дальше так пойдём, мы должны добраться до заката."}
 {"id":"story_text:43809989269127936","en":"Terara","ru":"Терара"}
 {"id":"story_text:43809989269128192","en":"Oh, by Sozanka's Robe!\nLook! That Kibo flying in the sky! It's bigger than a Spitehorn!","ru":"О, Мантия Содзанки!\nГлянь! Вон то кибо в небе! Оно больше спайтхорна!"}
 {"id":"story_text:43809993564095232","en":"Lumi","ru":"Луми"}
@@ -30726,13 +30726,13 @@
 {"id":"story_text:43809997859062528","en":"Terara","ru":"Терара"}
 {"id":"story_text:43809997859062784","en":"Huh? Oh, so that's what it is...\nThat explains its weird shape.","ru":"А? А, вот оно что...\nВот почему у него такая странная форма."}
 {"id":"story_text:43810002154029824","en":"Symphoria","ru":"Симфория"}
-{"id":"story_text:43810002154030080","en":"<color=#fed196>Airships</color>are vessels made by the human races.\nThey're fast and efficient, so they're used all across the Promilia Continent.","ru":"<color=#fed196>Воздушные корабли</color>— это суда, созданные людьми и другими расами.\nОни быстрые и эффективные, поэтому их используют по всему континенту Промилия."}
+{"id":"story_text:43810002154030080","en":"<color=#fed196>Airships</color> are vessels made by the human races.\nThey're fast and efficient, so they're used all across the Promilia Continent.","ru":"<color=#fed196>Воздушные корабли</color> — это суда, созданные людьми и другими расами.\nОни быстрые и эффективные, поэтому их используют по всему континенту Промилия."}
 {"id":"story_text:43810006448997120","en":"Symphoria","ru":"Симфория"}
 {"id":"story_text:43810006448997376","en":"Fleece lies at the crossroads of three great powers: <color=#fed196>Avalian</color>, <color=#fed196>the Rosia Empire</color>, and <color=#fed196>the Chen Dynasty</color>.\nThat's why more air routes converge here than anywhere else on the continent.","ru":"Флис находится на стыке трёх великих держав: <color=#fed196>Авалиана</color>, <color=#fed196>Империи Розия</color> и <color=#fed196>Династии Чэнь</color>.\nПоэтому здесь сходится больше воздушных путей, чем где-либо ещё на континенте."}
 {"id":"story_text:43810010743964416","en":"Lumi","ru":"Луми"}
-{"id":"story_text:43810010743964672","en":"Most airships run on<color=#fed196>Wind Karma...</color>\nbut the ones carrying<color=#fed196>Magitek Reactors</color>are the root of all evil!","ru":"Большинство воздушных кораблей работают на<color=#fed196>Карме ветра...</color>\nно те, что несут на себе<color=#fed196>Магические реакторы</color>,— корень всех бед!"}
+{"id":"story_text:43810010743964672","en":"Most airships run on <color=#fed196>Wind Karma...</color>\nbut the ones carrying <color=#fed196>Magitek Reactors</color> are the root of all evil!","ru":"Большинство воздушных кораблей работают на <color=#fed196>Карме ветра...</color>\nно те, что несут на себе <color=#fed196>Магические реакторы</color>, — корень всех бед!"}
 {"id":"story_text:43810015038931712","en":"Lumi","ru":"Луми"}
-{"id":"story_text:43810015038931968","en":"Hmph! The only reason airships can fly around like that is because\nFleece sits where the<color=#fed196>Wind Starvein</color>converges!","ru":"Хм! Воздушные корабли могут так летать только потому, что\nФлис стоит там, где сходится<color=#fed196>Звёздная жила ветра</color>!"}
+{"id":"story_text:43810015038931968","en":"Hmph! The only reason airships can fly around like that is because\nFleece sits where the <color=#fed196>Wind Starvein</color> converges!","ru":"Хм! Воздушные корабли могут так летать только потому, что\nФлис стоит там, где сходится <color=#fed196>Звёздная жила ветра</color>!"}
 {"id":"story_text:43810019333899008","en":"Lumi","ru":"Луми"}
 {"id":"story_text:43810019333899264","en":"Unless absolutely necessary—\nno! Under no circumstances will this Great Wind Fairy ever ride one of those things!","ru":"Разве что при крайней необходимости...\nнет! Ни при каких обстоятельствах эта Великая фея ветра не сядет на такую штуку!"}
 {"id":"story_text:43810023628866304","en":"{playerName}","ru":"{playerName}"}
@@ -31204,27 +31204,27 @@
 {"id":"story_text:43814683668382720","en":"Woooo...","ru":"Уууу..."}
 {"id":"story_text:43814687963349760","en":"Heidi","ru":"Хайди"}
 {"id":"story_text:43814687963350016","en":"Kyu! Kyu!","ru":"Кю! Кю!"}
-{"id":"story_text:43814692258317056","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43814692258317056","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43814692258317312","en":"There, there, don't be scared. It's all right now.","ru":"Не бойся, не бойся, всё уже хорошо."}
-{"id":"story_text:43814696553284352","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43814696553284352","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43814696553284608","en":"See? It doesn't hurt, does it? Hehe... good child.","ru":"Видишь? Не больно, правда? Хе-хе... умница."}
-{"id":"story_text:43814700848251648","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43814700848251648","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43814700848251904","en":"Oh my, you all...\nAre you the ones Starlinked with these little ones?","ru":"О, а вы...\nВы те, кто связан Звёздной связью с этими малышами?"}
 {"id":"story_text:43815113165112064","en":"Terara","ru":"Терара"}
-{"id":"story_text:43815113165112320","en":"Oh, by Sozanka's Robe...\n{playerName}, you're the first Furrian I've met outside the valley...","ru":"О, Мантия Содзанки...\n{playerName}, ты первая фуррианка, которую я встретила за пределами долины..."}
+{"id":"story_text:43815113165112320","en":"Oh, by Sozanka's Robe...\n{playerName}, she's the first Furrian I've met outside the valley...","ru":"О, Мантия Содзанки...\n{playerName}, это первая фуррианка, которую я встретила за пределами долины..."}
 {"id":"story_text:43815117460079360","en":"Ur","ru":"Ур"}
 {"id":"story_text:43815117460079616","en":"Woooo...","ru":"Уууу..."}
 {"id":"story_text:43815121755046656","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815121755046912","en":"Ur? Why are you sulking?","ru":"Ур? Чего ты дуешься?"}
-{"id":"story_text:43815126050013952","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815126050013952","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815126050014208","en":"This one must be blaming herself.\nFor being so big and impressive that she scared the Towtow.","ru":"Эта малышка, наверное, винит себя.\nЗа то, что такая большая и внушительная и напугала таутау."}
-{"id":"story_text:43815130344981248","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815130344981248","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815130344981504","en":"But thanks to this white Grifa, the Towtow seems to have calmed down.","ru":"Но благодаря этому белому грифе таутау, похоже, успокоился."}
 {"id":"story_text:43815134639948544","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815134639948800","en":"Ah... umm?","ru":"А-а... эм?"}
-{"id":"story_text:43815138934915840","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815138934915840","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815138934916096","en":"Could it be... that you don't understand the Common Tongue?","ru":"Может быть... ты не понимаешь Общий язык?"}
-{"id":"story_text:43815143229883136","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815143229883136","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815143229883392","en":"“<ruby=Could we speak in the Furrian language?>Dyrjharta mal munu witta?</ruby>”","ru":"«<ruby=Можно поговорить на зверином языке?>Dyrjharta mal munu witta?</ruby>»"}
 {"id":"story_text:43815147524850432","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815147524850688","en":"“<ruby=Yes! I finally understand what you're saying!>Auur witta!</ruby>”","ru":"«<ruby=Да! Наконец-то я тебя понимаю!>Auur witta!</ruby>»"}
@@ -31234,17 +31234,17 @@
 {"id":"story_text:43815156114785280","en":"I don't really understand Beastman Language, but\nMiss Terara looks so happy to meet a fellow Furrian!","ru":"Я не очень понимаю Звериный язык, но\nгоспожа Терара так рада встретить сородича!"}
 {"id":"story_text:43815160409752320","en":"Lily","ru":"Лили"}
 {"id":"story_text:43815160409752576","en":"An unexpected bonus on our Towtow search, huh!","ru":"Неожиданная находка во время поисков таутау, да!"}
-{"id":"story_text:43815164704719616","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815164704719616","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815164704719872","en":"So you were looking for these little ones after all?","ru":"Значит, вы искали этих малышей?"}
 {"id":"story_text:43815168999686912","en":"Lily","ru":"Лили"}
 {"id":"story_text:43815168999687168","en":"Yes! But we're not their owners.","ru":"Да! Но мы не их хозяева."}
 {"id":"story_text:43815173294654208","en":"Lily","ru":"Лили"}
 {"id":"story_text:43815173294654464","en":"Their owner, a peddler, was attacked by the Red Scorpion Gang.\nSo we were looking for the Towtow that ran away in fright instead.","ru":"На их хозяина, торговца, напал Красный Скорпион.\nПоэтому мы искали сбежавших от испуга таутау вместо него."}
-{"id":"story_text:43815177589621504","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815177589621504","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815177589621760","en":"Oh my, so that's what happened.","ru":"Ох, вот оно что."}
-{"id":"story_text:43815181884588800","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815181884588800","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815181884589056","en":"No wonder these little ones were so frightened.\nThey seemed jumpy around the other Kibo too.","ru":"Неудивительно, что эти малыши так напуганы.\nОни и с другими кибо вели себя настороженно."}
-{"id":"story_text:43815186179556096","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815186179556096","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815186179556352","en":"I gave them some fruit to calm them down earlier.\nAfter a night's rest, they should be back to normal.","ru":"Я уже дала им фрукты, чтобы успокоить.\nПосле ночного отдыха они должны прийти в себя."}
 {"id":"story_text:43815190474523392","en":"Lily","ru":"Лили"}
 {"id":"story_text:43815190474523648","en":"Great! Thank you!","ru":"Здорово! Спасибо!"}
@@ -31252,13 +31252,13 @@
 {"id":"story_text:43815194769490944","en":"The bag... the bag...","ru":"Сумка... сумка..."}
 {"id":"story_text:43815199064457984","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815199064458240","en":"Oh, here it is! Thank goodness...\nThe food is still there too. And Luruka's Medicine!","ru":"О, нашла! Слава богу...\nИ еда на месте. И Лекарство Луруки!"}
-{"id":"story_text:43815203359425280","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815203359425280","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815203359425536","en":"I'm sorry if I'm mistaken... but that medicine's color looks rather ominous.\nIs it really not dangerous?","ru":"Простите, если ошибаюсь... но у этого лекарства такой зловещий цвет.\nОно точно не опасное?"}
 {"id":"story_text:43815207654392576","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815207654392832","en":"Dangerous? This stuff?\nIt's called <shake>\"Heart-Pounding Word Spirit Elixir\"!</shake>","ru":"Опасное? Это-то?\nОно называется <shake>«Эликсир волнующих духов-слов»!</shake>"}
 {"id":"story_text:43815211949359872","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815211949360128","en":"If you drink it, you'll understand languages other than Beastman Language!\nIt's an amazing medicine!","ru":"Если его выпить, начнёшь понимать языки, кроме Звериного!\nЭто удивительное лекарство!"}
-{"id":"story_text:43815216244327168","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815216244327168","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815216244327424","en":"It's that amazing!?","ru":"Оно настолько удивительное!?"}
 {"id":"story_text:43815220539294464","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815220539294720","en":"Um... back then,\nhow did you say you drank it?","ru":"Эм... а тогда,\nкак ты говорила, его надо пить?"}
@@ -31288,45 +31288,45 @@
 {"id":"story_text:43815267783934976","en":"Ah! I can see Luruka! Is this a hallucination!?","ru":"Ах! Я вижу Луруку! Это что, галлюцинация!?"}
 {"id":"story_text:43815272078902016","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815272078902272","en":"Anyway! I'm gonna test if I can understand now!","ru":"В общем! Сейчас проверю, понимаю ли я теперь!"}
-{"id":"story_text:43815276373869312","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815276373869312","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815276373869568","en":"\"Towtow\"","ru":"«Таутау»"}
 {"id":"story_text:43815280668836608","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815280668836864","en":"“<ruby=Gramps's Head!>Formadyor kollor!</ruby>”","ru":"«<ruby=Дедулина голова!>Formadyor kollor!</ruby>»"}
-{"id":"story_text:43815284963803904","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815284963803904","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815284963804160","en":"\"Pepe Candy\"","ru":"«Конфета „Пепе“»"}
 {"id":"story_text:43815289258771200","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815289258771456","en":"“<ruby=Chishiki Duru!>Fraubarg doro!</ruby>”","ru":"«<ruby=Тисики Дуру!>Fraubarg doro!</ruby>»"}
-{"id":"story_text:43815293553738496","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815293553738496","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815293553738752","en":"\"Welcome to Fleece\"","ru":"«Добро пожаловать во Флис»"}
 {"id":"story_text:43815297848705792","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815297848706048","en":"“<ruby=Ur's Wonderful Adventure!>Heaulagr sekkardryg i Ur!</ruby>”","ru":"«<ruby=Удивительное приключение Ура!>Heaulagr sekkardryg i Ur!</ruby>»"}
-{"id":"story_text:43815302143673088","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815302143673088","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815302143673344","en":"……","ru":"……"}
-{"id":"story_text:43815306438640384","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815306438640384","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815306438640640","en":"Seems it's no good at all.","ru":"Похоже, совсем не работает."}
 {"id":"story_text:43815310733607680","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815310733607936","en":"Why not?!","ru":"Да почему же!?"}
 {"id":"story_text:43815315028574976","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815315028575232","en":"Why doesn't it work!?\nMaybe I didn't drink enough... Then I'll just have a little more—","ru":"Почему не действует!?\nМожет, я мало выпила... Тогда ещё немного—"}
-{"id":"story_text:43815319323542272","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815319323542272","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815319323542528","en":"Wait a moment! You shouldn't drink any more of that suspicious medicine!\nWe don't even know which black market it came from...","ru":"Подожди! Не пей больше это подозрительное лекарство!\nМы даже не знаем, на каком чёрном рынке его купили..."}
-{"id":"story_text:43815323618509568","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815323618509568","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815323618509824","en":"Listen, there are occasionally ill-intentioned peddlers in Fleece!\nThe kind who sell dangerous things for profit.","ru":"Знаешь, во Флисе иногда встречаются злонамеренные торговцы!\nТакие, что ради наживы продают опасные вещи."}
-{"id":"story_text:43815327913476864","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815327913476864","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815327913477120","en":"Especially medicines and food.\nI've seen so many people fall ill after eating something strange!","ru":"Особенно лекарства и еду.\nЯ видела столько людей, которым стало плохо, после того как они съели что-то странное!"}
 {"id":"story_text:43815332208444160","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815332208444416","en":"You're wrong! This isn't a suspicious medicine!","ru":"Ты ошибаешься! Это не подозрительное лекарство!"}
 {"id":"story_text:43815336503411456","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815336503411712","en":"My precious little sister made it with all her heart,\nto help her clumsy big sister on her journey...","ru":"Моя дорогая младшая сестра сделала его от всего сердца,\nчтобы помочь своей неуклюжей старшей сестре в путешествии..."}
-{"id":"story_text:43815340798378752","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815340798378752","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815340798379008","en":"O-oh my... I'm sorry...\nI didn't know there was such a story behind it...","ru":"О-ох... прости...\nЯ не знала, что за этим стоит такая история..."}
 {"id":"story_text:43815345093346048","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815345093346304","en":"No, it's fine, it's fine. You were just worried about my health, right!","ru":"Да нет, всё нормально, нормально. Ты же волновалась о моём здоровье, верно!"}
-{"id":"story_text:43815349388313344","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815349388313344","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815349388313600","en":"Yes... I work at a sanatorium, so\nI just can't help it—occupational habit...","ru":"Да... я работаю в санатории, поэтому\nэто просто профессиональная привычка..."}
-{"id":"story_text:43815353683280640","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815353683280640","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815353683280896","en":"I'm sorry for misunderstanding.\nThe sanatorium where I work is in Fleece.\nIf you have time, please come visit sometime?","ru":"Извини за недоразумение.\nСанаторий, где я работаю, находится во Флисе.\nЕсли будет время, заходите как-нибудь?"}
-{"id":"story_text:43815357978247936","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815357978247936","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815357978248192","en":"It's already late.\nPlease take these little ones home quickly.","ru":"Уже поздно.\nСкорее отведите этих малышей домой."}
 {"id":"story_text:43815362273215232","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815362273215488","en":"Right!","ru":"Хорошо!"}
@@ -31339,11 +31339,11 @@
 {"id":"story_text:43815379453084672","en":"Maybe it's scared to follow because we're not its owner.","ru":"Может, он боится идти за нами, потому что мы не его хозяин."}
 {"id":"story_text:43815383748051712","en":"Terara","ru":"Терара"}
 {"id":"story_text:43815383748051968","en":"Hmm, that's a problem...","ru":"Хм, вот беда..."}
-{"id":"story_text:43815388043019008","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815388043019008","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815388043019264","en":"Is that peddler far away?","ru":"А этот торговец далеко?"}
 {"id":"story_text:43815392337986304","en":"Lily","ru":"Лили"}
 {"id":"story_text:43815392337986560","en":"No, he's waiting past this wheat field,\n along the road to Fleece.","ru":"Нет, он ждёт за этим пшеничным полем,\n на дороге к Флису."}
-{"id":"story_text:43815396632953600","en":"Fleece Furrian","ru":"Фуррианец из Флиса"}
+{"id":"story_text:43815396632953600","en":"Fleece Furrian","ru":"Фуррианка из Флиса"}
 {"id":"story_text:43815396632953856","en":"Then I'll take these little ones to him.\n I happen to know a shortcut.","ru":"Тогда я провожу этих малышей к нему.\n Я как раз знаю короткую дорогу."}
 {"id":"story_text:43815400927920896","en":"Lily","ru":"Лили"}
 {"id":"story_text:43815400927921152","en":"Really!? Thank you!","ru":"Правда!? Спасибо!"}
@@ -32701,7 +32701,7 @@
 {"id":"story_text:43825605770216192","en":"Komugi","ru":"Комуги"}
 {"id":"story_text:43825605770216448","en":"Yeah, thank you.\nAny more refusals and it'd be rude of me.","ru":"Да, спасибо.\nЕсли я и дальше буду отказываться, это будет уже невежливо."}
 {"id":"story_text:43825610065183488","en":"Komugi","ru":"Комуги"}
-{"id":"story_text:43825610065183744","en":"Sheriff Shiroro, please show these people to<color=#fed196>Lampblack</color>.","ru":"Шериф Сироро, проводите этих людей в<color=#fed196>Лампблэк</color>."}
+{"id":"story_text:43825610065183744","en":"Sheriff Shiroro, please show these people to <color=#fed196>Lampblack</color>.","ru":"Шериф Сироро, проводите этих людей в <color=#fed196>Лампблэк</color>."}
 {"id":"story_text:43825614360150784","en":"Komugi","ru":"Комуги"}
 {"id":"story_text:43825614360151040","en":"I'll go notify the Adventurers' Guild and the Sanatorium.\nI'll arrange for rescue help as fast as I can.","ru":"Я сообщу в Гильдию искателей приключений и в Санаторий.\nИ попрошу, чтобы помощь прислали как можно скорее."}
 {"id":"story_text:43825618655118080","en":"Shiroro","ru":"Сироро"}
@@ -33100,7 +33100,7 @@
 {"id":"story_text:43831120508224256","en":"Lily","ru":"Лили"}
 {"id":"story_text:43831120508224512","en":"Relations between the Chen Dynasty and the Rosia Empire are a bit delicate.\nSo I made a point of studying up on it.","ru":"Отношения между династией Чэнь и Империей Розия довольно деликатные.\nПоэтому я специально её изучала."}
 {"id":"story_text:43831124803191552","en":"Lily","ru":"Лили"}
-{"id":"story_text:43831124803191808","en":"Long ago, a war broke out between Chen Dynasty and <color=#fed196>Ancient Everden Land</color>—\nwhich was the predecessor of the Rosia Empire...\n","ru":"Давным-давно между династией Чэнь и <color=#fed196>Древней землёй Эверден</color>—\nпредшественницей Империи Розия...\n разразилась война."}
+{"id":"story_text:43831124803191808","en":"Long ago, a war broke out between Chen Dynasty and <color=#fed196>Ancient Everden Land</color>—\nwhich was the predecessor of the Rosia Empire...\n","ru":"Давным-давно между династией Чэнь и <color=#fed196>Древней землёй Эверден</color> —\nпредшественницей Империи Розия...\n разразилась война."}
 {"id":"story_text:43831129098158848","en":"Lily","ru":"Лили"}
 {"id":"story_text:43831129098159104","en":"Fleece was the battlefield back then.\nAfter the war ended, the Chen Dynasty signed a peace treaty with Ancient Everden Land, and…","ru":"Флис в то время стал полем битвы.\nПосле окончания войны династия Чэнь заключила мирный договор с Древней землёй Эверден, и…"}
 {"id":"story_text:43831133393126144","en":"Lily","ru":"Лили"}
@@ -35105,7 +35105,7 @@
 {"id":"story_text:43853802230514432","en":"Komugi","ru":"Комуги"}
 {"id":"story_text:43853802230514688","en":"Ahaha... they're just joking, yeah!","ru":"Ахаха... они просто шутят, да!"}
 {"id":"story_text:43854197367505664","en":"Navigator Reina","ru":"Штурман Рейна"}
-{"id":"story_text:43854197367505920","en":"Welcome aboard<color=#fed196>the Barny.</color>\nI'm Reina, the navigator of this vessel.","ru":"Добро пожаловать на борт<color=#fed196>«Барни».</color>\nЯ Рейна, штурман этого корабля."}
+{"id":"story_text:43854197367505920","en":"Welcome aboard <color=#fed196>the Barny.</color>\nI'm Reina, the navigator of this vessel.","ru":"Добро пожаловать на борт <color=#fed196>«Барни».</color>\nЯ Рейна, штурман этого корабля."}
 {"id":"story_text:43854201662472960","en":"Komugi","ru":"Комуги"}
 {"id":"story_text:43854201662473216","en":"Ms. Reina, I'm here on my grandmother's behalf today.\nWould you let me check the airship's security?","ru":"Госпожа Рейна, сегодня я пришла по поручению бабушки.\nМожно мне проверить безопасность воздушного корабля?"}
 {"id":"story_text:43854205957440256","en":"Navigator Reina","ru":"Штурман Рейна"}
@@ -35277,7 +35277,7 @@
 {"id":"story_text:43855588936909568","en":"Minamoto Chiyo","ru":"Минамото Тиё"}
 {"id":"story_text:43855588936909824","en":"About 10 million Yuni, I believe.","ru":"Около 10 миллионов юни, я полагаю."}
 {"id":"story_text:43855593231876864","en":"Lumi","ru":"Луми"}
-{"id":"story_text:43855593231877120","en":"Wha—<size=40>10 million</size>?! That's way too expensive!","ru":"Что—<size=40>10 миллионов</size>?! Это же слишком дорого!"}
+{"id":"story_text:43855593231877120","en":"Wha—<size=40>10 million</size>?! That's way too expensive!","ru":"Что — <size=40>10 миллионов</size>?! Это же слишком дорого!"}
 {"id":"story_text:43855597526844160","en":"Komugi","ru":"Комуги"}
 {"id":"story_text:43855597526844416","en":"Could it be you're after something up for auction?","ru":"Может быть, вы хотите заполучить что-то выставленное на аукцион?"}
 {"id":"story_text:43855601821811456","en":"Minamoto Chiyo","ru":"Минамото Тиё"}
@@ -36007,7 +36007,7 @@
 {"id":"story_text:43862856021574400","en":"Morwyn","ru":"Морвин"}
 {"id":"story_text:43862856021574656","en":"Was that stuff you used on Loire just now something you made?","ru":"То, чем ты только что пользовался(ась) для Луар, — ты сам(а) это сделал(а)?"}
 {"id":"story_text:43862860316541696","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:43862860316541952","en":"Yeah. This is<color=#fed196>Loble Aroma Shampoo</color>.\nI made it from the Loble nectar we gathered earlier.\nWash with it, and the scent lingers longer.|Yeah. This is<color=#fed196>Loble Aroma Shampoo</color>.\nI made it from the Loble nectar we gathered earlier.\nWash with it, and the scent lingers longer.","ru":"Ага. Это<color=#fed196>шампунь с ароматом лобля</color>.\nЯ приготовил его из нектара лобля, собранного ранее.\nЕсли мыться с ним, аромат держится дольше.|Ага. Это<color=#fed196>шампунь с ароматом лобля</color>.\nЯ приготовила его из нектара лобля, собранного ранее.\nЕсли мыться с ним, аромат держится дольше."}
+{"id":"story_text:43862860316541952","en":"Yeah. This is <color=#fed196>Loble Aroma Shampoo</color>.\nI made it from the Loble nectar we gathered earlier.\nWash with it, and the scent lingers longer.|Yeah. This is <color=#fed196>Loble Aroma Shampoo</color>.\nI made it from the Loble nectar we gathered earlier.\nWash with it, and the scent lingers longer.","ru":"Ага. Это <color=#fed196>шампунь с ароматом лобля</color>.\nЯ приготовил его из нектара лобля, собранного ранее.\nЕсли мыться с ним, аромат держится дольше.|Ага. Это <color=#fed196>шампунь с ароматом лобля</color>.\nЯ приготовила его из нектара лобля, собранного ранее.\nЕсли мыться с ним, аромат держится дольше."}
 {"id":"story_text:43862864611508992","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:43862864611509248","en":"Now Loire will always be wrapped in the scent of Loble.","ru":"Теперь Луар всегда будет окутан ароматом лобля."}
 {"id":"story_text:43862868906476288","en":"Shalle","ru":"Шалль"}
@@ -36337,7 +36337,7 @@
 {"id":"story_text:43866700017304320","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:43866700017304576","en":"Is that... the Kibo statue from the plaza?","ru":"Это... статуя кибо с площади?"}
 {"id":"story_text:43866704312271616","en":"Morwyn","ru":"Морвин"}
-{"id":"story_text:43866704312271872","en":"That is Amalthea... Fleece's<color=#fed196>Grace Dew</color>.","ru":"Это Амальтея... <color=#fed196>Роса благодати</color> Флиса."}
+{"id":"story_text:43866704312271872","en":"That is Amalthea... Fleece's <color=#fed196>Grace Dew</color>.","ru":"Это Амальтея... <color=#fed196>Роса благодати</color> Флиса."}
 {"id":"story_text:43866708607238912","en":"Komugi","ru":"Комуги"}
 {"id":"story_text:43866708607239168","en":"Amalthea! Will you help us?","ru":"Амальтея! Ты нам поможешь?"}
 {"id":"story_text:43866712902206208","en":"Amalthea","ru":"Амальтея"}
@@ -36860,7 +36860,7 @@
 {"id":"story_text:43871377236689664","en":"Minamoto Chiyo","ru":"Минамото Тиё"}
 {"id":"story_text:43871377236689920","en":"There's some scorched paper here.","ru":"Здесь есть обгоревшая бумага."}
 {"id":"story_text:43871381531656960","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:43871381531657216","en":"This is... <color=#fed196>the airship's cargo declaration</color>form.","ru":"Это... <color=#fed196>декларация груза воздушного корабля</color>."}
+{"id":"story_text:43871381531657216","en":"This is... <color=#fed196>the airship's cargo declaration</color> form.","ru":"Это... <color=#fed196>декларация груза воздушного корабля</color>."}
 {"id":"story_text:43871385826624256","en":"Lumi","ru":"Луми"}
 {"id":"story_text:43871385826624512","en":"A declaration? Komugi should have seen it before departure, right?","ru":"Декларация? Комуги ведь видела её перед отплытием, верно?"}
 {"id":"story_text:43871390121591552","en":"{playerName}","ru":"{playerName}"}
@@ -36868,7 +36868,7 @@
 {"id":"story_text:43871806733419264","en":"Lumi","ru":"Луми"}
 {"id":"story_text:43871806733419520","en":"The marks from the airship crash are still clearly here.\nThe impact must have been tremendous.","ru":"Следы от крушения воздушного корабля всё ещё отчётливо видны.\nУдар, должно быть, был огромной силы."}
 {"id":"story_text:43871811028386560","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:43871811028386816","en":"But these skid marks look strange...\nThe airship should have departed from Fleece, yet<color=#fed196>they're pointing the opposite way</color>.","ru":"Но эти следы скольжения выглядят странно...\nВоздушный корабль ведь должен был вылететь из Флиса, но<color=#fed196>они направлены в обратную сторону</color>."}
+{"id":"story_text:43871811028386816","en":"But these skid marks look strange...\nThe airship should have departed from Fleece, yet <color=#fed196>they're pointing the opposite way</color>.","ru":"Но эти следы скольжения выглядят странно...\nВоздушный корабль ведь должен был вылететь из Флиса, но <color=#fed196>они направлены в обратную сторону</color>."}
 {"id":"story_text:43871815323353856","en":"Ruby","ru":"Руби"}
 {"id":"story_text:43871815323354112","en":"Mmm~? Now that you mention it, you're right...","ru":"Ммм~? Если так подумать, ты прав..."}
 {"id":"story_text:43871819618321152","en":"Lumi","ru":"Луми"}
