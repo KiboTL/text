@@ -38,7 +38,7 @@
 {"id":"world_spawner:116127325749504","en":"Mirror Iron Ore","ru":"Зеркальная железная руда"}
 {"id":"world_spawner:116131620716800","en":"Pocket Watch","ru":"Карманные часы"}
 {"id":"world_spawner:116445153329408","en":"Lifo","ru":"Лифо"}
-{"id":"world_spawner:116449448296704","en":"Momo","ru":"Момо"}
+{"id":"world_spawner:116449448296704","en":"Moomo","ru":"Моомо"}
 {"id":"world_spawner:116453743264000","en":"Bilibird","ru":"Билибёрд"}
 {"id":"world_spawner:116488103002368","en":"Minerals","ru":"Минералы"}
 {"id":"world_spawner:116500987904256","en":"Feeding Ground","ru":"Место кормления"}
@@ -233,7 +233,7 @@
 {"id":"world_spawner:172902498435328","en":"Rich Peach","ru":"Сочный персик"}
 {"id":"world_spawner:172906793402624","en":"Buried Cabbeco","ru":"Каббеко в земле"}
 {"id":"world_spawner:172911088369920","en":"Lifo","ru":"Лифо"}
-{"id":"world_spawner:172915383337216","en":"Momo","ru":"Момо"}
+{"id":"world_spawner:172915383337216","en":"Moomo","ru":"Моомо"}
 {"id":"world_spawner:172919678304512","en":"Bilibird","ru":"Билибёрд"}
 {"id":"world_spawner:172923973271808","en":"Fence","ru":"Забор"}
 {"id":"world_spawner:172928268239104","en":"Fence","ru":"Забор"}
@@ -246,7 +246,7 @@
 {"id":"world_spawner:172958333010176","en":"Rock","ru":"Камень"}
 {"id":"world_spawner:172962627977472","en":"Rock","ru":"Камень"}
 {"id":"world_spawner:172966922944768","en":"apple","ru":"яблоко"}
-{"id":"world_spawner:172971217912064","en":"Momo's Apple","ru":"Яблоко Момо"}
+{"id":"world_spawner:172971217912064","en":"Moomo's Apple","ru":"Яблоко Моомо"}
 {"id":"world_spawner:173134426669312","en":"Tent","ru":"Палатка"}
 {"id":"world_spawner:173164491440384","en":"Penny","ru":"Пенни"}
 {"id":"world_spawner:173203146146048","en":"Schnelf","ru":"Шнельф"}
@@ -382,7 +382,7 @@
 {"id":"world_spawner:2367008016433408","en":"Common Kibo Egg - Hawkul","ru":"Яйцо кибо - Хоукл"}
 {"id":"world_spawner:2367012311400704","en":"Common Kibo Egg - Mellowmie","ru":"Яйцо кибо - Меллоуми"}
 {"id":"world_spawner:2367016606368000","en":"Common Kibo Egg - Fifi","ru":"Яйцо кибо - Фифи"}
-{"id":"world_spawner:2367020901335296","en":"Common Kibo Egg - Flame","ru":"Яйцо кибо - Флам"}
+{"id":"world_spawner:2367020901335296","en":"Common Kibo Egg - Flamme","ru":"Яйцо кибо - Флам"}
 {"id":"world_spawner:2367025196302592","en":"Common Kibo Egg - Grago","ru":"Яйцо кибо - Граго"}
 {"id":"world_spawner:2367029491269888","en":"Common Kibo Egg - Salamand","ru":"Яйцо кибо: Саламанд"}
 {"id":"world_spawner:2367033786237184","en":"Common Kibo Egg - Sandy","ru":"Яйцо кибо: Сэнди"}
@@ -757,7 +757,7 @@
 {"id":"world_spawner:3007718352748800","en":"Ernesto","ru":"Эрнесто"}
 {"id":"world_spawner:3007722647716096","en":"Ryld","ru":"Райлд"}
 {"id":"world_spawner:300772264771840","en":"Volo","ru":"Воло"}
-{"id":"world_spawner:300776559739136","en":"Shalle","ru":"Шалль"}
+{"id":"world_spawner:300776559739136","en":"Shaaru","ru":"Шаару"}
 {"id":"world_spawner:30077655974144","en":"Mephon","ru":"Мефон"}
 {"id":"world_spawner:300780854706432","en":"Migron","ru":"Мигрон"}
 {"id":"world_spawner:300785149673728","en":"Buka","ru":"Бука"}
@@ -1414,8 +1414,8 @@
 {"id":"world_spawner:5115306049792","en":"Mystelf","ru":"Мистельф"}
 {"id":"world_spawner:515396075776","en":"Haacha","ru":"Хаача"}
 {"id":"world_spawner:519691043072","en":"Haacha","ru":"Хаача"}
-{"id":"world_spawner:5454608466176","en":"Flame","ru":"Флам"}
-{"id":"world_spawner:5458903433472","en":"Momo's Flame","ru":"Флам Момо"}
+{"id":"world_spawner:5454608466176","en":"Flamme","ru":"Флам"}
+{"id":"world_spawner:5458903433472","en":"Momo's Flamme","ru":"Флам Момо"}
 {"id":"world_spawner:554050781440","en":"Gayak","ru":"Гаяк"}
 {"id":"world_spawner:558345748736","en":"Gayak","ru":"Гаяк"}
 {"id":"world_spawner:562640716032","en":"Gadori","ru":"Гадори"}
@@ -1437,7 +1437,7 @@
 {"id":"world_spawner:691489734912","en":"Rainel","ru":"Райнел"}
 {"id":"world_spawner:7301444403456","en":"Lifo","ru":"Лифо"}
 {"id":"world_spawner:7305739370752","en":"Lifo","ru":"Лифо"}
-{"id":"world_spawner:7344394076416","en":"Momo","ru":"Момо"}
+{"id":"world_spawner:7344394076416","en":"Moomo","ru":"Моомо"}
 {"id":"world_spawner:734439407872","en":"Tidalest","ru":"Тидалест"}
 {"id":"world_spawner:734615501275392","en":"Book","ru":"Книга"}
 {"id":"world_spawner:734619796242688","en":"Book","ru":"Книга"}

@@ -241,11 +241,11 @@
 {"id":"game_events_cul_assistlevel:377957123328","en":"Leoburnd Lv. Max","ru":"Леобёрнд Ур. макс."}
 {"id":"game_events_cul_assistlevel:377957123584","en":"Inspired by Xiaoyu, Melalied grew into Leoburnd Lv. Max!","ru":"Вдохновлённый Сяоюй, Мелэлид вырос до Леобёрнда Ур. макс.!"}
 {"id":"game_events_cul_assistlevel:377957124864","en":"Training Effect 9%increased\nEach training session grants an additional 2 Courage points.","ru":"Эффект тренировки 9%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Смелости»."}
-{"id":"game_events_cul_assistlevel:382252090624","en":"Momo","ru":"Момо"}
-{"id":"game_events_cul_assistlevel:382252090880","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Momo!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Момо!"}
+{"id":"game_events_cul_assistlevel:382252090624","en":"Moomo","ru":"Моомо"}
+{"id":"game_events_cul_assistlevel:382252090880","en":"Through hard work, Xiaoyu formed a bond with a new Kibo, Moomo!","ru":"Благодаря упорному труду Сяоюй заключила узы с новым кибо — Моомо!"}
 {"id":"game_events_cul_assistlevel:382252092160","en":"Training Effect 3%increased\nEach training session grants an additional 1 Mana points.","ru":"Эффект тренировки 3%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Маны»."}
 {"id":"game_events_cul_assistlevel:386547057920","en":"Flaimo","ru":"Флаймо"}
-{"id":"game_events_cul_assistlevel:386547058176","en":"Inspired by Xiaoyu, Momo grew into Flaimo!","ru":"Вдохновлённый Сяоюй, Момо вырос до Флаймо!"}
+{"id":"game_events_cul_assistlevel:386547058176","en":"Inspired by Xiaoyu, Moomo grew into Flaimo!","ru":"Вдохновлённый Сяоюй, Моомо вырос до Флаймо!"}
 {"id":"game_events_cul_assistlevel:386547059456","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны»."}
 {"id":"game_events_cul_assistlevel:38654706944","en":"Terara","ru":"Терара"}
 {"id":"game_events_cul_assistlevel:38654707200","en":"\"That's us all right! Let's keep charging ahead!\"","ru":"«Вот это по-нашему! Так и рвёмся вперёд!»"}
@@ -835,11 +835,11 @@
 {"id":"game_events_cul_assistlevel:51539609088","en":"\"Without realizing it, Xiaoyu and I have become quite in sync. Let's keep working together like this!\"","ru":"«Незаметно мы с Сяоюй стали отлично понимать друг друга. Давайте и дальше стараться вместе!»"}
 {"id":"game_events_cul_assistlevel:51539609344","en":"\"I'll do my best training together with Xiaoyu!\"","ru":"«На этой тренировке я буду стараться вместе с Сяоюй!»"}
 {"id":"game_events_cul_assistlevel:51539610368","en":"Training effect increased by 13%.\nBond Support trigger rate increased by 20%.\nBond Support training effect increased by 20%.\nEach training session grants an additional 1 Insight.","ru":"Эффект тренировки повышен на 13%.\nШанс срабатывания поддержки связи повышен на 20%.\nЭффект тренировки от поддержки связи повышен на 20%.\nЗа каждую тренировку дополнительно начисляется 1 ед. проницательности."}
-{"id":"game_events_cul_assistlevel:519691044096","en":"Radiant Momo","ru":"Сияющее Момо"}
-{"id":"game_events_cul_assistlevel:519691044352","en":"Through sheer effort, Xiaoyu formed a bond with a new Kibo: the Radiant Momo!","ru":"Благодаря упорным стараниям Сяоюй заключила узы с новым кибо — сияющим Момо!"}
+{"id":"game_events_cul_assistlevel:519691044096","en":"Radiant Moomo","ru":"Сияющее Моомо"}
+{"id":"game_events_cul_assistlevel:519691044352","en":"Through sheer effort, Xiaoyu formed a bond with a new Kibo: the Radiant Moomo!","ru":"Благодаря упорным стараниям Сяоюй заключила узы с новым кибо — сияющим Моомо!"}
 {"id":"game_events_cul_assistlevel:519691045632","en":"Training Effect 3%increased\nEach training session grants an additional 1 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 3%повышен\nЗа каждую тренировку дополнительно начисляется 1 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:523986011392","en":"Radiant Flaimo","ru":"Сияющий Флаймо"}
-{"id":"game_events_cul_assistlevel:523986011648","en":"Inspired by Xiaoyu, the Radiant Momo grew into the Radiant Flaimo!","ru":"Вдохновлённое Сяоюй, сияющее Момо выросло до сияющего Флаймо!"}
+{"id":"game_events_cul_assistlevel:523986011648","en":"Inspired by Xiaoyu, the Radiant Moomo grew into the Radiant Flaimo!","ru":"Вдохновлённое Сяоюй, сияющее Моомо выросло до сияющего Флаймо!"}
 {"id":"game_events_cul_assistlevel:523986012928","en":"Training Effect 6%increased\nEach training session grants an additional 2 Mana points.\nIncreases the chance of receiving help with training.","ru":"Эффект тренировки 6%повышен\nЗа каждую тренировку дополнительно начисляется 2 очк. «Маны».\nПовышает вероятность помощи с тренировкой."}
 {"id":"game_events_cul_assistlevel:528280978688","en":"Radiant Taurik Lv. Max","ru":"Сияющий Таурик Ур. макс."}
 {"id":"game_events_cul_assistlevel:528280978944","en":"Inspired by Xiaoyu, the Radiant Flaimo grew into the Radiant Taurik Lv. Max!","ru":"Вдохновлённый Сяоюй, сияющий Флаймо вырос до сияющего Таурика Ур. макс.!"}

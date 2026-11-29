@@ -281,7 +281,7 @@
 {"id":"goods:4767417993528064","en":"A guidebook written by an unknown hand. Everything there is to know about Star Links is recorded within.","ru":"Руководство, написанное чьей-то рукой. В нём записано всё, что касается Звёздной связи."}
 {"id":"goods:4767417993533440","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
 {"id":"goods:4767422288495104","en":"Danhalei's Travelogue","ru":"Путевые записки Данхалея"}
-{"id":"goods:4767422288495360","en":"An adventure record written by the adventurer Danhalei. Published a hundred years ago, it has been revised several times. It is said to contain much fiction and exaggeration, yet it still serves as a guide for adventurers today.","ru":"Записки о приключениях, написанные искателем приключений Данхалеем. Опубликованы сто лет назад и с тех пор не раз переиздавались. Говорят, в них много вымысла и преувеличений, но и поныне они служат ориентиром для искателей приключений."}
+{"id":"goods:4767422288495360","en":"An adventure record written by the adventurer Danhalei. Published a hundred Covenants ago, it has been revised several times. It is said to contain much fiction and exaggeration, yet it still serves as a guide for adventurers today.","ru":"Записки о приключениях, написанные искателем приключений Данхалеем. Опубликованы сто заветов назад и с тех пор не раз переиздавались. Говорят, в них много вымысла и преувеличений, но и поныне они служат ориентиром для искателей приключений."}
 {"id":"goods:4767422288500736","en":"Total purchase limit: {0}","ru":"Общий лимит покупок: {0}"}
 {"id":"goods:4767426583462400","en":"Luminescent Spirit","ru":"Люминесцентный дух"}
 {"id":"goods:4767426583462656","en":"A spirit wreathed in flickering light.\n Can be used for Equipment Enhancement.","ru":"Дух, окутанный мерцающим светом.\n Можно использовать для усиления снаряжения."}
@@ -433,7 +433,7 @@
 {"id":"goods:5587778221900288","en":"Bilibird Egg","ru":"Яйцо билибёрда"}
 {"id":"goods:5587778221900544","en":"A normal Kibo Egg. It can hatch a Kibo of the same species as its parent.\n A pure life born from the Star Vessel inherits the power of its parent Kibo and awaits the moment it will Starlink with a worthy partner.","ru":"Обычное Яйцо кибо. Из него может вылупиться кибо того же вида, что и родитель.\n Чистая жизнь, рождённая из Звёздного сосуда, наследует силу родителя-кибо и ждёт мгновения, когда вступит в Звёздную связь с достойным напарником."}
 {"id":"goods:5587778221905920","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
-{"id":"goods:5587782516867584","en":"Momo Egg","ru":"Яйцо момо"}
+{"id":"goods:5587782516867584","en":"Moomo Egg","ru":"Яйцо моомо"}
 {"id":"goods:5587782516867840","en":"A normal Kibo Egg. It can hatch a Kibo of the same species as its parent.\n A pure life born from the Star Vessel inherits the power of its parent Kibo and awaits the moment it will Starlink with a worthy partner.","ru":"Обычное Яйцо кибо. Из него может вылупиться кибо того же вида, что и родитель.\n Чистая жизнь, рождённая из Звёздного сосуда, наследует силу родителя-кибо и ждёт мгновения, когда вступит в Звёздную связь с достойным напарником."}
 {"id":"goods:5587782516873216","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
 {"id":"goods:5587786811834880","en":"Lifo Egg","ru":"Яйцо лифо"}
@@ -445,8 +445,8 @@
 {"id":"goods:5587795401769472","en":"Bilibird's Resonance","ru":"Резонанс Билибёрда"}
 {"id":"goods:5587795401769728","en":"Can be used to raise the Source Vein of Bilibird, Weaver, and Mastiva.","ru":"Можно использовать для развития Исходной жилы Билибёрда, Уивера и Мастивы."}
 {"id":"goods:5587795401775104","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
-{"id":"goods:5587799696736768","en":"Momo's Resonance","ru":"Резонанс Момо"}
-{"id":"goods:5587799696737024","en":"Can be used to raise the Source Vein of Momo, Flaimo, and Taurik.","ru":"Можно использовать для развития Исходной жилы Момо, Флаймо и Таурика."}
+{"id":"goods:5587799696736768","en":"Moomo's Resonance","ru":"Резонанс Моомо"}
+{"id":"goods:5587799696737024","en":"Can be used to raise the Source Vein of Moomo, Flaimo, and Taurik.","ru":"Можно использовать для развития Исходной жилы Моомо, Флаймо и Таурика."}
 {"id":"goods:5587799696742400","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
 {"id":"goods:5587803991704064","en":"Lifo's Resonance","ru":"Резонанс Лифо"}
 {"id":"goods:5587803991704320","en":"Can be used to raise the Source Vein of Lifo, Fratel, and Kronneck.","ru":"Можно использовать для развития Исходной жилы Лифо, Фрателя и Кроннека."}

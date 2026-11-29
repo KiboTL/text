@@ -132,7 +132,7 @@
 {"id":"task_item:1932881312089856","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1932885607055616","en":"Feather","ru":"Перо"}
 {"id":"task_item:1932885607055872","en":"A single feather lying all alone.","ru":"Одинокое пёрышко, лежавшее в одиночестве."}
-{"id":"task_item:1932885607056128","en":"Found behind the Millennial Tree the thing Zora had asked for. No one knows who left it there.","ru":"За Древом тысячелетия нашлась вещь, которую просила Зора. Кто её там оставил, неизвестно."}
+{"id":"task_item:1932885607056128","en":"Found behind the Tree of a Thousand Covenants the thing Zora had asked for. No one knows who left it there.","ru":"За Древом тысячи заветов нашлась вещь, которую просила Зора. Кто её там оставил, неизвестно."}
 {"id":"task_item:1932885607057152","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1932889902022912","en":"Charm","ru":"Оберег"}
 {"id":"task_item:1932889902023168","en":"A charm handmade by Zora.","ru":"Оберег ручной работы Зоры."}
@@ -266,8 +266,8 @@
 {"id":"task_item:1933027340976640","en":"It looks like a fragment that fell from some building.","ru":"Похоже, это обломок, упавший с какого-то строения."}
 {"id":"task_item:1933027340976896","en":"It seems to have been soaked in water for a long time, yet it is still hard.","ru":"Похоже, он долго пролежал в воде, но всё ещё крепок."}
 {"id":"task_item:1933027340977920","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1933031635943680","en":"Momo's Apple","ru":"Яблоко Момо"}
-{"id":"task_item:1933031635943936","en":"An apple gathered together with Momo.","ru":"Яблоко, собранное вместе с Момо."}
+{"id":"task_item:1933031635943680","en":"Moomo's Apple","ru":"Яблоко Моомо"}
+{"id":"task_item:1933031635943936","en":"An apple gathered together with Moomo.","ru":"Яблоко, собранное вместе с Моомо."}
 {"id":"task_item:1933031635944192","en":"Big and red, it looks very sweet.","ru":"Большое и красное, оно выглядит очень сладким."}
 {"id":"task_item:1933031635945216","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933035930910976","en":"Scattered Junk","ru":"Разбросанный хлам"}
@@ -400,7 +400,7 @@
 {"id":"task_item:1933169074898688","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933173369864448","en":"Deluxe Candy Assortment","ru":"Роскошный набор конфет"}
 {"id":"task_item:1933173369864704","en":"A luxurious gift box packed with an assortment of candies in various flavors.","ru":"Роскошный подарочный ящик с ассортиментом конфет разных вкусов."}
-{"id":"task_item:1933173369864960","en":"A complete lineup of the popular staple products Shine Candy Shop has kept selling in Fleece for fifty years!","ru":"Полный набор популярных постоянных товаров, которые Магазин сладостей «Сияние» продаёт во Флисе вот уже пятьдесят лет!"}
+{"id":"task_item:1933173369864960","en":"A complete lineup of the popular staple products Shine Candy Shop has kept selling in Fleece for fifty Covenants!","ru":"Полный набор популярных постоянных товаров, которые Магазин сладостей «Сияние» продаёт во Флисе вот уже пятьдесят заветов!"}
 {"id":"task_item:1933173369865984","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933177664831744","en":"Hastily Written Letter","ru":"Наспех написанное письмо"}
 {"id":"task_item:1933177664832000","en":"A letter to Rosa.","ru":"Письмо к Розе."}
@@ -639,7 +639,7 @@
 {"id":"task_item:1933426772936448","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933431067902208","en":"Glimmering Scale","ru":"Мерцающая чешуя"}
 {"id":"task_item:1933431067902464","en":"A scale dropped by a Kibo of the Scale Family. It has many uses.","ru":"Чешуя, которую роняет кибо из Семейства чешуйчатых. У неё много применений."}
-{"id":"task_item:1933431067902720","en":"A hard scale that the Scale Family has developed to adapt to various environments. It gives off a faint glow.\nWith every One Moon, a new circular pattern is etched into the scales of a Scale Family Kibo. Look closely at the glow of a scale, and you can see the years it has lived carved into it. For this reason, the scales are also called \"the life journals of the Scale Family\" and serve as an important clue to understanding them.","ru":"Твёрдая чешуя, которой Семейство чешуйчатых обзавелось для адаптации к разным условиям. Она слабо светится.\nС каждой Одной луной на чешуе кибо из Семейства чешуйчатых появляется новый круговой узор. Если присмотреться к свечению чешуи, можно увидеть вырезанные в ней прожитые годы. Поэтому чешую называют ещё «жизненными хрониками Семейства чешуйчатых»: она служит важной подсказкой для понимания их."}
+{"id":"task_item:1933431067902720","en":"A hard scale that the Scale Family has developed to adapt to various environments. It gives off a faint glow.\nEach Covenant, a new circular pattern is etched into the scales of a Scale Family Kibo. Look closely at the glow of a scale, and you can see the years it has lived carved into it. For this reason, the scales are also called \"the life journals of the Scale Family\" and serve as an important clue to understanding them.","ru":"Твёрдая чешуя, которой Семейство чешуйчатых обзавелось для адаптации к разным условиям. Она слабо светится.\nС каждым заветом на чешуе кибо из Семейства чешуйчатых появляется новый круговой узор. Если присмотреться к свечению чешуи, можно увидеть вырезанные в ней прожитые годы. Поэтому чешую называют ещё «жизненными хрониками Семейства чешуйчатых»: она служит важной подсказкой для понимания их."}
 {"id":"task_item:1933431067903744","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933435362869504","en":"Fresh Cat Whisker Grass","ru":"Свежая кошачья трава"}
 {"id":"task_item:1933435362869760","en":"The leafed tendrils of Cat Whisker Grass conceal a dense trace of the Nature Element.","ru":"Обвивающие стебли с листьями кошачьей травы скрывают в себе густой след природы."}
@@ -731,7 +731,7 @@
 {"id":"task_item:1933525557184256","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933529852150016","en":"Fluffy Down","ru":"Пушистый пух"}
 {"id":"task_item:1933529852150272","en":"Down shed by Beast Family Kibo. It has many uses.","ru":"Пух, который роняют кибо из Семейства зверей. У него множество применений."}
-{"id":"task_item:1933529852150528","en":"Soft fur that grows from the skin of Beast Family Kibo. It offers exceptional warmth and water resistance. It should be an extremely rare material, but because Kibo have such active metabolisms, their coat is constantly replaced with fresh down, making it a relatively easy Kibo material to obtain.\nOne intelligent species jokes that Kibo fur molts twice per One Moon, once every Half Moon.","ru":"Мягкий мех, растущий на коже кибо из Семейства зверей. Он обладает исключительной теплоизоляцией и водоотталкивающими свойствами. Это должен быть крайне редкий материал, но из-за активного обмена веществ кибо их пух постоянно сменяется новым, что делает его сравнительно доступным материалом с кибо.\nОдин разумный вид в шутку говорит, что мех кибо линяет дважды за Одну луну — раз в каждую Поллуны."}
+{"id":"task_item:1933529852150528","en":"Soft fur that grows from the skin of Beast Family Kibo. It offers exceptional warmth and water resistance. It should be an extremely rare material, but because Kibo have such active metabolisms, their coat is constantly replaced with fresh down, making it a relatively easy Kibo material to obtain.\nOne intelligent species jokes that Kibo fur molts twice per Covenant, once every half Covenant.","ru":"Мягкий мех, растущий на коже кибо из Семейства зверей. Он обладает исключительной теплоизоляцией и водоотталкивающими свойствами. Это должен быть крайне редкий материал, но из-за активного обмена веществ кибо их пух постоянно сменяется новым, что делает его сравнительно доступным материалом с кибо.\nОдин разумный вид в шутку говорит, что мех кибо линяет дважды за завет — раз в ползавета."}
 {"id":"task_item:1933529852151552","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933534147117312","en":"Nyahho Feather","ru":"Перо няхо"}
 {"id":"task_item:1933534147117568","en":"Nyahho Feather","ru":"Перо няхо"}
@@ -831,7 +831,7 @@
 {"id":"task_item:1933632931366656","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933637226332416","en":"Ancient Ember Scale","ru":"Древняя тлеющая чешуя"}
 {"id":"task_item:1933637226332672","en":"A single black scale that holds memories.","ru":"Одна чёрная чешуя, хранящая воспоминания."}
-{"id":"task_item:1933637226332928","en":"One day this Ember Scale too may be shattered by time, but at least in this very moment, it still holds the burning heat that has blazed since ten thousand Moons ago.","ru":"Когда-нибудь время может раздробить и эту тлеющую чешую, но хотя бы сейчас она сохраняет жар, который горит с тех пор, как минуло десять тысяч лун."}
+{"id":"task_item:1933637226332928","en":"One day this Ember Scale too may be shattered by time, but at least in this very moment, it still holds the heat of a fire that has burned for ten thousand Covenants.","ru":"Когда-нибудь время может раздробить и эту тлеющую чешую, но хотя бы сейчас она сохраняет жар огня, который горит уже десять тысяч заветов."}
 {"id":"task_item:1933637226333952","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933641521299712","en":"Mum Berry","ru":"Ягода мам"}
 {"id":"task_item:1933641521299968","en":"The fruit of a Mum Berry.","ru":"Плод ягоды мам."}
@@ -918,8 +918,8 @@
 {"id":"task_item:1933727420646144","en":"A business license officially certified by the city-state of Fleece. Holding this license allows you to conduct commercial activities in Fleece.","ru":"Торговая лицензия, официально заверенная городом-государством Флис. Обладая этой лицензией, можно вести коммерческую деятельность во Флисе."}
 {"id":"task_item:1933727420647168","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933731715612928","en":"Half Jade Bracelet","ru":"Нефритовый браслет — половина"}
-{"id":"task_item:1933731715613184","en":"One half of a jade bracelet found deep within Lampblack Mine.","ru":"Половинка нефритового браслета, найденная в глубине Рудника «Лампичная сажа»."}
-{"id":"task_item:1933731715613440","en":"A jade bracelet discovered deep within Lampblack Mine. It is broken, with only half remaining. The whereabouts of the other half are unknown.","ru":"Нефритовый браслет, обнаруженный в глубине Рудника «Лампичная сажа». Он повреждён: осталась лишь половина. Где другая — неизвестно."}
+{"id":"task_item:1933731715613184","en":"One half of a jade bracelet found deep within Lampblack Mine.","ru":"Половинка нефритового браслета, найденная в глубине шахты Лампблэка."}
+{"id":"task_item:1933731715613440","en":"A jade bracelet discovered deep within Lampblack Mine. It is broken, with only half remaining. The whereabouts of the other half are unknown.","ru":"Нефритовый браслет, обнаруженный в глубине шахты Лампблэка. Он повреждён: осталась лишь половина. Где другая — неизвестно."}
 {"id":"task_item:1933731715614464","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933736010580224","en":"Restored Jade Bracelet","ru":"Восстановленный нефритовый браслет"}
 {"id":"task_item:1933736010580480","en":"The bracelet General Lan left to Lan Xiangzi.","ru":"Браслет, который генерал Лань оставил Лань Сянцзы."}

@@ -1664,7 +1664,7 @@
 {"id":"words:-6029067739032517463","en":"Letter Contract: Afterglow","ru":"Почтовый контракт: Послесвечение"}
 {"id":"words:-6035277263120144275","en":"TINY HERO","ru":"TINY HERO"}
 {"id":"words:-6037399416195488670","en":"Training Failure Rate {0}%","ru":"Вероятность неудачи на тренировке {0}%"}
-{"id":"words:-6037928862935375859","en":"Head to Lampblack Mine","ru":"Отправляйтесь на Рудник «Лампичная сажа»"}
+{"id":"words:-6037928862935375859","en":"Head to Lampblack Mine","ru":"Отправляйтесь в шахту Лампблэка"}
 {"id":"words:-603839256633709066","en":"Find the <color=#DAA520> Fuumo </color>","ru":"Найти <color=#DAA520> фуумо </color>"}
 {"id":"words:-6045168507805704151","en":"Production Plan","ru":"План производства"}
 {"id":"words:-6052690739033963579","en":"Place half of the cushions correctly","ru":"Разместите половину подушек правильно"}
@@ -2316,7 +2316,7 @@
 {"id":"words:-8128175015886622497","en":"Usable after obtaining","ru":"Доступно после получения"}
 {"id":"words:-8129422343055478124","en":"Growing","ru":"Растёт"}
 {"id":"words:-8130044160626478067","en":"Trial progress has not been saved. If you leave, this run's record will be lost. Leave anyway?","ru":"Прогресс испытания не сохранён. Если вы выйдете, запись этого прохождения будет потеряна. Выйти?"}
-{"id":"words:-8133639756182661066","en":"Kibo","ru":"кибо"}
+{"id":"words:-8133639756182661066","en":"Kibo","ru":"Кибо"}
 {"id":"words:-8133647068626558262","en":"Next Level ({0}/{1})","ru":"Следующий уровень ({0}/{1})"}
 {"id":"words:-813407200860114714","en":"{0}/{1}","ru":"{0}/{1}"}
 {"id":"words:-8138786858075009514","en":"The selected icon/icon frame is not unlocked, so it cannot be applied.","ru":"Выбрана неоткрытая иконка или рамка, поэтому применить её нельзя."}
@@ -5051,7 +5051,7 @@
 {"id":"words:822570242010255510","en":"Follow Han Youyou","ru":"Следовать за Хань Юю"}
 {"id":"words:8226990608086463952","en":"Glossary","ru":"Словарь терминов"}
 {"id":"words:823486544710701705","en":"Cannot receive: the Kibo Hut is full or locked.","ru":"Нельзя получить: хижина кибо заполнена или заблокирована."}
-{"id":"words:8235706962306822378","en":"Travel to the Lower Level of Lampblack Mine","ru":"Перейти на нижний уровень рудника «Лампичная сажа»"}
+{"id":"words:8235706962306822378","en":"Travel to the Lower Level of Lampblack Mine","ru":"Перейти на нижний уровень шахты Лампблэка"}
 {"id":"words:8236028356965959467","en":"The main body looks slightly different. Defeating the main body completes the current wave.","ru":"Основное тело выглядит немного иначе. Победите основное тело, чтобы завершить текущую волну."}
 {"id":"words:8236860607171590251","en":"Pick up the Flow Sphere beneath the gate","ru":"Подберите Шар потока под вратами"}
 {"id":"words:8248564489303637018","en":"Wild Kibo at work","ru":"Дикие кибо за работой"}

@@ -257,7 +257,7 @@
 {"id":"system_unlock:3010772076544","en":"Please progress the main story quest.","ru":"Продвиньтесь по основному сюжетному заданию."}
 {"id":"system_unlock:3010772076800","en":"This feature is currently unavailable.","ru":"Эта функция сейчас недоступна."}
 {"id":"system_unlock:3015067042304","en":"Farm Knowledge","ru":"фермерские знания"}
-{"id":"system_unlock:3015067043840","en":"Reach Star Knowledge Level 10 and complete the quest \"The First Sprout Valley\" to unlock.","ru":"Открывается по достижении уровня звёздных знаний 10 и после выполнения задания «Первая Долина Ростков»."}
+{"id":"system_unlock:3015067043840","en":"Reach Star Knowledge Level 10 and complete the quest \"First Time in Sprout Valley\" to unlock.","ru":"Открывается по достижении уровня звёздных знаний 10 и после выполнения задания «Впервые в Долине Ростков»."}
 {"id":"system_unlock:3015067044096","en":"This feature is currently unavailable.","ru":"Эта функция сейчас недоступна."}
 {"id":"system_unlock:3019362009600","en":"Farm Storage","ru":"Хранилище фермы"}
 {"id":"system_unlock:3019362011392","en":"This feature is currently unavailable.","ru":"Эта функция сейчас недоступна."}
@@ -489,7 +489,7 @@
 {"id":"system_unlock:712964573184","en":"Please progress the main story quest.","ru":"Продвиньтесь по основному сюжетному заданию."}
 {"id":"system_unlock:712964573440","en":"This feature is currently unavailable.","ru":"Эта функция сейчас недоступна."}
 {"id":"system_unlock:717259538944","en":"Farm Headquarters - Field Cabin","ru":"Фермерский штаб — полевая хижина"}
-{"id":"system_unlock:717259540480","en":"Reach Star Knowledge Level 10 and complete the quest \"The First Sprout Valley\" to unlock.","ru":"Открывается по достижении уровня звёздных знаний 10 и после выполнения задания «Первая Долина Ростков»."}
+{"id":"system_unlock:717259540480","en":"Reach Star Knowledge Level 10 and complete the quest \"First Time in Sprout Valley\" to unlock.","ru":"Открывается по достижении уровня звёздных знаний 10 и после выполнения задания «Впервые в Долине Ростков»."}
 {"id":"system_unlock:717259540736","en":"This feature is currently unavailable.","ru":"Эта функция сейчас недоступна."}
 {"id":"system_unlock:725849473536","en":"Farm Headquarters - Field Gathering","ru":"Фермерский штаб — полевой сбор"}
 {"id":"system_unlock:725849475072","en":"Please progress the main story quest.","ru":"Продвиньтесь по основному сюжетному заданию."}
@@ -504,7 +504,7 @@
 {"id":"system_unlock:73014446080","en":"Please progress the main story quest.","ru":"Продвиньтесь по основному сюжетному заданию."}
 {"id":"system_unlock:73014446336","en":"This feature is currently unavailable.","ru":"Эта функция сейчас недоступна."}
 {"id":"system_unlock:734439408128","en":"Farm Headquarters - Ranch Kibo","ru":"Фермерский штаб — загон кибо"}
-{"id":"system_unlock:734439409664","en":"Reach Star Knowledge Level 15 and complete the quest \"The First Sprout Valley\" to unlock.","ru":"Открывается по достижении уровня звёздных знаний 15 и после выполнения задания «Первая Долина Ростков»."}
+{"id":"system_unlock:734439409664","en":"Reach Star Knowledge Level 15 and complete the quest \"First Time in Sprout Valley\" to unlock.","ru":"Открывается по достижении уровня звёздных знаний 15 и после выполнения задания «Впервые в Долине Ростков»."}
 {"id":"system_unlock:734439409920","en":"This feature is currently unavailable.","ru":"Эта функция сейчас недоступна."}
 {"id":"system_unlock:738734375424","en":"Kibo Compendium","ru":"Компендиум кибо"}
 {"id":"system_unlock:738734376960","en":"Please progress the main story quest.","ru":"Продвиньтесь по основному сюжетному заданию."}

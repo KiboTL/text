@@ -455,7 +455,7 @@
 {"id":"journey_task_target:21646678121513984","en":"Complete the sub-story The Mansion's Haunting Shadow","ru":"Завершить подысторию «Призрачная тень особняка»"}
 {"id":"journey_task_target:21646678121514240","en":"An eerie shadow stirs within the mansion. What secrets could it be hiding?","ru":"В особняке шевелится жуткая тень. Интересно, какие секреты она скрывает?"}
 {"id":"journey_task_target:21647068963537664","en":"Main Story Commission I","ru":"Сюжетное поручение I"}
-{"id":"journey_task_target:21647068963537920","en":"Complete the main story commission \"1-1 Leaving Home\"","ru":"Завершить сюжетное поручение «1-1 Вдали от родного дома»"}
+{"id":"journey_task_target:21647068963537920","en":"Complete the main story commission \"1-1 Leaving Home\"","ru":"Завершить сюжетное поручение «1-1 Покидая родной край»"}
 {"id":"journey_task_target:21647068963538176","en":"Take on a commission and press onward!","ru":"Беритесь за поручение и двигайтесь вперёд!"}
 {"id":"journey_task_target:21647073258504960","en":"Main Story Commission II","ru":"Сюжетное поручение II"}
 {"id":"journey_task_target:21647073258505216","en":"Complete the main story commission \"1-4 Valley of the Unknown\"","ru":"Завершить сюжетное поручение «1-4 Неизведанная долина»"}
@@ -781,13 +781,13 @@
 {"id":"journey_task_target:8718869510227200","en":"To craft a Radiant Stella Card, you need Starlight Ore, plus Spiderfluff cloth and Mirror Iron Ingots. Give it a try.","ru":"Чтобы создать сияющую Карту звёзд, помимо Звёздной руды нужны ткань из Паутинного пуха и слитки Зеркального железа. Попробуйте сделать."}
 {"id":"journey_task_target:8718869510228736","en":"The Farm has no Resonance Stone Platform","ru":"На ферме нет Резонансной каменной платформы"}
 {"id":"journey_task_target:8718873805193984","en":"Farm Construction: Dormitory","ru":"Строительство на ферме: общежитие"}
-{"id": "journey_task_target:8718873805194240", "en": "Build 1 rooms of the Charlulu-style Dormitory on the Farm", "ru": "Постройте 1 комнат общежития в стиле Шарля на ферме"}
+{"id": "journey_task_target:8718873805194240", "en": "Build 1 rooms of the Charlulu-style Dormitory on the Farm", "ru": "Постройте 1 комнат общежития в стиле Шарлулу на ферме"}
 {"id":"journey_task_target:8718873805194496","en":"Guests occasionally visit the Farm. Prepare a comfortable place for them to rest.","ru":"На ферму время от времени наведываются гости. Подготовьте для них уютное место для отдыха."}
 {"id":"journey_task_target:8718873805196032","en":"There is no Workbench on the Farm","ru":"На ферме нет Верстака"}
 {"id":"journey_task_target:8718878100161280","en":"Move into the Dormitory","ru":"Заселение в общежитие"}
-{"id": "journey_task_target:8718878100161536", "en": "Move any character into the Charlulu-style Dormitory", "ru": "Поселите любого персонажа в общежитие в стиле Шарля"}
+{"id": "journey_task_target:8718878100161536", "en": "Move any character into the Charlulu-style Dormitory", "ru": "Поселите любого персонажа в общежитие в стиле Шарлулу"}
 {"id":"journey_task_target:8718878100161792","en":"Guests occasionally visit the Farm. Prepare a comfortable place for them to rest.","ru":"На ферму время от времени наведываются гости. Подготовьте для них уютное место для отдыха."}
-{"id": "journey_task_target:8718878100163328", "en": "The farm has no Charlulu-style dormitory.", "ru": "На ферме нет общежития в стиле Шаллула."}
+{"id": "journey_task_target:8718878100163328", "en": "The farm has no Charlulu-style dormitory.", "ru": "На ферме нет общежития в стиле Шарлулу."}
 {"id":"journey_task_target:8718882395128576","en":"Farm Construction: Elemental Stone Furnace","ru":"Строительство на ферме: элементальная каменная печь"}
 {"id":"journey_task_target:8718882395128832","en":"Build and place an Elemental Stone Furnace on the farm.","ru":"Постройте и разместите элементальную каменную печь на ферме."}
 {"id":"journey_task_target:8718882395129088","en":"Put the Elemental Stone Furnace to good use. It should be a big help in getting stronger!","ru":"Хорошенько используйте элементальную каменную печь. Она здорово поможет вам стать сильнее!"}

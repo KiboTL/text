@@ -303,7 +303,7 @@
 {"id":"skill:2147634422826927360","en":"Thick Protection","ru":"Плотная защита"}
 {"id":"skill:214763702128215296","en":"Folimelus-Exclusive Logging","ru":"Фолимелус-Особый сбор древесины"}
 {"id":"skill:214764260473963776","en":"Flame Stride","ru":"Огненный шаг"}
-{"id":"skill:214764273358865664","en":"Flame's Body Slam","ru":"Натиск Флама"}
+{"id":"skill:214764273358865664","en":"Flamme's Body Slam","ru":"Натиск Флама"}
 {"id":"skill:214764277653832960","en":"Flame Stride","ru":"Огненный шаг"}
 {"id":"skill:214764689970693376","en":"Blaze Stride","ru":"Пламенный шаг"}
 {"id":"skill:214764702855595264","en":"Ignip's Charge","ru":"Атака Игнипа"}
@@ -650,10 +650,10 @@
 {"id":"skill:214847604314342656","en":"Rock Vein Uplift","ru":"Подъём каменной жилы"}
 {"id":"skill:214847969386562816","en":"Kinglaraga-Only Sowing","ru":"Посев только для Кинглага"}
 {"id":"skill:214847973681530112","en":"Kinglaraga-Only Harvest","ru":"Сбор только для Кинглага"}
-{"id":"skill:214853166296990976","en":"Momo's Charge","ru":"Рывок Момо"}
+{"id":"skill:214853166296990976","en":"Moomo's Charge","ru":"Рывок Моомо"}
 {"id":"skill:214853170591958272","en":"Flame's Heavy Pressure","ru":"Тяжёлый натиск пламени"}
-{"id":"skill:214853179181892864","en":"Momo's Horn Strike","ru":"Удар рогами Момо"}
-{"id":"skill:214853183476860160","en":"Momo's Charge","ru":"Рывок Момо"}
+{"id":"skill:214853179181892864","en":"Moomo's Horn Strike","ru":"Удар рогами Моомо"}
+{"id":"skill:214853183476860160","en":"Moomo's Charge","ru":"Рывок Моомо"}
 {"id":"skill:214853595793720576","en":"Flaimo's Charge","ru":"Рывок Флаймо"}
 {"id":"skill:214853600088687872","en":"Blazing Heavy Pressure","ru":"Пламенный тяжёлый натиск"}
 {"id":"skill:214853608678622464","en":"Flaimo's Horn Strike","ru":"Удар рогами Флаймо"}
@@ -940,7 +940,7 @@
 {"id":"skill:215071363520529664","en":"Rainbow Rain","ru":"Радужный дождь"}
 {"id":"skill:215071367815496960","en":"Tide Rain Blessing","ru":"Благословение приливного дождя"}
 {"id":"skill:215071780132357376","en":"Fading Light","ru":"Угасающий свет"}
-{"id":"skill:215071788722291968","en":"Staray of the Fading Light","ru":"Звездоскат угасающего света"}
+{"id":"skill:215071788722291968","en":"Starmy of the Fading Light","ru":"Старми угасающего света"}
 {"id":"skill:215071793017259264","en":"Fading Light","ru":"Угасающий свет"}
 {"id":"skill:215072209629086976","en":"Kikugi's Guard","ru":"Защита Кикуги"}
 {"id":"skill:215072222513988864","en":"Heavy Attack","ru":"Тяжёлая атака"}
@@ -3188,7 +3188,7 @@
 {"id":"skill:8164475131659520","en":"First Errand","ru":"Первое поручение"}
 {"id":"skill:8164561031005440","en":"Star of the Future","ru":"Звезда будущего"}
 {"id":"skill:8164646930351360","en":"Lurker in the Dark","ru":"Скрывающийся во тьме"}
-{"id":"skill:8164732829697280","en":"Dream of a Thousand Shuo","ru":"Сон тысячи шо"}
+{"id":"skill:8164732829697280","en":"Dream of a Thousand Covenants","ru":"Сон тысячи заветов"}
 {"id":"skill:8164775779370240","en":"SSR","ru":"SSR"}
 {"id":"skill:8164818729043200","en":"Will of the Stars","ru":"Воля звёзд"}
 {"id":"skill:8164947578062080","en":"Raging Waves of Blue Water","ru":"Бурные волны лазури"}

@@ -43,7 +43,7 @@
 {"id":"common_item:1297127368038400","en":"Produced at the Farm's Ranch","ru":"Добывается в загоне на Ферме"}
 {"id":"common_item:1297131662999808","en":"Fluffy Down","ru":"Пушистый пух"}
 {"id":"common_item:1297131663000064","en":"Soft fur dropped by Beast Family kibo. It has many uses, such as enhancing equipment and crafting artisan goods.","ru":"Мягкий мех, выпадающий из кибо семейства зверей. Применяется по-разному: для усиления снаряжения, изготовления изделий и не только."}
-{"id":"common_item:1297131663000320","en":"Down that grows close to the skin of Beast Family kibo, offering excellent warmth and water resistance. This fine soft fur is normally hard to obtain directly, but Beast Family kibo have a long molting season and it can be gathered easily, making it an readily available kibo material.\nOne intelligent species jokes that kibo fur grows twice per Moon and each molt lasts half a Moon.","ru":"Пух, растущий вплотную к коже кибо семейства зверей, отличается отличным сохранением тепла и водоотталкивающими свойствами. Этот тонкий мягкий мех обычно трудно добыть напрямую, но у кибо семейства зверей долгий период линьки, и его легко собрать, поэтому это легкодоступный материал с кибо.\nОдин разумный вид в шутку говорит, что мех кибо меняется дважды за Одну луну, а каждая линька длится Поллуны."}
+{"id":"common_item:1297131663000320","en":"Down that grows close to the skin of Beast Family kibo, offering excellent warmth and water resistance. This fine soft fur is normally hard to obtain directly, but Beast Family kibo have a long molting season and it can be gathered easily, making it an readily available kibo material.\nOne intelligent species jokes that kibo fur grows twice per Covenant and each molt lasts half a Covenant.","ru":"Пух, растущий вплотную к коже кибо семейства зверей, отличается отличным сохранением тепла и водоотталкивающими свойствами. Этот тонкий мягкий мех обычно трудно добыть напрямую, но у кибо семейства зверей долгий период линьки, и его легко собрать, поэтому это легкодоступный материал с кибо.\nОдин разумный вид в шутку говорит, что мех кибо меняется дважды за один завет, а каждая линька длится ползавета."}
 {"id":"common_item:1297131663002624","en":"Material","ru":"Материал"}
 {"id":"common_item:1297131663005696","en":"Produced at the Farm's Ranch","ru":"Добывается в загоне на Ферме"}
 {"id":"common_item:1297135957967104","en":"Mottled Flight Feather","ru":"Крапчатое маховое перо"}
@@ -53,7 +53,7 @@
 {"id":"common_item:1297135957972992","en":"Produced at the Farm's Ranch","ru":"Добывается в загоне на Ферме"}
 {"id":"common_item:1297140252934400","en":"Glimmering Scale","ru":"Мерцающая чешуя"}
 {"id":"common_item:1297140252934656","en":"Scales dropped by Scale Family kibo. Used for enhancing equipment and other purposes.","ru":"Чешуя, выпадающая из кибо семейства чешуйчатых. Применяется для усиления снаряжения и не только."}
-{"id":"common_item:1297140252934912","en":"Hard scales that Scale Family kibo possess to adapt to various environments. They give off a faint light.\nEach Moon, a new ring pattern is etched into the scales of Scale Family kibo. Look closely at the light their scales emit, and you can see the years they have lived carved there. For this reason, the scales are also called the \"life notes of the Scale Family,\" an important clue to understanding them.","ru":"Твёрдая чешуя, которой кибо семейства чешуйчатых обзавелись, чтобы приспосабливаться к разным средам. Она излучает слабый свет.\nС каждой Одной луной на чешуе кибо семейства чешуйчатых появляется новый кольцевой узор. Присмотритесь к свету, что излучает чешуя, и увидите запечатлённые в ней прожитые годы. Поэтому чешую также называют «жизненными записками семейства чешуйчатых» — важной подсказкой для понимания их."}
+{"id":"common_item:1297140252934912","en":"Hard scales that Scale Family kibo possess to adapt to various environments. They give off a faint light.\nEach Covenant, a new ring pattern is etched into the scales of Scale Family kibo. Look closely at the light their scales emit, and you can see the years they have lived carved there. For this reason, the scales are also called the \"life notes of the Scale Family,\" an important clue to understanding them.","ru":"Твёрдая чешуя, которой кибо семейства чешуйчатых обзавелись, чтобы приспосабливаться к разным средам. Она излучает слабый свет.\nС каждым заветом на чешуе кибо семейства чешуйчатых появляется новый кольцевой узор. Присмотритесь к свету, что излучает чешуя, и увидите запечатлённые в ней прожитые годы. Поэтому чешую также называют «жизненными записками семейства чешуйчатых» — важной подсказкой для понимания их."}
 {"id":"common_item:1297140252937216","en":"Material","ru":"Материал"}
 {"id":"common_item:1297140252940288","en":"Produced at the Farm's Ranch","ru":"Добывается в загоне на Ферме"}
 {"id":"common_item:1297144547901696","en":"Transmuted Soft Shell","ru":"Мягкий панцирь трансмутации"}
@@ -1180,8 +1180,8 @@
 {"id":"common_item:1726589737896960","en":"Kibo EXP Fruit","ru":"Плод опыта кибо"}
 {"id":"common_item:1726589737900032","en":"Obtained by growing a Starful Fruit Tree on the Farm.","ru":"Можно получить, вырастив дерево звёздных плодов на ферме."}
 {"id":"common_item:1894084872503552","en":"Resonance of the First Kibo","ru":"Резонанс первого кибо"}
-{"id":"common_item:1894084872503808","en":"Depending on whether the Starborn chose Momo, Bilibird, or Lifo, you obtain the corresponding Kibo Resonance item.","ru":"В зависимости от того, кого выбрал Звездорождённый — Момо, Билибёрда или Лифо, — вы получаете соответствующий предмет резонанса кибо."}
-{"id":"common_item:1894084872504064","en":"Depending on whether the Starborn chose Momo, Bilibird, or Lifo, you obtain the corresponding Kibo Resonance item.","ru":"В зависимости от того, кого выбрал Звездорождённый — Момо, Билибёрда или Лифо, — вы получаете соответствующий предмет резонанса кибо."}
+{"id":"common_item:1894084872503808","en":"Depending on whether the Starborn chose Moomo, Bilibird, or Lifo, you obtain the corresponding Kibo Resonance item.","ru":"В зависимости от того, кого выбрал Звездорождённый — Моомо, Билибёрда или Лифо, — вы получаете соответствующий предмет резонанса кибо."}
+{"id":"common_item:1894084872504064","en":"Depending on whether the Starborn chose Moomo, Bilibird, or Lifo, you obtain the corresponding Kibo Resonance item.","ru":"В зависимости от того, кого выбрал Звездорождённый — Моомо, Билибёрда или Лифо, — вы получаете соответствующий предмет резонанса кибо."}
 {"id":"common_item:2143192975671552","en":"Crown of the Rolling Thunder","ru":"Корона раскатов грома"}
 {"id":"common_item:2143192975671808","en":"A vital item for a Boaraga to grow into a Kinglaraga.","ru":"Важный предмет, позволяющий Боараге вырасти в Кинглагу."}
 {"id":"common_item:2143192975672064","en":"This sharp horn is the symbol of the Kinglaraga's supreme glory. Whoever inherits it gains the chance to become the next king.","ru":"Этот острый рог — символ высшей славы Кинглаги. Тот, кто его унаследует, получит шанс стать следующим королём."}
@@ -2988,9 +2988,9 @@
 {"id":"common_item:481105056629504","en":"The drop inside glows softly and emanates a mysterious aura — it is the very life force of the forest, and also a blessing from Metsa.","ru":"Капля внутри мягко светится и источает таинственную ауру — это сама жизненная сила леса и вместе с тем благословение Метсы."}
 {"id":"common_item:481105056631808","en":"Keepsake","ru":"Памятный подарок"}
 {"id":"common_item:481105056634880","en":"Obtained at Metsa's Bond Level 10","ru":"Получается при достижении уровня связи с Метсой 10"}
-{"id":"common_item:481109351596288","en":"Hakuon Ring of Authority","ru":"Кольцо власти Хакуюн"}
+{"id":"common_item:481109351596288","en":"Hakuon Ring of Authority","ru":"Кольцо власти Хакуон"}
 {"id":"common_item:481109351596544","en":"A luxurious ring set with a gem of wind and lightning.","ru":"Роскошное кольцо с камнем ветра и молнии."}
-{"id":"common_item:481109351596800","en":"A sacred ring symbolizing the authority and honor the Hakuen Family has passed down for over a Thousand Shuo; by rights, only successive heads of the house were permitted to touch it.\nShe entrusted it to you with her own hands.","ru":"Священное кольцо, символ власти и чести, которые семья Хакуюн передаёт более Тысячи шо; по праву касаться его дозволялось лишь сменявшим друг друга главам рода.\nОна вручила его вам своими руками."}
+{"id":"common_item:481109351596800","en":"A sacred ring symbolizing the authority and honor the Hakuon Family has passed down for over a thousand Covenants; by rights, only successive heads of the house were permitted to touch it.\nShe entrusted it to you with her own hands.","ru":"Священное кольцо, символ власти и чести, которые семья Хакуон передаёт более тысячи заветов; по праву касаться его дозволялось лишь сменявшим друг друга главам рода.\nОна вручила его вам своими руками."}
 {"id":"common_item:481109351599104","en":"Keepsake","ru":"Памятный подарок"}
 {"id":"common_item:481109351602176","en":"Obtained at Morwyn's Bond Level 10","ru":"Получается при достижении уровня связи с Морвин 10"}
 {"id":"common_item:481113646563584","en":"Rusty Horn Bell","ru":"Колокольчик с ржавым рогом"}
@@ -4697,8 +4697,8 @@
 {"id":"common_item:9448949526042624","en":"Chance to obtain after Starlink with a Kibo","ru":"Иногда выдаётся за Звёздную связь с кибо"}
 {"id":"common_item:9448949526042625","en":"Farm — Kibo Egg Incubator","ru":"Ферма — инкубатор яиц кибо"}
 {"id":"common_item:9448949526042626","en":"Obtained by completing Kibo Compendium research tasks","ru":"Выдаётся за выполнение исследовательских заданий Компендиума кибо"}
-{"id":"common_item:9448953821004032","en":"Flame's Resonance","ru":"Резонанс Флама"}
-{"id":"common_item:9448953821004288","en":"Used to nurture the Source Vein of Flame, Ignip, and Breios.","ru":"Используется для развития Исходной жилы Флама, Игнипа и Брейоса."}
+{"id":"common_item:9448953821004032","en":"Flamme's Resonance","ru":"Резонанс Флама"}
+{"id":"common_item:9448953821004288","en":"Used to nurture the Source Vein of Flamme, Ignip, and Breios.","ru":"Используется для развития Исходной жилы Флама, Игнипа и Брейоса."}
 {"id":"common_item:9448953821004544","en":"Holding it always brings back the joy of Starlink.","ru":"Когда держишь его в руке, всегда вспоминаешь радость Звёздной связи."}
 {"id":"common_item:9448953821006848","en":"Kibo Resonance Material","ru":"Материал резонанса кибо"}
 {"id":"common_item:9448953821009920","en":"Chance to obtain after Starlink with a Kibo","ru":"Иногда выдаётся за Звёздную связь с кибо"}
@@ -4988,8 +4988,8 @@
 {"id":"common_item:9449134209636352","en":"Chance to obtain after Starlink with a Kibo","ru":"Иногда выдаётся за Звёздную связь с кибо"}
 {"id":"common_item:9449134209636353","en":"Farm — Kibo Egg Incubator","ru":"Ферма — инкубатор яиц кибо"}
 {"id":"common_item:9449134209636354","en":"Obtained by completing Kibo Compendium research tasks","ru":"Выдаётся за выполнение исследовательских заданий Компендиума кибо"}
-{"id":"common_item:9449142799565056","en":"Momo's Resonance","ru":"Резонанс Момо"}
-{"id":"common_item:9449142799565312","en":"Can be used to develop the Source Veins of Momo, Flaimo, and Taurik.","ru":"Можно использовать для развития Исходных жил Момо, Флаймо и Таурика."}
+{"id":"common_item:9449142799565056","en":"Moomo's Resonance","ru":"Резонанс Моомо"}
+{"id":"common_item:9449142799565312","en":"Can be used to develop the Source Veins of Moomo, Flaimo, and Taurik.","ru":"Можно использовать для развития Исходных жил Моомо, Флаймо и Таурика."}
 {"id":"common_item:9449142799565568","en":"Holding it always brings back the joy of Starlink.","ru":"Когда держишь его в руке, всегда вспоминаешь радость Звёздной связи."}
 {"id":"common_item:9449142799567872","en":"Kibo Resonance Material","ru":"Материал резонанса кибо"}
 {"id":"common_item:9449142799570944","en":"Chance to obtain after Starlink with a Kibo","ru":"Иногда выдаётся за Звёздную связь с кибо"}
@@ -5319,8 +5319,8 @@
 {"id":"common_item:9835535237382912","en":"Holding it always brings back the joy of Starlink.","ru":"Когда держишь его в руке, всегда вспоминаешь радость Звёздной связи."}
 {"id":"common_item:9835535237385216","en":"Kibo Resonance Material","ru":"Материал резонанса кибо"}
 {"id":"common_item:9835535237388288","en":"Obtained by completing Kibo Compendium research tasks","ru":"Выдаётся за выполнение исследовательских заданий Компендиума кибо"}
-{"id":"common_item:9835539532349696","en":"Resonance of the Staray of the Fading Light","ru":"Резонанс Звездоската угасающего света"}
-{"id":"common_item:9835539532349952","en":"Can be used to raise the Source Vein of the Staray of the Fading Light.","ru":"Можно использовать для развития Исходной жилы Звездоската угасающего света."}
+{"id":"common_item:9835539532349696","en":"Resonance of the Starmy of the Fading Light","ru":"Резонанс Старми угасающего света"}
+{"id":"common_item:9835539532349952","en":"Can be used to raise the Source Vein of the Starmy of the Fading Light.","ru":"Можно использовать для развития Исходной жилы Старми угасающего света."}
 {"id":"common_item:9835539532350208","en":"Holding it always brings back the joy of Starlink.","ru":"Когда держишь его в руке, всегда вспоминаешь радость Звёздной связи."}
 {"id":"common_item:9835539532352512","en":"Kibo Resonance Material","ru":"Материал резонанса кибо"}
 {"id":"common_item:9835539532355584","en":"Obtained by completing Kibo Compendium research tasks","ru":"Выдаётся за выполнение исследовательских заданий Компендиума кибо"}
