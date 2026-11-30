@@ -2,9 +2,9 @@
 {"id":"task_item:1932739578167808","en":"A piece of leather polished to a shine, cut neatly to just the right size.","ru":"Кусок кожи, отполированный до блеска и аккуратно вырезанный точно по размеру."}
 {"id":"task_item:1932739578168064","en":"A shoe part.","ru":"Деталь обуви."}
 {"id":"task_item:1932739578169088","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1932743873134848","en":"Village Chief's New Shoes","ru":"Новые туфли старосты"}
-{"id":"task_item:1932743873135104","en":"A brand-new pair of shoes. They are expected to leave even more legendary footprints.","ru":"Совершенно новая пара туфель. Ожидается, что она оставит ещё более легендарные следы."}
-{"id":"task_item:1932743873135360","en":"Village Chief's New Shoes","ru":"Новые туфли старосты"}
+{"id":"task_item:1932743873134848","en":"Village Chief's New Shoes","ru":"Новые башмаки старосты"}
+{"id":"task_item:1932743873135104","en":"A brand-new pair of shoes, ready to leave still more legendary footprints.","ru":"Пара новеньких башмаков. Им ещё предстоит оставить след в легендах."}
+{"id":"task_item:1932743873135360","en":"Village Chief's New Shoes","ru":"Новые башмаки старосты"}
 {"id":"task_item:1932743873136384","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1932748168102144","en":"Feed","ru":"Корм"}
 {"id":"task_item:1932748168102400","en":"High-quality feed made by mixing [Auraberry] and [Chishiki] at a ratio of 7:3.","ru":"Качественный корм, сделанный путём смешивания [Ауровой ягоды] и [Тисики] в пропорции 7:3."}
@@ -71,8 +71,8 @@
 {"id":"task_item:1932812592612096","en":"One of the goods that began to be imported occasionally after Charlulu Village restored its connection with the outside world.","ru":"Один из товаров, которые стали время от времени ввозиться после того, как деревня Шарлулу восстановила связь с внешним миром."}
 {"id":"task_item:1932812592613120","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1932816887578880","en":"Calming Decoction","ru":"Успокоительный отвар"}
-{"id":"task_item:1932816887579136","en":"A potion of a somewhat unsettling color.","ru":"Зелье довольно жутковатого цвета."}
-{"id":"task_item:1932816887579392","en":"However, it has an extremely potent healing effect against insomnia.","ru":"Однако оно обладает исключительно сильным целительным действием против бессонницы."}
+{"id":"task_item:1932816887579136","en":"A potion of a somewhat unsettling color.","ru":"Зелье жутковатого цвета."}
+{"id":"task_item:1932816887579392","en":"It's remarkably effective against insomnia.","ru":"Очень действенное средство от бессонницы."}
 {"id":"task_item:1932816887580416","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1932821182546176","en":"Luruka's Medicine","ru":"Лекарство Луруки"}
 {"id":"task_item:1932821182546432","en":"A wound medicine for internal use that Luruka specially made for her older sister, Terara.","ru":"Лекарство от ран для приёма внутрь, которое Лурука приготовила специально для своей старшей сестры Терары."}
@@ -110,8 +110,8 @@
 {"id":"task_item:1932859837252096","en":"A package the Village Chief ordered from the general store.","ru":"Посылка, которую Староста заказал в лавке товаров."}
 {"id":"task_item:1932859837252352","en":"It's tempting to look, but it's best not to pry into personal matters.","ru":"Любопытно, но лучше не лезть в чужие личные дела."}
 {"id":"task_item:1932859837253376","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1932864132219136","en":"Enkaku Custom Armor","ru":"Доспехи работы Энкаку"}
-{"id":"task_item:1932864132219392","en":"Enkaku Custom Armor.","ru":"Доспехи работы Энкаку."}
+{"id":"task_item:1932864132219136","en":"Enkaku's Custom Armor","ru":"Доспехи работы Энкаку"}
+{"id":"task_item:1932864132219392","en":"Enkaku's Custom Armor.","ru":"Доспехи работы Энкаку."}
 {"id":"task_item:1932864132219648","en":"Thanks to Enkaku's special crafting method, the armor is extremely light, allowing for nimble movement even when worn while still retaining sturdy defensive power.","ru":"Благодаря особому способу ковки Энкаку доспехи необычайно лёгкие: в них можно двигаться проворно, и при этом они сохраняют надёжную защиту."}
 {"id":"task_item:1932864132220672","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1932868427186432","en":"Greatsword","ru":"Двуручный меч"}
@@ -138,9 +138,9 @@
 {"id":"task_item:1932889902023168","en":"A charm handmade by Zora.","ru":"Оберег ручной работы Зоры."}
 {"id":"task_item:1932889902023424","en":"Made in the traditional style of Charlulu Village, it carries Zora's feelings for her friend.","ru":"Изготовлен в традиционном стиле деревни Шарлулу и хранит чувства Зоры к её другу."}
 {"id":"task_item:1932889902024448","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1932894196990208","en":"Cliffside Apple","ru":"Прибрежное яблоко"}
+{"id":"task_item:1932894196990208","en":"Cliffside Apple","ru":"Скальное яблоко"}
 {"id":"task_item:1932894196990464","en":"An apple that grows on sheer cliffs.","ru":"Яблоко, растущее на отвесных скалах."}
-{"id":"task_item:1932894196990720","en":"It looks much like an ordinary apple, but because it has been exposed to the strong winds that sweep through the cliffs for many years, its skin is especially tough and its flesh firmer than a normal apple's.","ru":"С виду он очень похож на обычное яблоко, но из-за многолетнего воздействия сильных ветров, проносящихся над скалами, его кожица особенно прочная, а мякоть плотнее, чем у обычного яблока."}
+{"id":"task_item:1932894196990720","en":"It looks much like an ordinary apple, but because it has been exposed to the strong winds that sweep through the cliffs for many years, its skin is especially tough and its flesh firmer than a normal apple's.","ru":"С виду это обычное яблоко. Но из-за сильных ветров, которые годами обдувают скалы, кожица у него особенно прочная, а мякоть плотнее обычного."}
 {"id":"task_item:1932894196991744","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1932898491957504","en":"Sweet Rich Peach","ru":"Сладкий сочный персик"}
 {"id":"task_item:1932898491957760","en":"A sweet-and-sour, delicious fruit.","ru":"Вкусный плод с кисло-сладким вкусом."}
@@ -254,13 +254,13 @@
 {"id":"task_item:1933014456074752","en":"Special grilled meat offered to the Great Wolf.","ru":"Особое жареное мясо, преподносимое Великому волку."}
 {"id":"task_item:1933014456075008","en":"Grilled meat prepared using a special technique.","ru":"Мясо, приготовленное особым способом."}
 {"id":"task_item:1933014456076032","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1933018751041792","en":"Special Tata's Fiery Grilled Fish","ru":"Особая огненная жареная рыба Таты"}
+{"id":"task_item:1933018751041792","en":"Tata's Special Fiery Grilled Fish","ru":"Особая огненная жареная рыба Таты"}
 {"id":"task_item:1933018751042048","en":"Tata's Fiery Grilled Fish, giving off a savory aroma.","ru":"Огненная жареная рыба Таты с аппетитным ароматом."}
-{"id":"task_item:1933018751042304","en":"It apparently uses a rare fish, so it smells better than other Tata's Fiery Grilled Fish.","ru":"Похоже, в ней используется редкая рыба, поэтому она пахнет лучше другой огненной жареной рыбы Таты."}
+{"id":"task_item:1933018751042304","en":"Made with a rare fish, so it smells even better than a regular helping of Tata's Fiery Grilled Fish.","ru":"Похоже, её приготовили из редкой рыбы. Поэтому она пахнет ещё аппетитнее обычной огненной рыбы Таты."}
 {"id":"task_item:1933018751043328","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933023046009088","en":"Kai Kingyo","ru":"Кай Кингё"}
 {"id":"task_item:1933023046009344","en":"An extremely rare fish.","ru":"Крайне редкая рыба."}
-{"id":"task_item:1933023046009600","en":"Apparently an ingredient for Special Tata's Fiery Grilled Fish.","ru":"Судя по всему, ингредиент для особой огненной жареной рыбы Таты."}
+{"id":"task_item:1933023046009600","en":"Apparently used in Tata's Special Fiery Grilled Fish.","ru":"Судя по всему, ингредиент для особой огненной жареной рыбы Таты."}
 {"id":"task_item:1933023046010624","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933027340976384","en":"Broken Wood Fragment","ru":"Обломок дерева"}
 {"id":"task_item:1933027340976640","en":"It looks like a fragment that fell from some building.","ru":"Похоже, это обломок, упавший с какого-то строения."}
@@ -272,7 +272,7 @@
 {"id":"task_item:1933031635945216","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933035930910976","en":"Scattered Junk","ru":"Разбросанный хлам"}
 {"id":"task_item:1933035930911232","en":"Junk collected near the Skyhawk's nest.","ru":"Хлам, собранный возле гнезда Небесного ястреба."}
-{"id":"task_item:1933035930911488","en":"Wire, twigs, scraps of cloth... Could tools for escaping this place really be made from such things?","ru":"Проволока, ветки, обрывки ткани... Неужели из такого и правда можно смастерить инструменты, чтобы отсюда выбраться?"}
+{"id":"task_item:1933035930911488","en":"Wire, twigs, scraps of cloth... Could tools for escaping this place really be made from such things?","ru":"Проволока, веточки, обрывки ткани… Неужели из этого и правда можно смастерить что-то, чтобы отсюда выбраться?"}
 {"id":"task_item:1933035930912512","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933040225878272","en":"Half of a Chishiki Shell","ru":"Половинка панциря тисики"}
 {"id":"task_item:1933040225878528","en":"A Chishiki shell found in the bushes.","ru":"Панцирь тисики, найденный в кустах."}
@@ -364,14 +364,14 @@
 {"id":"task_item:1933130420193024","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933134715158784","en":"Brand-New Fleece Traditional Attire","ru":"Совершенно новый традиционный наряд Флиса"}
 {"id":"task_item:1933134715159040","en":"Handmade Fleece Traditional Attire.","ru":"Традиционный наряд Флиса ручной работы."}
-{"id":"task_item:1933134715159296","en":"Not a loose thread, not a fray, not a single patch.","ru":"Ни единой распущенной нити, ни единого потертости, ни единой заплатки."}
+{"id":"task_item:1933134715159296","en":"Not a loose thread, not a fray, not a single patch.","ru":"Ни выбившихся ниток, ни потёртостей, ни заплаток."}
 {"id":"task_item:1933134715160320","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933139010126080","en":"Rustproof Oil","ru":"Антикоррозийное масло"}
 {"id":"task_item:1933139010126336","en":"Rustproof Oil purchased from Leon.","ru":"Антикоррозийное масло, купленное у Леона."}
-{"id":"task_item:1933139010126592","en":"Economical and affordably priced.","ru":"Экономично и по доступной цене."}
+{"id":"task_item:1933139010126592","en":"Economical and reasonably priced.","ru":"Выгодно и недорого."}
 {"id":"task_item:1933139010127616","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933143305093376","en":"Gururu's Tail","ru":"Хвост Гуруру"}
-{"id":"task_item:1933143305093632","en":"A tail Gururu gave you.","ru":"Хвост, который вам подарил Гуруру."}
+{"id":"task_item:1933143305093632","en":"A tail a Gururu gave you.","ru":"Хвост, который вам подарил гуруру."}
 {"id":"task_item:1933143305093888","en":"A symbol of friendship!","ru":"Символ дружбы!"}
 {"id":"task_item:1933143305094912","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933147600060672","en":"Torn Red Scorpion Gang Outfit","ru":"Порванный наряд Красного Скорпиона"}
@@ -460,11 +460,11 @@
 {"id":"task_item:1933233499408128","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933237794373888","en":"Worn-Out Old Book","ru":"Потрёпанная старая книга"}
 {"id":"task_item:1933237794374144","en":"A mysterious book whose contents are unknown.","ru":"Таинственная книга, содержание которой непонятно."}
-{"id":"task_item:1933237794374400","en":"The pages are written in the script of some foreign land, and some pages have illustrations that look like experimental procedures.","ru":"Страницы написаны письменами какой-то чужой страны, а на некоторых есть иллюстрации, похожие на описание опытов."}
+{"id":"task_item:1933237794374400","en":"The pages are written in the script of some foreign land, and some pages have illustrations that look like experimental procedures.","ru":"Книга написана чужеземными письменами. На некоторых страницах есть рисунки, похожие на схемы опытов."}
 {"id":"task_item:1933237794375424","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1933242089341184","en":"Nyahho Feather","ru":"Перо Няхо"}
-{"id":"task_item:1933242089341440","en":"A feather shed by the Nyahho named Crucible.","ru":"Перо, которое обронил Няхо по кличке Тигель."}
-{"id":"task_item:1933242089341696","en":"Tasha said Nyahho feathers are a precious alchemy ingredient, but it's hard to say how reliable that is. If there's no other way, it might be worth trying to toss one into the Alchemy Furnace.","ru":"Таша говорила, что перья Няхо — ценный алхимический материал, но насколько это правда, неизвестно. Если другого способа нет, стоит попробовать бросить перо в Алхимическую печь."}
+{"id":"task_item:1933242089341184","en":"Nyahho Feather","ru":"Перо няхо"}
+{"id":"task_item:1933242089341440","en":"A feather shed by the Nyahho named Crucible.","ru":"Перо, которое обронил няхо по кличке Тигель."}
+{"id":"task_item:1933242089341696","en":"Tasha says Nyahho feathers are prized in alchemy, though it's hard to know for sure. If we run out of ideas, we could try putting one in the alchemy furnace.","ru":"Таша говорит, что перья няхо ценятся в алхимии, хотя проверить это трудно. Если ничего другого не останется, можно попробовать положить перо в алхимическую печь."}
 {"id":"task_item:1933242089342720","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933246384308480","en":"Whole Azure Crystal Ore","ru":"Цельная руда лазурного кристалла"}
 {"id":"task_item:1933246384308736","en":"A specialty of the mine.","ru":"Местный specialty рудника."}
@@ -685,13 +685,13 @@
 {"id":"task_item:1933478312542720","en":"A small, aged wood carving.","ru":"Небольшая потемневшая деревянная резная фигурка."}
 {"id":"task_item:1933478312542976","en":"Though small, it is crafted with fine detail, and it turns smoothly when set in motion.","ru":"Несмотря на малый размер, она выполнена с тонкой проработкой и легко вращается, стоит её запустить."}
 {"id":"task_item:1933478312544000","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1933482607509760","en":"Fraser Leaf","ru":"лист фрейзера"}
-{"id":"task_item:1933482607510016","en":"A Fraser Leaf.","ru":"Лист фрейзера."}
+{"id":"task_item:1933482607509760","en":"Frazier Leaf","ru":"лист фрейзера"}
+{"id":"task_item:1933482607510016","en":"A Frazier leaf.","ru":"Лист фрейзера."}
 {"id":"task_item:1933482607510272","en":"Is the faint source of heat the sunlight, magic, or perhaps life force?","ru":"Что служит источником этого слабого тепла — солнечный свет, магия или, быть может, жизненная сила?"}
 {"id":"task_item:1933482607511296","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933486902477056","en":"Pure Crystal","ru":"Чистый кристалл"}
 {"id":"task_item:1933486902477312","en":"A crystal filled with Starvein Energy.","ru":"Кристалл, наполненный Энергией звёздного потока."}
-{"id":"task_item:1933486902477568","en":"A beautiful crystal that took shape before anyone knew it. Its pure form is said to harbor thoughts and memories, and the Furrians regard it as a symbol of the soul.","ru":"Прекрасный кристалл, который обрёл форму незаметно для всех. Считается, что в его чистой форме обитают мысли и воспоминания, и фуррианцы видят в нём символ души."}
+{"id":"task_item:1933486902477568","en":"A beautiful crystal that took shape before anyone knew it. Its pure form is said to harbor thoughts and memories, and the Furrians regard it as a symbol of the soul.","ru":"Прекрасный кристалл, который незаметно обрёл форму. Говорят, он хранит мысли и воспоминания. Фуррианцы считают его символом души."}
 {"id":"task_item:1933486902478592","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933491197444352","en":"Freshly Harvested Wood Pulp","ru":"Свежесобранная древесная пульпа"}
 {"id":"task_item:1933491197444608","en":"Fresh wood pulp kept in a special container.","ru":"Свежая древесная пульпа в специальном сосуде."}
@@ -893,11 +893,11 @@
 {"id":"task_item:1933701650842112","en":"A lens for making a telescope.","ru":"Линза для изготовления подзорной трубы."}
 {"id":"task_item:1933701650842368","en":"A lens made from blueprints provided by Ruby. What could she be planning to use it for?","ru":"Линза, изготовленная по чертежам, которые предоставила Руби. Интересно, для чего она собирается её использовать?"}
 {"id":"task_item:1933701650843392","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1933705945809152","en":"Ceremonial Bonfire of Charlulu Village","ru":"Ритуальный костёр деревни Шарлулу"}
+{"id":"task_item:1933705945809152","en":"Charlulu Village Ceremonial Bonfire","ru":"Ритуальный костёр деревни Шарлулу"}
 {"id":"task_item:1933705945809408","en":"A ceremonial bonfire built to hold a grand Tana Fire Festival.","ru":"Ритуальный костёр, сложенный для пышного проведения Огненного фестиваля Таны."}
 {"id":"task_item:1933705945809664","en":"It lights a fire that \"never goes out\" and guides the ancestors who have become Aura to Sogatal.","ru":"Он зажигает огонь, что «никогда не гаснет», и ведёт предков, ставших Аурой, в Согаталь."}
 {"id":"task_item:1933705945810688","en":"Quest Item","ru":"Предмет задания"}
-{"id":"task_item:1933710240776448","en":"Charlulu Village Ritual Weapon","ru":"Ритуальное оружие деревни Шарлулу"}
+{"id":"task_item:1933710240776448","en":"Charlulu Village Ceremonial Weapon","ru":"Ритуальное оружие деревни Шарлулу"}
 {"id":"task_item:1933710240776704","en":"The Tana Fire Festival is growing ever grander. This ritual weapon was made for it.","ru":"Огненный фестиваль Таны становится всё грандиознее. Это ритуальное оружие изготовлено для него."}
 {"id":"task_item:1933710240776960","en":"A weapon of majestic appearance. It was forged with sweat and tears, and its will is passed down with every forging.","ru":"Оружие величественного вида. Оно выковано в поте лица и слезах, и его воля передаётся из поколения в поколение с каждой ковкой."}
 {"id":"task_item:1933710240777984","en":"Quest Item","ru":"Предмет задания"}
@@ -1109,8 +1109,8 @@
 {"id":"task_item:1933976528749312","en":"The wind plucks the \"strings\" of grass and sways petals and leaves, playing a melody of harmony born amid life.","ru":"Ветер перебирает «струны» трав и колышет лепестки и листья, исполняя мелодию созвучия, рождённую в самой жизни."}
 {"id":"task_item:1933976528750336","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933980823716096","en":"Lepidelic Dust","ru":"Пыльца Лепиделика"}
-{"id":"task_item:1933980823716352","en":"Fantastical dust scattered by a Lepidelic.","ru":"Причудливая пыль, рассеянная Лепиделиком."}
-{"id":"task_item:1933980823716608","en":"A dancing Lepidelic beats its splendid scaled wings, weaving dreams from stardust-like powder that lulls even plants into a gentle sleep.","ru":"Танцующий Лепиделик взмахивает роскошными чешуйчатыми крыльями и ткёт сны из звёздной пыли, что погружает в мягкий сон даже растения."}
+{"id":"task_item:1933980823716352","en":"Fantastical dust scattered by a Lepidelic.","ru":"Волшебная пыльца, которую рассыпает лепиделик."}
+{"id":"task_item:1933980823716608","en":"A dancing Lepidelic beats its splendid scaled wings, weaving dreams from stardust-like powder that lulls even plants into a gentle sleep.","ru":"Взлетая, лепиделик взмахивает нарядными чешуйчатыми крыльями. Из пыльцы, похожей на звёздную пыль, он ткёт сны, способные убаюкать даже растения."}
 {"id":"task_item:1933980823717632","en":"Quest Item","ru":"Предмет задания"}
 {"id":"task_item:1933985118683392","en":"Crimson Heat Soil","ru":"красная жгучая земля"}
 {"id":"task_item:1933985118683648","en":"Scorching red soil.","ru":"Раскалённая красная почва."}

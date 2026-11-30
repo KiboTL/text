@@ -82,7 +82,7 @@
 {"id":"game_events_cul_event:8680128907008","en":"An Unexpected Visitor","ru":"Нежданный гость"}
 {"id":"game_events_cul_event:8680128907776","en":"Glenard is handing out tasty grains to the Grainy.\n To everyone's shock, a skinny Karabekko has slipped into the line! Oh no... Glenard is taking an attacking stance toward the Karabekko!\n<color=#bd5576> (Includes [Unbinding] checks. Prepare before attempting.)</color>","ru":"Гленард раздаёт вкусные зёрна грейни.\n И надо же — в очередь затесался худой карабекко! О нет... Гленард принял угрожающую позу, готовясь атаковать карабекко!\n<color=#bd5576> (Включает проверки [Разрыва уз]. Подготовьтесь перед тем, как пробовать.)</color>"}
 {"id":"game_events_cul_event:8680128909568","en":"Unbinding","ru":"Разрыв уз"}
-{"id":"game_events_cul_event:8684423874304","en":"The Organization's Secret Art","ru":"Тайное искусство Организации"}
+{"id":"game_events_cul_event:8684423874304","en":"Secret Art of Mechanurgy","ru":"Тайное искусство механоргии"}
 {"id":"game_events_cul_event:8684423875072","en":"When Han Youyou came to visit, Xiaoyu was clutching her head over a letter from Granny...\n<color=#bd5576> (Raises your bond with Han Youyou. You might get an unexpected reward.)</color>","ru":"Когда Хань Юю пришла в гости, Сяоюй сидела, схватившись за голову над письмом от бабушки...\n<color=#bd5576> (Повышает узы с «Хань Юю». Возможно, вас ждёт неожиданная награда.)</color>"}
 {"id":"game_events_cul_event:8684423876864","en":"Bond","ru":"Узы"}
 {"id":"game_events_cul_event:8688718841600","en":"The Guardian of Stench","ru":"Защитник зловония"}

@@ -354,7 +354,7 @@
 {"id":"common_item:13314420092439552","en":"Quest","ru":"Задание"}
 {"id":"common_item:13314424387404032","en":"Charlulu Village Ceremonial Weapon","ru":"Ритуальное оружие деревни Шарлулу"}
 {"id":"common_item:13314424387404288","en":"A ceremonial weapon made for the grand Tana Fire Festival.","ru":"Ритуальное оружие, изготовленное для пышного Огненного фестиваля Таны."}
-{"id":"common_item:13314424387404544","en":"A weapon of solemn beauty. Forged through sweat and tears, its Will is passed down with every reforging.","ru":"Оружие величавого вида. Выкованное потом и слезами, при каждой перековке оно передаёт дальше свою Волю."}
+{"id":"common_item:13314424387404544","en":"A weapon with a solemn bearing. It was forged with sweat and tears, and its makers' will is passed on each time it is reforged.","ru":"Величавое оружие, выкованное потом и слезами. С каждой перековкой оно передаёт дальше волю своих создателей."}
 {"id":"common_item:13314424387406848","en":"Quest","ru":"Задание"}
 {"id":"common_item:13314428682371328","en":"Charlulu Village Ceremonial Bonfire","ru":"Ритуальный костёр деревни Шарлулу"}
 {"id":"common_item:13314428682371584","en":"A ceremonial bonfire made to hold the Tana Fire Festival in grand style.","ru":"Ритуальный костёр, сложенный для торжественного проведения Огненного фестиваля Таны."}
@@ -388,8 +388,8 @@
 {"id":"common_item:13314454452175360","en":"Common lumber. Can be processed into useful materials.","ru":"Обычная древесина. При обработке превращается в полезный материал."}
 {"id":"common_item:13314454452175616","en":"A slow-growing, shade-tolerant species that can survive in low light. From the direction its trunk bends, you can roughly tell where Starvein Energy gathers in the area. The logs you cut down show grain that hosts Starvein Energy.","ru":"Медленнорастущая теневыносливая порода, способная выживать при недостатке света. По направлению изгиба ствола можно примерно определить, где в округе скапливается энергия звёздного потока. На срубленных в брёвнах видна древесная текстура, хранящая энергию звёздного потока."}
 {"id":"common_item:13314454452177920","en":"Quest","ru":"Задание"}
-{"id":"common_item:13314458747142400","en":"Fraser Leaf","ru":"лист фрейзера"}
-{"id":"common_item:13314458747142656","en":"Fraser Leaf.","ru":"Лист фрейзера."}
+{"id":"common_item:13314458747142400","en":"Frazier Leaf","ru":"лист фрейзера"}
+{"id":"common_item:13314458747142656","en":"A Frazier leaf.","ru":"Лист фрейзера."}
 {"id":"common_item:13314458747142912","en":"Is the source of that faint warmth sunlight, magic, or perhaps life force itself?","ru":"Источник слабого тепла — солнечный свет, магия или, может быть, сама жизненная сила?"}
 {"id":"common_item:13314458747145216","en":"Quest","ru":"Задание"}
 {"id":"common_item:13314463042109696","en":"Yggdrasil Branch","ru":"Ветвь Иггдрасиля"}
@@ -1781,7 +1781,7 @@
 {"id":"common_item:38663746570161152","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38663746570164224","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38663746570164225","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
-{"id":"common_item:38665017880477952","en":"Common Rich Tomato Pasta","ru":"Обычная паста с насыщенным томатным соусом"}
+{"id":"common_item:38665017880477952","en":"Standard Rich Tomato Pasta","ru":"Обычная паста с насыщенным томатным соусом"}
 {"id":"common_item:38665017880478208","en":"Grants the whole team +40 DEF and +20% DEF for 300 sec.","ru":"Защита всего отряда: +40 ед. и +20% (300 с)."}
 {"id":"common_item:38665017880478464","en":"Thick, juicy tomato sauce and mellow milk twine perfectly around smooth noodles, spreading an unforgettable taste with every bite.","ru":"Густой соус из сочных томатов и мягкое молоко идеально обволакивают гладкую пасту, и каждый кусочек дарит незабываемый вкус."}
 {"id":"common_item:38665017880480768","en":"Dish","ru":"Блюдо"}
@@ -2061,7 +2061,7 @@
 {"id":"common_item:38669330027645952","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38669330027649024","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38669330027649025","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
-{"id":"common_item:38669742344503552","en":"Plain Honey Harvest","ru":"Обычный медовый сбор"}
+{"id":"common_item:38669742344503552","en":"Standard Honey Harvest","ru":"Обычный медовый сбор"}
 {"id":"common_item:38669742344503808","en":"Increases the whole team's Ice attribute DMG by 10% (lasts 300s).","ru":"Повышает ледяной урон всего отряда на 10% (длится 300 сек.)."}
 {"id":"common_item:38669742344504064","en":"A home-style sweet made from pumpkins.\nMash the pumpkin into puree, mix it with Goldwheat Flour and bake it in the oven, then brush it with honey before it finishes baking. Top it with homemade cookies for an extra treat. It is one of the favorite after-dinner desserts of the people of Fleece.","ru":"Домашний десерт из тыквы.\nРазомните тыкву в пюре, смешайте с мукой из золотой пшеницы и запеките в печи, а перед тем как вынуть, смажьте мёдом. С домашним печеньем сверху — ещё вкуснее. Один из любимых десертов после еды у жителей Флиса."}
 {"id":"common_item:38669742344506368","en":"Dish","ru":"Блюдо"}
@@ -2121,33 +2121,33 @@
 {"id":"common_item:38670189021105152","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38670189021108224","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38670189021108225","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
-{"id":"common_item:38671460331421952","en":"Common Two-toned Pepeame","ru":"Обычный двухцветный пепеам"}
+{"id":"common_item:38671460331421952","en":"Standard Two-Tone Pepe Candy","ru":"Обычная двухцветная конфета «Пепе»"}
 {"id":"common_item:38671460331422208","en":"Increases the whole team's DEF by 30 for 300 sec.","ru":"Повышает защиту всего отряда на 30 (300 с)."}
-{"id":"common_item:38671460331422464","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
+{"id":"common_item:38671460331422464","en":"A special Pepe Candy flavored with pumpkin and sweet water chestnut.\nPepe Candy is a traditional Fleece sweet with many variations. Children love this two-tone variety best. The sweetness of pumpkin and water chestnut blends with Pepe's spicy kick for an unforgettable taste.","ru":"Особая конфета «Пепе» с тыквой и сладким водяным орехом.\nКонфеты «Пепе» — традиционное лакомство Флиса, которое готовят по-разному. Дети больше всего любят этот двухцветный сорт. Сладость тыквы и водяного ореха сочетается с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671460331424768","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671460331427840","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38671460331427841","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
-{"id":"common_item:38671464626389248","en":"Fine Two-toned Pepeame","ru":"Хороший двухцветный пепеам"}
+{"id":"common_item:38671464626389248","en":"Fine Two-Tone Pepe Candy","ru":"Хорошая двухцветная конфета «Пепе»"}
 {"id":"common_item:38671464626389504","en":"Increases the whole team's DEF by 30 for 325 sec.","ru":"Повышает защиту всего отряда на 30 (325 с)."}
-{"id":"common_item:38671464626389760","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
+{"id":"common_item:38671464626389760","en":"A special Pepe Candy flavored with pumpkin and sweet water chestnut.\nPepe Candy is a traditional Fleece sweet with many variations. Children love this two-tone variety best. The sweetness of pumpkin and water chestnut blends with Pepe's spicy kick for an unforgettable taste.","ru":"Особая конфета «Пепе» с тыквой и сладким водяным орехом.\nКонфеты «Пепе» — традиционное лакомство Флиса, которое готовят по-разному. Дети больше всего любят этот двухцветный сорт. Сладость тыквы и водяного ореха сочетается с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671464626392064","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671464626395136","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38671464626395137","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
-{"id":"common_item:38671468921356544","en":"Exquisite Two-toned Pepeame","ru":"Превосходный двухцветный пепеам"}
+{"id":"common_item:38671468921356544","en":"Exquisite Two-Tone Pepe Candy","ru":"Превосходная двухцветная конфета «Пепе»"}
 {"id":"common_item:38671468921356800","en":"Increases the whole team's DEF by 30 for 350 sec.","ru":"Повышает защиту всего отряда на 30 (350 с)."}
-{"id":"common_item:38671468921357056","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
+{"id":"common_item:38671468921357056","en":"A special Pepe Candy flavored with pumpkin and sweet water chestnut.\nPepe Candy is a traditional Fleece sweet with many variations. Children love this two-tone variety best. The sweetness of pumpkin and water chestnut blends with Pepe's spicy kick for an unforgettable taste.","ru":"Особая конфета «Пепе» с тыквой и сладким водяным орехом.\nКонфеты «Пепе» — традиционное лакомство Флиса, которое готовят по-разному. Дети больше всего любят этот двухцветный сорт. Сладость тыквы и водяного ореха сочетается с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671468921359360","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671468921362432","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38671468921362433","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
-{"id":"common_item:38671473216323840","en":"Superior Two-toned Pepeame","ru":"Отборный двухцветный пепеам"}
+{"id":"common_item:38671473216323840","en":"Superior Two-Tone Pepe Candy","ru":"Отборная двухцветная конфета «Пепе»"}
 {"id":"common_item:38671473216324096","en":"Increases the whole team's DEF by 30 for 375 sec.","ru":"Повышает защиту всего отряда на 30 (375 с)."}
-{"id":"common_item:38671473216324352","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
+{"id":"common_item:38671473216324352","en":"A special Pepe Candy flavored with pumpkin and sweet water chestnut.\nPepe Candy is a traditional Fleece sweet with many variations. Children love this two-tone variety best. The sweetness of pumpkin and water chestnut blends with Pepe's spicy kick for an unforgettable taste.","ru":"Особая конфета «Пепе» с тыквой и сладким водяным орехом.\nКонфеты «Пепе» — традиционное лакомство Флиса, которое готовят по-разному. Дети больше всего любят этот двухцветный сорт. Сладость тыквы и водяного ореха сочетается с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671473216326656","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671473216329728","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38671473216329729","en":"Farm - Cooking Station","ru":"Ферма — кухня"}
-{"id":"common_item:38671477511291136","en":"Supreme Two-toned Pepeame","ru":"Безупречный двухцветный пепеам"}
+{"id":"common_item:38671477511291136","en":"Supreme Two-Tone Pepe Candy","ru":"Безупречная двухцветная конфета «Пепе»"}
 {"id":"common_item:38671477511291392","en":"Increases the whole team's DEF by 30 for 400 sec.","ru":"Повышает защиту всего отряда на 30 (400 с)."}
-{"id":"common_item:38671477511291648","en":"A special Pepeame made with pumpkin and sweet water chestnut, giving it a distinctive flavor.\nPepeame is a traditional Fleece candy made in many different ways. The two-toned variety with sweet water chestnut and pumpkin is a particular favorite among children—its two different sweetnesses blend with Pepe's sharp kick for an unforgettable taste.","ru":"Особый пепеам с тыквой и сладким водяным орехом, обладающий неповторимым вкусом.\nПепеам — традиционная конфета Флиса, которую готовят множеством способов. Двухцветный пепеам со сладким водяным орехом и тыквой особенно любим детьми: две разные сладости сливаются с острой ноткой пепе, создавая незабываемый вкус."}
+{"id":"common_item:38671477511291648","en":"A special Pepe Candy flavored with pumpkin and sweet water chestnut.\nPepe Candy is a traditional Fleece sweet with many variations. Children love this two-tone variety best. The sweetness of pumpkin and water chestnut blends with Pepe's spicy kick for an unforgettable taste.","ru":"Особая конфета «Пепе» с тыквой и сладким водяным орехом.\nКонфеты «Пепе» — традиционное лакомство Флиса, которое готовят по-разному. Дети больше всего любят этот двухцветный сорт. Сладость тыквы и водяного ореха сочетается с острой ноткой пепе, создавая незабываемый вкус."}
 {"id":"common_item:38671477511293952","en":"Dish","ru":"Блюдо"}
 {"id":"common_item:38671477511297024","en":"Farm - Cooking Pot","ru":"Ферма — котелок"}
 {"id":"common_item:38671477511297025","en":"Farm - Cooking Station","ru":"Ферма — кухня"}

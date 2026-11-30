@@ -430,7 +430,7 @@
 {"id":"journey_task_target:21646639466808064","en":"Seashell Ghost Story","ru":"История о призраке в ракушке"}
 {"id":"journey_task_target:21646639466808320","en":"Complete the sub-story Seashell Ghost Story","ru":"Завершить подысторию «История о призраке в ракушке»"}
 {"id":"journey_task_target:21646639466808576","en":"Every small memory in Promilia becomes a mark of the eternal stars.","ru":"Каждое скромное воспоминание в Промилии становится знаком вечных звёзд."}
-{"id":"journey_task_target:21646643761775360","en":"Kibo's Stone of Grace","ru":"Камень благодати кибо"}
+{"id":"journey_task_target:21646643761775360","en":"Kibo's Blessing Stone","ru":"Камень благодати кибо"}
 {"id":"journey_task_target:21646643761775616","en":"Complete the sub-story Ultimate Secret Art: Blessing Stone","ru":"Завершить подысторию «Высшее искусство: Камень благодати»"}
 {"id":"journey_task_target:21646643761775872","en":"Every small memory in Promilia becomes a mark of the eternal stars.","ru":"Каждое скромное воспоминание в Промилии становится знаком вечных звёзд."}
 {"id":"journey_task_target:21646648056742656","en":"Journey of the Frantic Delivery","ru":"Путешествие сумбурной доставки"}
@@ -443,16 +443,16 @@
 {"id":"journey_task_target:21646656646677504","en":"Complete the sub-story Dream Catcher","ru":"Завершить подысторию «Ловец снов»"}
 {"id":"journey_task_target:21646656646677760","en":"Every small memory in Promilia becomes a mark of the eternal stars.","ru":"Каждое скромное воспоминание в Промилии становится знаком вечных звёзд."}
 {"id":"journey_task_target:21646660941644544","en":"Bonding Closer: Abby","ru":"Сближающие узы: Эбби"}
-{"id":"journey_task_target:21646660941644800","en":"Complete the character story The Beautiful Secret Treasure","ru":"Завершить историю персонажа «Прекрасное сокровище»"}
+{"id":"journey_task_target:21646660941644800","en":"Complete the character quest \"A Beautiful Secret Treasure\"","ru":"Завершить историю персонажа «Прекрасное сокровище»"}
 {"id":"journey_task_target:21646660941645056","en":"Walk with the bond you share and turn a page of a story.","ru":"Идите рядом с общей связью и переверните страницу истории."}
 {"id":"journey_task_target:21646665236611840","en":"Bonding Closer: Tushan Xiaoyu","ru":"Сближающие узы: Тушань Сяоюй"}
-{"id":"journey_task_target:21646665236612096","en":"Complete the character story A Peach Bond Tied by Thousand Threads","ru":"Завершить историю персонажа «Персиковые узы, связанные тысячей нитей»"}
+{"id":"journey_task_target:21646665236612096","en":"Complete the character quest \"Peach Blossoms and Threads of Fate\"","ru":"Завершить историю персонажа «Цветы персика и нити судьбы»"}
 {"id":"journey_task_target:21646665236612352","en":"Walk with the bond you share and turn a page of a story.","ru":"Идите рядом с общей связью и переверните страницу истории."}
 {"id":"journey_task_target:21646673826546432","en":"A Song Wishing for New Sprouts","ru":"Песнь о новых ростках"}
 {"id":"journey_task_target:21646673826546688","en":"Complete the sub-story Restoring the Yalhadom","ru":"Завершить подысторию «Восстановление Ялхадома»"}
 {"id":"journey_task_target:21646673826546944","en":"Sing a healing song to the newborn sprouts.","ru":"Спойте песнь исцеления юным росткам."}
-{"id":"journey_task_target:21646678121513728","en":"The Mansion's Haunting Shadow","ru":"Призрачная тень особняка"}
-{"id":"journey_task_target:21646678121513984","en":"Complete the sub-story The Mansion's Haunting Shadow","ru":"Завершить подысторию «Призрачная тень особняка»"}
+{"id":"journey_task_target:21646678121513728","en":"The Phantom of the Manor","ru":"Призрак усадьбы"}
+{"id":"journey_task_target:21646678121513984","en":"Complete the side story \"The Phantom of the Manor\"","ru":"Завершить побочную историю «Призрак усадьбы»"}
 {"id":"journey_task_target:21646678121514240","en":"An eerie shadow stirs within the mansion. What secrets could it be hiding?","ru":"В особняке шевелится жуткая тень. Интересно, какие секреты она скрывает?"}
 {"id":"journey_task_target:21647068963537664","en":"Main Story Commission I","ru":"Сюжетное поручение I"}
 {"id":"journey_task_target:21647068963537920","en":"Complete the main story commission \"1-1 Leaving Home\"","ru":"Завершить сюжетное поручение «1-1 Покидая родной край»"}
@@ -655,7 +655,7 @@
 {"id":"journey_task_target:5670220119147520","en":"Perform Star Blessing Ascension on any character 1 time(s)","ru":"Проведите Вознесение Звёздного благословения любого персонажа (1 раз)"}
 {"id":"journey_task_target:5670220119147776","en":"Listen closely. To the star's sonata engraved upon the soul.","ru":"Прислушайся. К сонате звёзд, отпечатанной в душе."}
 {"id":"journey_task_target:5670224414114560","en":"Kibo Fight: Tutorial","ru":"Бой кибо: Обучение"}
-{"id":"journey_task_target:5670224414114816","en":"Complete the quest \"Let's Start Kibo Fight!\"","ru":"Завершите задание «Давайте начнём Бой кибо!»"}
+{"id":"journey_task_target:5670224414114816","en":"Complete the quest \"Let's Play Kibo Fight!\"","ru":"Завершите задание «Сыграем в бой кибо!»"}
 {"id":"journey_task_target:5670224414115072","en":"Aim for the top of Kibo Fight together with fighters from all across Promilia!","ru":"Вместе с бойцами со всей Промилии стремитесь к вершине Боя кибо!"}
 {"id":"journey_task_target:5670228709081856","en":"Gather Basic Materials","ru":"Сбор базовых материалов"}
 {"id":"journey_task_target:5670228709082112","en":"Complete Daily Commission - Basic Materials 1 time(s)","ru":"Завершите ежедневное Поручение «Базовые материалы» (1 раз)"}
