@@ -1,12 +1,12 @@
-{"id":"home_labor_capacity:12897786790144","en":"Smelter","ru":"Плавильня"}
-{"id":"home_labor_capacity:12902081757440","en":"Tanning Rack","ru":"Кожевенный станок"}
-{"id":"home_labor_capacity:12906376724736","en":"Elemental Stone Furnace","ru":"Печь элементального камня"}
+{"id":"home_labor_capacity:12897786790144","en":"Smelting Furnace","ru":"Плавильная печь"}
+{"id":"home_labor_capacity:12902081757440","en":"Leatherworking Bench","ru":"Кожевенный верстак"}
+{"id":"home_labor_capacity:12906376724736","en":"Elemental Stone Furnace","ru":"Печь элементальных камней"}
 {"id":"home_labor_capacity:12910671692032","en":"Mill","ru":"Мельница"}
 {"id":"home_labor_capacity:12914966659328","en":"Spinning Wheel","ru":"Прялка"}
 {"id":"home_labor_capacity:17184164151552","en":"Workbench","ru":"Верстак"}
 {"id":"home_labor_capacity:17188459118848","en":"Equipment Bench","ru":"Стол снаряжения"}
-{"id":"home_labor_capacity:17192754086144","en":"Armor Crafting Bench","ru":"Стол для создания доспехов"}
-{"id":"home_labor_capacity:17201344020736","en":"Alchemy Bench","ru":"Алхимический стол"}
+{"id":"home_labor_capacity:17192754086144","en":"Armor Workbench","ru":"Верстак для доспехов"}
+{"id":"home_labor_capacity:17201344020736","en":"Alchemy Table","ru":"Алхимический стол"}
 {"id":"home_labor_capacity:17205638988032","en":"Starlink Stone Platform","ru":"Каменный помост звёздной связи"}
 {"id":"home_labor_capacity:17209933955328","en":"Cooking Pot","ru":"Котелок"}
 {"id":"home_labor_capacity:21479131447552","en":"Hatch Post","ru":"Пост вылупления"}
@@ -24,5 +24,5 @@
 {"id":"home_labor_capacity:8602819494144","en":"Mine","ru":"Рудник"}
 {"id":"home_labor_capacity:8607114461440","en":"Hunting Grounds","ru":"Охотничьи угодья"}
 {"id":"home_labor_capacity:8611409428736","en":"Elemental Altar","ru":"Элементальный алтарь"}
-{"id":"home_labor_capacity:8615704396032","en":"Gathering Hut","ru":"Хижина собирателя"}
-{"id":"home_labor_capacity:8619999363328","en":"Feeding Station","ru":"Кормушка"}
+{"id":"home_labor_capacity:8615704396032","en":"Gathering Hut","ru":"Хижина собирателей"}
+{"id":"home_labor_capacity:8619999363328","en":"Feeding Ground","ru":"Кормушка"}

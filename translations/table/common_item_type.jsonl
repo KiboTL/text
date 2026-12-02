@@ -20,7 +20,7 @@
 {"id":"common_item_type:1516123456256","en":"Ingot","ru":"Слиток"}
 {"id":"common_item_type:1520418423552","en":"Currently Unused","ru":"Сейчас не используется"}
 {"id":"common_item_type:1524713390848","en":"Dish","ru":"Блюдо"}
-{"id":"common_item_type:1537598292736","en":"Golden Crop","ru":"Золотой урожай"}
+{"id":"common_item_type:1537598292736","en":"Golden Crop","ru":"Золотая культура"}
 {"id":"common_item_type:1546188227328","en":"Ingredient","ru":"Ингредиент"}
 {"id":"common_item_type:1717986919168","en":"Character EXP Material","ru":"Материал опыта персонажа"}
 {"id":"common_item_type:1726576853760","en":"Kibo EXP Fruit","ru":"Плод опыта кибо"}
@@ -37,7 +37,7 @@
 {"id":"common_item_type:1846835938048","en":"Removal Charm","ru":"Талисман удаления"}
 {"id":"common_item_type:1851130905344","en":"Exchange Charm","ru":"Талисман обмена"}
 {"id":"common_item_type:1889785611008","en":"Character Tuning Item","ru":"Предмет настройки персонажа"}
-{"id":"common_item_type:1894080578304","en":"Special Acquisition: Growth Material for 3 Starting Kibos","ru":"Особое получение: материал роста для 3 стартовых кибо"}
+{"id":"common_item_type:1894080578304","en":"Starter Kibo Resonance","ru":"Резонанс первого кибо"}
 {"id":"common_item_type:2143188681472","en":"Kibo Growth Item","ru":"Предмет развития кибо"}
 {"id":"common_item_type:214748365568","en":"For Equipment Display","ru":"Для отображения снаряжения"}
 {"id":"common_item_type:21474837248","en":"Random Pack","ru":"Случайный набор"}

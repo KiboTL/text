@@ -45,7 +45,7 @@
 {"id":"pet_rank:2147822950416896","en":"Shalbit Family","ru":"Семейство Шалбит"}
 {"id":"pet_rank:2147827245384192","en":"Shalbit Family","ru":"Семейство Шалбит"}
 {"id":"pet_rank:2147831540351488","en":"Shalbit Family","ru":"Семейство Шалбит"}
-{"id":"pet_rank:2147835835318784","en":"Raikoumo Family","ru":"Семейство Райкоумо"}
+{"id":"pet_rank:2147835835318784","en":"Striyak Family","ru":"Семейство Стрияка"}
 {"id":"pet_rank:2147840130286080","en":"Magmalos Family","ru":"Семейство Магмалос"}
 {"id":"pet_rank:2147844425253376","en":"Magmalos Family","ru":"Семейство Магмалос"}
 {"id":"pet_rank:2147848720220672","en":"Magmalos Family","ru":"Семейство Магмалос"}
@@ -111,23 +111,23 @@
 {"id":"pet_rank:2148402771001856","en":"Leoburnd Family","ru":"Семейство Леобёрнд"}
 {"id":"pet_rank:2148407065969152","en":"Leoburnd Family","ru":"Семейство Леобёрнд"}
 {"id":"pet_rank:2148411360936448","en":"Leoburnd Family","ru":"Семейство Леобёрнд"}
-{"id":"pet_rank:2148428540805632","en":"Nebulion Family","ru":"Семейство Небулион"}
+{"id":"pet_rank:2148428540805632","en":"Nebula Eon Family","ru":"Семейство Эон туманности"}
 {"id":"pet_rank:2148475785445888","en":"Kinglaraga Family","ru":"Семейство Кинглага"}
-{"id":"pet_rank:2148531620020736","en":"Taurik Family","ru":"Семейство Таурик"}
-{"id":"pet_rank:2148535914988032","en":"Taurik Family","ru":"Семейство Таурик"}
-{"id":"pet_rank:2148540209955328","en":"Taurik Family","ru":"Семейство Таурик"}
+{"id":"pet_rank:2148531620020736","en":"Taurick Family","ru":"Семейство Таурик"}
+{"id":"pet_rank:2148535914988032","en":"Taurick Family","ru":"Семейство Таурик"}
+{"id":"pet_rank:2148540209955328","en":"Taurick Family","ru":"Семейство Таурик"}
 {"id":"pet_rank:2148544504922624","en":"Froufous Family","ru":"Семейство Фруфус"}
 {"id":"pet_rank:2148548799889920","en":"Froufous Family","ru":"Семейство Фруфус"}
 {"id":"pet_rank:2148553094857216","en":"Froufous Family","ru":"Семейство Фруфус"}
 {"id":"pet_rank:2148574569693696","en":"Gartiger Family","ru":"Семейство Гартигер"}
 {"id":"pet_rank:2148578864660992","en":"Gartiger Family","ru":"Семейство Гартигер"}
 {"id":"pet_rank:2148583159628288","en":"Gartiger Family","ru":"Семейство Гартигер"}
-{"id":"pet_rank:2148591749562880","en":"Kronneck Family","ru":"Семейство Кроннек"}
-{"id":"pet_rank:2148596044530176","en":"Kronneck Family","ru":"Семейство Кроннек"}
-{"id":"pet_rank:2148600339497472","en":"Kronneck Family","ru":"Семейство Кроннек"}
-{"id":"pet_rank:2148604634464768","en":"Mastiva Family","ru":"Семейство Мастива"}
-{"id":"pet_rank:2148608929432064","en":"Mastiva Family","ru":"Семейство Мастива"}
-{"id":"pet_rank:2148613224399360","en":"Mastiva Family","ru":"Семейство Мастива"}
+{"id":"pet_rank:2148591749562880","en":"Corovulpe Family","ru":"Семейство Коровульпе"}
+{"id":"pet_rank:2148596044530176","en":"Corovulpe Family","ru":"Семейство Коровульпе"}
+{"id":"pet_rank:2148600339497472","en":"Corovulpe Family","ru":"Семейство Коровульпе"}
+{"id":"pet_rank:2148604634464768","en":"Master Beaver Family","ru":"Семейство Бобра-мастера"}
+{"id":"pet_rank:2148608929432064","en":"Master Beaver Family","ru":"Семейство Бобра-мастера"}
+{"id":"pet_rank:2148613224399360","en":"Master Beaver Family","ru":"Семейство Бобра-мастера"}
 {"id":"pet_rank:2148742073418240","en":"Maeljark Family","ru":"Семейство Мэйлджарк"}
 {"id":"pet_rank:2148746368385536","en":"Maeljark Family","ru":"Семейство Мэйлджарк"}
 {"id":"pet_rank:2148750663352832","en":"Maeljark Family","ru":"Семейство Мэйлджарк"}
@@ -143,8 +143,8 @@
 {"id":"pet_rank:2148858037535232","en":"Prison Oni Mask","ru":"Тюремная маска они"}
 {"id":"pet_rank:2148862332502528","en":"Prison Oni Mask","ru":"Тюремная маска они"}
 {"id":"pet_rank:2148999771456000","en":"Skyhawk Family","ru":"Семейство Небесный ястреб"}
-{"id":"pet_rank:2149004066423296","en":"Nihtol","ru":"Нихтоль"}
-{"id":"pet_rank:2149008361390592","en":"Nihtol","ru":"Нихтоль"}
+{"id":"pet_rank:2149004066423296","en":"Owlnighter","ru":"Оулнайтер"}
+{"id":"pet_rank:2149008361390592","en":"Owlnighter","ru":"Оулнайтер"}
 {"id":"pet_rank:2149012656357888","en":"Luporime Family","ru":"Семейство Инееволк"}
 {"id":"pet_rank:2149016951325184","en":"Howapo","ru":"Ховапо"}
 {"id":"pet_rank:2149021246292480","en":"Howapo","ru":"Ховапо"}
@@ -156,7 +156,7 @@
 {"id":"pet_rank:2149064195965440","en":"Frogremi","ru":"Фрогреми"}
 {"id":"pet_rank:2149068490932736","en":"Frogremi","ru":"Фрогреми"}
 {"id":"pet_rank:2149072785900032","en":"Frogremi","ru":"Фрогреми"}
-{"id":"pet_rank:2149077080867328","en":"Mokyun","ru":"Мокюн"}
+{"id":"pet_rank:2149077080867328","en":"Mokoon","ru":"Мокун"}
 {"id":"pet_rank:2149197339951616","en":"Clodime","ru":"Клодиме"}
 {"id":"pet_rank:2149283239297536","en":"Greatarg","ru":"Греатарг"}
 {"id":"pet_rank:2149287534264832","en":"Greatarg","ru":"Греатарг"}
@@ -169,17 +169,17 @@
 {"id":"pet_rank:2149699851125248","en":"Folly","ru":"Фолли"}
 {"id":"pet_rank:2149704146092544","en":"Folly","ru":"Фолли"}
 {"id":"pet_rank:2149708441059840","en":"Folly","ru":"Фолли"}
-{"id":"pet_rank:2149790045438464","en":"Ceresha","ru":"Цереша"}
+{"id":"pet_rank:2149790045438464","en":"Krisha","ru":"Криша"}
 {"id":"pet_rank:2149820110209536","en":"Wingrif Family","ru":"Семейство Вингриф"}
 {"id":"pet_rank:2149875944784384","en":"Monochrome","ru":"Чёрно-белый"}
 {"id":"pet_rank:2149880239751680","en":"Monochrome","ru":"Чёрно-белый"}
 {"id":"pet_rank:2149944664261120","en":"Vespervamp","ru":"Сумерокрыл"}
 {"id":"pet_rank:2149948959228416","en":"Vespervamp","ru":"Сумерокрыл"}
 {"id":"pet_rank:2149953254195712","en":"Vespervamp","ru":"Сумерокрыл"}
-{"id":"pet_rank:2149957549163008","en":"Raikoumo Family","ru":"Семейство Райкоумо"}
-{"id":"pet_rank:2150056333410816","en":"Mewolf Line","ru":"Линия мьяулфа"}
-{"id":"pet_rank:2150060628378112","en":"Mewolf Line","ru":"Линия мьяулфа"}
-{"id":"pet_rank:2150064923345408","en":"Mewolf Line","ru":"Линия мьяулфа"}
+{"id":"pet_rank:2149957549163008","en":"Striyak Family","ru":"Семейство Стрияка"}
+{"id":"pet_rank:2150056333410816","en":"Mewolf Family","ru":"Семейство Мьювольфа"}
+{"id":"pet_rank:2150060628378112","en":"Mewolf Family","ru":"Семейство Мьювольфа"}
+{"id":"pet_rank:2150064923345408","en":"Mewolf Family","ru":"Семейство Мьювольфа"}
 {"id":"pet_rank:2150069218312704","en":"Mimic","ru":"Мимик"}
 {"id":"pet_rank:2150082103214592","en":"Homierow","ru":"Хомироу"}
 {"id":"pet_rank:2150086398181888","en":"Homierow","ru":"Хомироу"}

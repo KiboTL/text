@@ -5,7 +5,7 @@
 {"id":"world_interact:128849018880512","en":"Enter Star Nest","ru":"Войти в звёздное гнездо"}
 {"id":"world_interact:128849019392","en":"Mysterious Egg??","ru":"Загадочное яйцо??"}
 {"id":"world_interact:12884902400","en":"Investigate","ru":"Осмотреть"}
-{"id":"world_interact:133143986688","en":"Activate Starvein Node","ru":"Активировать узел звёздного потока"}
+{"id":"world_interact:133143986688","en":"Activate Star Vessel Node","ru":"Активировать узел Звёздного сосуда"}
 {"id":"world_interact:1374389535232","en":"Gather","ru":"Собрать"}
 {"id":"world_interact:146028888576","en":"Kibo Fight: {0}","ru":"Бой кибо: {0}"}
 {"id":"world_interact:150323855872","en":"Kibo Fight: {0}","ru":"Бой кибо: {0}"}
@@ -116,7 +116,7 @@
 {"id":"world_interact:433791697408","en":"Investigate","ru":"Осмотреть"}
 {"id":"world_interact:4342211936768","en":"Special Exchange","ru":"Особый обмен"}
 {"id":"world_interact:4346506904064","en":"Itone Bookshop","ru":"Книжная лавка Итона"}
-{"id":"world_interact:4350801871360","en":"Korokoro's Shop","ru":"Лавка Корокоро"}
+{"id":"world_interact:4350801871360","en":"Korokoro Shop","ru":"Магазин Корокоро"}
 {"id":"world_interact:438086664704","en":"Investigate","ru":"Осмотреть"}
 {"id":"world_interact:442381632000","en":"Investigate","ru":"Осмотреть"}
 {"id":"world_interact:450971566592","en":"Advance","ru":"Двигаться вперёд"}
@@ -166,5 +166,5 @@
 {"id":"world_interact:8598524527104","en":"Investigate","ru":"Осмотреть"}
 {"id":"world_interact:863288427008","en":"Head to Boss","ru":"Направиться к боссу"}
 {"id":"world_interact:90194313728","en":"Begin Challenge","ru":"Начать испытание"}
-{"id":"world_interact:94489281024","en":"Open Starvein Vortex","ru":"Открыть вихрь звёздного потока"}
+{"id":"world_interact:94489281024","en":"Open Star Vessel Vortex","ru":"Открыть вихрь Звёздного сосуда"}
 {"id":"world_interact:98784248320","en":"Open Treasure Chest","ru":"Открыть сундук с сокровищами"}

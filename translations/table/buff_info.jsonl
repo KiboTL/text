@@ -79,9 +79,9 @@
 {"id":"buff_info:1718352119469179392","en":"Blessing of Abundance","ru":"Благословение изобилия"}
 {"id":"buff_info:1718352119469179648","en":"Grants continuous healing and increases movement speed","ru":"Даёт непрерывное лечение и повышает скорость передвижения"}
 {"id":"buff_info:1718352119469180416","en":"Increases movement speed","ru":"Повышает скорость передвижения"}
-{"id":"buff_info:1718356470271050240","en":"Formation Talisman Hex","ru":"Проклятие формационного талисмана"}
+{"id":"buff_info:1718356470271050240","en":"Formation Talisman Hex","ru":"Проклятие талисмана формации"}
 {"id":"buff_info:1718356470271050496","en":"The target can no longer move.","ru":"Цель теряет возможность двигаться."}
-{"id":"buff_info:1718356470271051264","en":"Formation Talisman Hex","ru":"Проклятие формационного талисмана"}
+{"id":"buff_info:1718356470271051264","en":"Formation Talisman Hex","ru":"Проклятие талисмана формации"}
 {"id":"buff_info:1718356530400592384","en":"Cannot Swap Out or Jump","ru":"Нельзя сменить или прыгнуть"}
 {"id":"buff_info:1718356530400593408","en":"Cannot Swap Out or Jump","ru":"Нельзя сменить или прыгнуть"}
 {"id":"buff_info:1718386792740160000","en":"Counter Shock","ru":"Ответный шок"}
@@ -495,7 +495,7 @@
 {"id":"buff_info:2150554639810953728","en":"Blue Crystal","ru":"Синий кристалл"}
 {"id":"buff_info:2150554639810953984","en":"Attack Down","ru":"Снижение атаки"}
 {"id":"buff_info:2150554639810954752","en":"Attack Down","ru":"Снижение атаки"}
-{"id":"buff_info:2150709172734263808","en":"Blessing of Leidos","ru":"Благословение Лейдоса"}
+{"id":"buff_info:2150709172734263808","en":"Blessing of Raidoss","ru":"Благословение Рейдосса"}
 {"id":"buff_info:2150709172734264064","en":"Removes debuffs and increases Nature DMG.","ru":"Снимает ослабления и повышает урон природы."}
 {"id":"buff_info:2150709172734264832","en":"Removes debuffs and increases Nature DMG.","ru":"Снимает ослабления и повышает урон природы."}
 {"id":"buff_info:2150713489176396288","en":"Rainbow Blessing","ru":"Радужное благословение"}
@@ -1748,32 +1748,32 @@
 {"id":"buff_info:2579561223448167168","en":"Increases the Crit Rate of the entire team by 16% (duration: 5 min).","ru":"Крит. шанс всего отряда повышается на 16% (длительность: 5 мин)."}
 {"id":"buff_info:2579561652944896512","en":"Food Effect: Crit Rate +6%","ru":"Эффект еды: крит. шанс +6%"}
 {"id":"buff_info:2579561652944896768","en":"Food Effect: Crit Rate +6%","ru":"Эффект еды: крит. шанс +6%"}
-{"id":"buff_info:2579987284203930112","en":"Healing Effect Up from Food 1","ru":"Повышение эффекта лечения от еды 1"}
-{"id":"buff_info:2579987284203930368","en":"Increases the healing effect of the entire team by 3% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 3% (длительность: 5 мин)."}
+{"id":"buff_info:2579987284203930112","en":"Incoming Healing Boost from Food 1","ru":"Повышение получаемого лечения от еды 1"}
+{"id":"buff_info:2579987284203930368","en":"Increases the whole team's incoming healing by 3% for 5 min.","ru":"Повышает получаемое лечение всего отряда на 3% (5 мин)."}
 {"id":"buff_info:2579987713700659712","en":"Healing Effect Up from Food 2","ru":"Повышение эффекта лечения от еды 2"}
 {"id":"buff_info:2579987713700659968","en":"Increases the healing effect of the entire team by 3.5% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 3.5% (длительность: 5 мин)."}
-{"id":"buff_info:2579988143197389312","en":"Healing Effect Up from Food 3","ru":"Повышение эффекта лечения от еды 3"}
-{"id":"buff_info:2579988143197389568","en":"Increases the healing effect of the entire team by 4% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 4% (длительность: 5 мин)."}
+{"id":"buff_info:2579988143197389312","en":"Incoming Healing Boost from Food 3","ru":"Повышение получаемого лечения от еды 3"}
+{"id":"buff_info:2579988143197389568","en":"Increases the whole team's incoming healing by 4% for 5 min.","ru":"Повышает получаемое лечение всего отряда на 4% (5 мин)."}
 {"id":"buff_info:2579988572694118912","en":"Healing Effect Up from Food 4","ru":"Повышение эффекта лечения от еды 4"}
 {"id":"buff_info:2579988572694119168","en":"Increases the healing effect of the entire team by 2% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 2% (длительность: 5 мин)."}
 {"id":"buff_info:2579989002190848512","en":"Healing Effect Up from Food 5","ru":"Повышение эффекта лечения от еды 5"}
 {"id":"buff_info:2579989002190848768","en":"Increases the healing effect of the entire team by 2.5% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 2.5% (длительность: 5 мин)."}
-{"id":"buff_info:2579989431687578112","en":"Healing Effect Up from Food 6","ru":"Повышение эффекта лечения от еды 6"}
-{"id":"buff_info:2579989431687578368","en":"Increases the healing effect of the entire team by 8% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 8% (длительность: 5 мин)."}
+{"id":"buff_info:2579989431687578112","en":"Incoming Healing Boost from Food 6","ru":"Повышение получаемого лечения от еды 6"}
+{"id":"buff_info:2579989431687578368","en":"Increases the whole team's incoming healing by 8% for 5 min.","ru":"Повышает получаемое всем отрядом лечение на 8% (5 мин)."}
 {"id":"buff_info:2579989861184307712","en":"Healing Effect Up from Food 7","ru":"Повышение эффекта лечения от еды 7"}
 {"id":"buff_info:2579989861184307968","en":"Increases the healing effect of the entire team by 9% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 9% (длительность: 5 мин)."}
-{"id":"buff_info:2579990290681037312","en":"Healing Effect Up from Food 8","ru":"Повышение эффекта лечения от еды 8"}
-{"id":"buff_info:2579990290681037568","en":"Increases the healing effect of the entire team by 10% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 10% (длительность: 5 мин)."}
+{"id":"buff_info:2579990290681037312","en":"Incoming Healing Boost from Food 8","ru":"Повышение получаемого лечения от еды 8"}
+{"id":"buff_info:2579990290681037568","en":"Increases the whole team's incoming healing by 10% for 5 min.","ru":"Повышает получаемое лечение всего отряда на 10% (5 мин)."}
 {"id":"buff_info:2579990720177766912","en":"Healing Effect Up from Food 9","ru":"Повышение эффекта лечения от еды 9"}
 {"id":"buff_info:2579990720177767168","en":"Increases the healing effect of the entire team by 5% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 5% (длительность: 5 мин)."}
 {"id":"buff_info:2579991149674496512","en":"Healing Effect Up from Food 10","ru":"Повышение эффекта лечения от еды 10"}
 {"id":"buff_info:2579991149674496768","en":"Increases the healing effect of the entire team by 1.5% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 1.5% (длительность: 5 мин)."}
 {"id":"buff_info:2579991579171226112","en":"Healing Effect Up from Food 11","ru":"Повышение эффекта лечения от еды 11"}
 {"id":"buff_info:2579991579171226368","en":"Increases the healing effect of the entire team by 1% (duration: 5 min).","ru":"Эффект лечения всего отряда повышается на 1% (длительность: 5 мин)."}
-{"id":"buff_info:2579992008667955712","en":"Food Effect: HP Recovery Efficiency +6%","ru":"Эффект еды: эффективность восстановления HP +6%"}
-{"id":"buff_info:2579992008667955968","en":"Food Effect: HP Recovery Efficiency +6%","ru":"Эффект еды: эффективность восстановления HP +6%"}
-{"id":"buff_info:2579992438164685312","en":"Food Effect: HP Recovery Efficiency +15%","ru":"Эффект еды: эффективность восстановления HP +15%"}
-{"id":"buff_info:2579992438164685568","en":"Food Effect: HP Recovery Efficiency +15%","ru":"Эффект еды: эффективность восстановления HP +15%"}
+{"id":"buff_info:2579992008667955712","en":"Cooking Effect: Incoming Healing +6%","ru":"Эффект блюда: получаемое лечение +6%"}
+{"id":"buff_info:2579992008667955968","en":"Cooking Effect: Incoming Healing +6%","ru":"Эффект блюда: получаемое лечение +6%"}
+{"id":"buff_info:2579992438164685312","en":"Cooking Effect: Incoming Healing +15%","ru":"Эффект блюда: получаемое лечение +15%"}
+{"id":"buff_info:2579992438164685568","en":"Cooking Effect: Incoming Healing +15%","ru":"Эффект блюда: получаемое лечение +15%"}
 {"id":"buff_info:2580846320612803072","en":"ATK Boost from Food 1","ru":"Повышение атаки от еды 1"}
 {"id":"buff_info:2580846320612803328","en":"Increases the ATK of the entire team by 70 (duration: 5 min).","ru":"Атака всего отряда повышается на 70 (длительность: 5 мин)."}
 {"id":"buff_info:2580846750109532672","en":"ATK Boost from Food 2","ru":"Повышение атаки от еды 2"}
@@ -1954,15 +1954,15 @@
 {"id":"buff_info:2582566455014851072","en":"Elemental Resistance Boost from Medicine 6","ru":"Повышение элементального сопротивления от зелья 6"}
 {"id":"buff_info:2582566455014851328","en":"A light-blue ointment rich in Seelily. Increases Water Element Resistance by 12% (duration: 300 sec, cooldown: 10 min).","ru":"Голубая мазь с высоким содержанием силили. Повышает сопротивление водному элементу на 12% (длительность: 300 сек., перезарядка: 10 мин)."}
 {"id":"buff_info:2582566884511580672","en":"Elemental Resistance Boost from Medicine 7","ru":"Повышение элементального сопротивления от зелья 7"}
-{"id":"buff_info:2582566884511580928","en":"A purple ointment rich in Stancia. Increases Thunder Resistance by 12% (duration: 300 sec, cooldown: 10 min).","ru":"Фиолетовая мазь с высоким содержанием станции. Повышает громовое сопротивление на 12% (длительность: 300 сек., перезарядка: 10 мин)."}
+{"id":"buff_info:2582566884511580928","en":"A purple ointment rich in Stancia. Increases Thunder Resistance by 12% (duration: 300 sec, cooldown: 10 min).","ru":"Фиолетовая мазь с высоким содержанием стансии. Повышает громовое сопротивление на 12% (длительность: 300 сек., перезарядка: 10 мин)."}
 {"id":"buff_info:2582567314008310272","en":"Elemental Resistance Boost from Medicine 8","ru":"Повышение элементального сопротивления от зелья 8"}
 {"id":"buff_info:2582567314008310528","en":"A gleaming ointment rich in Alb Mushroom. Increases Light Element Resistance by 12% (duration: 300 sec, cooldown: 10 min).","ru":"Сияющая мазь с высоким содержанием альб-гриба. Повышает сопротивление светлому элементу на 12% (длительность: 300 сек., перезарядка: 10 мин)."}
 {"id":"buff_info:2582567743505039872","en":"Elemental Resistance Boost from Medicine 9","ru":"Повышение элементального сопротивления от зелья 9"}
 {"id":"buff_info:2582567743505040128","en":"A dark-colored ointment rich in Daroma Grass. Increases Dark Element Resistance by 12% (duration: 300 sec, cooldown: 10 min).","ru":"Тёмная мазь с высоким содержанием травы дарома. Повышает сопротивление тёмному элементу на 12% (длительность: 300 сек., перезарядка: 10 мин)."}
-{"id":"buff_info:2583423258040730112","en":"Friendship Dumpling","ru":"Дружелюбный клёцка"}
-{"id":"buff_info:2583423258040730368","en":"A confection with a gentle fragrance. They say eating it calms the heart. Wild Kibo will no longer be defeated (duration: 30 sec).","ru":"Сладость с мягким ароматом. Говорят, она успокаивает. Дикие кибо перестают быть побеждёнными (длительность: 30 сек.)."}
-{"id":"buff_info:2583423687537459712","en":"Lucky Steamed Bun","ru":"Счастливый паровой пирожок"}
-{"id":"buff_info:2583423687537459968","en":"A sweet-smelling confection. They say eating it brings good luck. After use, Starlink success rate increases for 1 min.","ru":"Сладость со сладким ароматом. Говорят, она приносит удачу. После использования шанс успеха Звёздной связи повышается на 1 мин."}
+{"id":"buff_info:2583423258040730112","en":"Friendship Dumpling","ru":"Клёцка дружбы"}
+{"id":"buff_info:2583423258040730368","en":"A delicate, sweet dumpling said to calm you down. Keeps you from defeating wild Kibo for 30 sec.","ru":"Сладкая клёцка с нежным ароматом. Говорят, она успокаивает. В течение 30 с вы не сможете добить диких кибо."}
+{"id":"buff_info:2583423687537459712","en":"Lucky Steamed Bun","ru":"Паровая булочка удачи"}
+{"id":"buff_info:2583423687537459968","en":"A sweet-scented bun said to bring good luck. Increases the chance of a successful Starlink for 1 min. after use.","ru":"Булочка со сладким ароматом. Говорят, она приносит удачу. После её использования шанс установить звёздную связь повышается на 1 мин."}
 {"id":"buff_info:2584286116970496512","en":"Food Effect: EX CRIT Rate +5%","ru":"Эффект еды: шанс крита EX +5%"}
 {"id":"buff_info:2584286116970496768","en":"Food Effect: EX CRIT Rate +5%","ru":"Эффект еды: шанс крита EX +5%"}
 {"id":"buff_info:2584715613700096512","en":"Food Effect: Break Value +340","ru":"Эффект еды: значение прорыва +340"}
@@ -2045,13 +2045,13 @@
 {"id":"buff_info:2590301218668544768","en":"Cooking Effect: All Elemental DMG+8%","ru":"Эффект блюда: урон всех элементов+8%"}
 {"id":"buff_info:2590301648165274112","en":"Cooking Effect: All Elemental DMG+12%","ru":"Эффект блюда: урон всех элементов+12%"}
 {"id":"buff_info:2590301648165274368","en":"Cooking Effect: All Elemental DMG+12%","ru":"Эффект блюда: урон всех элементов+12%"}
-{"id":"buff_info:2590302077662003712","en":"Cooking Effect: All Characters' DMG Amplification+8%","ru":"Эффект блюда: усиление урона всех персонажей+8%"}
-{"id":"buff_info:2590302077662003968","en":"Cooking Effect: All Characters' DMG Amplification+8%","ru":"Эффект блюда: усиление урона всех персонажей+8%"}
-{"id":"buff_info:2590302507158733312","en":"Cooking Effect: All Characters' DMG Amplification+12%","ru":"Эффект блюда: усиление урона всех персонажей+12%"}
-{"id":"buff_info:2590302507158733568","en":"Cooking Effect: All Characters' DMG Amplification+12%","ru":"Эффект блюда: усиление урона всех персонажей+12%"}
+{"id":"buff_info:2590302077662003712","en":"Cooking Effect: Team DMG Bonus +8%","ru":"Эффект блюда: усиление урона отряда +8%"}
+{"id":"buff_info:2590302077662003968","en":"Cooking Effect: Team DMG Bonus +8%","ru":"Эффект блюда: усиление урона отряда +8%"}
+{"id":"buff_info:2590302507158733312","en":"Cooking Effect: Team DMG Bonus +12%","ru":"Эффект блюда: усиление урона отряда +12%"}
+{"id":"buff_info:2590302507158733568","en":"Cooking Effect: Team DMG Bonus +12%","ru":"Эффект блюда: усиление урона отряда +12%"}
 {"id":"buff_info:2590302936655462912","en":"Cooking Effect: DEF+40","ru":"Эффект блюда: защита+40"}
 {"id":"buff_info:2590302936655463168","en":"Cooking Effect: DEF+40","ru":"Эффект блюда: защита+40"}
-{"id":"buff_info:2590303366152192512","en":"Cooking Effect: DEF+5%","ru":"Эффект блюда: защита+5%"}
+{"id":"buff_info:2590303366152192512","en":"Cooking Effect: DEF +5%","ru":"Эффект блюда: защита +5%"}
 {"id":"buff_info:2590303366152192768","en":"Cooking Effect: DEF+5%","ru":"Эффект блюда: защита+5%"}
 {"id":"buff_info:2590303795648922112","en":"Cooking Effect: DEF+100","ru":"Эффект блюда: защита+100"}
 {"id":"buff_info:2590303795648922368","en":"Cooking Effect: DEF+100","ru":"Эффект блюда: защита+100"}
@@ -2117,7 +2117,7 @@
 {"id":"buff_info:433823514013729536","en":"Lowers Earth Attribute resistance.","ru":"Понижает сопротивление земному атрибуту."}
 {"id":"buff_info:433823522603663872","en":"Yin-Yang Harmony","ru":"Гармония инь и ян"}
 {"id":"buff_info:433823522603664128","en":"ATK Up","ru":"Повышение атаки"}
-{"id":"buff_info:433823522603664896","en":"Yin-Yang Harmony","ru":"Гармония инь-ян"}
+{"id":"buff_info:433823522603664896","en":"Yin-Yang Harmony","ru":"Гармония инь и ян"}
 {"id":"buff_info:433823526898631168","en":"Fire Attribute DMG Increase","ru":"Увеличивает огненный урон."}
 {"id":"buff_info:433823526898631424","en":"Increases Fire DMG.","ru":"Увеличивает огненный урон."}
 {"id":"buff_info:433823526898632192","en":"Fire DMG Up","ru":"Увеличение огненного урона"}
@@ -2242,9 +2242,9 @@
 {"id":"buff_info:459567002525106688","en":"Intertwining Branches","ru":"Переплетающиеся ветви"}
 {"id":"buff_info:459567002525106944","en":"EX Intensity Up","ru":"Повышение интенсивности EX"}
 {"id":"buff_info:459567002525107712","en":"Intertwining Branches","ru":"Переплетающиеся ветви"}
-{"id":"buff_info:459567015410008576","en":"Whisper of Wind","ru":"Шёпот ветра"}
+{"id":"buff_info:459567015410008576","en":"Whisper of the Wind","ru":"Шёпот ветра"}
 {"id":"buff_info:459567015410008832","en":"EX CRIT Rate Up","ru":"Повышение шанса крита EX"}
-{"id":"buff_info:459567015410009600","en":"Whisper of Wind","ru":"Шёпот ветра"}
+{"id":"buff_info:459567015410009600","en":"Whisper of the Wind","ru":"Шёпот ветра"}
 {"id":"buff_info:459571190118220288","en":"Thorns","ru":"Шипы"}
 {"id":"buff_info:459571190118220544","en":"DEF decreases.","ru":"Снижает защиту."}
 {"id":"buff_info:459571190118221312","en":"DEF Down","ru":"Защита снижается."}
@@ -2264,10 +2264,10 @@
 {"id":"buff_info:459571310377305600","en":"Emerald Prayer","ru":"Изумрудная молитва"}
 {"id":"buff_info:459571314672271872","en":"Emerald Prayer","ru":"Изумрудная молитва"}
 {"id":"buff_info:459571314672272128","en":"Increases Wind DMG.","ru":"Увеличивает ветряной урон."}
-{"id":"buff_info:459571318967239168","en":"Fruit Brought by Years","ru":"Плод, принесённый годами"}
+{"id":"buff_info:459571318967239168","en":"Fruit Carried by the Years","ru":"Плод, принесённый годами"}
 {"id":"buff_info:459571318967239424","en":"Nature DMG Increase","ru":"Увеличивает урон природы."}
 {"id":"buff_info:459571318967240192","en":"Nature DMG Increase","ru":"Увеличивает урон природы."}
-{"id":"buff_info:459571344737042944","en":"Fruit Brought by Years","ru":"Плод, принесённый годами"}
+{"id":"buff_info:459571344737042944","en":"Fruit Carried by the Years","ru":"Плод, принесённый годами"}
 {"id":"buff_info:459571344737043200","en":"Increases Wind DMG.","ru":"Увеличивает ветряной урон."}
 {"id":"buff_info:459571344737043968","en":"Wind DMG Up","ru":"Увеличение ветряного урона"}
 {"id":"buff_info:459571361916912128","en":"Thorns","ru":"Шипы"}
@@ -2285,9 +2285,9 @@
 {"id":"buff_info:459576133625577984","en":"Abby's Bite","ru":"Эбби кусает"}
 {"id":"buff_info:459576133625578240","en":"DMG Amplification","ru":"Усиление урона"}
 {"id":"buff_info:459576133625579008","en":"Abby's Bite","ru":"Эбби кусает"}
-{"id":"buff_info:459576155100414464","en":"Gluttonous Abby","ru":"Прожорливая Эбби"}
+{"id":"buff_info:459576155100414464","en":"Big Eater Abby","ru":"Обжора Эбби"}
 {"id":"buff_info:459576155100414720","en":"Charged Attack DMG Amplification","ru":"Усиление урона заряженной атаки"}
-{"id":"buff_info:459576155100415488","en":"Gluttonous Abby","ru":"Прожорливая Эбби"}
+{"id":"buff_info:459576155100415488","en":"Big Eater Abby","ru":"Обжора Эбби"}
 {"id":"buff_info:463861583274050048","en":"Burn","ru":"Горение"}
 {"id":"buff_info:463861583274050304","en":"Can use Derived Charged Attack.","ru":"Позволяет применять производную заряженную атаку."}
 {"id":"buff_info:463861583274051072","en":"Burn","ru":"Горение"}
@@ -2301,7 +2301,7 @@
 {"id":"buff_info:463861987000975872","en":"Mountain Terrain","ru":"Горная местность"}
 {"id":"buff_info:463861987000976128","en":"DEF Penetration Up","ru":"Повышение пробивания защиты"}
 {"id":"buff_info:463861987000976896","en":"Mountain Terrain","ru":"Горная местность"}
-{"id": "buff_info:463862008475812352", "en": "Charlulu's Fang", "ru": "Клык Шарлулу"}
+{"id":"buff_info:463862008475812352","en":"Charlulu's Fang","ru":"Клык Шарлулу"}
 {"id":"buff_info:463862008475812608","en":"EX Intensity Up","ru":"Повышение интенсивности EX"}
 {"id":"buff_info:463865534643962368","en":"Shaman's Prayer","ru":"Молитва шамана"}
 {"id":"buff_info:463865534643962624","en":"Increases Crit DMG.","ru":"Повышает крит. урон."}
@@ -2339,7 +2339,7 @@
 {"id":"buff_info:463870087309296128","en":"Pitter-Patter","ru":"Тук-тук"}
 {"id":"buff_info:463870087309296384","en":"Thunder DMG taken increases.","ru":"Получаемый урон грома повышается."}
 {"id":"buff_info:463870087309297152","en":"Pitter-Patter","ru":"Тук-тук"}
-{"id":"buff_info:463870130258969088","en":"Beyond the Sky","ru":"За небеса"}
+{"id":"buff_info:463870130258969088","en":"Beyond the Sky","ru":"За небесами"}
 {"id":"buff_info:463870130258969344","en":"Thunder DMG Up","ru":"Громовый урон повышен"}
 {"id":"buff_info:463870130258970112","en":"Thunder DMG Up","ru":"Громовый урон повышен"}
 {"id":"buff_info:463870164618707456","en":"Gale Through the Mist","ru":"Шквал сквозь туман"}
@@ -2427,9 +2427,9 @@
 {"id":"buff_info:481041843300073984","en":"Incoming Break Efficiency Boost","ru":"Повышение получаемой эффективности оглушения"}
 {"id":"buff_info:481041843300074240","en":"Incoming Break Efficiency Boost","ru":"Повышение получаемой эффективности оглушения"}
 {"id":"buff_info:481041843300075008","en":"Incoming Break Efficiency Boost","ru":"Повышение получаемой эффективности оглушения"}
-{"id":"buff_info:481041856184975872","en":"Please, Help Yourself","ru":"Угощайтесь"}
+{"id":"buff_info:481041856184975872","en":"Help Yourself","ru":"Угощайтесь"}
 {"id":"buff_info:481041856184976128","en":"Crit Rate and Crit DMG increase.","ru":"Крит. шанс и крит. урон повышаются."}
-{"id":"buff_info:481041856184976896","en":"Please, Help Yourself","ru":"Угощайтесь"}
+{"id":"buff_info:481041856184976896","en":"Help Yourself","ru":"Угощайтесь"}
 {"id":"buff_info:481041864774910464","en":"Brute Strength","ru":"Небывалая сила"}
 {"id":"buff_info:481041864774910720","en":"Break Efficiency Up","ru":"Повышение эффективности прорыва"}
 {"id":"buff_info:481041864774911488","en":"Brute Strength","ru":"Небывалая сила"}
@@ -3090,34 +3090,34 @@
 {"id":"buff_info:854734599694057984","en":"Meow Meow! Tail Melody","ru":"Мяу-мяу! Мелодия хвоста"}
 {"id":"buff_info:854734599694058240","en":"Incoming Light Element DMG increases.","ru":"Получаемый урон светлого элемента повышается."}
 {"id":"buff_info:854734599694059008","en":"Light Element DMG taken increases.","ru":"Получаемый урон светлого элемента повышается."}
-{"id":"buff_info:854734608283992576","en":"Bind! Bonds of the Stars","ru":"Сомкнитесь! Узы звёзд"}
+{"id":"buff_info:854734608283992576","en":"Unite, Bonds of the Stars!","ru":"Сомкнитесь, узы звёзд!"}
 {"id":"buff_info:854734608283992832","en":"EX Intensity Up","ru":"Повышает интенсивность EX"}
 {"id":"buff_info:854734608283993600","en":"Synchro Intensity increases","ru":"Интенсивность синхронизации повышается"}
-{"id":"buff_info:858989546484793856","en":"Melody of the Vast Sky","ru":"Мелодия небесного простора"}
+{"id":"buff_info:858989546484793856","en":"Melody of the Vast Sky","ru":"Мелодия необъятного неба"}
 {"id":"buff_info:858989546484794112","en":"EX DMG increases","ru":"Урон EX повышается"}
 {"id":"buff_info:858989546484794880","en":"DMG Dealt Up","ru":"Увеличение наносимого урона"}
-{"id":"buff_info:858989559369695744","en":"Star-Moon Harmony: Intensity","ru":"Гармония звезды и луны: интенсивность"}
+{"id":"buff_info:858989559369695744","en":"Harmony of Stars and Moon — Intensity","ru":"Гармония звёзд и луны — интенсивность"}
 {"id":"buff_info:858989559369696000","en":"EX Intensity Up","ru":"Повышает интенсивность EX"}
 {"id":"buff_info:858989559369696768","en":"EX Intensity Up","ru":"Повышение интенсивности EX"}
-{"id":"buff_info:858989567959630336","en":"Star-Moon Harmony: Penetration","ru":"Гармония звезды и луны: пробивание"}
+{"id":"buff_info:858989567959630336","en":"Harmony of Stars and Moon — Penetration","ru":"Гармония звёзд и луны — пробивание"}
 {"id":"buff_info:858989567959630592","en":"Increases DEF PEN","ru":"Повышает пробивание защиты"}
 {"id":"buff_info:858989567959631360","en":"Defense Penetration increases","ru":"Пробивание защиты повышается"}
-{"id":"buff_info:858989580844532224","en":"Blade of Ruin","ru":"Клинок разрушения"}
+{"id":"buff_info:858989580844532224","en":"Hidden Blade's Onslaught","ru":"Натиск скрытого клинка"}
 {"id":"buff_info:858989580844532480","en":"Increases Crit DMG.","ru":"Повышает крит. урон."}
 {"id":"buff_info:858989580844533248","en":"Crit DMG Up","ru":"Повышение крит. урона"}
-{"id":"buff_info:858989593729434112","en":"Rondo of Repetition: ATK","ru":"Рондо повтора: атака"}
+{"id":"buff_info:858989593729434112","en":"Movement of Repetition — ATK","ru":"Мотив повторения — сила атаки"}
 {"id":"buff_info:858989593729434368","en":"ATK Up","ru":"Повышение атаки"}
 {"id":"buff_info:858989593729435136","en":"ATK Up","ru":"Повышение атаки"}
-{"id":"buff_info:858989628089172480","en":"Valor of the Formation Breaker","ru":"Доблесть сокрушителя строя"}
+{"id":"buff_info:858989628089172480","en":"Linebreaker's Valor","ru":"Доблесть сокрушителя строя"}
 {"id":"buff_info:858989628089172736","en":"EX DMG increases","ru":"Урон EX повышается"}
 {"id":"buff_info:858989628089173504","en":"DMG Dealt Up","ru":"Увеличение наносимого урона"}
-{"id":"buff_info:858989632384139776","en":"Journey's Tempering","ru":"Закалка странника"}
+{"id":"buff_info:858989632384139776","en":"Tempered by the Journey","ru":"Закалка странствий"}
 {"id":"buff_info:858989632384140032","en":"All-Element DMG Up","ru":"Увеличение урона всех атрибутов"}
 {"id":"buff_info:858989632384140800","en":"All Attribute DMG Amplification increases","ru":"Усиление урона всех атрибутов повышается"}
-{"id":"buff_info:858989645269041664","en":"Bladebreaker","ru":"Ломающий клинки"}
+{"id":"buff_info:858989645269041664","en":"Edgebreaker","ru":"Сокрушитель клинков"}
 {"id":"buff_info:858989645269041920","en":"Increases DMG dealt.","ru":"Увеличивает наносимый урон."}
 {"id":"buff_info:858989645269042688","en":"DMG Dealt Up","ru":"Увеличение наносимого урона"}
-{"id":"buff_info:858989658153943552","en":"Shadow That Seizes the Opening","ru":"Тень, ловящая брешь"}
+{"id":"buff_info:858989658153943552","en":"Shadow That Seizes the Opening","ru":"Тень, ловящая момент"}
 {"id":"buff_info:858989658153943808","en":"Increases damage dealt to the enemy's Stance Gauge","ru":"Повышает урон, получаемый шкалой стойкости врага"}
 {"id":"buff_info:858989812772766208","en":"Accumulated Force","ru":"Накопленная сила"}
 {"id":"buff_info:858989812772766464","en":"Increases DMG dealt.","ru":"Увеличивает наносимый урон."}
@@ -3155,7 +3155,7 @@
 {"id":"buff_info:858989945916752384","en":"Rigid Pierce: Accumulated Force: Crit DMG","ru":"Жёсткое пробитие: накопленная сила: крит. урон"}
 {"id":"buff_info:858989945916752640","en":"Increases Crit DMG.","ru":"Повышает крит. урон."}
 {"id":"buff_info:858989945916753408","en":"Crit DMG Up","ru":"Повышение крит. урона"}
-{"id":"buff_info:858989950211719680","en":"Refrain of Repetition","ru":"Рефрен повтора"}
+{"id":"buff_info:858989950211719680","en":"Recurring Melody","ru":"Повторяющийся напев"}
 {"id":"buff_info:858989950211719936","en":"Starpolar Charge Recovery Rate Up","ru":"Скорость восстановления звёзднополярного заряда повышена"}
 {"id":"buff_info:858989950211720704","en":"Increases Energy Recovery Rate","ru":"Повышает скорость восстановления энергии"}
 {"id":"buff_info:858989954506686976","en":"Pierce","ru":"Пробитие"}
@@ -3164,7 +3164,7 @@
 {"id":"buff_info:858989958801654272","en":"Assault","ru":"Натиск"}
 {"id":"buff_info:858989958801654528","en":"Increases Starecho Skill and Starpolar Skill damage","ru":"Повышает урон навыка звёздного эха и звёзднополярного навыка"}
 {"id":"buff_info:858989958801655296","en":"DMG Dealt Up","ru":"Увеличение наносимого урона"}
-{"id":"buff_info:858989963096621568","en":"Rondo of Repetition: ATK Up","ru":"Рондо повтора: повышение атаки"}
+{"id":"buff_info:858989963096621568","en":"Movement of Repetition — ATK Up","ru":"Мотив повторения — повышение силы атаки"}
 {"id":"buff_info:858989963096621824","en":"ATK Up","ru":"Повышение атаки"}
 {"id":"buff_info:858989963096622592","en":"ATK Up","ru":"Повышение атаки"}
 {"id":"buff_info:858989975981523456","en":"Light of Mercy","ru":"Свет милосердия"}

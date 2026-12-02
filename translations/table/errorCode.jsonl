@@ -1051,7 +1051,7 @@
 {"id":"errorCode:66142496358656","en":"The number of saved custom photo templates has reached the limit.","ru":"Достигнут лимит сохранённых пользовательских шаблонов съёмки."}
 {"id":"errorCode:66146791325952","en":"Invalid custom photo template ID.","ru":"Недопустимый ID пользовательского шаблона съёмки."}
 {"id":"errorCode:66151086293248","en":"This custom photo template does not exist.","ru":"Этот пользовательский шаблон съёмки не существует."}
-{"id":"errorCode:66155381260544","en":"This chat bubble is not unlocked.","ru":"Этот пузырь чата не разблокирован."}
+{"id":"errorCode:66155381260544","en":"This chat bubble is not unlocked.","ru":"Это облачко чата ещё не открыто."}
 {"id":"errorCode:66159676227840","en":"The background image is not unlocked.","ru":"Фоновое изображение не разблокировано."}
 {"id":"errorCode:66185446031616","en":"The number of favorite chat stamps has reached the limit.","ru":"Достигнут лимит избранных стикеров для чата."}
 {"id":"errorCode:66194035966208","en":"The requested stamps contain duplicates.","ru":"Среди запрошенных стикеров есть повторяющиеся."}
@@ -1347,7 +1347,7 @@
 {"id":"errorCode:93230855094528","en":"The summoned Kibo does not exist.","ru":"Призванный кибо не существует."}
 {"id":"errorCode:93235150061824","en":"The Kibo to swap with does not exist.","ru":"Кибо для замены не существует."}
 {"id":"errorCode:93239445029120","en":"Kibos are duplicated in the formation.","ru":"Кибо дублируются в составе."}
-{"id":"errorCode:93243739996416","en":"The content settings for the Bond of the Blossom Meeting do not exist.","ru":"Настройки контента «Узы цветущей встречи» отсутствуют."}
+{"id":"errorCode:93243739996416","en":"Blossom-Bound Vows configuration is missing.","ru":"Отсутствуют настройки события «Обет среди цветов»."}
 {"id":"errorCode:93630287053056","en":"The character's indoor scene does not exist.","ru":"Комнатная сцена персонажа отсутствует."}
 {"id":"errorCode:93634582020352","en":"The switch target is the same as the current character's background.","ru":"Цель переключения совпадает с текущим фоном персонажа."}
 {"id":"errorCode:93638876987648","en":"The character's scene item settings do not exist.","ru":"Настройки предметов сцены персонажа отсутствуют."}

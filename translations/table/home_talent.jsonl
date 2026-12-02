@@ -1,27 +1,27 @@
 {"id":"home_talent:128978340345284608","en":"Smelting Pioneer","ru":"Пионер плавки"}
-{"id":"home_talent:128978340345286144","en":"When dispatched to a Smelter or Refinery, processing time -3%.","ru":"При отправке в плавильню или рафинадный цех время обработки -3%."}
+{"id":"home_talent:128978340345286144","en":"When dispatched to a Smelting Furnace or Refinery, processing time -3%.","ru":"При отправке в плавильную печь или плавильню время обработки -3%."}
 {"id":"home_talent:128978383294957568","en":"Smelting Pioneer","ru":"Пионер плавки"}
-{"id":"home_talent:128978383294959104","en":"When dispatched to a Smelter or Refinery, processing time -5%.","ru":"При отправке в плавильню или рафинадный цех время обработки -5%."}
+{"id":"home_talent:128978383294959104","en":"When dispatched to a Smelting Furnace or Refinery, processing time -5%.","ru":"При отправке в плавильную печь или плавильню время обработки -5%."}
 {"id":"home_talent:128978426244630528","en":"Smelting Pioneer","ru":"Пионер плавки"}
-{"id":"home_talent:128978426244632064","en":"When dispatched to a Smelter or Refinery, processing time -10%.","ru":"При отправке в плавильню или рафинадный цех время обработки -10%."}
+{"id":"home_talent:128978426244632064","en":"When dispatched to a Smelting Furnace or Refinery, processing time -10%.","ru":"При отправке в плавильную печь или плавильню время обработки -10%."}
 {"id":"home_talent:128978769842014208","en":"Smelting Instinct","ru":"Прирождённый плавильщик"}
 {"id":"home_talent:128978769842014464","en":"Instinct","ru":"Инстинкт"}
-{"id":"home_talent:128978769842015744","en":"When dispatched to a Smelter or Refinery, after processing is complete, there is a 1% chance to return 1 basic material(s).","ru":"При отправке в плавильню или рафинадный цех после завершения обработки с вероятностью 1% возвращается 1 ед. базового материала."}
+{"id":"home_talent:128978769842015744","en":"When dispatched to a Smelting Furnace or Refinery, after processing is complete, there is a 1% chance to return one basic material.","ru":"При отправке в плавильную печь или плавильню после завершения обработки с вероятностью 1% возвращается 1 ед. базового материала."}
 {"id":"home_talent:128978812791687168","en":"Smelting Instinct","ru":"Прирождённый плавильщик"}
 {"id":"home_talent:128978812791687424","en":"Instinct","ru":"Инстинкт"}
-{"id":"home_talent:128978812791688704","en":"When dispatched to a Smelter or Refinery, after processing is complete, there is a 1.5% chance to return 1 basic material(s).","ru":"При отправке в плавильню или рафинадный цех после завершения обработки с вероятностью 1.5% возвращается 1 ед. базового материала."}
+{"id":"home_talent:128978812791688704","en":"When dispatched to a Smelting Furnace or Refinery, after processing is complete, there is a 1.5% chance to return one basic material.","ru":"При отправке в плавильную печь или плавильню после завершения обработки с вероятностью 1.5% возвращается 1 ед. базового материала."}
 {"id":"home_talent:128978855741360128","en":"Smelting Instinct","ru":"Прирождённый плавильщик"}
 {"id":"home_talent:128978855741360384","en":"Instinct","ru":"Инстинкт"}
-{"id":"home_talent:128978855741361664","en":"When dispatched to a Smelter or Refinery, after processing is complete, there is a 2% chance to return 1 basic material(s).","ru":"При отправке в плавильню или рафинадный цех после завершения обработки с вероятностью 2% возвращается 1 ед. базового материала."}
+{"id":"home_talent:128978855741361664","en":"When dispatched to a Smelting Furnace or Refinery, after processing is complete, there is a 2% chance to return one basic material.","ru":"При отправке в плавильную печь или плавильню после завершения обработки с вероятностью 2% возвращается 1 ед. базового материала."}
 {"id":"home_talent:128979199338743808","en":"Reliable Light Eater","ru":"Надежный малосжка"}
 {"id":"home_talent:128979199338744064","en":"Light Eater","ru":"Малосжка"}
-{"id":"home_talent:128979199338745344","en":"When dispatched to a Smelter or Refinery, Satiety consumption -3%.","ru":"При отправке в плавильню или рафинадный цех расход сытости -3%."}
+{"id":"home_talent:128979199338745344","en":"When dispatched to a Smelting Furnace or Refinery, Satiety consumption -3%.","ru":"При отправке в плавильную печь или плавильню расход сытости -3%."}
 {"id":"home_talent:128979242288416768","en":"Reliable Light Eater","ru":"Надежный малосжка"}
 {"id":"home_talent:128979242288417024","en":"Light Eater","ru":"Малосжка"}
-{"id":"home_talent:128979242288418304","en":"When dispatched to a Smelter or Refinery, Satiety consumption -5%.","ru":"При отправке в плавильню или рафинадный цех расход сытости -5%."}
+{"id":"home_talent:128979242288418304","en":"When dispatched to a Smelting Furnace or Refinery, Satiety consumption -5%.","ru":"При отправке в плавильную печь или плавильню расход сытости -5%."}
 {"id":"home_talent:128979285238089728","en":"Reliable Light Eater","ru":"Надежный малосжка"}
 {"id":"home_talent:128979285238089984","en":"Light Eater","ru":"Малосжка"}
-{"id":"home_talent:128979285238091264","en":"When dispatched to a Smelter or Refinery, Satiety consumption -10%.","ru":"При отправке в плавильню или рафинадный цех расход сытости -10%."}
+{"id":"home_talent:128979285238091264","en":"When dispatched to a Smelting Furnace or Refinery, Satiety consumption -10%.","ru":"При отправке в плавильную печь или плавильню расход сытости -10%."}
 {"id":"home_talent:129021290018244608","en":"Leatherworking Instinct","ru":"Прирождённый кожевник"}
 {"id":"home_talent:129021290018244864","en":"Instinct","ru":"Инстинкт"}
 {"id":"home_talent:129021290018246144","en":"When dispatched to a Tanning Rack or Tannery, after processing is complete, there is a 1% chance to return 1 basic material(s).","ru":"При отправке на кожевенный верстак или в кожевню после завершения обработки с вероятностью 1% возвращается 1 ед. базового материала."}
@@ -39,22 +39,22 @@
 {"id":"home_talent:129021805414321664","en":"When dispatched to a Tanning Rack or Tannery, processing time -10%.","ru":"При отправке на кожевенный верстак или в кожевню время обработки -10%."}
 {"id":"home_talent:129064239691204608","en":"Elemental Pioneer","ru":"Пионер элементов"}
 {"id":"home_talent:129064239691204864","en":"Pioneer","ru":"Пионер"}
-{"id":"home_talent:129064239691206144","en":"When dispatched to an Elemental Stone Furnace, processing time -3%.","ru":"При отправке в элементальную каменную печь время обработки -3%."}
+{"id":"home_talent:129064239691206144","en":"When dispatched to an Elemental Stone Furnace, processing time -3%.","ru":"При отправке в печь элементальных камней время обработки -3%."}
 {"id":"home_talent:129064282640877568","en":"Elemental Pioneer","ru":"Пионер элементов"}
 {"id":"home_talent:129064282640877824","en":"Pioneer","ru":"Пионер"}
-{"id":"home_talent:129064282640879104","en":"When dispatched to an Elemental Stone Furnace, processing time -5%.","ru":"При отправке в элементальную каменную печь время обработки -5%."}
+{"id":"home_talent:129064282640879104","en":"When dispatched to an Elemental Stone Furnace, processing time -5%.","ru":"При отправке в печь элементальных камней время обработки -5%."}
 {"id":"home_talent:129064325590550528","en":"Elemental Pioneer","ru":"Пионер элементов"}
 {"id":"home_talent:129064325590550784","en":"Pioneer","ru":"Пионер"}
-{"id":"home_talent:129064325590552064","en":"When dispatched to an Elemental Stone Furnace, processing time -10%.","ru":"При отправке в элементальную каменную печь время обработки -10%."}
+{"id":"home_talent:129064325590552064","en":"When dispatched to an Elemental Stone Furnace, processing time -10%.","ru":"При отправке в печь элементальных камней время обработки -10%."}
 {"id":"home_talent:129064669187934208","en":"Refining Instinct","ru":"Прирождённый рафинировщик"}
 {"id":"home_talent:129064669187934464","en":"Instinct","ru":"Инстинкт"}
-{"id":"home_talent:129064669187935744","en":"When dispatched to an Elemental Stone Furnace, after processing is complete, there is a 1% chance to return 1 basic material(s).","ru":"При отправке в элементальную каменную печь после завершения обработки с вероятностью 1% возвращается 1 ед. базового материала."}
+{"id":"home_talent:129064669187935744","en":"When dispatched to an Elemental Stone Furnace, after processing is complete, there is a 1% chance to return one basic material.","ru":"При отправке в печь элементальных камней после завершения обработки с вероятностью 1% возвращается 1 ед. базового материала."}
 {"id":"home_talent:129064712137607168","en":"Refining Instinct","ru":"Прирождённый рафинировщик"}
 {"id":"home_talent:129064712137607424","en":"Instinct","ru":"Инстинкт"}
-{"id":"home_talent:129064712137608704","en":"When dispatched to an Elemental Stone Furnace, after processing is complete, there is a 1.5% chance to return 1 basic material(s).","ru":"При отправке в элементальную каменную печь после завершения обработки с вероятностью 1.5% возвращается 1 ед. базового материала."}
+{"id":"home_talent:129064712137608704","en":"When dispatched to an Elemental Stone Furnace, after processing is complete, there is a 1.5% chance to return one basic material.","ru":"При отправке в печь элементальных камней после завершения обработки с вероятностью 1.5% возвращается 1 ед. базового материала."}
 {"id":"home_talent:129064755087280128","en":"Refining Instinct","ru":"Прирождённый рафинировщик"}
 {"id":"home_talent:129064755087280384","en":"Instinct","ru":"Инстинкт"}
-{"id":"home_talent:129064755087281664","en":"When dispatched to an Elemental Stone Furnace, after processing is complete, there is a 2% chance to return 1 basic material(s).","ru":"При отправке в элементальную каменную печь после завершения обработки с вероятностью 2% возвращается 1 ед. базового материала."}
+{"id":"home_talent:129064755087281664","en":"When dispatched to an Elemental Stone Furnace, after processing is complete, there is a 2% chance to return one basic material.","ru":"При отправке в печь элементальных камней после завершения обработки с вероятностью 2% возвращается 1 ед. базового материала."}
 {"id":"home_talent:129107189364164608","en":"Milling Instinct","ru":"Прирождённый мельник"}
 {"id":"home_talent:129107189364164864","en":"Instinct","ru":"Инстинкт"}
 {"id":"home_talent:129107189364166144","en":"When dispatched to a Mill, after processing is complete, there is a 1% chance to return 1 basic material(s).","ru":"При отправке на мельницу после завершения обработки с вероятностью 1% возвращается 1 ед. базового материала."}

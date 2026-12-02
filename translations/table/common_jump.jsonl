@@ -76,7 +76,7 @@
 {"id":"common_jump:25778393712640","en":"This stage is not unlocked.","ru":"Этот этап не разблокирован."}
 {"id":"common_jump:25778393712641","en":"This stage is not unlocked.","ru":"Этот этап не разблокирован."}
 {"id":"common_jump:257788232075264","en":"There is no Workshop on the Farm.","ru":"На ферме нет мастерской."}
-{"id":"common_jump:257792527042560","en":"There is no Refinery on the Farm.","ru":"На ферме нет очистительного цеха."}
+{"id":"common_jump:257792527042560","en":"There is no Refinery on the farm.","ru":"На ферме нет плавильни."}
 {"id":"common_jump:257796822009856","en":"There is no Workbench on the Farm.","ru":"На ферме нет верстака."}
 {"id":"common_jump:257801116977152","en":"There is no Workbench on the Farm.","ru":"На ферме нет верстака."}
 {"id":"common_jump:257805411944448","en":"There is no Smelting Furnace on the Farm.","ru":"На ферме нет плавильной печи."}
@@ -84,7 +84,7 @@
 {"id":"common_jump:257814001879040","en":"There is no Spinning Wheel on the Farm.","ru":"На ферме нет прялки."}
 {"id":"common_jump:257818296846336","en":"There is no Resonance Stone Platform on the Farm.","ru":"На ферме нет резонансной каменной платформы."}
 {"id":"common_jump:257822591813632","en":"There is no Resonance Stone Platform on the Farm.","ru":"На ферме нет резонансной каменной платформы."}
-{"id":"common_jump:257826886780928","en":"There is no Refinery on the Farm.","ru":"На ферме нет очистительного цеха."}
+{"id":"common_jump:257826886780928","en":"There is no Refinery on the farm.","ru":"На ферме нет плавильни."}
 {"id":"common_jump:25782688679936","en":"This stage is not unlocked.","ru":"Этот этап не разблокирован."}
 {"id":"common_jump:25782688679937","en":"This stage is not unlocked.","ru":"Этот этап не разблокирован."}
 {"id":"common_jump:257831181748224","en":"There is no Workshop on the Farm.","ru":"На ферме нет мастерской."}
@@ -122,8 +122,8 @@
 {"id":"common_jump:258002980440064","en":"There is no Workshop on the Farm.","ru":"На ферме нет мастерской."}
 {"id":"common_jump:258002980440065","en":"Unlocked at Star Knowledge Level 45","ru":"Открывается на уровне звёздных знаний 45"}
 {"id":"common_jump:258007275407360","en":"There is no Smelting Furnace on the Farm.","ru":"На ферме нет плавильной печи."}
-{"id":"common_jump:258011570374656","en":"There is no Refinery on the Farm.","ru":"На ферме нет очистительного цеха."}
-{"id":"common_jump:258020160309248","en":"There is no Kitchen on the Farm.","ru":"На ферме нет кухни."}
+{"id":"common_jump:258011570374656","en":"There is no Refinery on the farm.","ru":"На ферме нет плавильни."}
+{"id":"common_jump:258020160309248","en":"There is no Kitchen on the farm.","ru":"На ферме нет кухни."}
 {"id":"common_jump:25804163516416","en":"This stage is not unlocked.","ru":"Этот этап не разблокирован."}
 {"id":"common_jump:25804163516417","en":"This stage is not unlocked.","ru":"Этот этап не разблокирован."}
 {"id":"common_jump:25808458483712","en":"This stage is not unlocked.","ru":"Этот этап не разблокирован."}

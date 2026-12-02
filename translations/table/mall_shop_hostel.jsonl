@@ -1,13 +1,13 @@
-{"id":"mall_shop_hostel:30108158831624960","en":"Dream Hid in Mist","ru":"Сон, скрытый в тумане"}
+{"id":"mall_shop_hostel:30108158831624960","en":"Dream in the Mist","ru":"Сон в тумане"}
 {"id":"mall_shop_hostel:30108158831625216","en":"Exclusive Effect","ru":"Особый эффект"}
-{"id":"mall_shop_hostel:30108158831625472","en":"The quiet night gently strokes the qin strings, softly inviting the sole listener into a deep dream steeped in the misty forest.","ru":"Тихая ночь нежно касается струн циня, мягко увлекая единственного слушателя в глубокий сон, пропитанный туманным лесом."}
-{"id":"mall_shop_hostel:30108163126592256","en":"Forest Border Vanity","ru":"Туалетный столик на лесной границе"}
+{"id":"mall_shop_hostel:30108158831625472","en":"The quiet night brushes the harp strings, drawing its lone listener into a deep dream of the misty forest.","ru":"Тихая ночь перебирает струны арфы и уводит единственного слушателя в глубокий сон о туманном лесе."}
+{"id":"mall_shop_hostel:30108163126592256","en":"Forest Edge Vanity","ru":"Туалетный столик у опушки"}
 {"id":"mall_shop_hostel:30108163126592512","en":"Exclusive Effect","ru":"Особый эффект"}
 {"id":"mall_shop_hostel:30108163126592768","en":"The forest dresses itself in the night's new attire and awaits the stars. Beyond the mirror, the night's stillness gently comes undone.","ru":"Лес облачается в новый ночной наряд и ждёт звёзд. По ту сторону зеркала тишина ночи мягко расплетается."}
-{"id":"mall_shop_hostel:30108167421559552","en":"Green Vine Rest","ru":"Отдых зелёной лозы"}
+{"id":"mall_shop_hostel:30108167421559552","en":"Green Vine Rest","ru":"Отдых в зелёных лианах"}
 {"id":"mall_shop_hostel:30108167421559808","en":"Exclusive Effect","ru":"Особый эффект"}
-{"id":"mall_shop_hostel:30108167421560064","en":"Amid the green waves of the blue vine, a dream of peace turns to cloud and hangs in the high canopy of night. We who drowse upon the same blue vine are the green branches that pillow our dreams; we climb along the night's curtain to the sky and together taste a single dream of the blue vine.","ru":"Среди зелёных волн синего плюща мирный сон становится облаком и повисает в высоком ночном покрове. Мы, дремлющие на том же синем плюще, — зелёные ветви, что служат нам изголовьем снов; мы восходим вдоль ночного покрова к небу и вместе вкушаем единый сон синего плюща."}
-{"id":"mall_shop_hostel:30108171716526848","en":"Metsa: Secluded Jade Garden","ru":"Метса: Уединённый нефритовый сад"}
+{"id":"mall_shop_hostel:30108167421560064","en":"Among the green waves of the vines, a peaceful dream becomes a cloud adrift high in the night. We doze on the same vines, like green branches cradling that dream. We climb the curtain of night to the sky and share the vines' dream together.","ru":"Среди зелёных волн лиан тихий сон становится облаком и повисает высоко под покровом ночи. Мы дремлем в одном гамаке, словно зелёные ветви, которые баюкают этот сон. Мы поднимаемся по ночному пологу к небу и вместе видим один сон."}
+{"id":"mall_shop_hostel:30108171716526848","en":"Metsa: Emerald Secret Garden","ru":"Метса: Изумрудный тайный сад"}
 {"id":"mall_shop_hostel:30108171716527360","en":"A quiet secret garden embraced by shade. Within it hides a whispered dream opened only to the chosen.","ru":"Тихий тайный сад в объятиях тени. В нём скрыт заветный сон, открытый лишь избранным."}
 {"id":"mall_shop_hostel:30108588328354560","en":"Mirror of Blooming Splendor","ru":"Зеркало цветущего великолепия"}
 {"id":"mall_shop_hostel:30108588328354816","en":"Exclusive Effect","ru":"Особый эффект"}
@@ -18,7 +18,7 @@
 {"id":"mall_shop_hostel:30108596918289152","en":"Days Woven in Bonds","ru":"Дни, сотканные из уз"}
 {"id":"mall_shop_hostel:30108596918289408","en":"Exclusive Effect","ru":"Особый эффект"}
 {"id":"mall_shop_hostel:30108596918289664","en":"Pluck the spring peach and draw back the cloud screen, and you see a fair one coming with flowers in her arms.\nDraw back the cloud screen and pluck the spring peach, and you notice the laughter drifting away outside.","ru":"Сорви весенний персик и отвори облачную завесу — и увидишь, как прекрасная дева идёт с цветами в руках.\nОтвори облачную завесу и сорви весенний персик — и заметишь, как смех уплывает прочь наружу."}
-{"id":"mall_shop_hostel:30108601213256448","en":"Tushan Xiaoyu: Pavilion of Returning Spring","ru":"Тушань Сяоюй: Беседка возвращающейся весны"}
+{"id":"mall_shop_hostel:30108601213256448","en":"Tushan Xiaoyu: Flower Pavilion of Returning Spring","ru":"Тушань Сяоюй: Цветочный павильон возвращающейся весны"}
 {"id":"mall_shop_hostel:30108601213256960","en":"I lamented that spring had nowhere to return, yet here it was all along.","ru":"Я сетовала, что весне некуда возвращаться, а она всё это время была здесь."}
 {"id":"mall_shop_hostel:30109017825084160","en":"Sword and Heart as One","ru":"Меч и сердце — едины"}
 {"id":"mall_shop_hostel:30109017825084416","en":"Exclusive Effect","ru":"Особый эффект"}
@@ -29,5 +29,5 @@
 {"id":"mall_shop_hostel:30109026415018752","en":"A Hundred Grindings, a Thousand Temperings","ru":"Сто шлифовок, тысяча закалок"}
 {"id":"mall_shop_hostel:30109026415019008","en":"Exclusive Effect","ru":"Особый эффект"}
 {"id":"mall_shop_hostel:30109026415019264","en":"The path of training is never a moment of inspiration, but the forging of a single heart until it is clear through thousands of trials.","ru":"Путь совершенствования — вовсе не миг озарения, а ковка единого сердца до прозрачной чистоты среди тысяч испытаний."}
-{"id":"mall_shop_hostel:30109030709986048","en":"Minamoto Chiyo: Moon-Viewing Palace","ru":"Минамото Тиё: Дворец любования луной"}
-{"id":"mall_shop_hostel:30109030709986560","en":"The moon glows on the paper screen, and a faint scent of wood lingers. After training and sword practice, this is where she rests her heart and reclaims a calm everyday.","ru":"Луна светится на бумажной ширме, и веет лёгкий древесный аромат. После тренировок и упражнений с мечом здесь она успокаивает сердце и возвращает себе тихие будни."}
+{"id":"mall_shop_hostel:30109030709986048","en":"Minamoto Chiyo: Moonview Palace","ru":"Минамото Тиё: Дворец любования луной"}
+{"id":"mall_shop_hostel:30109030709986560","en":"Moonlight falls on the shoji screens, and a faint scent of wood hangs in the air. When her training and sword practice are over, she comes here to rest and return to a quieter everyday life.","ru":"Лунный свет ложится на сёдзи, и в воздухе витает лёгкий аромат дерева. Здесь она отдыхает душой после тренировок и упражнений с мечом и вновь погружается в тихие будни."}

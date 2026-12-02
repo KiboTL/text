@@ -241,10 +241,10 @@
 {"id":"task_target:146030618935820800","en":"Talk to Shalle","ru":"Поговорить с Шалль"}
 {"id":"task_target:146030618935821824","en":"Shalle","ru":"Шалль"}
 {"id":"task_target:146030623230788096","en":"Head to the Farm","ru":"Отправиться на ферму"}
-{"id":"task_target:146030627525755392","en":"Cook one standard-quality Juicy Tomato Omelette in the cooking pot on the farm.","ru":"Приготовьте один обычный омлет с сочным томатом в котелке на ферме."}
-{"id":"task_target:146030631820722688","en":"Talk to Shalle and give her one Juicy Tomato Omelette.","ru":"Поговорите с Шалль и отдайте ей один омлет с сочным томатом."}
-{"id":"task_target:146030631820723712","en":"Let Shalle taste the omelette","ru":"Угостить Шалль омлетом"}
-{"id":"task_target:146030631820724224","en":"Let Shalle taste the omelette","ru":"Угостить Шалль омлетом"}
+{"id":"task_target:146030627525755392","en":"Cook one Plain Juicy Tomato Omelette in the cooking pot on the farm.","ru":"Приготовьте один обычный омлет с сочными томатами в котелке на ферме."}
+{"id":"task_target:146030631820722688","en":"Talk to Shalle and give her one Juicy Tomato Omelette.","ru":"Поговорите с Шалль и отдайте ей один омлет с сочными томатами."}
+{"id":"task_target:146030631820723712","en":"Let Shalle taste the Juicy Tomato Omelette","ru":"Дать Шалль попробовать омлет с сочными томатами"}
+{"id":"task_target:146030631820724224","en":"Let Shalle taste the Juicy Tomato Omelette","ru":"Дать Шалль попробовать омлет с сочными томатами"}
 {"id":"task_target:146030636115689984","en":"Talk to Shalle","ru":"Поговорить с Шалль"}
 {"id":"task_target:146031039842615808","en":"Talk to Shalle","ru":"Поговорите с Шалль"}
 {"id":"task_target:146031039842616832","en":"Shalle","ru":"Шалль"}
@@ -616,9 +616,9 @@
 {"id":"task_target:43130061586944","en":"Leave the meteor crater","ru":"Покинуть метеоритный кратер"}
 {"id":"task_target:43134356554240","en":"Head to the safe zone","ru":"Направиться в безопасную зону"}
 {"id":"task_target:4316442132992","en":"Proceed further","ru":"Продвинуться дальше"}
-{"id":"task_target:4320737100288","en":"Starlink with Cabbeco","ru":"Установить звёздную связь с Каббеко"}
-{"id":"task_target:4320737101312","en":"Starlink with Cabbeco","ru":"Установить звёздную связь с Каббеко"}
-{"id":"task_target:43211665965568","en":"Starlink with Cabbeco","ru":"Установить звёздную связь с Каббеко"}
+{"id":"task_target:4320737100288","en":"Starlink with Birdling","ru":"Установить звёздную связь с Птенчиком"}
+{"id":"task_target:4320737101312","en":"Starlink with Birdling","ru":"Установить звёздную связь с Птенчиком"}
+{"id":"task_target:43211665965568","en":"Starlink with Birdling","ru":"Установить звёздную связь с Птенчиком"}
 {"id":"task_target:43250320671232","en":"Proceed onward","ru":"Идти вперёд"}
 {"id":"task_target:43250320672256","en":"Enter the ruins","ru":"Войти в руины"}
 {"id":"task_target:4325032067584","en":"Find a way to escape","ru":"Найти способ выбраться"}
@@ -721,8 +721,8 @@
 {"id":"task_target:438151569737778688","en":"Talk to Lumi","ru":"Поговорить с Луми"}
 {"id":"task_target:438151574032744960","en":"Walk around the guest room","ru":"Пройтись по гостиной"}
 {"id":"task_target:438151574032745984","en":"Talk to Symphoria","ru":"Поговорить с Симфорией"}
-{"id":"task_target:438151578327712256","en":"Examine Mokyun","ru":"Осмотреть Мокюна"}
-{"id":"task_target:438151578327713280","en":"Examine Mokyun","ru":"Осмотреть Мокюна"}
+{"id":"task_target:438151578327712256","en":"Examine Mokoon","ru":"Осмотреть Мокуна"}
+{"id":"task_target:438151578327713280","en":"Examine Mokoon","ru":"Осмотреть Мокуна"}
 {"id":"task_target:43815160409752064","en":"Have an audience with the Lord","ru":"Предстать перед лордом"}
 {"id":"task_target:43815160409753088","en":"Have an audience with the Lord","ru":"Предстать перед лордом"}
 {"id":"task_target:43815164704719360","en":"Return to the lobby and consult your companions","ru":"Вернуться в холл и посоветоваться с товарищами"}
@@ -961,10 +961,10 @@
 {"id":"task_target:43820696622597632","en":"Activate the switch and lower the suspension bridge","ru":"Активировать переключатель и опустить подвесной мост"}
 {"id":"task_target:43820700917563904","en":"Activate the switch and lower the suspension bridge","ru":"Активировать переключатель и опустить подвесной мост"}
 {"id":"task_target:43820700917564928","en":"Activate the switch and lower the suspension bridge","ru":"Активировать переключатель и опустить подвесной мост"}
-{"id":"task_target:43820705212531200","en":"Use Almaro's power to shatter the Flash Saltpeter","ru":"С помощью силы Альмаро разбить Вспышечную селитру"}
-{"id":"task_target:43820705212532224","en":"Use Almaro's power to shatter the Flash Saltpeter","ru":"С помощью силы Альмаро разбить Вспышечную селитру"}
-{"id":"task_target:43820709507498496","en":"Use Almaro's power to shatter the Flash Saltpeter","ru":"С помощью силы Альмаро разбить Вспышечную селитру"}
-{"id":"task_target:43820709507499520","en":"Use Almaro's power to shatter the Flash Saltpeter","ru":"С помощью силы Альмаро разбить Вспышечную селитру"}
+{"id":"task_target:43820705212531200","en":"Use Almaro's power to shatter the Flash Saltpeter","ru":"С помощью силы Альмаро разбить мерцающую селитру"}
+{"id":"task_target:43820705212532224","en":"Use Almaro's power to shatter the Flash Saltpeter","ru":"С помощью силы Альмаро разбить мерцающую селитру"}
+{"id":"task_target:43820709507498496","en":"Use Almaro's power to shatter the Flash Saltpeter","ru":"С помощью силы Альмаро разбить мерцающую селитру"}
+{"id":"task_target:43820709507499520","en":"Use Almaro's power to shatter the Flash Saltpeter","ru":"С помощью силы Альмаро разбить мерцающую селитру"}
 {"id":"task_target:43820713802465792","en":"Activate the switch and lower the suspension bridge","ru":"Активировать переключатель и опустить подвесной мост"}
 {"id":"task_target:43820713802466816","en":"Activate the switch and lower the suspension bridge","ru":"Активировать переключатель и опустить подвесной мост"}
 {"id":"task_target:43821126119326208","en":"Head for the central area and rescue the miners","ru":"Отправиться в центральную область и спасти шахтёров"}
@@ -1043,16 +1043,16 @@
 {"id":"task_target:43821658695271936","en":"Follow the wind.","ru":"Последовать за ветром"}
 {"id":"task_target:43821662990238208","en":"Head to the Fleece Adventurers' Guild","ru":"Направиться в Гильдию искателей приключений Флиса"}
 {"id":"task_target:43821662990239232","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:43821667285205504","en":"Search for the Raikoumo prowling around Melt Lake","ru":"Найти Райкоумо, рыщущего у озера Мелт-Лейк"}
-{"id":"task_target:43821667285206528","en":"Search for the Raikoumo prowling around Melt Lake","ru":"Найти Райкоумо, рыщущего у озера Мелт-Лейк"}
-{"id":"task_target:43821671580172800","en":"Stop the Raikoumo afflicted by the Sunya Corruption","ru":"Остановить Райкоумо, поражённого Скверной Суньи"}
-{"id":"task_target:43821671580173824","en":"Stop the Raikoumo afflicted by the Sunya Corruption","ru":"Остановить Райкоумо, поражённого Скверной Суньи"}
+{"id":"task_target:43821667285205504","en":"Search for the Striyak prowling around Melt Lake","ru":"Найти Стрияка, рыщущего у озера Мелт-Лейк"}
+{"id":"task_target:43821667285206528","en":"Search for the Striyak prowling around Melt Lake","ru":"Найти Стрияка, рыщущего у озера Мелт-Лейк"}
+{"id":"task_target:43821671580172800","en":"Stop the Striyak afflicted by the Sunya Corruption","ru":"Остановить Стрияка, поражённого Скверной Суньи"}
+{"id":"task_target:43821671580173824","en":"Stop the Striyak afflicted by the Sunya Corruption","ru":"Остановить Стрияка, поражённого Скверной Суньи"}
 {"id":"task_target:43821675875140096","en":"Return to the stable","ru":"Вернуться в конюшню"}
 {"id":"task_target:43821675875141120","en":"Start preparing","ru":"Начать приготовления"}
 {"id":"task_target:43821680170107392","en":"Head to Meimei House","ru":"Направиться в Дом Мэймэй"}
 {"id":"task_target:43821680170108416","en":"Head to Meimei House","ru":"Направиться в Дом Мэймэй"}
-{"id":"task_target:43821985112785408","en":"Stop the Raikoumo afflicted by the Sunya Corruption","ru":"Остановить Райкоумо, поражённого Скверной Суньи"}
-{"id":"task_target:43821985112786432","en":"Stop the Raikoumo afflicted by the Sunya Corruption","ru":"Остановить Райкоумо, поражённого Скверной Суньи"}
+{"id":"task_target:43821985112785408","en":"Stop the Striyak afflicted by the Sunya Corruption","ru":"Остановить Стрияка, поражённого Скверной Суньи"}
+{"id":"task_target:43821985112786432","en":"Stop the Striyak afflicted by the Sunya Corruption","ru":"Остановить Стрияка, поражённого Скверной Суньи"}
 {"id":"task_target:43822844106244608","en":"Enter deep into the mine","ru":"Проникнуть вглубь шахты"}
 {"id":"task_target:43822844106245632","en":"Enter deep into the mine","ru":"Проникнуть вглубь шахты"}
 {"id":"task_target:43822848401211904","en":"Investigate the depths of the mine","ru":"Исследовать глубины шахты"}
@@ -1252,10 +1252,10 @@
 {"id":"task_target:45527997662365184","en":"Move forward","ru":"Двигаться вперёд"}
 {"id":"task_target:45528001957331456","en":"Escape the Pursuit","ru":"Спастись от Преследования"}
 {"id":"task_target:45528001957332480","en":"-","ru":"-"}
-{"id":"task_target:45528375619486208","en":"Starlink with Cabbeco","ru":"Соединить Звёздной связью с Каббеко"}
-{"id":"task_target:45528375619487232","en":"Starlink with Cabbeco","ru":"Соединить Звёздной связью с Каббеко"}
-{"id":"task_target:45528379914453504","en":"Starlink with Cabbeco","ru":"Соединить Звёздной связью с Каббеко"}
-{"id":"task_target:45528379914454528","en":"Starlink with Cabbeco","ru":"Соединить Звёздной связью с Каббеко"}
+{"id":"task_target:45528375619486208","en":"Starlink with Birdling","ru":"Установить звёздную связь с Птенчиком"}
+{"id":"task_target:45528375619487232","en":"Starlink with Birdling","ru":"Установить звёздную связь с Птенчиком"}
+{"id":"task_target:45528379914453504","en":"Starlink with Birdling","ru":"Установить звёздную связь с Птенчиком"}
+{"id":"task_target:45528379914454528","en":"Starlink with Birdling","ru":"Установить звёздную связь с Птенчиком"}
 {"id":"task_target:45528384209420800","en":"Investigate the mysterious object","ru":"Осмотреть загадочный предмет"}
 {"id":"task_target:45528384209421824","en":"Investigate","ru":"Осмотреть"}
 {"id":"task_target:45528388504388096","en":"Activate the Kibo Skill","ru":"Активировать навык кибо"}
@@ -1293,28 +1293,28 @@
 {"id":"task_target:4767413700096","en":"-","ru":"-"}
 {"id":"task_target:4771708666368","en":"Choose a Kibo","ru":"Выберите кибо"}
 {"id":"task_target:4771708667392","en":"-","ru":"-"}
-{"id":"task_target:4776003633664","en":"Starlink with Lifo","ru":"Установите звёздную связь с Лифо"}
-{"id":"task_target:4776003634688","en":"Choose Lifo","ru":"Выбрать Лифо"}
+{"id":"task_target:4776003633664","en":"Starlink with Leafox","ru":"Установите звёздную связь с Листолисом"}
+{"id":"task_target:4776003634688","en":"Choose Leafox","ru":"Выбрать Листолиса"}
 {"id":"task_target:47764331299328","en":"After forming a Starlink","ru":"После звёздной связи"}
-{"id":"task_target:4780298600960","en":"Starlink with Moomo","ru":"Установите звёздную связь с Моомо"}
-{"id":"task_target:4780298601984","en":"Choose Moomo","ru":"Выбрать Моомо"}
+{"id":"task_target:4780298600960","en":"Starlink with Flamoo","ru":"Установите звёздную связь с Фламу"}
+{"id":"task_target:4780298601984","en":"Choose Flamoo","ru":"Выбрать Фламу"}
 {"id":"task_target:47807280972288","en":"After forming a Starlink","ru":"После звёздной связи"}
 {"id":"task_target:47811575939584","en":"After forming a Starlink","ru":"После звёздной связи"}
 {"id":"task_target:47815870906880","en":"After forming a Starlink","ru":"После звёздной связи"}
-{"id":"task_target:4784593568256","en":"Starlink with Bilibird","ru":"Установите звёздную связь с Билибёрдом"}
-{"id":"task_target:4784593569280","en":"Choose Bilibird","ru":"Выбрать Билибёрда"}
+{"id":"task_target:4784593568256","en":"Starlink with Beaver","ru":"Установите звёздную связь с Бобром"}
+{"id":"task_target:4784593569280","en":"Choose Beaver","ru":"Выбрать Бобра"}
 {"id":"task_target:47884590383616","en":"Challenge Terara to a Kibo Fight","ru":"Сразитесь с Терарой в Бою кибо"}
 {"id":"task_target:47884590384640","en":"Kibo Fight","ru":"Бой кибо"}
-{"id":"task_target:47931835023872","en":"Activate the Starvein Node in the Howling Plains","ru":"Активируйте Узел звёздного потока на Воющих равнинах"}
-{"id":"task_target:47931835024896","en":"Activate the Starvein Node","ru":"Активировать Узел звёздного потока"}
+{"id":"task_target:47931835023872","en":"Activate the Star Vessel Node in the Howling Plains","ru":"Активируйте Узел Звёздного сосуда на Воющих равнинах"}
+{"id":"task_target:47931835024896","en":"Activate the Star Vessel Node","ru":"Активировать Узел Звёздного сосуда"}
 {"id":"task_target:4793183502848","en":"Head to the Statue of the Great Wolf","ru":"Направляйтесь к Статуе Великого волка"}
 {"id":"task_target:4793183503872","en":"-","ru":"-"}
 {"id":"task_target:479322645201408","en":"Proceed onward","ru":"Идите дальше"}
 {"id":"task_target:479322645202432","en":"Continue with Terara","ru":"Идите дальше вместе с Терарой"}
 {"id":"task_target:47953309860352","en":"Complete the Mount Trial","ru":"Пройдите испытание по верховой езде"}
 {"id":"task_target:47953309861376","en":"Start Challenge","ru":"Начать испытание"}
-{"id":"task_target:4797478470144","en":"Examine the Featherleaf","ru":"Осмотрите Перистый лист"}
-{"id":"task_target:4797478471168","en":"Examine the Featherleaf","ru":"Осмотреть Перистый лист"}
+{"id":"task_target:4797478470144","en":"Examine the Featherleaf","ru":"Осмотрите перистый лист"}
+{"id":"task_target:4797478471168","en":"Examine the Featherleaf","ru":"Осмотреть перистый лист"}
 {"id":"task_target:4801773437440","en":"Examine the strange totem","ru":"Осмотрите странный тотем"}
 {"id":"task_target:4801773438464","en":"Examine the strange totem","ru":"Осмотреть странный тотем"}
 {"id":"task_target:4806068404736","en":"Examine the Statue of the Great Wolf","ru":"Осмотрите Статую Великого волка"}
@@ -1340,8 +1340,8 @@
 {"id":"task_target:4827543242240","en":"Head to the hill behind the village","ru":"Идти на холм за деревней"}
 {"id":"task_target:48288317309440","en":"Assign 3 worker Kibo to the Farm Headquarters","ru":"Отправьте 3 рабочих кибо в фермерский штаб"}
 {"id":"task_target:48288317310464","en":"Assign 3 worker Kibo to the Farm Headquarters","ru":"Отправить 3 рабочих кибо в фермерский штаб"}
-{"id":"task_target:48292612276736","en":"Craft 5 special Stella Cards at the Resonance Stone Platform","ru":"Создайте 5 особых Карт звёзд на Резонансной каменной платформе"}
-{"id":"task_target:48292612277760","en":"Craft 5 special Stella Cards at the Resonance Stone Platform","ru":"Создать 5 особых Карт звёзд на Резонансной каменной платформе"}
+{"id":"task_target:48292612276736","en":"Craft 5 Special Stella Cards at the Resonance Stone Platform","ru":"Создайте 5 особых карт звёзд на резонансной каменной платформе"}
+{"id":"task_target:48292612277760","en":"Craft 5 Special Stella Cards at the Resonance Stone Platform","ru":"Создать 5 особых карт звёзд на резонансной каменной платформе"}
 {"id":"task_target:4831838208512","en":"Talk to Terara","ru":"Поговорите с Терарой"}
 {"id":"task_target:4831838209536","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:4836133175808","en":"Talk to Luruka","ru":"Поговорите с Лурукой"}
@@ -1358,18 +1358,18 @@
 {"id":"task_target:484953347327488","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:484957642293760","en":"Till 4 plots on the farm","ru":"Вскопайте 4 грядки на ферме"}
 {"id":"task_target:484957642294784","en":"Till 4 plots on the farm","ru":"Вскопать 4 грядки на ферме"}
-{"id":"task_target:484961937261056","en":"Buy 4 Goldwheat seeds at Lilika's Shop","ru":"Купите 4 семечка золотой пшеницы в лавке Лилики"}
-{"id":"task_target:484961937262080","en":"Buy 4 Goldwheat seeds at Lilika's Shop","ru":"Купить 4 семечка золотой пшеницы в лавке Лилики"}
+{"id":"task_target:484961937261056","en":"Buy 4 Goldwheat Seeds at Lilika's Shop","ru":"Купите в лавке Лилики 4 семени золотой пшеницы"}
+{"id":"task_target:484961937262080","en":"Buy 4 Goldwheat Seeds at Lilika's Shop","ru":"Купить в лавке Лилики 4 семени золотой пшеницы"}
 {"id":"task_target:484966232228352","en":"Grow and water 4 Goldwheat plants on the farm","ru":"Посадите и полейте 4 ростка золотой пшеницы на ферме"}
 {"id":"task_target:484966232229376","en":"Grow and water 4 Goldwheat plants on the farm","ru":"Посадить и полить 4 ростка золотой пшеницы на ферме"}
 {"id":"task_target:484970527195648","en":"Build and place a Cooking Pot on the Farm","ru":"Постройте и разместите Котелок на Ферме"}
 {"id":"task_target:484970527196672","en":"Build and place a Cooking Pot on the Farm","ru":"Построить и разместить Котелок на Ферме"}
 {"id":"task_target:484974822162944","en":"Build and place a Kibo Canteen on the Farm","ru":"Постройте и разместите Столовую для кибо на Ферме"}
 {"id":"task_target:484974822163968","en":"Build and place a Kibo Canteen on the Farm","ru":"Построить и разместить Столовую для кибо на Ферме"}
-{"id":"task_target:484979117130240","en":"Make 4 Normal Popo Cookies (Small) in the Cooking Pot","ru":"Приготовьте в котелке 4 обычных малых печенья попо"}
-{"id":"task_target:484979117131264","en":"Make 4 Normal Popo Cookies (Small) in the Cooking Pot","ru":"Приготовить в котелке 4 обычных малых печенья попо"}
-{"id":"task_target:484983412097536","en":"Put 4 Normal Popo Cookies (Small) in the Kibo Canteen","ru":"Положите 4 обычных малых печенья попо в столовую для кибо"}
-{"id":"task_target:484983412098560","en":"Put 4 Normal Popo Cookies (Small) in the Kibo Canteen","ru":"Положить 4 обычных малых печенья попо в столовую для кибо"}
+{"id":"task_target:484979117130240","en":"Make 4 Plain Popo Cookies (Small) in the Cooking Pot","ru":"Приготовьте в котелке 4 обычных маленьких печенья попо"}
+{"id":"task_target:484979117131264","en":"Make 4 Plain Popo Cookies (Small) in the Cooking Pot","ru":"Приготовить в котелке 4 обычных маленьких печенья попо"}
+{"id":"task_target:484983412097536","en":"Put 4 Plain Popo Cookies (Small) in the Kibo Canteen","ru":"Положите 4 обычных маленьких печенья попо в столовую для кибо"}
+{"id":"task_target:484983412098560","en":"Put 4 Plain Popo Cookies (Small) in the Kibo Canteen","ru":"Положить 4 обычных маленьких печенья попо в столовую для кибо"}
 {"id":"task_target:5158255723008","en":"Head to Luruka's House","ru":"Идите к дому Луруки"}
 {"id":"task_target:5158255724032","en":"Call Terara","ru":"Позвать Терару"}
 {"id":"task_target:5162550690304","en":"Ask Sarara about it","ru":"Расспросите Сарару"}
@@ -1392,8 +1392,8 @@
 {"id":"task_target:5196910429696","en":"About the \"Tana Fire Festival\"","ru":"О «Огненном фестивале Таны»"}
 {"id":"task_target:52012053955072","en":"Starlink with 1 Peachy","ru":"Установите звёздную связь с 1 Пичи"}
 {"id":"task_target:52012053956096","en":"Starlink with 1 Peachy","ru":"Установить звёздную связь с 1 Пичи"}
-{"id":"task_target:5201205395968","en":"Quick Craft 5 Normal Stella Cards","ru":"Создайте 5 обычных Карт звёзд быстрым ремеслом"}
-{"id":"task_target:5201205396992","en":"Quick Craft 5 Normal Stella Cards","ru":"Создать 5 обычных Карт звёзд быстрым ремеслом"}
+{"id":"task_target:5201205395968","en":"Craft 5 Ordinary Stella Cards with Quick Craft","ru":"Создайте 5 обычных карт звёзд с помощью быстрого ремесла"}
+{"id":"task_target:5201205396992","en":"Craft 5 Ordinary Stella Cards with Quick Craft","ru":"Создать 5 обычных карт звёзд с помощью быстрого ремесла"}
 {"id":"task_target:52016348922368","en":"Starlink with 1 Gururu","ru":"Установите звёздную связь с 1 Гуруру"}
 {"id":"task_target:52016348923392","en":"Starlink with 1 Gururu","ru":"Установить звёздную связь с 1 Гуруру"}
 {"id":"task_target:5587752452608","en":"Prepare to set out","ru":"Подготовься к выходу"}
@@ -1529,9 +1529,9 @@
 {"id":"task_target:6558415061504","en":"Gather materials and give them to Luruka","ru":"Собрать материалы и отдать их Луруке"}
 {"id":"task_target:6558415062528","en":"Give","ru":"Отдать"}
 {"id":"task_target:6558415063040","en":"Gather medicinal ingredients and bring them to Luruka.\nShe can use them to make a remedy to wake the militia members.","ru":"Собери ингредиенты для снадобья и отнеси их Луруке.\nОна приготовит из них лекарство, которое поможет разбудить ополченцев."}
-{"id":"task_target:6571299963392","en":"Give Martina the waking draught","ru":"Дать Мартине пробуждающее снадобье"}
+{"id":"task_target:6571299963392","en":"Give Martina the Waking Draught","ru":"Дать Мартине бодрящее снадобье"}
 {"id":"task_target:6571299964416","en":"Administer the medicine","ru":"Дать лекарство"}
-{"id":"task_target:6571299964928","en":"Give Martina the waking draught.\nIts strong, complex flavor might be enough to rouse her from her dreams.","ru":"Дать Мартине пробуждающее снадобье.\nЕго резкий, необычный вкус, возможно, поможет ей очнуться."}
+{"id":"task_target:6571299964928","en":"Give Martina the Waking Draught.\nIts strong, complex flavor might be enough to rouse her from her dreams.","ru":"Дать Мартине бодрящее снадобье.\nЕго резкий, необычный вкус, возможно, поможет ей очнуться."}
 {"id":"task_target:6575594930688","en":"Search for the suspicious campsite","ru":"Найти подозрительный лагерь"}
 {"id":"task_target:6575594931712","en":"Search for the Evolution Cult campsite","ru":"Найти лагерь Культа эволюции"}
 {"id":"task_target:6579889897984","en":"Head to Windrock Retreat","ru":"Направиться в Ветроскальный приют"}
@@ -1642,8 +1642,8 @@
 {"id":"task_target:6914897348096","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:6919192314368","en":"Talk to Lilika","ru":"Поговорить с Лиликой"}
 {"id":"task_target:6919192315392","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:69234872812032","en":"Make regular Popping Surprise Corn","ru":"Приготовить обычную хлопающую сюрприз-кукурузу"}
-{"id":"task_target:69234872813056","en":"Make regular Popping Surprise Corn","ru":"Приготовить обычную хлопающую сюрприз-кукурузу"}
+{"id":"task_target:69234872812032","en":"Make Plain Popcorn Surprise","ru":"Приготовить обычный попкорн с сюрпризом"}
+{"id":"task_target:69234872813056","en":"Make Plain Popcorn Surprise","ru":"Приготовить обычный попкорн с сюрпризом"}
 {"id":"task_target:6923487281664","en":"Make Goldwheat Bread","ru":"Приготовить хлеб из золотой пшеницы"}
 {"id":"task_target:6923487282688","en":"Make Goldwheat Bread","ru":"Приготовить хлеб из золотой пшеницы"}
 {"id":"task_target:69239167779328","en":"Make Warm Pot-au-Feu","ru":"Приготовить согревающий пот-о-фё"}
@@ -1702,11 +1702,11 @@
 {"id":"task_target:73572789782016","en":"Gather","ru":"Собрать"}
 {"id":"task_target:7357278978560","en":"Gather Cat Whisker Grass","ru":"Соберите кошачью траву"}
 {"id":"task_target:7357278979584","en":"Gather","ru":"Собрать"}
-{"id":"task_target:73577084748288","en":"Gather Stancia fruit","ru":"Соберите плоды станции"}
+{"id":"task_target:73577084748288","en":"Gather Stancia","ru":"Соберите стансию"}
 {"id":"task_target:73577084749312","en":"Gather","ru":"Собрать"}
-{"id":"task_target:7361573945856","en":"Give Tinana three Stancia fruits","ru":"Передайте Тинане три плода станции"}
+{"id":"task_target:7361573945856","en":"Give Tinana 3 Stancia","ru":"Передайте Тинане стансию: 3 шт."}
 {"id":"task_target:7361573946880","en":"Give the ingredients to Tinana.","ru":"Передать ингредиенты Тинане."}
-{"id":"task_target:7361573947392","en":"Give the Stancia to Tinana.","ru":"Передать Тинане плоды станции."}
+{"id":"task_target:7361573947392","en":"Give the Stancia to Tinana.","ru":"Передать Тинане стансию."}
 {"id":"task_target:7365868913152","en":"Talk to Kirk","ru":"Поговорить с Кирком"}
 {"id":"task_target:7365868914176","en":"Kirk's Worries","ru":"Заботы Кирка"}
 {"id":"task_target:7370163880448","en":"Gather Frazier materials","ru":"Соберите материалы с фрейзера"}
@@ -1831,32 +1831,32 @@
 {"id":"task_target:8628589299712","en":"Place the 3rd Sacred Tree Wedge","ru":"Установите 3-й клин священного древа"}
 {"id":"task_target:8632884265472","en":"Wait for Metsa","ru":"Подождите Метсу"}
 {"id":"task_target:8632884266496","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:8637179232768","en":"Head to the 1st Starvein Node","ru":"Отправляйтесь к 1-му Узлу звёздного потока"}
+{"id":"task_target:8637179232768","en":"Head to the 1st Star Vessel Node","ru":"Отправляйтесь к 1-му Узлу Звёздного сосуда"}
 {"id":"task_target:8637179233792","en":"Inspect","ru":"Осмотреть"}
 {"id":"task_target:86376087290368","en":"Purify the Sunya Corruption","ru":"Очистите Скверну Суньи"}
 {"id":"task_target:86376087291392","en":"Inspect","ru":"Осмотреть"}
 {"id":"task_target:8641474200064","en":"Place the 1st Sacred Tree Wedge","ru":"Установите 1-й клин священного древа"}
 {"id":"task_target:8641474201088","en":"Place Sacred Tree Wedge","ru":"Установить клин священного древа"}
-{"id":"task_target:86419036963328","en":"Head to the 2nd Starvein Node","ru":"Отправляйтесь к 2-му Узлу звёздного потока"}
+{"id":"task_target:86419036963328","en":"Head to the 2nd Star Vessel Node","ru":"Отправляйтесь к 2-му Узлу Звёздного сосуда"}
 {"id":"task_target:86423331930624","en":"Press on","ru":"Продолжайте путь"}
 {"id":"task_target:86427626897920","en":"Descend the stairs","ru":"Спуститесь по лестнице"}
 {"id":"task_target:86431921865216","en":"Head to the lower levels of the ruins","ru":"Отправляйтесь в нижние ярусы руин"}
 {"id":"task_target:86436216832512","en":"Pass through the cavern in the ruins","ru":"Пройдите через пещеру в руинах"}
 {"id":"task_target:86440511799808","en":"Press on","ru":"Продолжайте путь"}
-{"id":"task_target:86444806767104","en":"Reach the Starvein Node area","ru":"Доберитесь до области Узла звёздного потока"}
+{"id":"task_target:86444806767104","en":"Reach the Star Vessel Node area","ru":"Доберитесь до области Узла Звёздного сосуда"}
 {"id":"task_target:8645769167360","en":"Defeat the Evolution Cult","ru":"Одолейте Культ эволюции"}
-{"id":"task_target:86461986636288","en":"Reach the Starvein Node area","ru":"Доберитесь до области Узла звёздного потока"}
+{"id":"task_target:86461986636288","en":"Reach the Star Vessel Node area","ru":"Доберитесь до области Узла Звёздного сосуда"}
 {"id":"task_target:86466281603584","en":"Talk to the Wingfolk","ru":"Поговорите с Крылатыми"}
 {"id":"task_target:86466281604608","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:8650064134656","en":"Head to the 3rd Starvein Node","ru":"Отправляйтесь к 3-му Узлу звёздного потока"}
+{"id":"task_target:8650064134656","en":"Head to the 3rd Star Vessel Node","ru":"Отправляйтесь к 3-му Узлу Звёздного сосуда"}
 {"id":"task_target:8654359101952","en":"Place the 3rd Sacred Tree Wedge","ru":"Установите 3-й клин священного древа"}
 {"id":"task_target:8654359102976","en":"Place Sacred Tree Wedge","ru":"Установить клин священного древа"}
 {"id":"task_target:8658654069248","en":"Talk to Metsa","ru":"Поговорите с Метсой"}
 {"id":"task_target:8658654070272","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:8662949036544","en":"Place Spiked Defense Fences (0/2)","ru":"Установите заграждения с шипами (0/2)"}
-{"id":"task_target:8662949037568","en":"Place Spiked Defense Fences","ru":"Установить заграждения с шипами"}
-{"id":"task_target:8667244003840","en":"Place Spiked Defense Fences (1/2)","ru":"Установите заграждения с шипами (1/2)"}
-{"id":"task_target:8667244004864","en":"Place Spiked Defense Fences","ru":"Установить заграждения с шипами"}
+{"id":"task_target:8662949036544","en":"Place Spiked Barricades (0/2)","ru":"Установите заграждения с шипами (0/2)"}
+{"id":"task_target:8662949037568","en":"Place Spiked Barricades","ru":"Установить заграждения с шипами"}
+{"id":"task_target:8667244003840","en":"Place Spiked Barricades (1/2)","ru":"Установите заграждения с шипами (1/2)"}
+{"id":"task_target:8667244004864","en":"Place Spiked Barricades","ru":"Установить заграждения с шипами"}
 {"id":"task_target:8671538971136","en":"Build Arrow Towers (0/2)","ru":"Постройте стрелковые башни (0/2)"}
 {"id":"task_target:8671538972160","en":"Build Arrow Towers","ru":"Построить стрелковые башни"}
 {"id":"task_target:8675833938432","en":"Build Arrow Towers (1/2)","ru":"Постройте стрелковые башни (1/2)"}
@@ -1867,9 +1867,9 @@
 {"id":"task_target:86758773170898432","en":"Enter the Lord's Manor","ru":"Войти в Усадьбу лорда"}
 {"id":"task_target:867587736003936768","en":"Head to Fleece","ru":"Направиться во Флис"}
 {"id":"task_target:867587736003937792","en":"Leave the Lord's Manor","ru":"Покинуть Усадьбу лорда"}
-{"id":"task_target:86758777465864704","en":"Find the Mokyun","ru":"Найти Мокюна"}
+{"id":"task_target:86758777465864704","en":"Find the Mokoon","ru":"Найти Мокуна"}
 {"id":"task_target:86758777465865728","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:86758781760832000","en":"Follow the Mokyun","ru":"Идти за Мокюном"}
+{"id":"task_target:86758781760832000","en":"Follow the Mokoon","ru":"Идти за Мокуном"}
 {"id":"task_target:86758781760833024","en":"Follow","ru":"Идти следом"}
 {"id":"task_target:86758786055799296","en":"Ask Xiao Xi","ru":"Спросить Сяо Си"}
 {"id":"task_target:86758786055800320","en":"Ask about the prize","ru":"Спросить о призе"}
@@ -1879,12 +1879,12 @@
 {"id":"task_target:86758794645734912","en":"Collect your reward","ru":"Получить награду"}
 {"id":"task_target:86758798940701184","en":"Ask Sophia","ru":"Спросить Софию"}
 {"id":"task_target:86758798940702208","en":"Talk to Sophia","ru":"Поговорить с Софией"}
-{"id":"task_target:86758803235668480","en":"Let Mokyun sniff the scented wrapping paper","ru":"Дать Мокюну понюхать обёртку"}
+{"id":"task_target:86758803235668480","en":"Let Mokoon sniff the scented wrapping paper","ru":"Дать Мокуну понюхать обёртку"}
 {"id":"task_target:86758803235669504","en":"Let it sniff the wrapping paper","ru":"Дать понюхать обёртку"}
 {"id":"task_target:867588036651647488","en":"Head to Fleece","ru":"Направиться во Флис"}
 {"id":"task_target:867588036651648512","en":"Leave the Lord's Manor","ru":"Покинуть Усадьбу лорда"}
-{"id":"task_target:86758807530635776","en":"Follow the Mokyun","ru":"Идти за Мокюном"}
-{"id":"task_target:86758807530636800","en":"Follow the Mokyun","ru":"Идти за Мокюном"}
+{"id":"task_target:86758807530635776","en":"Follow the Mokoon","ru":"Идти за Мокуном"}
+{"id":"task_target:86758807530636800","en":"Follow the Mokoon","ru":"Идти за Мокуном"}
 {"id":"task_target:86758811825603072","en":"Ask Joy about the porcelain doll","ru":"Спросить Джой о фарфоровой кукле"}
 {"id":"task_target:86758811825604096","en":"About the porcelain doll","ru":"О фарфоровой кукле"}
 {"id":"task_target:86758816120570368","en":"Return to the Lord's Manor","ru":"Вернуться в Усадьбу лорда"}
@@ -1948,11 +1948,11 @@
 {"id":"task_target:86764811894916608","en":"Investigate","ru":"Осмотреть"}
 {"id":"task_target:86764816189882880","en":"Defeat the Rubitz","ru":"Победите рубицев"}
 {"id":"task_target:86764816189883904","en":"Battle","ru":"Битва"}
-{"id":"task_target:86764820484850176","en":"Gather 5 pieces of Flameglow ore","ru":"Соберите руду пламенного света: 5"}
-{"id":"task_target:86764820484851200","en":"Gather 5 pieces of Flameglow ore","ru":"Соберите руду пламенного света: 5"}
+{"id":"task_target:86764820484850176","en":"Gather 5 pieces of Flameglow Ore","ru":"Соберите руду пламенного света: 5 шт."}
+{"id":"task_target:86764820484851200","en":"Gather 5 pieces of Flameglow Ore","ru":"Соберите руду пламенного света: 5 шт."}
 {"id":"task_target:86764824779817472","en":"Return the ore","ru":"Верните руду"}
 {"id":"task_target:86764824779818496","en":"Return the ore","ru":"Верните руду"}
-{"id":"task_target:86764824779819008","en":"Return the ore to Nebulion.","ru":"Верните руду Небулиону."}
+{"id":"task_target:86764824779819008","en":"Return the ore to Nebula Eon.","ru":"Верните руду Эону туманности."}
 {"id":"task_target:86769081092407808","en":"Help Lilika","ru":"Помогите Лилике"}
 {"id":"task_target:86769081092408832","en":"Help Lilika","ru":"Помочь Лилике"}
 {"id":"task_target:86769085387375104","en":"Complete the commission","ru":"Завершите поручение"}
@@ -1965,7 +1965,7 @@
 {"id":"task_target:8684423874048","en":"Build Arrow Towers","ru":"Построить стрелковые башни"}
 {"id":"task_target:8688718840320","en":"Set Flammule traps","ru":"Установите ловушки из фламмулей"}
 {"id":"task_target:8688718841344","en":"Set traps","ru":"Расставить ловушки"}
-{"id":"task_target:8693013807616","en":"Set Stancia traps","ru":"Установите ловушки из станций"}
+{"id":"task_target:8693013807616","en":"Set Stancia traps","ru":"Установите ловушки из стансий"}
 {"id":"task_target:8693013808640","en":"Set traps","ru":"Расставить ловушки"}
 {"id":"task_target:8697308774912","en":"Talk to Symphoria","ru":"Поговорите с Симфорией"}
 {"id":"task_target:8697308775936","en":"Talk","ru":"Поговорить"}
@@ -2024,7 +2024,7 @@
 {"id":"task_target:87191293557474816","en":"Defeat the Bomarks","ru":"Одолеть бомарков"}
 {"id":"task_target:87191297852441088","en":"Examine the stones on the shore","ru":"Осмотрите камни на берегу"}
 {"id":"task_target:87191297852442112","en":"Investigate","ru":"Исследовать"}
-{"id":"task_target:87191302147408384","en":"Give softwood to Ruby","ru":"Отдайте Руби мягкую древесину"}
+{"id":"task_target:87191302147408384","en":"Give Softwood to Ruby","ru":"Отдайте Руби мягкую древесину"}
 {"id":"task_target:87191302147409408","en":"Give","ru":"Отдать"}
 {"id":"task_target:87191302147409920","en":"Deliver 10 Softwood","ru":"Передайте мягкую древесину: 10 шт."}
 {"id":"task_target:87191306442375680","en":"Install Ruby's device","ru":"Установите устройство Руби"}
@@ -2165,8 +2165,8 @@
 {"id":"task_target:88485350023890432","en":"Granny Lisa's Worry","ru":"Тревога бабушки Лизы"}
 {"id":"task_target:88485354318856704","en":"Investigate the \"strange smile\"","ru":"Исследовать «странную улыбку»"}
 {"id":"task_target:88485354318857728","en":"Investigate the suspicious spot","ru":"Осмотреть подозрительное место"}
-{"id":"task_target:88485358613824000","en":"Drive off the Nyabats","ru":"Прогнать нябатов"}
-{"id":"task_target:88485358613825024","en":"Drive off the Nyabats","ru":"Прогнать нябатов"}
+{"id":"task_target:88485358613824000","en":"Drive off the Titterbats","ru":"Прогнать титтербэтов"}
+{"id":"task_target:88485358613825024","en":"Drive off the Titterbats","ru":"Прогнать титтербэтов"}
 {"id":"task_target:88485362908791296","en":"Report back to Granny Lisa","ru":"Рассказать бабушке Лизе о находке"}
 {"id":"task_target:88485362908792320","en":"What was behind the smile?","ru":"Чья это улыбка?"}
 {"id":"task_target:88485367203758592","en":"Head to the Mine Shaft","ru":"Отправиться к шахте"}
@@ -2181,12 +2181,12 @@
 {"id":"task_target:884853689217451520","en":"Go further in","ru":"Пройти дальше"}
 {"id":"task_target:88485371498725888","en":"Enter and investigate the “secret base”","ru":"Войти на «секретную базу» и осмотреть её"}
 {"id":"task_target:88485371498726912","en":"Investigate","ru":"Осмотреть"}
-{"id":"task_target:88485375793693184","en":"Gather firewood","ru":"Собрать хворост"}
-{"id":"task_target:88485375793694208","en":"Gather firewood","ru":"Собрать хворост"}
-{"id":"task_target:88485380088660480","en":"Gather firewood","ru":"Собрать хворост"}
-{"id":"task_target:88485380088661504","en":"Gather firewood","ru":"Собрать хворост"}
-{"id":"task_target:88485384383627776","en":"Gather firewood","ru":"Собрать хворост"}
-{"id":"task_target:88485384383628800","en":"Gather firewood","ru":"Собрать хворост"}
+{"id":"task_target:88485375793693184","en":"Gather firewood","ru":"Собрать дрова"}
+{"id":"task_target:88485375793694208","en":"Gather firewood","ru":"Собрать дрова"}
+{"id":"task_target:88485380088660480","en":"Gather firewood","ru":"Собрать дрова"}
+{"id":"task_target:88485380088661504","en":"Gather firewood","ru":"Собрать дрова"}
+{"id":"task_target:88485384383627776","en":"Gather firewood","ru":"Собрать дрова"}
+{"id":"task_target:88485384383628800","en":"Gather firewood","ru":"Собрать дрова"}
 {"id":"task_target:88485388678595072","en":"Talk to Isabel","ru":"Поговорить с Изабель"}
 {"id":"task_target:88485388678596096","en":"Everything's ready.","ru":"Всё готово."}
 {"id":"task_target:88485392973562368","en":"Talk to Isabel","ru":"Поговорить с Изабель"}
@@ -2276,9 +2276,9 @@
 {"id":"task_target:88491839719474688","en":"Check","ru":"Проверить"}
 {"id":"task_target:88491844014440960","en":"Talk to Symphoria","ru":"Поговорить с Симфорией"}
 {"id":"task_target:88491844014441984","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:88495228448670208","en":"Obtain Bilibird","ru":"Получить Билибёрда"}
-{"id":"task_target:88495657945399808","en":"Obtain Lifo","ru":"Получить Лифо"}
-{"id":"task_target:88496087442129408","en":"Obtain Moomo","ru":"Получить Моомо"}
+{"id":"task_target:88495228448670208","en":"Obtain Beaver","ru":"Получить Бобра"}
+{"id":"task_target:88495657945399808","en":"Obtain Leafox","ru":"Получить Листолиса"}
+{"id":"task_target:88496087442129408","en":"Obtain Flamoo","ru":"Получить Фламу"}
 {"id":"task_target:88496516938859008","en":"Talk to Terara","ru":"Поговорить с Терарой"}
 {"id":"task_target:88496516938860032","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:88496521233826304","en":"Play one round of Kibo Fight with Terara","ru":"Сыграть с Терарой один раунд Боя кибо"}
@@ -2465,39 +2465,39 @@
 {"id":"task_target:91914451913016832","en":"Hand over the Blessing Stones","ru":"Отдать «Камни благодати»"}
 {"id":"task_target:92773011580518912","en":"Talk to Luma","ru":"Поговорить с Лумой"}
 {"id":"task_target:92773011580519936","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:92773015875486208","en":"Share the grilled fish with Bilibird","ru":"Угостить Билибёрда жареной рыбой"}
+{"id":"task_target:92773015875486208","en":"Share the grilled fish with Beaver","ru":"Угостить Бобра жареной рыбой"}
 {"id":"task_target:92773015875487232","en":"Taste the grilled fish","ru":"Попробовать жареную рыбу"}
-{"id":"task_target:92773015875487744","en":"Give Tata's Special Fiery Grilled Fish to Bilibird.","ru":"Отдать Особую огненную жареную рыбу Таты Билибёрду."}
+{"id":"task_target:92773015875487744","en":"Give Tata's Special Fiery Grilled Fish to Beaver.","ru":"Отдать Особую огненную жареную рыбу Таты Бобру."}
 {"id":"task_target:92773020170453504","en":"Ask Rani","ru":"Спросить Рани"}
-{"id":"task_target:92773020170454528","en":"About the Kai Kingyo","ru":"О Кай Кингё"}
+{"id":"task_target:92773020170454528","en":"About the Kai Kingyo","ru":"О кай кингё"}
 {"id":"task_target:92773024465420800","en":"Head to the lakeside","ru":"Отправиться к озеру"}
 {"id":"task_target:92773028760388096","en":"Repel the Kibo","ru":"Прогнать кибо"}
 {"id":"task_target:92773028760389120","en":"Battle","ru":"Бой"}
 {"id":"task_target:92773033055355392","en":"Catch the fish","ru":"Поймать рыбу"}
 {"id":"task_target:92773033055356416","en":"Enter the water and catch fish","ru":"Войти в воду и поймать рыбу"}
-{"id":"task_target:92773033055356928","en":"Give the Kai Kingyo to the Village Chief.","ru":"Отдать Кай Кингё старосте."}
-{"id":"task_target:92773037350322688","en":"Show the Kai Kingyo to the Village Chief","ru":"Показать Кай Кингё старосте"}
-{"id":"task_target:92773037350323712","en":"Show the Kai Kingyo","ru":"Показать Кай Кингё"}
-{"id":"task_target:92773037350324224","en":"Show the Kai Kingyo to the Village Chief.","ru":"Показать Кай Кингё старосте."}
+{"id":"task_target:92773033055356928","en":"Give the Kai Kingyo to the Village Chief.","ru":"Отдать кай кингё старосте."}
+{"id":"task_target:92773037350322688","en":"Show the Kai Kingyo to the Village Chief","ru":"Показать кай кингё старосте"}
+{"id":"task_target:92773037350323712","en":"Show the Kai Kingyo","ru":"Показать кай кингё"}
+{"id":"task_target:92773037350324224","en":"Show the Kai Kingyo to the Village Chief.","ru":"Показать кай кингё старосте."}
 {"id":"task_target:92773041645289984","en":"Show the piece of wood to Chiruru","ru":"Показать кусок дерева Тируру"}
 {"id":"task_target:92773041645291008","en":"Show the piece of wood","ru":"Показать кусок дерева"}
 {"id":"task_target:92773041645291520","en":"Show the piece of wood to Chiruru.","ru":"Показать кусок дерева Тируру."}
 {"id":"task_target:92773045940257280","en":"Tell the Village Chief","ru":"Сообщить старосте"}
-{"id":"task_target:92773045940258304","en":"About Mastiva","ru":"О Мастиве"}
-{"id":"task_target:92773050235224576","en":"Help Bilibird figure out what to do","ru":"Помочь Билибёрду принять решение"}
-{"id":"task_target:92773050235225600","en":"Comfort Bilibird","ru":"Утешить Билибёрда"}
+{"id":"task_target:92773045940258304","en":"About Master Beaver","ru":"О Бобре-мастере"}
+{"id":"task_target:92773050235224576","en":"Help Beaver figure out what to do","ru":"Помочь Бобру принять решение"}
+{"id":"task_target:92773050235225600","en":"Comfort Beaver","ru":"Утешить Бобра"}
 {"id":"task_target:92773054530191872","en":"Head to the lakeside","ru":"Отправиться к озеру"}
 {"id":"task_target:92773054530192896","en":"Discuss countermeasures","ru":"Обсудить, что делать"}
-{"id":"task_target:92773058825159168","en":"Collect Duststone","ru":"Собрать Пылекамень"}
-{"id":"task_target:92773058825160192","en":"Hand over Duststone","ru":"Отдать Пылекамень"}
-{"id":"task_target:92773058825160704","en":"Give Duststone to Bilibird.","ru":"Отдать Пылекамень Билибёрду."}
-{"id":"task_target:92773063120126464","en":"Collect Softwood","ru":"Собрать Мягкую древесину"}
-{"id":"task_target:92773063120127488","en":"Hand over Softwood","ru":"Передать Мягкую древесину"}
-{"id":"task_target:92773063120128000","en":"Hand Softwood to Bilibird.","ru":"Отдать Мягкую древесину Билибёрду."}
-{"id":"task_target:92773067415093760","en":"Collect Fiber","ru":"Собрать Волокно"}
-{"id":"task_target:92773067415094784","en":"Hand over Fiber","ru":"Передать Волокно"}
-{"id":"task_target:92773067415095296","en":"Hand Fiber to Bilibird.","ru":"Отдать Волокно Билибёрду."}
-{"id":"task_target:92773071710061056","en":"Talk to Bilibird","ru":"Поговорить с Билибёрдом"}
+{"id":"task_target:92773058825159168","en":"Collect Duststone","ru":"Собрать пылекамень"}
+{"id":"task_target:92773058825160192","en":"Hand over Duststone","ru":"Отдать пылекамень"}
+{"id":"task_target:92773058825160704","en":"Give Duststone to Beaver.","ru":"Отдать пылекамень Бобру."}
+{"id":"task_target:92773063120126464","en":"Collect Softwood","ru":"Собрать мягкую древесину"}
+{"id":"task_target:92773063120127488","en":"Hand over Softwood","ru":"Передать мягкую древесину"}
+{"id":"task_target:92773063120128000","en":"Hand Softwood to Beaver.","ru":"Отдать мягкую древесину Бобру."}
+{"id":"task_target:92773067415093760","en":"Collect Fiber","ru":"Собрать волокно"}
+{"id":"task_target:92773067415094784","en":"Hand over Fiber","ru":"Передать волокно"}
+{"id":"task_target:92773067415095296","en":"Give the Fiber to Beaver.","ru":"Отдать волокно Бобру."}
+{"id":"task_target:92773071710061056","en":"Talk to Beaver","ru":"Поговорить с Бобром"}
 {"id":"task_target:92773071710062080","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:92773076005028352","en":"Repel the Kibo","ru":"Прогнать кибо"}
 {"id":"task_target:92773076005029376","en":"Talk","ru":"Поговорить"}
@@ -2506,34 +2506,34 @@
 {"id":"task_target:92773084594963968","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:92773088889930240","en":"Ask Luma to prepare the celebration feast","ru":"Попросить Луму приготовить угощение"}
 {"id":"task_target:92773088889931264","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:92773093184897536","en":"Give the Kai Kingyo to Luma","ru":"Отдать Кай Кингё Луме"}
-{"id":"task_target:92773093184898560","en":"Hand over the Kai Kingyo","ru":"Отдать Кай Кингё"}
-{"id":"task_target:92773093184899072","en":"Give the Kai Kingyo to Luma.","ru":"Отдать Кай Кингё Луме."}
+{"id":"task_target:92773093184897536","en":"Give the Kai Kingyo to Luma","ru":"Отдать кай кингё Луме"}
+{"id":"task_target:92773093184898560","en":"Hand over the Kai Kingyo","ru":"Отдать кай кингё"}
+{"id":"task_target:92773093184899072","en":"Give the Kai Kingyo to Luma.","ru":"Отдать кай кингё Луме."}
 {"id":"task_target:92773097479864832","en":"Head to the village gate","ru":"Отправиться к деревенским воротам"}
 {"id":"task_target:92773097479865856","en":"See what's happening","ru":"Узнать, что случилось"}
 {"id":"task_target:92773441077248512","en":"Talk to Kirk","ru":"Поговорить с Кирком"}
 {"id":"task_target:92773441077249536","en":"Talk","ru":"Говорить"}
 {"id":"task_target:927734415067447808","en":"Talk to Luruka","ru":"Поговорить с Лурукой"}
 {"id":"task_target:927734415067448832","en":"Talk","ru":"Говорить"}
-{"id":"task_target:92773445372215808","en":"Find Lifo","ru":"Найти Лифо"}
-{"id":"task_target:92773449667183104","en":"Drive off the Cabbeco","ru":"Прогнать Каббеко"}
+{"id":"task_target:92773445372215808","en":"Find Leafox","ru":"Найти Листолиса"}
+{"id":"task_target:92773449667183104","en":"Drive off the Birdling","ru":"Прогнать Птенчика"}
 {"id":"task_target:92773449667184128","en":"Fight","ru":"Бой"}
-{"id":"task_target:92773453962150400","en":"Pull Lifo out","ru":"Вытащить Лифо"}
-{"id":"task_target:92773453962151424","en":"Pull Lifo out","ru":"Вытащить Лифо"}
-{"id":"task_target:92773458257117696","en":"Gather Cat Whisker Grass for Lifo","ru":"Собрать кошачью траву для Лифо"}
+{"id":"task_target:92773453962150400","en":"Pull Leafox out","ru":"Вытащить Листолиса"}
+{"id":"task_target:92773453962151424","en":"Pull Leafox out","ru":"Вытащить Листолиса"}
+{"id":"task_target:92773458257117696","en":"Gather Cat Whisker Grass for Leafox","ru":"Собрать кошачью траву для Листолиса"}
 {"id":"task_target:92773458257118720","en":"Give","ru":"Отдать"}
-{"id":"task_target:92773458257119232","en":"Give the Cat Whisker Grass to Lifo.","ru":"Отдайте кошачью траву Лифо."}
+{"id":"task_target:92773458257119232","en":"Give the Cat Whisker Grass to Leafox.","ru":"Отдайте кошачью траву Листолису."}
 {"id":"task_target:92773462552084992","en":"Wait until the next day","ru":"Подождать до следующего дня"}
 {"id":"task_target:92773466847052288","en":"Help Rubitz","ru":"Помочь Рубицу"}
 {"id":"task_target:92773466847053312","en":"Talk","ru":"Говорить"}
-{"id":"task_target:92773471142019584","en":"Find Lifo","ru":"Найти Лифо"}
+{"id":"task_target:92773471142019584","en":"Find Leafox","ru":"Найти Листолиса"}
 {"id":"task_target:92773471142020608","en":"Ask what really happened","ru":"Спросить, что произошло на самом деле"}
 {"id":"task_target:92773475436986880","en":"Repair the nest entrance","ru":"Починить вход в гнездо"}
 {"id":"task_target:92773475436987904","en":"Repair the nest entrance","ru":"Починить вход в гнездо"}
 {"id":"task_target:92773479731954176","en":"Wait until the next day","ru":"Подождать до следующего дня"}
-{"id":"task_target:92773484026921472","en":"Help Cabbeco","ru":"Помочь Каббеко"}
+{"id":"task_target:92773484026921472","en":"Help Birdling","ru":"Помочь Птенчику"}
 {"id":"task_target:92773484026922496","en":"Talk","ru":"Говорить"}
-{"id":"task_target:92773488321888768","en":"Find Lifo","ru":"Найти Лифо"}
+{"id":"task_target:92773488321888768","en":"Find Leafox","ru":"Найти Листолиса"}
 {"id":"task_target:92773488321889792","en":"Talk","ru":"Говорить"}
 {"id":"task_target:92773492616856064","en":"Investigate the tracks","ru":"Изучить следы"}
 {"id":"task_target:92773492616857088","en":"Investigate the tracks","ru":"Изучить следы"}
@@ -2549,17 +2549,17 @@
 {"id":"task_target:92773514091692544","en":"Find out what the Kibo are talking about","ru":"Выяснить, о чём говорят кибо"}
 {"id":"task_target:92773514091693568","en":"Observe","ru":"Наблюдать"}
 {"id":"task_target:92773518386659840","en":"Gather Youthberries","ru":"Собрать ягоды юности"}
-{"id":"task_target:92773522681627136","en":"Talk to Lifo","ru":"Поговорить с Лифо"}
+{"id":"task_target:92773522681627136","en":"Talk to Leafox","ru":"Поговорить с Листолисом"}
 {"id":"task_target:92773522681628160","en":"Talk","ru":"Говорить"}
-{"id":"task_target:92773870573978112","en":"Talk to Moomo","ru":"Поговорить с Моомо"}
+{"id":"task_target:92773870573978112","en":"Talk to Flamoo","ru":"Поговорить с Фламу"}
 {"id":"task_target:92773870573979136","en":"Talk","ru":"Говорить"}
 {"id":"task_target:92773874868945408","en":"Head to the Statue of the Three Divine Beasts","ru":"Направиться к статуе Трёх божественных зверей"}
 {"id":"task_target:92773874868946432","en":"Examine","ru":"Осмотреть"}
-{"id":"task_target:92773879163912704","en":"Help Moomo with his special training","ru":"Помочь Моомо с тренировкой"}
-{"id":"task_target:92773879163913728","en":"Train Moomo","ru":"Тренировать Моомо"}
+{"id":"task_target:92773879163912704","en":"Help Flamoo with his special training","ru":"Помочь Фламу с тренировкой"}
+{"id":"task_target:92773879163913728","en":"Train Flamoo","ru":"Тренировать Фламу"}
 {"id":"task_target:92773883458880000","en":"Find a wooden post to train with","ru":"Найти деревянный столб и потренироваться"}
 {"id":"task_target:92773883458881024","en":"Start training","ru":"Начать тренировку"}
-{"id":"task_target:92773887753847296","en":"Soothe Moomo","ru":"Утешить Моомо"}
+{"id":"task_target:92773887753847296","en":"Soothe Flamoo","ru":"Утешить Фламу"}
 {"id":"task_target:92773887753848320","en":"Soothe","ru":"Утешить"}
 {"id":"task_target:92773892048814592","en":"Touch his nose","ru":"Коснуться носа"}
 {"id":"task_target:92773892048815616","en":"Touch","ru":"Коснуться"}
@@ -2568,11 +2568,11 @@
 {"id":"task_target:92773900638749184","en":"Buy apples from Tinana","ru":"Купить яблоки у Тинаны"}
 {"id":"task_target:92773900638750208","en":"Talk","ru":"Говорить"}
 {"id":"task_target:92773904933716480","en":"Go see what's happening at the village gate","ru":"Пойти посмотреть, что происходит у деревенских ворот"}
-{"id":"task_target:92773909228683776","en":"Help Moomo gather apples","ru":"Помочь Моомо собрать яблоки"}
+{"id":"task_target:92773909228683776","en":"Help Flamoo gather apples","ru":"Помочь Фламу собрать яблоки"}
 {"id":"task_target:92773909228684800","en":"Gather","ru":"Собрать"}
-{"id":"task_target:927739096581800448","en":"Help Moomo gather apples","ru":"Помочь Моомо собрать яблоки"}
+{"id":"task_target:927739096581800448","en":"Help Flamoo gather apples","ru":"Помочь Фламу собрать яблоки"}
 {"id":"task_target:927739096581801472","en":"Gather","ru":"Собрать"}
-{"id":"task_target:927739100876767744","en":"Help Moomo gather apples","ru":"Помочь Моомо собрать яблоки"}
+{"id":"task_target:927739100876767744","en":"Help Flamoo gather apples","ru":"Помочь Фламу собрать яблоки"}
 {"id":"task_target:927739100876768768","en":"Gather","ru":"Собрать"}
 {"id":"task_target:92773913523651072","en":"Talk to Sol","ru":"Поговорить с Солом"}
 {"id":"task_target:92773913523652096","en":"Talk","ru":"Говорить"}
@@ -2582,7 +2582,7 @@
 {"id":"task_target:92773922113586688","en":"Examine","ru":"Осмотреть"}
 {"id":"task_target:92773926408552960","en":"Head to the apple tree","ru":"Направиться к яблоне"}
 {"id":"task_target:92773926408553984","en":"Examine","ru":"Осмотреть"}
-{"id":"task_target:92773930703520256","en":"Help Moomo gather apples","ru":"Помочь Моомо собрать яблоки"}
+{"id":"task_target:92773930703520256","en":"Help Flamoo gather apples","ru":"Помочь Фламу собрать яблоки"}
 {"id":"task_target:92773930703521280","en":"Gather","ru":"Собрать"}
 {"id":"task_target:92773934998487552","en":"Head to the area near Windforest Ruins","ru":"Направиться к Руинам Ветролесья"}
 {"id":"task_target:92773934998488576","en":"Talk","ru":"Говорить"}
@@ -2594,11 +2594,11 @@
 {"id":"task_target:927739440179185152","en":"Fight","ru":"Бой"}
 {"id":"task_target:927739444474151424","en":"Fight the Mystelfs (2/3)","ru":"Сразиться с мистельфами (2/3)"}
 {"id":"task_target:927739444474152448","en":"Fight","ru":"Бой"}
-{"id":"task_target:92773947883389440","en":"Encourage Moomo","ru":"Подбодрить Моомо"}
+{"id":"task_target:92773947883389440","en":"Encourage Flamoo","ru":"Подбодрить Фламу"}
 {"id":"task_target:92773947883390464","en":"Talk","ru":"Говорить"}
-{"id":"task_target:92773952178356736","en":"Give Moomo's apples to the Gayak","ru":"Отдать яблоки Моомо гаякам"}
+{"id":"task_target:92773952178356736","en":"Give Flamoo's apples to the Gayak","ru":"Отдать яблоки Фламу гаякам"}
 {"id":"task_target:92773952178357760","en":"Give apples","ru":"Отдать яблоки"}
-{"id":"task_target:92773952178358272","en":"Give Moomo's apples to the Gayak.","ru":"Отдайте яблоки Моомо гаякам."}
+{"id":"task_target:92773952178358272","en":"Give Flamoo's apples to the Gayak.","ru":"Отдайте яблоки Фламу гаякам."}
 {"id":"task_target:92773956473324032","en":"Return to Charlulu Village","ru":"Вернуться в деревню Шарлулу"}
 {"id":"task_target:92773956473325056","en":"Talk","ru":"Говорить"}
 {"id":"task_target:92774300070707712","en":"Look out from the high ground","ru":"Осмотреться с возвышенности"}
@@ -2698,10 +2698,10 @@
 {"id":"task_target:92774806876848640","en":"Talk to Libby.","ru":"Поговорите с Либи."}
 {"id":"task_target:92774806876849664","en":"Talk","ru":"Говорить"}
 {"id":"task_target:92774806876850176","en":"Give the Rustproof Oil to Libby.","ru":"Отдайте антикоррозийное масло Либи."}
-{"id":"task_target:92774811171815936","en":"Search for the Scarecrow Kibo.","ru":"Найдите Кибо-пугало."}
-{"id":"task_target:92774811171816960","en":"Search for the Scarecrow Kibo.","ru":"Найдите Кибо-пугало."}
-{"id":"task_target:92774815466783232","en":"Rescue the Scarecrow Kibo.","ru":"Спасите Кибо-пугало."}
-{"id":"task_target:92774815466784256","en":"Rescue the Scarecrow Kibo.","ru":"Спасите Кибо-пугало."}
+{"id":"task_target:92774811171815936","en":"Search for the Scareclaw.","ru":"Найдите Скэркло."}
+{"id":"task_target:92774811171816960","en":"Search for the Scareclaw.","ru":"Найдите Скэркло."}
+{"id":"task_target:92774815466783232","en":"Rescue the Scareclaw.","ru":"Спасите Скэркло."}
+{"id":"task_target:92774815466784256","en":"Rescue the Scareclaw.","ru":"Спасите Скэркло."}
 {"id":"task_target:92774819761750528","en":"Search for Otamit.","ru":"Найдите Отамита."}
 {"id":"task_target:92774819761751552","en":"Search for Otamit.","ru":"Найдите Отамита."}
 {"id":"task_target:92774824056717824","en":"Chase after Otamit.","ru":"Догоните Отамита."}
@@ -2791,7 +2791,7 @@
 {"id":"task_target:92779033124668928","en":"Gather","ru":"Собрать"}
 {"id":"task_target:92779037419635200","en":"Go see the villagers gathering Lepidelic Dust","ru":"Проверить, как идёт сбор пыльцы лепиделика"}
 {"id":"task_target:92779037419636224","en":"Talk","ru":"Поговорить"}
-{"id":"task_target:927790417146020352","en":"Check on the villagers gathering Pure Crystal","ru":"Проверить, как идёт сбор чистых кристаллов"}
+{"id":"task_target:927790417146020352","en":"Check on the villagers gathering Pure Crystal","ru":"Проведать сельчан, которые собирают чистые кристаллы"}
 {"id":"task_target:92779041714602496","en":"Check on the villagers gathering Clear Water","ru":"Проверить, как идёт сбор чистой воды"}
 {"id":"task_target:92779046009569792","en":"Check on the villager gathering soil","ru":"Узнать, как идёт сбор земли"}
 {"id":"task_target:92779458326430208","en":"Head to the Garden of Evergreen","ru":"Отправиться в Вечнозелёный сад"}
@@ -2804,7 +2804,7 @@
 {"id":"task_target:92779488391201280","en":"Talk to Metsa","ru":"Поговорить с Метсой"}
 {"id":"task_target:92779492686168576","en":"Offer the materials","ru":"Поднести материалы"}
 {"id":"task_target:92779492686169600","en":"Offer materials","ru":"Поднести материалы"}
-{"id":"task_target:92779492686170112","en":"Offer the Yggdrasil sapling one of each: Wimbles, Lepidelic Dust, Pure Crystal, Clear Water, and Crimson Heat Soil.","ru":"Поднести саженцу Иггдрасиля по 1 шт. каждого материала: цветки вимбеля, пыльца лепиделика, чистый кристалл, чистая вода и красная жгучая земля."}
+{"id":"task_target:92779492686170112","en":"Offer the Yggdrasil sapling one of each: Wimbles, Lepidelic Dust, Pure Crystal, Clear Water, and Scorching Red Soil.","ru":"Поднесите саженцу Иггдрасиля по 1 ед. каждого материала: цветки вимбеля, пыльца лепиделика, чистый кристалл, чистая вода и раскалённая красная почва."}
 {"id":"task_target:92779496981135872","en":"Talk to Metsa","ru":"Поговорить с Метсой"}
 {"id":"task_target:92779496981136896","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:936308157632741888","en":"Head to the village gate","ru":"Направиться к воротам деревни"}

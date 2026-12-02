@@ -176,14 +176,14 @@
 {"id":"static:0D450F97","en":"Remaining: 23d 22h","ru":"Осталось: 23 д 22 ч"}
 {"id":"static:0D59F518","en":"Eaten by a Cabbird","ru":"Съедено капустокрылом"}
 {"id":"static:0D61F837","en":"C","ru":"C"}
-{"id":"static:0D812DF3","en":"Lilac Potted Plant","ru":"Горшок с сиренью"}
+{"id":"static:0D812DF3","en":"Potted Lilac","ru":"Горшок с сиренью"}
 {"id":"static:0D98C747","en":"Other","ru":"Другое"}
 {"id":"static:0DEB6762","en":"Everyone is ready. Starting soon (2s).","ru":"Все готовы. Начало через 2 с."}
 {"id":"static:0E44A1A5","en":"Fountain of Activation","ru":"Фонтан пробуждения"}
 {"id":"static:0E46D8D6","en":"jp Quest","ru":"jp Квест"}
 {"id":"static:0E61D2EA","en":"Star Knowledge Level Lv.40","ru":"Уровень звёздных знаний ур.40"}
 {"id":"static:0E6E9B2C","en":"Confirm Purchase","ru":"Подтвердить покупку"}
-{"id":"static:0E7C0828","en":"jp It is said that in the middle of that valley, the central area once held abundant star-vein energy. After it suffered a special attack, the star vein ruptured and then condensed in midair, forming enormous crystal clusters shaped like splashing water.","ru":"jp Говорят, в середине той долины, в центральной области, некогда было полно энергии звёздных жил. После особой атаки звёздная жила разорвалась и затем сгустилась в воздухе, образовав огромные кристаллические гроздья в форме всплесков воды."}
+{"id":"static:0E7C0828","en":"jp The center of that valley is said to have once held abundant Star Vessel Energy. After a special attack ruptured the Star Vessel, its energy condensed in midair into enormous crystal clusters shaped like splashes of water.","ru":"jp Говорят, в центре той долины некогда было полно энергии Звёздного сосуда. После особой атаки сосуд разорвался, а его энергия сгустилась в воздухе, образовав огромные скопления кристаллов в форме всплесков воды."}
 {"id":"static:0EA387D5","en":"DISORDER","ru":"DISORDER"}
 {"id":"static:0EAC8802","en":"Stock","ru":"Запас"}
 {"id":"static:0EAD2D1D","en":"jp After evolution, attribute growth is gained; Kibo skills and traits may change after evolution.","ru":"jp После эволюции повышаются характеристики; навыки и особенности кибо могут измениться после эволюции."}
@@ -243,7 +243,7 @@
 {"id":"static:11A7A705","en":"Cabbird","ru":"Капустокрыл"}
 {"id":"static:11B3B819","en":"Kibo is working freely","ru":"Кибо свободно трудится"}
 {"id":"static:11BC5A20","en":"Appearance Confirmed","ru":"Внешний вид подтверждён"}
-{"id":"static:11E8C71E","en":"Recommended Level:","ru":"Рекомендуемый уровень:"}
+{"id":"static:11E8C71E","en":"Rec. Level:","ru":"Рек. ур.:"}
 {"id":"static:11F208A3","en":"Lv.10/10","ru":"Ур.10/10"}
 {"id":"static:121556D1","en":"Placed","ru":"Размещено"}
 {"id":"static:1248997A","en":"Grilled fish seasoned with a tiny amount of full-moon grass as a spice. Full-moon grass\nhelps remove the fishy smell well, and beyond the crisp aroma of the grilled fish, it\nadds a damp, fresh scent of the forest, making the whole dish crisp and\nA grilled fish seasoned with a tiny amount of full-moon grass as a spice. Full-moon grass\nhelps remove the fishy smell well, and beyond the crisp aroma of the grilled fish, it adds","ru":"Рыба на гриле, приправленная небольшим количеством лунной травы в качестве специи. Лунная трава\nхорошо убирает рыбный запах, и помимо хрустящего аромата жареной рыбы придаёт\nвлажную лесную свежесть, делая всё блюдо хрустящим.\nРыба на гриле, приправленная небольшим количеством лунной травы в качестве специи. Лунная трава\nхорошо убирает рыбный запах, и помимо хрустящего аромата жареной рыбы придаёт"}
@@ -1056,7 +1056,7 @@
 {"id":"static:4A4265B0","en":"Unlocks at Star Sense Lv.8","ru":"Открывается на ур. звёздного чутья 8"}
 {"id":"static:4A4BA802","en":"Star Lore","ru":"Звёздное предание"}
 {"id":"static:4A5887D5","en":"Gathering Management","ru":"Управление сбором"}
-{"id":"static:4A5F1B30","en":"Recommended Element:","ru":"Рекомендуемый элемент:"}
+{"id":"static:4A5F1B30","en":"Rec. Element:","ru":"Рек. элемент:"}
 {"id":"static:4A697948","en":"No Kibo","ru":"Нет кибо"}
 {"id":"static:4A6CAB78","en":"Report Reason","ru":"Причина жалобы"}
 {"id":"static:4A731954","en":"Path of Guidance","ru":"Путь наставления"}
@@ -1579,7 +1579,7 @@
 {"id":"static:70CEB8FD","en":"Unique Performance","ru":"Уникальная анимация"}
 {"id":"static:70CF0AA4","en":"Press","ru":"Нажать"}
 {"id":"static:70D7FE93","en":"Total Trial Score","ru":"Суммарный счёт испытания"}
-{"id":"static:70F0F331","en":"Starvein Node","ru":"Узел звёздной жилы"}
+{"id":"static:70F0F331","en":"Star Vessel Node","ru":"Узел Звёздного сосуда"}
 {"id":"static:710533DD","en":"Home","ru":"Дом"}
 {"id":"static:711E04CF","en":"--------Background Switch--------","ru":"--------Смена фона--------"}
 {"id":"static:71572394","en":"Kibo Remaining","ru":"Осталось кибо"}
@@ -1741,7 +1741,7 @@
 {"id":"static:7B9C39C0","en":"First Meeting II","ru":"Первая встреча II"}
 {"id":"static:7BB3905B","en":"You can also continue exploring","ru":"Можно продолжить исследование"}
 {"id":"static:7BB3A861","en":"<color=#EF5743><size=24>1700</size>/5000</color>","ru":"<color=#EF5743><size=24>1700</size>/5000</color>"}
-{"id":"static:7BBE1B07","en":"Starvein Tree World","ru":"Мир Древа звёздных жил"}
+{"id":"static:7BBE1B07","en":"Star Vessel Tree World","ru":"Мир Древа Звёздных сосудов"}
 {"id":"static:7BEF7725","en":"Cleared","ru":"Пройдено"}
 {"id":"static:7BF54E28","en":"Selected","ru":"Выбрано"}
 {"id":"static:7C02B9CE","en":"Warp","ru":"Телепорт"}
@@ -1812,7 +1812,7 @@
 {"id":"static:807D41C3","en":"Filter","ru":"Фильтр"}
 {"id":"static:807E4C14","en":"Equipment · Top","ru":"Экипировка · Верх"}
 {"id":"static:8084859C","en":"Star Sand Engraving","ru":"Гравировка звёздного песка"}
-{"id":"static:808D70A7","en":"Enhance the <color=#D37F25>Elemental Manipulation</color> level at the Farm to increase the maximum number of Elemental Particles you can hold.","ru":"Повышение <color=#D37F25>уровня элементальной манипуляции</color> на ферме увеличивает максимальный запас Элементарных частиц."}
+{"id":"static:808D70A7","en":"Raise the <color=#D37F25>Elemental Manipulation</color> level at the farm to increase the number of Elemental Particles you can store.","ru":"Повышайте <color=#D37F25>уровень управления стихиями</color> на ферме, чтобы увеличить лимит хранения частиц стихий."}
 {"id":"static:808EC01A","en":"When a character's Satiety is between 1 and 33, restores 2% HP every 2 seconds.","ru":"Когда Сытость персонажа находится в диапазоне от 1 до 33, восстанавливает 2% HP каждые 2 сек."}
 {"id":"static:80A3706D","en":"Zhang San and Li Si Bing Wu","ru":"Чжан Сань и Ли Сы Бин У"}
 {"id":"static:80EA18AA","en":"Multiplayer","ru":"Мультиплеер"}
@@ -2229,7 +2229,7 @@
 {"id":"static:9F68A807","en":"Points","ru":"Очки"}
 {"id":"static:9F6D411C","en":"Vitality+8","ru":"Живучесть+8"}
 {"id":"static:9F6EABF8","en":"Archer","ru":"Лучник"}
-{"id":"static:9F844A78","en":"View Details","ru":"Подробнее"}
+{"id":"static:9F844A78","en":"Details","ru":"Детали"}
 {"id":"static:9F891B94","en":"Thunderbolt","ru":"Громовой удар"}
 {"id":"static:9F8C0F06","en":"Misha's Dorm Set","ru":"Комплект для общежития Миши"}
 {"id":"static:9F8E2752","en":"Wait","ru":"Ожидание"}
@@ -2532,7 +2532,7 @@
 {"id":"static:B53171DB","en":"When dispatched to a mining site, ore mining time is reduced by 5%.","ru":"При отправке на рудник время добычи руды сокращается на 5%."}
 {"id":"static:B539D1CF","en":"Exclusive Icon","ru":"Эксклюзивная иконка"}
 {"id":"static:B544585E","en":"Because you've grown close to the Cabbirds, they're overjoyed. They've laid lots of\n eggs and even gave you 2 as a gift!\n\\\nWith a 50% chance, gain 100 Fragments and 2 random Sacred Relics from 1★ to 3★.\n\\\nWith a 25% chance, lose 1 3★ Sacred Relics.\n\\\nWith a 25% chance, nothing happens.","ru":"Вы так сблизились с капустокрылами, что они очень обрадовались. Они снесли много яиц —\n шт. — и даже подарили вам 2!\n\\\nС вероятностью 50% вы получите 100 осколков и 2 случайных священных реликвий от 1★ до 3★.\n\\\nС вероятностью 25% вы потеряете 1 священных реликвий 3★.\n\\\nС вероятностью 25% ничего не произойдёт."}
-{"id":"static:B568A7D0","en":"Factor Details","ru":"Детали фактора"}
+{"id":"static:B568A7D0","en":"Factor Details","ru":"О факторах"}
 {"id":"static:B56CAAB2","en":"Tap anywhere to close","ru":"Нажмите в любом месте, чтобы закрыть"}
 {"id":"static:B58C7549","en":"Add","ru":"Добавить"}
 {"id":"static:B59C67BF","en":"1111","ru":"1111"}
@@ -2755,7 +2755,7 @@
 {"id":"static:C4E26DE2","en":"Resting","ru":"Отдыхает"}
 {"id":"static:C4EB9BFF","en":"~Title Not Earned~","ru":"~Титул не получен~"}
 {"id":"static:C500CFAB","en":"Action","ru":"Действие"}
-{"id":"static:C5029084","en":"Moomo has an honest nature and a strong sense of justice. Though small, when other Kibo are in trouble, Moomo rushes over without hesitation and helps with innate strength. The flame that burns continuously atop its head is a sign of its inexhaustible passion. Pure and straightforward, defenseless toward everyone, it is loved by many people and Kibo.\nMoomo's weak spot is its nose. Despite its tough appearance, bumping its nose makes it cry from the pain.","ru":"Моомо отличается честным нравом и сильным чувством справедливости. Несмотря на небольшой размер, увидев, что другим кибо нужна помощь, Моомо без колебаний бросается к ним и помогает своими силами. Пламя, непрерывно горящее над головой, — проявление его неиссякаемой страсти. Чистый и прямодушный, беззащитный перед всеми, он любим многими людьми и кибо.\nСлабое место Моомо — нос. Несмотря на крепкий вид, от удара по носу он плачет от боли."}
+{"id":"static:C5029084","en":"Flamoo has an honest nature and a strong sense of justice. Though small, when other Kibo are in trouble, Flamoo rushes over without hesitation and helps with innate strength. The flame that burns continuously atop its head is a sign of its inexhaustible passion. Pure and straightforward, defenseless toward everyone, it is loved by many people and Kibo.\nFlamoo's weak spot is its nose. Despite its tough appearance, bumping its nose makes it cry from the pain.","ru":"Фламу отличается честным нравом и сильным чувством справедливости. Несмотря на небольшой размер, увидев, что другим кибо нужна помощь, Фламу без колебаний бросается к ним и помогает своими силами. Пламя, непрерывно горящее над головой, — проявление его неиссякаемой страсти. Чистый и прямодушный, беззащитный перед всеми, он любим многими людьми и кибо.\nСлабое место Фламу — нос. Несмотря на крепкий вид, от удара по носу он плачет от боли."}
 {"id":"static:C509E45C+1","en":"Travel","ru":"В путешествие"}
 {"id":"static:C51EBBB5","en":"To Equipment","ru":"К снаряжению"}
 {"id":"static:C528EC45","en":"Sigil Stats","ru":"Характеристики печати"}
@@ -2868,7 +2868,7 @@
 {"id":"static:CE0CFB3D","en":"Total Owned","ru":"Всего в наличии"}
 {"id":"static:CE1C7E1A","en":"Explosion","ru":"Взрыв"}
 {"id":"static:CE302DA7","en":"Build an Order Post","ru":"Построить пункт заказов"}
-{"id":"static:CE459F65","en":"To gather research materials for the Village Chief, you need to deliver herbs from Sprout Valley.\nDeliver the items brought back from Sprout Valley to the Village Chief:\n[Spicy Aipple x5] [Stale Bread x1] [Popo Grass x5].","ru":"Чтобы собрать материалы для исследований старосты, нужно сдать травы из Долины Ростков.\nПередайте старосте принесённые из Долины Ростков предметы:\n[Острый эйпл ×5] [Чёрствый хлеб ×1] [Трава попо ×5]."}
+{"id":"static:CE459F65","en":"To gather research materials for the Village Chief, you need to deliver herbs from Sprout Valley.\nDeliver the items brought back from Sprout Valley to the Village Chief:\n[Spicy Apple x5] [Stale Bread x1] [Popo Grass x5].","ru":"Чтобы собрать материалы для исследований старосты, нужно сдать травы из Долины Ростков.\nПередайте старосте принесённые из Долины Ростков предметы:\n[Острое яблоко ×5] [Чёрствый хлеб ×1] [Трава попо ×5]."}
 {"id":"static:CE5DEB30","en":"Depart","ru":"Отправиться"}
 {"id":"static:CE875BAA","en":"Go to Adjust","ru":"Перейти к настройке"}
 {"id":"static:CE8C2752","en":"Craftable: 4","ru":"Можно создать: 4"}
@@ -3251,7 +3251,7 @@
 {"id":"static:EADD05BA","en":"Medium","ru":"Средний"}
 {"id":"static:EAF68DB5","en":"Achievement Points","ru":"Очки достижений"}
 {"id":"static:EB1CDFB0","en":"Cooking Station","ru":"Кухонный стол"}
-{"id":"static:EB2AED4F","en":"Recommended Level: Lv.","ru":"Рекомендуемый уровень: Ур."}
+{"id":"static:EB2AED4F","en":"Rec. Level: ","ru":"Рек. ур.: "}
 {"id":"static:EB4A134C","en":"LEVEL UNLOCK","ru":"РАЗБЛОКИРОВКА УРОВНЯ"}
 {"id":"static:EB600370","en":"Must be obtained to unlock in the codex","ru":"Необходимо получить, чтобы открыть в кодексе"}
 {"id":"static:EB607ACB","en":"Base Defeated","ru":"База уничтожена"}

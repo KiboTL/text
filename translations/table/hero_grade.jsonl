@@ -13,7 +13,7 @@
 {"id":"hero_grade:115964119552","en":"You think I'm too impulsive? But hey, if you want to solve something, you've got to move first, right? And besides, if someone steps up and leads the way, the others will find a little courage too!","ru":"Говоришь, я слишком импульсивна? Но если хочешь что-то решить, сначала нужно действовать, верно? А ещё, если кто-то встанет впереди и поведёт за собой, остальные тоже наберутся немного смелости!"}
 {"id":"hero_grade:115964119808","en":"Hey, you're in a pinch right now? Heh, don't worry—now that I'm here, everything's fine!","ru":"Эй, у тебя сейчас проблемы? Хе-хе, не волнуйся, раз я здесь, всё будет хорошо!"}
 {"id":"hero_grade:115964120064","en":"No matter what, just act!","ru":"Что бы ни было, главное — действовать!"}
-{"id":"hero_grade:120259085312","en":"Fang of Charlulu","ru":"Клык Шарлулу"}
+{"id":"hero_grade:120259085312","en":"Charlulu's Fang","ru":"Клык Шарлулу"}
 {"id":"hero_grade:120259085568","en":"Each time Terara gains Burn, her EX Intensity increases by 4% (up to 3 stacks, lasting 24s).","ru":"Каждый раз, когда Терара получает «Горение», её интенсивность EX повышается на 4% (до 3 стаков, длится 24 сек.)."}
 {"id":"hero_grade:120259086592","en":"Hunter's Insight","ru":"Познания охотника"}
 {"id":"hero_grade:120259086848","en":"Heh, did I surprise you? Getting right up close before you even notice... that's a hunter's skill for you!","ru":"Хе-хе, удивился? Подобраться вплотную, пока ты и не заметил... Вот что такое охотничье мастерство!"}
@@ -95,7 +95,7 @@
 {"id":"hero_grade:206158432768","en":"Behind her impartial demeanor, she actually cares about every member of her clan.","ru":"За её беспристрастным видом скрывается забота о каждом члене клана."}
 {"id":"hero_grade:206158433024","en":"She always hides away alone to work through her negative feelings.","ru":"Она всегда уединяется, чтобы справиться с негативными чувствами."}
 {"id":"hero_grade:206158433280","en":"The Brazen-Faced Clan Chief?","ru":"Бесстыжая вождь?"}
-{"id":"hero_grade:210453398528","en":"The Hawk Lord's Resolve","ru":"Решимость Ястребиного владыки"}
+{"id":"hero_grade:210453398528","en":"The Hawk Lord's Resolve","ru":"Решимость Ястребиной владычицы"}
 {"id":"hero_grade:210453398784","en":"When Faridah deals EX Damage, the DMG of the corresponding attribute that enemies take increases by 4% (Max 5 stacks, Duration: 20s). Each stack's duration is calculated separately.","ru":"Когда Фарида наносит урон EX, получаемый противниками урон соответствующего атрибута повышается на 4% (максимум 5 стак., длительность: 20 сек.). Длительность каждого стака рассчитывается отдельно."}
 {"id":"hero_grade:210453399808","en":"Between Training Sessions","ru":"Между тренировками"}
 {"id":"hero_grade:210453400064","en":"Rest is denied. Just because it's hot doesn't mean our enemies will give up attacking, will they?\n... Hah, fine. Considering the difference in body structure between humans and Wingfolk, I permit you to take shelter under my wing. But only for a little while!","ru":"Отдых отклонён. Враг не откажется от атаки только потому, что жарко, верно?\n... Хах, ладно. Учитывая различия в строении тела людей и крылатых, разрешаю тебе укрыться под моим крылом. Но лишь ненадолго!"}
@@ -207,7 +207,7 @@
 {"id":"hero_grade:326417517056","en":"When push comes to shove, all sorts of strange ideas for getting out of a tight spot just pop into your head. ...How those ideas came to be—well, that's another story.","ru":"Когда прижимает, в голову сами собой лезут всякие странные идеи, как выбраться из передряги. ...А откуда эти идеи берутся — это уже другая история."}
 {"id":"hero_grade:326417517312","en":"He's strong in a fight, he makes tasty food, and he plays with Abby. And... he always finds out right away when I sleep in on the sly... Huh? I'm not supposed to say that?","ru":"Он силён в бою, готовит вкусную еду и играет с Эбби. А ещё... он сразу узнаёт, когда я тайком подольше посплю... А? Это нельзя говорить?"}
 {"id":"hero_grade:326417517568","en":"I've got a good idea...","ru":"У меня есть хорошая идея..."}
-{"id":"hero_grade:330712482816","en":"Starlight of the Twilight","ru":"Звёздный свет сумерек"}
+{"id":"hero_grade:330712482816","en":"Starlight at Dusk","ru":"Звёздный свет в сумерках"}
 {"id":"hero_grade:330712483072","en":"After using a Starpolar Skill, the whole team gains Starborn Moment. All-Attribute DMG increases by 15% (duration: 24 sec).\nAfter the first strike of the Starpolar Skill hits an enemy, restore 5 Starpolar Charge.\nStarpolar Skill DMG Multiplier increases by 15%.","ru":"После использования звёзднополярного навыка вся команда получает «Мгновение звёздного явления». Урон всех атрибутов повышается на 15% (длительность: 24 сек.).\nПосле того как первый удар звёзднополярного навыка попадёт по врагу, восстанавливается 5 звёзднополярного заряда.\nМножитель урона звёзднополярного навыка повышается на 15%."}
 {"id":"hero_grade:330712484096","en":"Star's Journey","ru":"Звёздный путь"}
 {"id":"hero_grade:330712484352","en":"As the Prophecy foretold, a shooting star descended upon this land. What ending awaits him along the road ahead?","ru":"Как и гласило Пророчество, звезда нисшла на эту землю. Какой финал ждёт его на этом пути?"}
@@ -233,7 +233,7 @@
 {"id":"hero_grade:356482288128","en":"When push comes to shove, all sorts of strange ideas for getting out of a tight spot just pop into your head. ...How those ideas came to be—well, that's another story.","ru":"Когда прижимает, в голову сами собой лезут всякие странные идеи, как выбраться из передряги. ...А откуда эти идеи берутся — это уже другая история."}
 {"id":"hero_grade:356482288384","en":"He's strong in a fight, he makes tasty food, and he plays with Abby. And... he always finds out right away when I sleep in on the sly... Huh? I'm not supposed to say that?","ru":"Он силён в бою, готовит вкусную еду и играет с Эбби. А ещё... он сразу узнаёт, когда я тайком подольше посплю... А? Это нельзя говорить?"}
 {"id":"hero_grade:356482288640","en":"I've got a good idea...","ru":"У меня есть хорошая идея..."}
-{"id":"hero_grade:360777253888","en":"Starlight of the Twilight","ru":"Звёздный свет сумерек"}
+{"id":"hero_grade:360777253888","en":"Starlight at Dusk","ru":"Звёздный свет в сумерках"}
 {"id":"hero_grade:360777254144","en":"After using a Starpolar Skill, the whole team gains Starborn Moment. All-Attribute DMG increases by 15% (duration: 24 sec).\nAfter the first strike of the Starpolar Skill hits an enemy, restore 5 Starpolar Charge.\nStarpolar Skill DMG Multiplier increases by 15%.","ru":"После использования звёзднополярного навыка вся команда получает «Мгновение звёздного явления». Урон всех атрибутов повышается на 15% (длительность: 24 сек.).\nПосле того как первый удар звёзднополярного навыка попадёт по врагу, восстанавливается 5 звёзднополярного заряда.\nМножитель урона звёзднополярного навыка повышается на 15%."}
 {"id":"hero_grade:360777255168","en":"Star's Journey","ru":"Звёздный путь"}
 {"id":"hero_grade:360777255424","en":"As the Prophecy foretold, a shooting star descended upon this land. What ending awaits her along the road ahead?","ru":"Как и гласило Пророчество, звезда нисшла на эту землю. Какой финал ждёт её на этом пути?"}
@@ -263,7 +263,7 @@
 {"id":"hero_grade:38654707968","en":"A Reassuring Smile","ru":"Ободряющая улыбка"}
 {"id":"hero_grade:38654708224","en":"Please don't worry... I will be your support.","ru":"Пожалуйста, не волнуйтесь... я стану вашей опорой."}
 {"id":"hero_grade:38654708480","en":"Pegasus Knight","ru":"Рыцарь на пегасе"}
-{"id":"hero_grade:390842024960","en":"Yin and Yang in Harmony","ru":"Гармония инь и ян"}
+{"id":"hero_grade:390842024960","en":"Yin-Yang Harmony","ru":"Гармония инь и ян"}
 {"id":"hero_grade:390842025216","en":"After the final hit of Pengpeng's Starpolar Skill strikes an enemy, gain 1 additional Earth Sigils, and your ATK increases by 15% (duration: 24 sec).","ru":"После попадания последнего удара звёзднополярного навыка Пэнпэн по врагу вы получаете ещё 1 земных печатей, а ваша атака повышается на 15% (длительность: 24 сек.)."}
 {"id":"hero_grade:390842026240","en":"Marvelous Feat","ru":"Дивный приём"}
 {"id":"hero_grade:390842026496","en":"Heh-heh, look, look! Isn't it amazing? Nobody else can do a move like this... Whoa, my head's spinning, ugh...","ru":"Хе-хе, смотри-смотри! Здорово, да? Такой приём никто другой не повторит... Ой, голова кружится, у-у..."}
@@ -346,7 +346,7 @@
 {"id":"hero_grade:476741372416","en":"A Look for Rude Guests","ru":"Взгляд на невоспитанных гостей"}
 {"id":"hero_grade:476741372672","en":"When a guest is rude to the host, Cathbelle pierces them with her words—and then gets lectured by Nanacha all over again.","ru":"Когда гость дерзит хозяину, Кэтбелль язвительно задевает его за живое — и снова выслушивает нотации от Наначи."}
 {"id":"hero_grade:476741372928","en":"A Maid's Pride","ru":"Гордость мейда"}
-{"id":"hero_grade:481036338176","en":"Please Enjoy","ru":"Угощайтесь"}
+{"id":"hero_grade:481036338176","en":"Help Yourself","ru":"Угощайтесь"}
 {"id":"hero_grade:481036338432","en":"When Cathbelle consumes a Sigil with her Starpolar Skill, the whole team's CRIT Rate increases by 8% and Crit DMG increases by 16% (lasts 24s).","ru":"Когда Кэтбелль расходует печать с помощью Звёзднополярного навыка, шанс крита всей команды повышается на 8%, а крит. урон — на 16% (длится 24 с)."}
 {"id":"hero_grade:481036339456","en":"9th Pair of White Stockings","ru":"9-я пара белых чулок"}
 {"id":"hero_grade:481036339712","en":"This may be rude of me, but could you lend me a hand? They're just too fragile for me...","ru":"Возможно, это неучтиво с моей стороны, но не могли бы вы помочь мне? Они слишком хрупкие для меня..."}
@@ -429,7 +429,7 @@
 {"id":"hero_grade:566935685632","en":"Whether it was a fictional tale or a true Good Match, every time she witnessed one, her cheeks would flush and her heart would flutter.","ru":"Будь то вымышленная история или настоящая добрая пара, каждый раз, видя такое, она краснела и сердце её трепетало."}
 {"id":"hero_grade:566935685888","en":"There's no need to untie this bond, right?","ru":"Эти узы ведь не нужно развязывать, правда?"}
 {"id":"hero_grade:566935686144","en":"A Lovely Ending","ru":"Прекрасный финал"}
-{"id":"hero_grade:571230651392","en":"Yearning Across a Thousand Miles","ru":"Тоска за тысячу ли"}
+{"id":"hero_grade:571230651392","en":"Yearning Across a Thousand Miles","ru":"Мыслями за тысячу ли"}
 {"id":"hero_grade:571230651648","en":"When Tushan Xiaoyu uses a Special Charged Attack or an Enhanced Special Charged Attack, she can consume up to 2 Wind Sigils. If she consumes 2, she gains 1 Wind Sigils.\n When she deals EX Damage, her EX CRIT Rate increases by 15% (duration: 15 sec).\n While Bondweaving is active, her EX Damage increases by 30%.","ru":"Когда Тушань Сяоюй применяет особую заряженную атаку или усиленную особую заряженную атаку, она может потратить до 2 знаков ветра. Потратив 2, она получает 1 знака ветра.\n Нанося урон EX, она повышает свой шанс крита EX на 15% (длительность: 15 сек.).\n Пока активно «Плетение уз», её урон EX повышается на 30%."}
 {"id":"hero_grade:571230652672","en":"A Good Bond and a Beautiful Dream","ru":"Добрая связь и прекрасный сон"}
 {"id":"hero_grade:571230652928","en":"Led by fate, you've come to my side again. So what can a little immortal fox like me give back to you?","ru":"Ведомый узами, ты снова пришёл к моему боку. Так что же такая маленькая бессмертная лиса, как я, может тебе подарить?"}
@@ -454,11 +454,11 @@
 {"id":"hero_grade:597000456704","en":"Between magitech and magic, she who chants the command of the future—the Federation Legendary Weapon Artist, the supreme sparkle that illuminates this world—Ruby!","ru":"На грани магии и волшебства та, что возглашает повеление будущего, — Легендарный оружейный художник Федерации, высшее мерцание, озаряющее этот мир, — Руби!"}
 {"id":"hero_grade:597000456960","en":"Huh? Oh! You're here! Hey, hey, could you grab those books over there for me? Yes! All 10 of them—well then, it's time to swim in the spring of inspiration!","ru":"А? Ой! Ты здесь! Эй, эй, принеси-ка мне вон те книги! Да! Все 10 штук — ну что ж, пора плавать в источнике вдохновения!"}
 {"id":"hero_grade:597000457216","en":"What a lovely happy ending!","ru":"Какой чудесный счастливый финал!"}
-{"id":"hero_grade:601295422464","en":"The Unfinished Orange Psalm","ru":"Незаконченный оранжевый псалом"}
+{"id":"hero_grade:601295422464","en":"Unfinished Orange Poem","ru":"Незаконченная оранжевая поэма"}
 {"id":"hero_grade:601295422720","en":"Ruby's Enhanced Normal Attack DMG multiplier increases by 15%.\n For the rest of this battle, each time she uses an Enhanced Normal Attack, her DEF Penetration increases by 0.6% (max 50 stacks). Lasts until the battle ends.","ru":"Множитель урона усиленной обычной атаки Руби повышается на 15%.\n До конца этого боя каждый раз после усиленной обычной атаки её пробивание защиты повышается на 0.6% (макс. 50 стаков). Действует до окончания боя."}
 {"id":"hero_grade:601295423744","en":"A Moment in the Workshop","ru":"Мгновение в мастерской"}
 {"id":"hero_grade:601295424000","en":"Today you're going to study the design of my next work together with me! Hee hee, unlike the others, I won't be satisfied so easily.","ru":"Сегодня ты вместе со мной займёшься проектом моей следующей работы! Хи-хи, я не из тех, кого так просто удовлетворить."}
-{"id":"hero_grade:60129543168","en":"Bearing the Name of Glory","ru":"Носящая имя славы"}
+{"id":"hero_grade:60129543168","en":"Bearer of a Glorious Name","ru":"Носительница славного имени"}
 {"id":"hero_grade:60129543424","en":"Shalle's DMG dealt increases by 20%.\nWhen attacking a Break enemy, her DMG dealt increases further by 20%.","ru":"Урон, наносимый Шалль, повышается на 20%.\nПри атаке врага в состоянии Прорыва её наносимый урон дополнительно повышается на 20%."}
 {"id":"hero_grade:60129544448","en":"Knight of Beautiful Dreams","ru":"Рыцарь прекрасных снов"}
 {"id":"hero_grade:60129544704","en":"Are you awake? Did you sleep well? Hee hee, there's no way you'd have nightmares. Not while I'm here. So please, rest easy.","ru":"Вы уже проснулись? Хорошо ли спалось? Хи-хи, какие уж тут кошмары. Ведь я рядом. Так что спите спокойно."}
@@ -483,10 +483,10 @@
 {"id":"hero_grade:627065227776","en":"I absolutely... uu... won't back down!","ru":"Я ни за что... уу... не отступлю!"}
 {"id":"hero_grade:627065228032","en":"Stay behind me. I'll... protect you!","ru":"Держись позади. Я... тебя защищу!"}
 {"id":"hero_grade:627065228288","en":"The sturdiest shield of the Clan of the Crooked Horn","ru":"Самый крепкий щит Клана Кривого Рога"}
-{"id":"hero_grade:631360193536","en":"Sparkling Eyes","ru":"Сверкающие глаза"}
+{"id":"hero_grade:631360193536","en":"Sparkling Eyes","ru":"Сияющие глаза"}
 {"id":"hero_grade:631360193792","en":"The enemy's damage-taken increase from the Starecho Skill becomes 20%.\n The ATK amplification from the Starflash Skill becomes 40% of Katalua's base DEF.","ru":"Увеличение получаемого врагом урона от навыка звёздного эха становится 20%.\n Усиление атаки от навыка звёздной вспышки становится 40% от базовой защиты Каталуа."}
 {"id":"hero_grade:631360194816","en":"Behind the Sturdy Shield","ru":"За крепким щитом"}
-{"id":"hero_grade:631360195072","en":"Muu... d-do I look as fluffy and unreliable as Spiderfluff? B-but...! I'm actually super tenacious!","ru":"Муу... н-неужели я выгляжу такой пушистой и ненадёжной, как Паутинный пух? Н-но...! На самом деле я ужасно упорная!"}
+{"id":"hero_grade:631360195072","en":"Muu... d-do I look as fluffy and unreliable as Cloudfluff? B-but...! I'm actually super tenacious!","ru":"Муу... н-неужели я выгляжу такой пушистой и ненадёжной, как Облачный пух? Н-но...! На самом деле я ужасно упорная!"}
 {"id":"hero_grade:635655160832","en":"-","ru":"-"}
 {"id":"hero_grade:639950128128","en":"Cheers! The Journey Begins","ru":"Ликование! Начало пути"}
 {"id":"hero_grade:639950128384","en":"Meow Meow Rush's duration is extended to 24 sec and persists when switching the active character.\n Meow Meow Rush's fixed damage increases by 50%.","ru":"Длительность «Мяу-мяу натиска» продлевается до 24 сек. и сохраняется при смене активного персонажа.\n Фиксированный урон «Мяу-мяу натиска» повышается на 50%."}
@@ -509,7 +509,7 @@
 {"id":"hero_grade:657129998848","en":"With a personality as bright and lively as the sun, Maple is loved by everyone. For minor problems, she sometimes 'charms her way out of it.'","ru":"Благодаря яркому и живому характеру, как солнце, Мейпл любят все. С мелкими проблемами она порой «выкручивается обаянием»."}
 {"id":"hero_grade:657129999104","en":"Because Maple is cute, nya!","ru":"Ведь Мейпл милашка, ня!"}
 {"id":"hero_grade:657129999360","en":"Work and play stay separate, nya!","ru":"Работа и личное — отдельно, ня!"}
-{"id":"hero_grade:661424964608","en":"Connect! The Bond of Stars","ru":"Соединяйтесь! Узы звёзд"}
+{"id":"hero_grade:661424964608","en":"Unite, Bonds of the Stars!","ru":"Сомкнитесь, узы звёзд!"}
 {"id":"hero_grade:661424964864","en":"Each time Maple activates her Starecho Skill, the whole team's EX Intensity increases by 6% (max 2 stacks, duration: 20 sec).","ru":"Каждый раз, когда Мейпл активирует навык звёздного эха, интенсивность EX всей команды повышается на 6% (макс. 2 стаков, длительность: 20 сек.)."}
 {"id":"hero_grade:661424965888","en":"Sweet Love","ru":"Сладкая любовь"}
 {"id":"hero_grade:661424966144","en":"Sooo amazing! I've never met anyone who makes my heart pound like this. Adventurer, I loooove you!","ru":"Как же здорово! Я впервые встречаю человека, от которого так сильно бьётся сердце. Искатель приключений, я тебя о-бо-жа-ю!"}
@@ -539,7 +539,7 @@
 {"id":"hero_grade:68719479040","en":"Treasure! Over There!","ru":"Сокровище! Вон там!"}
 {"id":"hero_grade:68719479296","en":"Formed an expedition team with Tiffy.","ru":"Вместе с Тиффи создала экспедиционный отряд."}
 {"id":"hero_grade:68719479552","en":"Treasure Hunter","ru":"Охотница за сокровищами"}
-{"id":"hero_grade:691489735680","en":"Fruit Carried by the Years","ru":"Плоды, принесённые годами"}
+{"id":"hero_grade:691489735680","en":"Fruit Carried by the Years","ru":"Плод, принесённый годами"}
 {"id":"hero_grade:691489735936","en":"Each time Metsa's healing from her Starpolar Skill and Starflash Skill is triggered, the Nature Attribute DMG and Wind Attribute DMG dealt by the whole team increase by 4% (max 6 stacks, duration: 24 sec).\nAfter picking up a Spiritwood Seed, the Starpolar Charge that heals the whole team becomes 2.","ru":"Каждый раз, когда срабатывает лечение Метсы от звёзднополярного навыка и навыка звёздной вспышки, урон природы и ветра, наносимый всей командой, повышается на 4% (макс. 6 ур., длительность: 24 сек.).\nПосле подбора семени духодрева звёзднополярный заряд, восстанавливающий всю команду, становится 2."}
 {"id":"hero_grade:691489736960","en":"Afternoon","ru":"После полудня"}
 {"id":"hero_grade:691489737216","en":"Hello there. The weather is lovely, and the breeze feels so nice... On a day like this, it's just perfect to spend time together.","ru":"Здравствуй. Погода чудесная, и ветерок такой приятный... В такой день так и хочется провести время вместе."}

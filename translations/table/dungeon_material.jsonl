@@ -8,10 +8,10 @@
 {"id":"dungeon_material:129720897241344","en":"Ward of the Blazing Flame","ru":"Защита пылающего пламени"}
 {"id":"dungeon_material:129725192208640","en":"Ward of the Blazing Flame","ru":"Защита пылающего пламени"}
 {"id":"dungeon_material:129729487175936","en":"Ward of the Blazing Flame","ru":"Защита пылающего пламени"}
-{"id":"dungeon_material:130150393970944","en":"Ward of the Atmosphere","ru":"Защита атмосферы"}
-{"id":"dungeon_material:130154688938240","en":"Ward of the Atmosphere","ru":"Защита атмосферы"}
-{"id":"dungeon_material:130579890700544","en":"Heavy Shield of Thick Rock","ru":"Тяжёлый щит толстой скалы"}
-{"id":"dungeon_material:130584185667840","en":"Heavy Shield of Thick Rock","ru":"Тяжёлый щит толстой скалы"}
+{"id":"dungeon_material:130150393970944","en":"Ward of the Air","ru":"Воздушный покров"}
+{"id":"dungeon_material:130154688938240","en":"Ward of the Air","ru":"Воздушный покров"}
+{"id":"dungeon_material:130579890700544","en":"Heavy Shield of Bedrock","ru":"Тяжёлый каменный щит"}
+{"id":"dungeon_material:130584185667840","en":"Heavy Shield of Bedrock","ru":"Тяжёлый каменный щит"}
 {"id":"dungeon_material:131000797495552","en":"Evergreen Protection","ru":"Вечнозелёное покровительство"}
 {"id":"dungeon_material:131005092462848","en":"Evergreen Protection","ru":"Вечнозелёное покровительство"}
 {"id":"dungeon_material:131009387430144","en":"Evergreen Protection","ru":"Вечнозелёное покровительство"}
@@ -36,12 +36,12 @@
 {"id":"dungeon_material:43396349559040","en":"Silver Radiance","ru":"Серебряное сияние"}
 {"id":"dungeon_material:43400644526336","en":"Silver Radiance","ru":"Серебряное сияние"}
 {"id":"dungeon_material:43404939493632","en":"Silver Radiance","ru":"Серебряное сияние"}
-{"id":"dungeon_material:43812961386752","en":"Crystal Extraction","ru":"Кристальная экстракция"}
-{"id":"dungeon_material:43817256354048","en":"Crystal Extraction","ru":"Кристальная экстракция"}
-{"id":"dungeon_material:43821551321344","en":"Crystal Extraction","ru":"Кристальная экстракция"}
-{"id":"dungeon_material:43825846288640","en":"Crystal Extraction","ru":"Кристальная экстракция"}
-{"id":"dungeon_material:43830141255936","en":"Crystal Extraction","ru":"Кристальная экстракция"}
-{"id":"dungeon_material:43834436223232","en":"Crystal Extraction","ru":"Кристальная экстракция"}
+{"id":"dungeon_material:43812961386752","en":"Crystal Extraction","ru":"Извлечение кристаллов"}
+{"id":"dungeon_material:43817256354048","en":"Crystal Extraction","ru":"Извлечение кристаллов"}
+{"id":"dungeon_material:43821551321344","en":"Crystal Extraction","ru":"Извлечение кристаллов"}
+{"id":"dungeon_material:43825846288640","en":"Crystal Extraction","ru":"Извлечение кристаллов"}
+{"id":"dungeon_material:43830141255936","en":"Crystal Extraction","ru":"Извлечение кристаллов"}
+{"id":"dungeon_material:43834436223232","en":"Crystal Extraction","ru":"Извлечение кристаллов"}
 {"id":"dungeon_material:44242458116352","en":"Thousand-Fold Refinement","ru":"Тысячекратная ковка"}
 {"id":"dungeon_material:44246753083648","en":"Thousand-Fold Refinement","ru":"Тысячекратная ковка"}
 {"id":"dungeon_material:44251048050944","en":"Thousand-Fold Refinement","ru":"Тысячекратная ковка"}

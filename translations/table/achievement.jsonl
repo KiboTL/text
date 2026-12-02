@@ -1,7 +1,7 @@
 {"id":"achievement:12927855855928064","en":"Sprout Valley Warp Theory","ru":"Теория варпа Долины Ростков"}
-{"id":"achievement:12927855855928320","en":"Unlock all Starvein Nodes in Sprout Valley","ru":"Разблокировать все узлы звёздного потока в Долине Ростков"}
+{"id":"achievement:12927855855928320","en":"Unlock all Star Vessel Nodes in Sprout Valley","ru":"Разблокировать все узлы Звёздного сосуда в Долине Ростков"}
 {"id":"achievement:12927860150895360","en":"Fleece Warp Theory","ru":"Теория варпа Флиса"}
-{"id":"achievement:12927860150895616","en":"Unlock all Starvein Nodes in Fleece","ru":"Разблокировать все узлы звёздного потока во Флисе"}
+{"id":"achievement:12927860150895616","en":"Unlock all Star Vessel Nodes in Fleece","ru":"Разблокировать все узлы Звёздного сосуда во Флисе"}
 {"id":"achievement:12927864445862656","en":"Star Journey: Sprout Valley","ru":"Звёздное путешествие: Долина Ростков"}
 {"id":"achievement:12927864445862912","en":"Raise Sprout Valley's exploration level to 10","ru":"Поднять уровень исследования Долины Ростков до 10"}
 {"id":"achievement:12927868740829952","en":"Starlight Traveler: City-State of Fleece","ru":"Звёздный странник: город-государство Флис"}
@@ -11,9 +11,9 @@
 {"id":"achievement:12927877330764544","en":"Fleece Challenger","ru":"Претендент Флиса"}
 {"id":"achievement:12927877330764800","en":"Defeat all bosses and Aberrant Kibo that appear in Fleece","ru":"Победите всех боссов и аберрантов-кибо, появляющихся во Флисе"}
 {"id":"achievement:12927881625731840","en":"Starlaw Resonance: Sprout Valley","ru":"Резонанс Звёздного закона: Долина Ростков"}
-{"id":"achievement:12927881625732096","en":"Reach Starlaw collection level 5 in Sprout Valley","ru":"Достигните 5 уровня сбора Звёздного закона в Долине Ростков"}
+{"id":"achievement:12927881625732096","en":"Raise Rhythm of the Stars collection to level 5 in Sprout Valley","ru":"Достигните 5-го уровня сбора Ритма звёзд в Долине Ростков"}
 {"id":"achievement:12927885920699136","en":"Starlaw Resonance: Fleece","ru":"Резонанс Звёздного закона: Флис"}
-{"id":"achievement:12927885920699392","en":"Reach Starlaw collection level 5 in Fleece","ru":"Достигните 5 уровня сбора Звёздного закона во Флисе"}
+{"id":"achievement:12927885920699392","en":"Raise Rhythm of the Stars collection to level 5 in Fleece","ru":"Достигните 5-го уровня сбора Ритма звёзд во Флисе"}
 {"id":"achievement:12927890215666432","en":"Toward a New City","ru":"К новому городу"}
 {"id":"achievement:12927890215666688","en":"Enter Fleece","ru":"Войдите во Флис"}
 {"id":"achievement:12927894510633728","en":"Sprout Valley Kibo Master 1","ru":"Мастер кибо Долины Ростков 1"}
@@ -169,11 +169,11 @@
 {"id":"achievement:17265785709789952","en":"It's Aiming at Me!?","ru":"Оно целится в меня?!"}
 {"id":"achievement:17265785709790208","en":"Fail a Starlink 10 times with a success rate above 90%","ru":"Провалить звёздную связь 10 раз с шансом выше 90%"}
 {"id":"achievement:17265790004757248","en":"Let's Grow Together","ru":"Давай расти вместе"}
-{"id":"achievement:17265790004757504","en":"Evolve a Bilibird, Moomo, or Lifo into its Growth Period","ru":"Эволюционировать билибёрда, Моомо или Лифо до периода роста"}
+{"id":"achievement:17265790004757504","en":"Evolve a Beaver, Flamoo, or Leafox into its Growth Period","ru":"Эволюционировать бобра, Фламу или Листолиса до периода роста"}
 {"id":"achievement:17265794299724544","en":"Let's Grow Together","ru":"Расти вместе"}
-{"id":"achievement:17265794299724800","en":"Evolve a Weaver, Flaimo, or Fratel into its Adult Form","ru":"Эволюционировать Уивера, Флаймо или Фрателя до взрослой формы"}
+{"id":"achievement:17265794299724800","en":"Evolve a Beaflow, Firebull, or Floratail into its Adult Form","ru":"Эволюционировать Бифлоу, Файрбулла или Флоратейла до взрослой формы"}
 {"id":"achievement:17265798594691840","en":"Super Delicious","ru":"Очень вкусно"}
-{"id":"achievement:17265798594692096","en":"Eat 10 ordinary Friendship Dumplings","ru":"Съесть 10 обычных дружелюбных клёцек"}
+{"id":"achievement:17265798594692096","en":"Eat 10 Plain Friendship Dumplings","ru":"Съешьте 10 обычных клёцок дружбы"}
 {"id":"achievement:17265802889659136","en":"Kibo Collector","ru":"Коллекционер кибо"}
 {"id":"achievement:17265802889659392","en":"Starlink with 100 types of Kibo","ru":"Установить звёздную связь с 100 видами кибо"}
 {"id":"achievement:17265807184626432","en":"Fanatical Kibo Collector!","ru":"Фанатичный коллекционер кибо!"}
@@ -207,7 +207,7 @@
 {"id":"achievement:17265867314168576","en":"This Is Even Rarer","ru":"Это ещё большая редкость"}
 {"id":"achievement:17265867314168832","en":"Starlink with a Shining Starshine Kibo","ru":"Звёздная связь с сияющим кибо звёздного сияния"}
 {"id":"achievement:17265871609135872","en":"Gazing at a Nebula Through the Mist","ru":"Созерцание туманности сквозь туман"}
-{"id":"achievement:17265871609136128","en":"Starlink with a Nebulion","ru":"Звёздная связь с Небулионом"}
+{"id":"achievement:17265871609136128","en":"Starlink with a Nebula Eon","ru":"Звёздная связь с Эоном туманности"}
 {"id":"achievement:17265875904103168","en":"The Pink Little One Descends","ru":"Розовое дитя спустилось с небес"}
 {"id":"achievement:17265875904103424","en":"Starlink with a Downybrinny","ru":"Звёздная связь с Пухобринни"}
 {"id":"achievement:17265884494037760","en":"You Like It? I Get It","ru":"Нравится? Понимаю"}
@@ -229,7 +229,7 @@
 {"id":"achievement:17265918853776128","en":"True Training Master","ru":"Истинный мастер дрессировки"}
 {"id":"achievement:17265918853776384","en":"Raise 100 Kibo's Source Vein to its highest stage","ru":"Довести Исходную жилу кибо в количестве 100 до высшей ступени"}
 {"id":"achievement:17265923148743424","en":"This Is the Foundation","ru":"Вот это основа"}
-{"id":"achievement:17265923148743680","en":"Starlink with 30 Cabbeco or Cabbird","ru":"Заключить Звёздную связь с каббеко или капустокрылами в количестве 30"}
+{"id":"achievement:17265923148743680","en":"Starlink with 30 Birdlings or Cabbirds","ru":"Установить звёздную связь с 30 птенчиками или капустокрылами"}
 {"id":"achievement:17265927443710720","en":"Ugly-Cute","ru":"Мило и жутко одновременно"}
 {"id":"achievement:17265927443710976","en":"Starlink with 30 Bluda or Blue Signa","ru":"Заключить Звёздную связь с блуда или синими сигнами в количестве 30"}
 {"id":"achievement:17265931738678016","en":"A Warning from the Protection Treaty","ru":"Предупреждение от Договора о защите"}
@@ -257,7 +257,7 @@
 {"id":"achievement:17265978983318272","en":"Gimme Something to Eat!","ru":"Дай мне чего-нибудь поесть!"}
 {"id":"achievement:17265978983318528","en":"Ride a hungry mount for 10 seconds or more","ru":"Прокатиться на голодном скакуне 10 секунд или дольше"}
 {"id":"achievement:17265983278285568","en":"Shooting Mosquitoes with a Cannon","ru":"Стрелять по комарам из пушки"}
-{"id":"achievement:17265983278285824","en":"Use a Flowing Light Stella Card to Starlink with a Cabbird","ru":"Использовать Карту звёзд «Текущий свет» для Звёздной связи с капустокрылом"}
+{"id":"achievement:17265983278285824","en":"Use a Flowing Light Stella Card to Starlink with a Cabbird","ru":"Установите звёздную связь с капустокрылом с помощью карты звёзд струящегося света"}
 {"id":"achievement:17308722497848064","en":"7 Days Without a Break","ru":"7 дней без перерыва"}
 {"id":"achievement:17308722497848320","en":"Log in for 7 Consecutive Days","ru":"Входить в игру 7 дней подряд"}
 {"id":"achievement:17308726792815360","en":"30 Days Without a Break","ru":"30 дней без перерыва"}
@@ -295,15 +295,15 @@
 {"id":"achievement:17308795512292096","en":"180 Encounters","ru":"180 встреч"}
 {"id":"achievement:17308795512292352","en":"Log in for 180 days","ru":"Входить в игру 180 дней"}
 {"id":"achievement:17351676465775360","en":"A Hundred Sights of the Mortal World","ru":"Сто картин бренного мира"}
-{"id":"achievement:17351676465775616","en":"Unlock all endings in the \"Blossom-Bound Vows\" event","ru":"Открыть все концовки в событии «Обеты, связанные цветами»"}
+{"id":"achievement:17351676465775616","en":"Unlock all endings in the \"Blossom-Bound Vows\" event","ru":"Открыть все концовки в событии «Обет среди цветов»"}
 {"id":"achievement:17351680760742656","en":"Hard Work Bears Fruit, Sweets Bring Ruin","ru":"Труд приносит плоды, а сладости — погибель"}
-{"id":"achievement:17351680760742912","en":"Reach an SS rank in any attribute in the \"Blossom-Bound Vows\" event","ru":"Достичь ранга SS в любом атрибуте в событии «Обеты, связанные цветами»"}
+{"id":"achievement:17351680760742912","en":"Reach an SS rank in any attribute in the \"Blossom-Bound Vows\" event","ru":"Достичь ранга SS в любом атрибуте в событии «Обет среди цветов»"}
 {"id":"achievement:17351685055709952","en":"Immortal Fox of Playful Fate","ru":"Бессмертная лиса игривой судьбы"}
-{"id":"achievement:17351685055710208","en":"Place in the top 10% of the \"Trial\" score ranking in the \"Blossom-Bound Vows\" event","ru":"Войти в топ-10% рейтинга «Испытания» в событии «Обеты, связанные цветами»"}
+{"id":"achievement:17351685055710208","en":"Place in the top 10% of the \"Trial\" score ranking in the \"Blossom-Bound Vows\" event","ru":"Войти в топ-10% рейтинга «Испытания» в событии «Обет среди цветов»"}
 {"id":"achievement:17351689350677248","en":"A Cart Full of Bread","ru":"Целая телега хлеба"}
-{"id":"achievement:17351689350677504","en":"Unlock 15 support companions within 1 endings in the \"Blossom-Bound Vows\" event","ru":"Открыть 15 напарников поддержки в концовках события «Обеты, связанные цветами» (1)"}
+{"id":"achievement:17351689350677504","en":"Unlock 15 support companions within 1 endings in the \"Blossom-Bound Vows\" event","ru":"Открыть 15 напарников поддержки в концовках события «Обет среди цветов» (1)"}
 {"id":"achievement:17351693645644544","en":"Legal Shining Kibo","ru":"Законный сияющий кибо"}
-{"id":"achievement:17351693645644800","en":"Unlock 1 Shining Kibo of support companions in the \"Blossom-Bound Vows\" event","ru":"Открыть сияющих кибо напарников поддержки в событии «Обеты, связанные цветами» в количестве 1"}
+{"id":"achievement:17351693645644800","en":"Unlock 1 Shining Kibo of support companions in the \"Blossom-Bound Vows\" event","ru":"Открыть сияющих кибо напарников поддержки в событии «Обет среди цветов» в количестве 1"}
 {"id":"achievement:21517790447928064","en":"So This Is the Raga's Overlord","ru":"Вот он, владыка рага"}
 {"id":"achievement:21517790447928320","en":"Defeat Kinglaraga in the field","ru":"Победить Кинглага на поле"}
 {"id":"achievement:21517794742895360","en":"You Are Not the Raga's Overlord","ru":"Ты не владыка рага"}
@@ -335,17 +335,17 @@
 {"id":"achievement:21517850577470208","en":"Colossal Fierce Bird (Emotionally Stable)","ru":"Колоссальная свирепая птица (эмоционально стабильна)"}
 {"id":"achievement:21517850577470464","en":"Defeat Spitehorn on map difficulty V","ru":"Победить Спайтхорна на сложности карты V"}
 {"id":"achievement:21517854872437504","en":"Does Golden Wheat Fall Like Rain Too?","ru":"Неужели и золотая пшеница падает, как дождь?"}
-{"id":"achievement:21517854872437760","en":"Defeat Ceresha in the field","ru":"Победить Церешу на поле"}
+{"id":"achievement:21517854872437760","en":"Defeat Krisha in the field","ru":"Победить Кришу на поле"}
 {"id":"achievement:21517859167404800","en":"Golden Bellflowers Sway and Chime in the Wind","ru":"Золотые колокольчики качаются и звенят на ветру"}
-{"id":"achievement:21517859167405056","en":"Defeat Ceresha on map difficulty III","ru":"Победить Церешу на сложности карты III"}
+{"id":"achievement:21517859167405056","en":"Defeat Krisha on map difficulty III","ru":"Победить Кришу на сложности карты III"}
 {"id":"achievement:21517863462372096","en":"Abundant Ears of Grain Ripple in Gold","ru":"Тучные колосья золотой рябью колышутся"}
-{"id":"achievement:21517863462372352","en":"Defeat Ceresha on map difficulty V","ru":"Победить Церешу на сложности карты V"}
+{"id":"achievement:21517863462372352","en":"Defeat Krisha on map difficulty V","ru":"Победить Кришу на сложности карты V"}
 {"id":"achievement:21517867757339392","en":"Raging Thunder Burns Like Fire, Melts Ice","ru":"Ярый гром горит, как огонь, и плавит лёд"}
-{"id":"achievement:21517867757339648","en":"Defeat Raikoumo in the field","ru":"Победить Райкоумо на поле"}
+{"id":"achievement:21517867757339648","en":"Defeat Striyak in the field","ru":"Победить Стрияка на поле"}
 {"id":"achievement:21517872052306688","en":"Thunder Splits the Sky, Its Voice Summons Startling Waves","ru":"Гром раскалывает небо, его голос зовёт грозные волны"}
-{"id":"achievement:21517872052306944","en":"Defeat Raikoumo on map difficulty III","ru":"Победить Райкоумо на сложности карты III"}
+{"id":"achievement:21517872052306944","en":"Defeat Striyak on map difficulty III","ru":"Победить Стрияка на сложности карты III"}
 {"id":"achievement:21517876347273984","en":"Even Thunder Is Silenced Before My Blade","ru":"Перед моим клинком умолкает и гром"}
-{"id":"achievement:21517876347274240","en":"Defeat Raikoumo on map difficulty V","ru":"Победить Райкоумо на сложности карты V"}
+{"id":"achievement:21517876347274240","en":"Defeat Striyak on map difficulty V","ru":"Победить Стрияка на сложности карты V"}
 {"id":"achievement:21517880642241280","en":"Flowed Away Like Water","ru":"Утекло, как вода"}
 {"id":"achievement:21517880642241536","en":"Defeat Amalthea in the field","ru":"Победить Амальтею на поле"}
 {"id":"achievement:21517884937208576","en":"Flowed Away Like a River","ru":"Утекло, как река"}
@@ -368,10 +368,10 @@
 {"id":"achievement:21517919296947200","en":"Defeat Vespervamp in the field without taking damage","ru":"Победить Сумерокрыла на поле, не получив урона"}
 {"id":"achievement:21517923591914240","en":"Divine Feat: Spitehorn","ru":"Божественный подвиг: Спайтхорн"}
 {"id":"achievement:21517923591914496","en":"Defeat Spitehorn in the field without taking damage","ru":"Победить Спайтхорна на поле, не получив урона"}
-{"id":"achievement:21517927886881536","en":"Divine Feat: Ceresha","ru":"Божественный подвиг: Цереша"}
-{"id":"achievement:21517927886881792","en":"Defeat Ceresha in the field without taking damage","ru":"Победить Церешу на поле, не получив урона"}
-{"id":"achievement:21517932181848832","en":"Divine Feat: Raikoumo","ru":"Божественный подвиг: Райкоумо"}
-{"id":"achievement:21517932181849088","en":"Defeat Raikoumo in the field without taking damage","ru":"Победить Райкоумо на поле, не получив урона"}
+{"id":"achievement:21517927886881536","en":"Divine Feat: Krisha","ru":"Божественный подвиг: Криша"}
+{"id":"achievement:21517927886881792","en":"Defeat Krisha in the field without taking damage","ru":"Победить Кришу на поле, не получив урона"}
+{"id":"achievement:21517932181848832","en":"Divine Feat: Striyak","ru":"Божественный подвиг: Стрияк"}
+{"id":"achievement:21517932181849088","en":"Defeat Striyak in the field without taking damage","ru":"Победить Стрияка на поле, не получив урона"}
 {"id":"achievement:21517936476816128","en":"Divine Skill: Amalthea","ru":"Божественный навык: Амальтея"}
 {"id":"achievement:21517936476816384","en":"Defeat Amalthea in the field without taking damage","ru":"Победите Амальтею в открытом мире, не получив урона"}
 {"id":"achievement:21517940771783424","en":"Divine Skill: Flamraga","ru":"Божественный навык: Фламрага"}
@@ -589,11 +589,11 @@
 {"id":"achievement:21689606319637248","en":"Together We Stand","ru":"Вместе мы сила"}
 {"id":"achievement:21689606319637504","en":"Clear any Crisis Subjugation at difficulty IV within 180 seconds in Multiplayer Mode.","ru":"Пройдите любое «Подавление кризиса» сложности IV за 180 секунд в многопользовательском режиме."}
 {"id":"achievement:21689610614604544","en":"Weekly Gathering","ru":"Еженедельный сбор"}
-{"id":"achievement:21689610614604800","en":"Clear Calamity Afterimage 5 times.","ru":"Пройдите «Отголосок бедствия» 5 раз."}
+{"id":"achievement:21689610614604800","en":"Clear Calamity Remnants 5 times.","ru":"Пройдите «Отголосок бедствия» 5 раз."}
 {"id":"achievement:21689614909571840","en":"Old Acquaintances","ru":"Старые знакомые"}
-{"id":"achievement:21689614909572096","en":"Clear Calamity Afterimage 10 times.","ru":"Пройдите «Отголосок бедствия» 10 раз."}
+{"id":"achievement:21689614909572096","en":"Clear Calamity Remnants 10 times.","ru":"Пройдите «Отголосок бедствия» 10 раз."}
 {"id":"achievement:21689619204539136","en":"Seen More Often Than Friends","ru":"Встречаемся чаще, чем с друзьями"}
-{"id":"achievement:21689619204539392","en":"Clear Calamity Afterimage 100 times.","ru":"Пройдите «Отголосок бедствия» 100 раз."}
+{"id":"achievement:21689619204539392","en":"Clear Calamity Remnants 100 times.","ru":"Пройдите «Отголосок бедствия» 100 раз."}
 {"id":"achievement:21689623499506432","en":"Steady Progress","ru":"Неустанный прогресс"}
 {"id":"achievement:21689623499506688","en":"Clear Daily Commission: Basic Materials 50 times.","ru":"Пройдите «Ежедневное поручение: базовые материалы» 50 раз."}
 {"id":"achievement:21689627794473728","en":"Serious About Daily Chores","ru":"К ежедневным делам — серьёзно"}
@@ -755,7 +755,7 @@
 {"id":"achievement:8632914329731840","en":"Large Farm","ru":"Большая ферма"}
 {"id":"achievement:8632914329732096","en":"Reclaim 100 plots of land","ru":"Освойте 100 участков земли"}
 {"id":"achievement:8632918624699136","en":"I Love It Here in Fleece","ru":"Мне здесь нравится, во Флисе"}
-{"id":"achievement:8632918624699392","en":"Build and place 1 Fleece-style dormitories","ru":"Постройте и разместите 1 общежитие во флисском стиле"}
+{"id":"achievement:8632918624699392","en":"Build and place a Fleece-Style Dormitory.","ru":"Постройте и разместите общежитие в стиле Флиса."}
 {"id":"achievement:8632922919666432","en":"The Redeccoration Swamp Runs Deeper Than the Sea","ru":"Болото переделок глубже моря"}
 {"id":"achievement:8632922919666688","en":"Place a decorative furnishing","ru":"Разместите декоративное сооружение"}
 {"id":"achievement:8632927214633728","en":"Supreme Smoothness","ru":"Высшая гладкость"}
@@ -777,13 +777,13 @@
 {"id":"achievement:8675859707724544","en":"One Staray Against a Thousand","ru":"Один звездоскат против тысячи"}
 {"id":"achievement:8675859707724800","en":"Craft a Staray saddle","ru":"Создайте седло для звездоската"}
 {"id":"achievement:8675864002691840","en":"Now I Can Catch the Big Ones 1","ru":"Теперь и крупная добыча по зубам 1"}
-{"id":"achievement:8675864002692096","en":"Craft a fine Stella Card","ru":"Создайте качественную Карту звёзд"}
+{"id":"achievement:8675864002692096","en":"Craft a Fine Stella Card","ru":"Создайте качественную карту звёзд"}
 {"id":"achievement:8675868297659136","en":"Now I Can Catch the Big Ones 2","ru":"Теперь и крупная добыча по зубам 2"}
-{"id":"achievement:8675868297659392","en":"Craft a radiant Stella Card","ru":"Создайте сияющую Карту звёзд"}
+{"id":"achievement:8675868297659392","en":"Craft a Gleaming Stella Card","ru":"Создайте сверкающую карту звёзд"}
 {"id":"achievement:8675872592626432","en":"Now I Can Catch the Big Ones 3","ru":"Теперь и крупная добыча по зубам 3"}
-{"id":"achievement:8675872592626688","en":"Craft a miraculous Stella Card","ru":"Создайте чудесную Карту звёзд"}
+{"id":"achievement:8675872592626688","en":"Craft a Miracle Stella Card","ru":"Создайте чудесную карту звёзд"}
 {"id":"achievement:8675876887593728","en":"Now I Can Catch the Big Ones 4","ru":"Теперь и крупная добыча по зубам 4"}
-{"id":"achievement:8675876887593984","en":"Craft a flowing-light Stella Card","ru":"Создайте струящуюся светом Карту звёзд"}
+{"id":"achievement:8675876887593984","en":"Craft a Flowing Light Stella Card","ru":"Создайте карту звёзд струящегося света"}
 {"id":"achievement:8675885477528320","en":"Forewarned Is Forearmed","ru":"Предупреждён — значит вооружён"}
 {"id":"achievement:8675885477528576","en":"Craft 500 Stella Cards on the Farm","ru":"Создайте 500 Карт звёзд на Ферме"}
 {"id":"achievement:8675889772495616","en":"You Can Never Have Too Many Stella Cards","ru":"Карт звёзд много не бывает"}

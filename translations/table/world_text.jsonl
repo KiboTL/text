@@ -717,7 +717,7 @@
 {"id":"world_text:8634177050116352","en":"Flamme is taking a bath...","ru":"Флам принимает ванну..."}
 {"id":"world_text:8634181345083648","en":"The fire on its tail went out... The fire on its tail is burning again.","ru":"Огонь на хвосте погас... Огонь на хвосте снова разгорелся."}
 {"id":"world_text:8634391798481152","en":"So this is the statue of the Great Wolf...","ru":"Так вот она, статуя Великого волка..."}
-{"id":"world_text:8634477697827072","en":"Hmm, grilled fish, grilled meat, Spicy Aipple, skewers, vegetable meatballs...","ru":"Хм-м, жареная рыба, жареное мясо, острый эйпл, шашлычки, овощные тефтели..."}
+{"id":"world_text:8634477697827072","en":"Hmm, grilled fish, grilled meat, Spicy Apple, skewers, vegetable meatballs...","ru":"Хм-м, жареная рыба, жареное мясо, острое яблоко, шашлычки, овощные тефтели..."}
 {"id":"world_text:8634520647500032","en":"Ham, amu, amu...","ru":"Хам, ам, ам..."}
 {"id":"world_text:8634649496518912","en":"Muu?","ru":"Му-у?"}
 {"id":"world_text:8634692446191872","en":"We won the battle, but we must keep guarding the gate and ensure everyone's safety.","ru":"Мы победили в битве, но должны продолжать охранять ворота и обеспечивать всем безопасность."}
@@ -753,10 +753,10 @@
 {"id":"world_text:8636328828731648","en":"Hey, Grandma Gumina, I can't seem to remember it well. Could you sing it from the beginning again?","ru":"Слушай, бабушка Гумина, я никак не запомню. Спой ещё раз с самого начала?"}
 {"id":"world_text:8636367483437312","en":"Hurray! Praise be to Sozanka! Give thanks for her blessings!","ru":"Ура! Слава Содзанке! Благодарим за её благословение!"}
 {"id":"world_text:8636410433110272","en":"Give thanks for her blessings!","ru":"Благодарим за её благословение!"}
-{"id":"world_text:8636453382783232","en":"Spicy Aipple!","ru":"Острый эйпл!"}
+{"id":"world_text:8636453382783232","en":"Spicy Apple!","ru":"Острое яблоко!"}
 {"id":"world_text:8636582231802112","en":"Forget about the Tana Fire Festival, let's do Kibo Fight.","ru":"Плюнем на Огненный фестиваль Таны, давай устроим Бой кибо."}
 {"id":"world_text:8636625181475072","en":"I was thinking the same thing.","ru":"Я тоже так думал."}
-{"id":"world_text:8636668131148032","en":"C-Coco?","ru":"К-Коко?"}
+{"id":"world_text:8636668131148032","en":"Cl-cluck?","ru":"К-ко-ко?"}
 {"id":"world_text:8636754030493952","en":"Shhh...","ru":"Ш-ш-ш..."}
 {"id":"world_text:8636796980166912","en":"Awooo!!","ru":"Ау-у-у!!"}
 {"id":"world_text:8636839929839872","en":"Baa, baa~!","ru":"Бе-е, бе-е~!"}
@@ -778,7 +778,7 @@
 {"id":"world_text:8637355325915392","en":"Seems Terara wants to do it too...","ru":"Похоже, Терара тоже этого хочет..."}
 {"id":"world_text:8637359620882688","en":"Me too...","ru":"Я тоже..."}
 {"id":"world_text:8637398275588352","en":"Duru...","ru":"Дуру..."}
-{"id":"world_text:8637441225261312","en":"So she's putting Cabbeco through flight training the same way she did with Hawkul and Skalek...","ru":"Значит, она обучает Каббеко полёту так же, как Хоукла и Скалека..."}
+{"id":"world_text:8637441225261312","en":"So she's putting Birdling through flight training the same way she did with Hawkul and Skalek...","ru":"Значит, она обучает Птенчика полёту так же, как Хоукла и Скалека..."}
 {"id":"world_text:8637445520228608","en":"I've never tried this before.","ru":"Я такого ещё не пробовала."}
 {"id":"world_text:8637570074280192","en":"...Right, I built most of the houses in this village.","ru":"...Точно, большинство домов в деревне построил я."}
 {"id":"world_text:8637574369247488","en":"Not just me... my father and grandfather built houses too.","ru":"И не только я... мой отец и дед тоже строили дома."}
@@ -788,7 +788,7 @@
 {"id":"world_text:8637703218266368","en":"I've got to make absolutely sure the Village Chief doesn't catch me.","ru":"Надо во что бы то ни стало не попасться Старосте на глаза."}
 {"id":"world_text:8637741872972032","en":"...It's... set up... probably... no leaks...","ru":"...Установила... наверное... утечек нет..."}
 {"id":"world_text:8637784822644992","en":"Have you finished lining up all the ancestor statues yet?","ru":"Статуи предков уже все расставлены?"}
-{"id":"world_text:8637789117612288","en":"Speak up louder! Don't squawk like a Cabbeco.","ru":"Говори громче! Не кудахтай, как Каббеко."}
+{"id":"world_text:8637789117612288","en":"Speak up louder! Don't squawk like a Birdling.","ru":"Говори громче! Не кудахтай, как Птенчик."}
 {"id":"world_text:8637827772317952","en":"Oh.","ru":"Ого."}
 {"id":"world_text:8637870721990912","en":"This one's good! And this one too! Nice, nice~!","ru":"Это хорошо! И это тоже хорошо! Здорово, здорово~!"}
 {"id":"world_text:8637913671663872","en":"Cluck-cluck-cluck!!","ru":"Ку-ка-ре-ку!!"}

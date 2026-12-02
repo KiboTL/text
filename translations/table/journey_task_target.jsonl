@@ -43,15 +43,15 @@
 {"id":"journey_task_target:13185618318197504","en":"Defeat Vespervamp","ru":"Победите Сумерокрыла"}
 {"id":"journey_task_target:13185618318197760","en":"Defeat the Vespervamp in Sprout Valley","ru":"Победите Сумерокрыла в Долине Ростков"}
 {"id":"journey_task_target:13185618318198016","en":"Vespervamp, let's settle this!","ru":"Сумерокрыл, давай сразимся!"}
-{"id":"journey_task_target:13185622613164800","en":"Defeat Raikoumo","ru":"Победите Райкоумо"}
-{"id":"journey_task_target:13185622613165056","en":"Defeat the Raikoumo in Fleece","ru":"Победите Райкоумо во Флисе"}
-{"id":"journey_task_target:13185622613165312","en":"Raikoumo, let's settle this!","ru":"Райкоумо, давай сразимся!"}
+{"id":"journey_task_target:13185622613164800","en":"Defeat Striyak","ru":"Победите Стрияка"}
+{"id":"journey_task_target:13185622613165056","en":"Defeat the Striyak in Fleece","ru":"Победите Стрияка во Флисе"}
+{"id":"journey_task_target:13185622613165312","en":"Striyak, let's settle this!","ru":"Стрияк, давай сразимся!"}
 {"id":"journey_task_target:13185626908132096","en":"Defeat Flamraga","ru":"Победите Фламрагу"}
 {"id":"journey_task_target:13185626908132352","en":"Defeat Flamraga in Fleece","ru":"Победите Фламрагу во Флисе"}
 {"id":"journey_task_target:13185626908132608","en":"Flamraga, let's settle this!","ru":"Фламрага, давай сразимся!"}
-{"id":"journey_task_target:13185631203099392","en":"Defeat Ceresha","ru":"Победите Церешу"}
-{"id":"journey_task_target:13185631203099648","en":"Defeat the Ceresha in Fleece","ru":"Победите Церешу во Флисе"}
-{"id":"journey_task_target:13185631203099904","en":"Ceresha, let's settle this!","ru":"Цереша, давай сразимся!"}
+{"id":"journey_task_target:13185631203099392","en":"Defeat Krisha","ru":"Победите Кришу"}
+{"id":"journey_task_target:13185631203099648","en":"Defeat the Krisha in Fleece","ru":"Победите Кришу во Флисе"}
+{"id":"journey_task_target:13185631203099904","en":"Krisha, let's settle this!","ru":"Криша, давай сразимся!"}
 {"id":"journey_task_target:13185635498066688","en":"Defeat Amalthea","ru":"Победите Амальтею"}
 {"id":"journey_task_target:13185635498066944","en":"Defeat the Amalthea in Fleece","ru":"Победите Амальтею во Флисе"}
 {"id":"journey_task_target:13185635498067200","en":"Amalthea, let's settle this!","ru":"Амальтея, давай сразимся!"}
@@ -145,20 +145,20 @@
 {"id":"journey_task_target:13186889628517120","en":"Hatching Hope III","ru":"Надежда на вылупление III"}
 {"id":"journey_task_target:13186889628517376","en":"Obtain 10 Kibo Eggs in the field","ru":"Получите 10 яиц кибо в мире"}
 {"id":"journey_task_target:13186889628517632","en":"I wonder what kind of Kibo will hatch from a mysterious Kibo Egg~","ru":"Интересно, какой кибо вылупится из загадочного яйца кибо~"}
-{"id":"journey_task_target:13186893923484416","en":"Starvein Breakthrough: Sprout Valley","ru":"Звёздный поток насквозь: Долина Ростков"}
-{"id":"journey_task_target:13186893923484672","en":"Unlock all Starvein Nodes in Sprout Valley","ru":"Разблокируйте все узлы звёздного потока в Долине Ростков"}
-{"id":"journey_task_target:13186893923484928","en":"Starvein Breach: Sprout Valley!","ru":"Прорыв звёздного потока: Долина Ростков!"}
-{"id":"journey_task_target:13186898218451712","en":"Starvein Breach: Fleece","ru":"Прорыв звёздного потока: Флис"}
-{"id":"journey_task_target:13186898218451968","en":"Unlock all Starvein Nodes in Fleece","ru":"Открыть все узлы звёздного потока во Флисе"}
-{"id":"journey_task_target:13186898218452224","en":"Starvein Breach: Fleece!","ru":"Прорыв звёздного потока: Флис!"}
+{"id":"journey_task_target:13186893923484416","en":"Star Vessel Connections — Sprout Valley","ru":"Сеть Звёздных сосудов — Долина Ростков"}
+{"id":"journey_task_target:13186893923484672","en":"Unlock all Star Vessel Nodes in Sprout Valley","ru":"Разблокируйте все узлы Звёздного сосуда в Долине Ростков"}
+{"id":"journey_task_target:13186893923484928","en":"Star Vessel Connections — Sprout Valley!","ru":"Сеть Звёздных сосудов — Долина Ростков!"}
+{"id":"journey_task_target:13186898218451712","en":"Star Vessel Connections — Fleece","ru":"Сеть Звёздных сосудов — Флис"}
+{"id":"journey_task_target:13186898218451968","en":"Unlock all Star Vessel Nodes in Fleece","ru":"Открыть все узлы Звёздного сосуда во Флисе"}
+{"id":"journey_task_target:13186898218452224","en":"Star Vessel Connections — Fleece!","ru":"Сеть Звёздных сосудов — Флис!"}
 {"id":"journey_task_target:13186902513419008","en":"Traverse Sprout Valley","ru":"Пройти Долину Ростков"}
 {"id":"journey_task_target:13186902513419264","en":"Unlock all Simple Nodes in Sprout Valley","ru":"Откройте все простые узлы в Долине Ростков"}
 {"id":"journey_task_target:13186902513419520","en":"Tracks spread across Sprout Valley!","ru":"Следы тянутся через Долину Ростков!"}
-{"id":"journey_task_target:13186906808386304","en":"Star Rhythm Collection: Sprout Valley","ru":"Сбор звёздного ритма: Долина Ростков"}
-{"id":"journey_task_target:13186906808386560","en":"Raise the Star Rhythm collection level in Sprout Valley to 3","ru":"Достигните уровня сбора звёздного ритма 3 в Долине Ростков"}
+{"id":"journey_task_target:13186906808386304","en":"Rhythm of the Stars Collection: Sprout Valley","ru":"Сбор Ритма звёзд: Долина Ростков"}
+{"id":"journey_task_target:13186906808386560","en":"Raise Rhythm of the Stars collection to level 3 in Sprout Valley","ru":"Достигните 3-го уровня сбора Ритма звёзд в Долине Ростков"}
 {"id":"journey_task_target:13186906808386816","en":"In Sprout Valley, where the stars first descended, the melody of the stars gradually resounded far and wide.","ru":"В Долине Ростков, где впервые сошли звёзды, мелодия звёзд постепенно разнеслась повсюду."}
-{"id":"journey_task_target:13186911103353600","en":"Star Rhythm Collection: Fleece","ru":"Сбор звёздного ритма: Флис"}
-{"id":"journey_task_target:13186911103353856","en":"Raise the Star Rhythm collection level in Fleece to 3","ru":"Достигните уровня сбора звёздного ритма 3 во Флисе"}
+{"id":"journey_task_target:13186911103353600","en":"Rhythm of the Stars Collection: Fleece","ru":"Сбор Ритма звёзд: Флис"}
+{"id":"journey_task_target:13186911103353856","en":"Raise Rhythm of the Stars collection to level 3 in Fleece","ru":"Достигните 3-го уровня сбора Ритма звёзд во Флисе"}
 {"id":"journey_task_target:13186911103354112","en":"In Fleece, where the stars first descended, the melody of the stars gradually resounded far and wide.","ru":"Во Флисе, где впервые сошли звёзды, мелодия звёзд постепенно разнеслась повсюду."}
 {"id":"journey_task_target:13187271880606464","en":"Moments We Shared","ru":"Мгновения, разделённые в пути"}
 {"id":"journey_task_target:13187271880606720","en":"Take 1 photos of characters in Camera Mode","ru":"Сделать 1 фотографий персонажей в режиме камеры"}
@@ -322,9 +322,9 @@
 {"id":"journey_task_target:17437597286531840","en":"Starlink: Amalthea","ru":"Звёздная связь: Амальтея"}
 {"id":"journey_task_target:17437597286532096","en":"Starlink with 1 Amalthea","ru":"Создайте звёздную связь с Амальтеей: 1"}
 {"id":"journey_task_target:17437597286532352","en":"The next Kibo to Starlink with is... an Amalthea.","ru":"Следующий кибо для звёздной связи... Амальтея."}
-{"id":"journey_task_target:17437601581499136","en":"Starlink: Ceresha","ru":"Звёздная связь: Цереша"}
-{"id":"journey_task_target:17437601581499392","en":"Starlink with 1 Ceresha","ru":"Создайте звёздную связь с Церешей: 1"}
-{"id":"journey_task_target:17437601581499648","en":"The next Kibo to Starlink with is... a Ceresha.","ru":"Следующий кибо для звёздной связи... Цереша."}
+{"id":"journey_task_target:17437601581499136","en":"Starlink: Krisha","ru":"Звёздная связь: Криша"}
+{"id":"journey_task_target:17437601581499392","en":"Starlink with 1 Krisha","ru":"Создайте звёздную связь с Кришей: 1"}
+{"id":"journey_task_target:17437601581499648","en":"The next Kibo to Starlink with is... a Krisha.","ru":"Следующий кибо для звёздной связи... Криша."}
 {"id":"journey_task_target:17437605876466432","en":"Kibo Companion I","ru":"Напарник-кибо I"}
 {"id":"journey_task_target:17437605876466688","en":"Starlink with 20 Kibo","ru":"Создайте звёздную связь с кибо: 20"}
 {"id":"journey_task_target:17437605876466944","en":"You can never have too many Kibo Companions!","ru":"Напарников-кибо много не бывает!"}
@@ -481,8 +481,8 @@
 {"id":"journey_task_target:21647103323276032","en":"Shining Silver","ru":"Серебряное сияние"}
 {"id":"journey_task_target:21647103323276288","en":"Complete the daily commission Basic Materials: Shining Silver 1 time","ru":"Завершить ежедневное поручение «Основные материалы: Серебряное сияние» 1 раз"}
 {"id":"journey_task_target:21647103323276544","en":"On the road to strength, every small step counts.","ru":"На пути к силе важен каждый маленький шаг."}
-{"id":"journey_task_target:21647107618243328","en":"Tempered a Thousand Times","ru":"Закалка тысячей ударов"}
-{"id":"journey_task_target:21647107618243584","en":"Complete the daily commission Basic Materials: Tempered a Thousand Times 1 times","ru":"Завершить ежедневное поручение «Основные материалы: Закалка тысячей ударов» 1 раз"}
+{"id":"journey_task_target:21647107618243328","en":"Thousand-Fold Refinement","ru":"Тысячекратная ковка"}
+{"id":"journey_task_target:21647107618243584","en":"Complete the daily commission Basic Materials: Thousand-Fold Refinement once","ru":"Пройдите ежедневное поручение «Основные материалы: Тысячекратная ковка» один раз"}
 {"id":"journey_task_target:21647107618243840","en":"On the road to strength, every small step counts.","ru":"На пути к силе важен каждый маленький шаг."}
 {"id":"journey_task_target:21647111913210624","en":"Crystal Extraction","ru":"Извлечение кристаллов"}
 {"id":"journey_task_target:21647111913210880","en":"Complete the daily commission Basic Materials: Crystal Extraction 1 times","ru":"Завершить ежедневное поручение «Основные материалы: Извлечение кристаллов» 1 раз"}
@@ -587,7 +587,7 @@
 {"id":"journey_task_target:21648396108432384","en":"Participate in the Kibo Fight Star Crown Cup 1 times.","ru":"Принять участие в «Кубке Звёздной короны» «Боя кибо» 1 раз."}
 {"id":"journey_task_target:21648396108432640","en":"Reach the pinnacle of the fight, and crown yourself with the Star Crown!","ru":"Достигните вершины боя и увенчайте себя Звёздной короной!"}
 {"id":"journey_task_target:4337921263928064","en":"Craft a Stella Card","ru":"Создать Карту звёзд"}
-{"id":"journey_task_target:4337921263928320","en":"Craft 5 normal Stella Cards with Quick Craft","ru":"Создайте 5 обычных Карт звёзд с помощью быстрого ремесла"}
+{"id":"journey_task_target:4337921263928320","en":"Craft 5 Ordinary Stella Cards with Quick Craft","ru":"Создайте 5 обычных карт звёзд с помощью быстрого ремесла"}
 {"id":"journey_task_target:4337921263928576","en":"Stella Cards are a vital resource for forming a Starlink with a Kibo. Low-level Stella Cards can be crafted directly with Quick Craft.","ru":"Карты звёзд — важнейший ресурс для создания Звёздной связи с кибо. Карты звёзд низкого уровня можно создать напрямую с помощью быстрого ремесла."}
 {"id":"journey_task_target:4337925558895360","en":"The Starlink Journey: Prologue","ru":"Путь Звёздной связи: Пролог"}
 {"id":"journey_task_target:4337925558895616","en":"Raise 1 character's Level to 20","ru":"Поднимите Уровень 1 персонажа до 20"}
@@ -619,9 +619,9 @@
 {"id":"journey_task_target:4810380551389952","en":"Raising Kibo: One","ru":"Выращивание кибо: Один"}
 {"id":"journey_task_target:4810380551390208","en":"Own 1 Kibo at Level 20 or higher","ru":"Имейте 1 кибо Уровня 20 или выше"}
 {"id":"journey_task_target:4810380551390464","en":"Every Kibo has its own personality and talents. Raise them patiently and get to know them better.","ru":"У каждого кибо свой характер и свои таланты. Растите их терпеливо и узнавайте их лучше."}
-{"id":"journey_task_target:4810384846357248","en":"Build a Windbrass Mine","ru":"Построить шахту ветряной меди"}
-{"id":"journey_task_target:4810384846357504","en":"Build and place a Windbrass Mine on the Farm","ru":"Постройте и разместите шахту ветряной меди на ферме"}
-{"id":"journey_task_target:4810384846357760","en":"Once your Star Knowledge Level reaches 10, you can build a Windbrass Mine. With one, you'll no longer have to swing a pickaxe out in the sun and wind.","ru":"Когда Уровень звёздных знаний достигнет 10, вы сможете построить шахту ветряной меди. С ней вам больше не придётся махать киркой под солнцем и ветром."}
+{"id":"journey_task_target:4810384846357248","en":"Build a Wind Copper Mine","ru":"Построить рудник ветряной меди"}
+{"id":"journey_task_target:4810384846357504","en":"Build and place a Wind Copper Mine on the Farm","ru":"Постройте и разместите рудник ветряной меди на ферме"}
+{"id":"journey_task_target:4810384846357760","en":"Once your Star Knowledge Level reaches 10, you can build a Wind Copper Mine. With one, you'll no longer have to swing a pickaxe out in the sun and wind.","ru":"Когда Уровень звёздных знаний достигнет 10, вы сможете построить рудник ветряной меди. С ним вам больше не придётся махать киркой под солнцем и ветром."}
 {"id":"journey_task_target:4810384846359296","en":"There is no Workbench on the Farm","ru":"На ферме нет Верстака"}
 {"id":"journey_task_target:4810389141324544","en":"Build an Elemental Altar","ru":"Построить Элементальный алтарь"}
 {"id":"journey_task_target:4810389141324800","en":"Build and place an Elemental Altar on the Farm","ru":"Постройте и разместите Элементальный алтарь на ферме"}
@@ -717,68 +717,68 @@
 {"id":"journey_task_target:6530098341610496","en":"Win 2 Kibo Fights against fighters in any area","ru":"Победите в 2 Боях кибо против бойцов в любом регионе"}
 {"id":"journey_task_target:6530098341610752","en":"Aim for the top of Kibo Fight together with fighters from all across Promilia!","ru":"Вместе с бойцами со всей Промилии стремитесь к вершине Боя кибо!"}
 {"id":"journey_task_target:8718787905848064","en":"Mining Efficiency Boost I","ru":"Повышение эффективности добычи I"}
-{"id":"journey_task_target:8718787905848320","en":"Build and place a Flash Tin Mine on the Farm","ru":"Постройте и разместите шахту блестящего олова на ферме"}
-{"id":"journey_task_target:8718787905848576","en":"To craft a Rare Stella Card, you need Starlight Ore, plus Moonlight Hemp Cloth and Bronze Ingots. Give it a try.","ru":"Чтобы создать редкую Карту звёзд, помимо Звёздной руды нужны ткань из лунной конопли и бронзовые слитки. Попробуйте сделать."}
+{"id":"journey_task_target:8718787905848320","en":"Build and place a Flash Tin Mine on the Farm","ru":"Постройте и разместите рудник мерцающего олова на ферме"}
+{"id":"journey_task_target:8718787905848576","en":"Try crafting a Rare Stella Card with Starlight Ore Shards, Moonlight Hemp Cloth, and Bronze Ingots.","ru":"Попробуйте создать редкую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из лунной конопли и бронзовые слитки."}
 {"id":"journey_task_target:8718787905850112","en":"There is no Workbench on the Farm","ru":"На ферме нет Верстака"}
 {"id":"journey_task_target:8718792200815360","en":"Farm Construction: Smelter","ru":"Строительство на ферме: плавильня"}
 {"id":"journey_task_target:8718792200815616","en":"Build and place a Smelter on the Farm","ru":"Постройте и разместите плавильню на ферме"}
-{"id":"journey_task_target:8718792200815872","en":"To craft a Rare Stella Card, you need Starlight Ore, plus Moonlight Hemp Cloth and Bronze Ingots. Give it a try.","ru":"Чтобы создать редкую Карту звёзд, помимо Звёздной руды нужны ткань из лунной конопли и бронзовые слитки. Попробуйте сделать."}
+{"id":"journey_task_target:8718792200815872","en":"Try crafting a Rare Stella Card with Starlight Ore Shards, Moonlight Hemp Cloth, and Bronze Ingots.","ru":"Попробуйте создать редкую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из лунной конопли и бронзовые слитки."}
 {"id":"journey_task_target:8718792200817408","en":"There is no Workbench on the Farm","ru":"На ферме нет Верстака"}
 {"id":"journey_task_target:8718796495782656","en":"Smelt Bronze Ingots","ru":"Выплавьте Бронзовые слитки"}
 {"id":"journey_task_target:8718796495782912","en":"Smelt Bronze Ingots in the Smelter","ru":"Выплавьте Бронзовые слитки в плавильне"}
-{"id":"journey_task_target:8718796495783168","en":"To craft a Rare Stella Card, you need Starlight Ore, plus Moonlight Hemp Cloth and Bronze Ingots. Give it a try.","ru":"Чтобы создать редкую Карту звёзд, помимо Звёздной руды нужны ткань из лунной конопли и бронзовые слитки. Попробуйте сделать."}
+{"id":"journey_task_target:8718796495783168","en":"Try crafting a Rare Stella Card with Starlight Ore Shards, Moonlight Hemp Cloth, and Bronze Ingots.","ru":"Попробуйте создать редкую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из лунной конопли и бронзовые слитки."}
 {"id":"journey_task_target:8718796495784704","en":"The Farm has no Smelter","ru":"На ферме нет плавильни"}
 {"id":"journey_task_target:8718800790749952","en":"Cultivate and Harvest: Moonlight Hemp","ru":"Выращивание и сбор урожая: Лунная конопля"}
-{"id":"journey_task_target:8718800790750208","en":"Cultivate and harvest Moonlight Hemp on the Farm","ru":"Вырастите и соберите Лунную коноплю на ферме"}
-{"id":"journey_task_target:8718800790750464","en":"To craft a Rare Stella Card, you need Starlight Ore, plus Moonlight Hemp Cloth and Bronze Ingots. Give it a try.","ru":"Чтобы создать редкую Карту звёзд, помимо Звёздной руды нужны ткань из лунной конопли и бронзовые слитки. Попробуйте сделать."}
+{"id":"journey_task_target:8718800790750208","en":"Grow and harvest Moonlight Hemp on the farm","ru":"Вырастите и соберите лунную коноплю на ферме"}
+{"id":"journey_task_target:8718800790750464","en":"Try crafting a Rare Stella Card with Starlight Ore Shards, Moonlight Hemp Cloth, and Bronze Ingots.","ru":"Попробуйте создать редкую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из лунной конопли и бронзовые слитки."}
 {"id":"journey_task_target:8718800790752000","en":"The Farm has no fields","ru":"На ферме нет полей"}
 {"id":"journey_task_target:8718805085717248","en":"Farm Construction: Spinning Wheel","ru":"Строительство на ферме: прялка"}
 {"id":"journey_task_target:8718805085717504","en":"Build and place a Spinning Wheel on the Farm","ru":"Постройте и разместите прялку на ферме"}
-{"id":"journey_task_target:8718805085717760","en":"To craft a Rare Stella Card, you need Starlight Ore, plus Moonlight Hemp Cloth and Bronze Ingots. Give it a try.","ru":"Чтобы создать редкую Карту звёзд, помимо Звёздной руды нужны ткань из лунной конопли и бронзовые слитки. Попробуйте сделать."}
+{"id":"journey_task_target:8718805085717760","en":"Try crafting a Rare Stella Card with Starlight Ore Shards, Moonlight Hemp Cloth, and Bronze Ingots.","ru":"Попробуйте создать редкую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из лунной конопли и бронзовые слитки."}
 {"id":"journey_task_target:8718805085719296","en":"There is no Workbench on the Farm","ru":"На ферме нет Верстака"}
 {"id":"journey_task_target:8718809380684544","en":"Craft Moonlight Hemp Cloth","ru":"Создайте ткань из Лунной конопли"}
 {"id":"journey_task_target:8718809380684800","en":"Weave Moonlight Hemp Cloth at the Spinning Wheel","ru":"Соткайте ткань из Лунной конопли на прялке"}
-{"id":"journey_task_target:8718809380685056","en":"To craft a Rare Stella Card, you need Starlight Ore, plus Moonlight Hemp Cloth and Bronze Ingots. Give it a try.","ru":"Чтобы создать редкую Карту звёзд, помимо Звёздной руды нужны ткань из лунной конопли и бронзовые слитки. Попробуйте сделать."}
+{"id":"journey_task_target:8718809380685056","en":"Try crafting a Rare Stella Card with Starlight Ore Shards, Moonlight Hemp Cloth, and Bronze Ingots.","ru":"Попробуйте создать редкую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из лунной конопли и бронзовые слитки."}
 {"id":"journey_task_target:8718809380686592","en":"The Farm has no Spinning Wheel","ru":"На ферме нет прялки"}
-{"id":"journey_task_target:8718813675651840","en":"Craft a Rare Stella Card","ru":"Создайте редкую Карту звёзд"}
-{"id":"journey_task_target:8718813675652096","en":"Craft a Rare Stella Card at the Resonance Stone Platform","ru":"Создайте редкую Карту звёзд на Резонансной каменной платформе"}
-{"id":"journey_task_target:8718813675652352","en":"To craft a Rare Stella Card, you need Starlight Ore, plus Moonlight Hemp Cloth and Bronze Ingots. Give it a try.","ru":"Чтобы создать редкую Карту звёзд, помимо Звёздной руды нужны ткань из лунной конопли и бронзовые слитки. Попробуйте сделать."}
+{"id":"journey_task_target:8718813675651840","en":"Craft a Rare Stella Card","ru":"Создайте редкую карту звёзд"}
+{"id":"journey_task_target:8718813675652096","en":"Craft a Rare Stella Card at the Resonance Stone Platform","ru":"Создайте редкую карту звёзд на резонансной каменной платформе"}
+{"id":"journey_task_target:8718813675652352","en":"Try crafting a Rare Stella Card with Starlight Ore Shards, Moonlight Hemp Cloth, and Bronze Ingots.","ru":"Попробуйте создать редкую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из лунной конопли и бронзовые слитки."}
 {"id":"journey_task_target:8718813675653888","en":"The Farm has no Resonance Stone Platform","ru":"На ферме нет Резонансной каменной платформы"}
 {"id":"journey_task_target:8718822265586432","en":"Farm Construction: Workshop","ru":"Строительство на ферме: мастерская"}
 {"id":"journey_task_target:8718822265586688","en":"Build and place a Crafting Workshop on the Farm","ru":"Постройте и разместите ремесленную мастерскую на ферме"}
-{"id":"journey_task_target:8718822265586944","en":"To craft a Radiant Stella Card, you need Starlight Ore, plus Spiderfluff cloth and Mirror Iron Ingots. Give it a try.","ru":"Чтобы создать сияющую Карту звёзд, помимо Звёздной руды нужны ткань из Паутинного пуха и слитки Зеркального железа. Попробуйте сделать."}
+{"id":"journey_task_target:8718822265586944","en":"Try crafting a Gleaming Stella Card. You'll need Starlight Ore Shards, Cloudfluff Cloth, and Mirror Iron Ingots.","ru":"Попробуйте создать сверкающую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из облачного пуха и слитки зеркального железа."}
 {"id":"journey_task_target:8718822265588480","en":"There is no Workbench on the Farm","ru":"На ферме нет Верстака"}
 {"id":"journey_task_target:8718826560553728","en":"Mining Efficiency Boost II","ru":"Повышение эффективности добычи II"}
 {"id":"journey_task_target:8718826560553984","en":"Build and place a Mirror Iron Mine on the Farm","ru":"Постройте и разместите шахту Зеркального железа на ферме"}
-{"id":"journey_task_target:8718826560554240","en":"To craft a Radiant Stella Card, you need Starlight Ore, plus Spiderfluff cloth and Mirror Iron Ingots. Give it a try.","ru":"Чтобы создать сияющую Карту звёзд, помимо Звёздной руды нужны ткань из Паутинного пуха и слитки Зеркального железа. Попробуйте сделать."}
+{"id":"journey_task_target:8718826560554240","en":"Try crafting a Gleaming Stella Card. You'll need Starlight Ore Shards, Cloudfluff Cloth, and Mirror Iron Ingots.","ru":"Попробуйте создать сверкающую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из облачного пуха и слитки зеркального железа."}
 {"id":"journey_task_target:8718826560555776","en":"The Farm has no Workshop","ru":"На ферме нет мастерской"}
-{"id":"journey_task_target:8718830855521024","en":"Farm Construction: Refinery","ru":"Строительство на ферме: рафинировня"}
-{"id":"journey_task_target:8718830855521280","en":"Build and place a Refinery on the Farm","ru":"Постройте и разместите рафинировню на ферме"}
-{"id":"journey_task_target:8718830855521536","en":"To craft a Radiant Stella Card, you need Starlight Ore, plus Spiderfluff cloth and Mirror Iron Ingots. Give it a try.","ru":"Чтобы создать сияющую Карту звёзд, помимо Звёздной руды нужны ткань из Паутинного пуха и слитки Зеркального железа. Попробуйте сделать."}
+{"id":"journey_task_target:8718830855521024","en":"Farm Construction: Refinery","ru":"Строительство на ферме: плавильня"}
+{"id":"journey_task_target:8718830855521280","en":"Build and place a Refinery on the Farm","ru":"Постройте и разместите плавильню на ферме"}
+{"id":"journey_task_target:8718830855521536","en":"Try crafting a Gleaming Stella Card. You'll need Starlight Ore Shards, Cloudfluff Cloth, and Mirror Iron Ingots.","ru":"Попробуйте создать сверкающую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из облачного пуха и слитки зеркального железа."}
 {"id":"journey_task_target:8718830855523072","en":"The Farm has no Workshop","ru":"На ферме нет мастерской"}
-{"id":"journey_task_target:8718835150488320","en":"Smelt Mirror Iron Ingots","ru":"Выплавьте слитки Зеркального железа"}
-{"id":"journey_task_target:8718835150488576","en":"Smelt Mirror Iron Ingots at the Refinery","ru":"Выплавьте слитки Зеркального железа в рафинировне"}
-{"id":"journey_task_target:8718835150488832","en":"To craft a Radiant Stella Card, you need Starlight Ore, plus Spiderfluff cloth and Mirror Iron Ingots. Give it a try.","ru":"Чтобы создать сияющую Карту звёзд, помимо Звёздной руды нужны ткань из Паутинного пуха и слитки Зеркального железа. Попробуйте сделать."}
-{"id":"journey_task_target:8718835150490368","en":"The Farm has no Refinery","ru":"На ферме нет рафинировни"}
-{"id":"journey_task_target:8718839445455616","en":"Craft a Fine Stella Card","ru":"Создайте качественную Карту звёзд"}
-{"id":"journey_task_target:8718839445455872","en":"Craft a Fine Stella Card at the Resonance Stone Platform","ru":"Создайте качественную Карту звёзд на Резонансной каменной платформе"}
-{"id":"journey_task_target:8718839445456128","en":"To craft a Fine Stella Card, you need Starlight Ore, plus Moonlight Hemp cloth and Bronze Ingots. Give it a try.","ru":"Чтобы создать качественную Карту звёзд, помимо Звёздной руды нужны ткань из Лунной конопли и Бронзовые слитки. Попробуйте сделать."}
+{"id":"journey_task_target:8718835150488320","en":"Smelt Mirror Iron Ingots","ru":"Выплавьте слитки зеркального железа"}
+{"id":"journey_task_target:8718835150488576","en":"Smelt Mirror Iron Ingots at the Refinery","ru":"Выплавьте слитки зеркального железа в плавильне"}
+{"id":"journey_task_target:8718835150488832","en":"Try crafting a Gleaming Stella Card. You'll need Starlight Ore Shards, Cloudfluff Cloth, and Mirror Iron Ingots.","ru":"Попробуйте создать сверкающую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из облачного пуха и слитки зеркального железа."}
+{"id":"journey_task_target:8718835150490368","en":"There is no Refinery on the farm.","ru":"На ферме нет плавильни."}
+{"id":"journey_task_target:8718839445455616","en":"Craft a Fine Stella Card","ru":"Создайте качественную карту звёзд"}
+{"id":"journey_task_target:8718839445455872","en":"Craft a Fine Stella Card at the Resonance Stone Platform","ru":"Создайте качественную карту звёзд на резонансной каменной платформе"}
+{"id":"journey_task_target:8718839445456128","en":"Try crafting a Fine Stella Card with Starlight Ore Shards, Moonlight Hemp Cloth, and Bronze Ingots.","ru":"Попробуйте создать качественную карту звёзд. Вам понадобятся осколки звёздной руды, ткань из лунной конопли и бронзовые слитки."}
 {"id":"journey_task_target:8718839445457664","en":"The Farm has no Resonance Stone Platform","ru":"На ферме нет Резонансной каменной платформы"}
-{"id":"journey_task_target:8718856625324800","en":"Cultivate and Harvest: Spiderfluff","ru":"Выращивание и сбор урожая: Паутинный пух"}
-{"id":"journey_task_target:8718856625325056","en":"Cultivate and harvest Spiderfluff on the Farm","ru":"Вырастите и соберите Паутинный пух на ферме"}
-{"id":"journey_task_target:8718856625325312","en":"To craft a Radiant Stella Card, you need Starlight Ore, plus Spiderfluff cloth and Mirror Iron Ingots. Give it a try.","ru":"Чтобы создать сияющую Карту звёзд, помимо Звёздной руды нужны ткань из Паутинного пуха и слитки Зеркального железа. Попробуйте сделать."}
+{"id":"journey_task_target:8718856625324800","en":"Cultivate and Harvest: Cloudfluff","ru":"Выращивание и сбор урожая: Облачный пух"}
+{"id":"journey_task_target:8718856625325056","en":"Cultivate and harvest Cloudfluff on the Farm","ru":"Вырастите и соберите Облачный пух на ферме"}
+{"id":"journey_task_target:8718856625325312","en":"Try crafting a Gleaming Stella Card. You'll need Starlight Ore Shards, Cloudfluff Cloth, and Mirror Iron Ingots.","ru":"Попробуйте создать сверкающую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из облачного пуха и слитки зеркального железа."}
 {"id":"journey_task_target:8718856625326848","en":"The Farm has no fields","ru":"На ферме нет полей"}
 {"id":"journey_task_target:8718860920292096","en":"Farm Construction: Weaving Workshop","ru":"Строительство на ферме: ткацкая мастерская"}
 {"id":"journey_task_target:8718860920292352","en":"Build and place a Weaving Workshop on the Farm","ru":"Постройте и разместите ткацкую мастерскую на ферме"}
-{"id":"journey_task_target:8718860920292608","en":"To craft a Radiant Stella Card, you need Starlight Ore, plus Spiderfluff cloth and Mirror Iron Ingots. Give it a try.","ru":"Чтобы создать сияющую Карту звёзд, помимо Звёздной руды нужны ткань из Паутинного пуха и слитки Зеркального железа. Попробуйте сделать."}
+{"id":"journey_task_target:8718860920292608","en":"Try crafting a Gleaming Stella Card. You'll need Starlight Ore Shards, Cloudfluff Cloth, and Mirror Iron Ingots.","ru":"Попробуйте создать сверкающую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из облачного пуха и слитки зеркального железа."}
 {"id":"journey_task_target:8718860920294144","en":"The Farm has no Workshop","ru":"На ферме нет мастерской"}
-{"id":"journey_task_target:8718865215259392","en":"Craft Spiderfluff Cloth","ru":"Создайте ткань из Паутинного пуха"}
-{"id":"journey_task_target:8718865215259648","en":"Weave Spiderfluff Cloth at the Weaving Workshop","ru":"Соткайте ткань из Паутинного пуха в ткацкой мастерской"}
-{"id":"journey_task_target:8718865215259904","en":"To craft a Radiant Stella Card, you need Starlight Ore, plus Spiderfluff cloth and Mirror Iron Ingots. Give it a try.","ru":"Чтобы создать сияющую Карту звёзд, помимо Звёздной руды нужны ткань из Паутинного пуха и слитки Зеркального железа. Попробуйте сделать."}
+{"id":"journey_task_target:8718865215259392","en":"Craft Cloudfluff Cloth","ru":"Создайте ткань из Облачного пуха"}
+{"id":"journey_task_target:8718865215259648","en":"Weave Cloudfluff Cloth at the Weaving Workshop","ru":"Соткайте ткань из Облачного пуха в ткацкой мастерской"}
+{"id":"journey_task_target:8718865215259904","en":"Try crafting a Gleaming Stella Card. You'll need Starlight Ore Shards, Cloudfluff Cloth, and Mirror Iron Ingots.","ru":"Попробуйте создать сверкающую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из облачного пуха и слитки зеркального железа."}
 {"id":"journey_task_target:8718865215261440","en":"The Farm has no Weaving Workshop","ru":"На ферме нет ткацкой мастерской"}
-{"id":"journey_task_target:8718869510226688","en":"Craft a Radiant Stella Card","ru":"Создайте сияющую Карту звёзд"}
-{"id":"journey_task_target:8718869510226944","en":"Craft a Radiant Stella Card at the Resonance Stone Platform","ru":"Создайте сияющую Карту звёзд на Резонансной каменной платформе"}
-{"id":"journey_task_target:8718869510227200","en":"To craft a Radiant Stella Card, you need Starlight Ore, plus Spiderfluff cloth and Mirror Iron Ingots. Give it a try.","ru":"Чтобы создать сияющую Карту звёзд, помимо Звёздной руды нужны ткань из Паутинного пуха и слитки Зеркального железа. Попробуйте сделать."}
+{"id":"journey_task_target:8718869510226688","en":"Craft a Gleaming Stella Card","ru":"Создайте сверкающую карту звёзд"}
+{"id":"journey_task_target:8718869510226944","en":"Craft a Gleaming Stella Card at the Resonance Stone Platform","ru":"Создайте сверкающую карту звёзд на резонансной каменной платформе"}
+{"id":"journey_task_target:8718869510227200","en":"Try crafting a Gleaming Stella Card. You'll need Starlight Ore Shards, Cloudfluff Cloth, and Mirror Iron Ingots.","ru":"Попробуйте создать сверкающую карту звёзд. Вам понадобятся осколки звёздной руды, ткань из облачного пуха и слитки зеркального железа."}
 {"id":"journey_task_target:8718869510228736","en":"The Farm has no Resonance Stone Platform","ru":"На ферме нет Резонансной каменной платформы"}
 {"id":"journey_task_target:8718873805193984","en":"Farm Construction: Dormitory","ru":"Строительство на ферме: общежитие"}
 {"id": "journey_task_target:8718873805194240", "en": "Build 1 rooms of the Charlulu-style Dormitory on the Farm", "ru": "Постройте 1 комнат общежития в стиле Шарлулу на ферме"}
@@ -788,14 +788,14 @@
 {"id": "journey_task_target:8718878100161536", "en": "Move any character into the Charlulu-style Dormitory", "ru": "Поселите любого персонажа в общежитие в стиле Шарлулу"}
 {"id":"journey_task_target:8718878100161792","en":"Guests occasionally visit the Farm. Prepare a comfortable place for them to rest.","ru":"На ферму время от времени наведываются гости. Подготовьте для них уютное место для отдыха."}
 {"id": "journey_task_target:8718878100163328", "en": "The farm has no Charlulu-style dormitory.", "ru": "На ферме нет общежития в стиле Шарлулу."}
-{"id":"journey_task_target:8718882395128576","en":"Farm Construction: Elemental Stone Furnace","ru":"Строительство на ферме: элементальная каменная печь"}
-{"id":"journey_task_target:8718882395128832","en":"Build and place an Elemental Stone Furnace on the farm.","ru":"Постройте и разместите элементальную каменную печь на ферме."}
-{"id":"journey_task_target:8718882395129088","en":"Put the Elemental Stone Furnace to good use. It should be a big help in getting stronger!","ru":"Хорошенько используйте элементальную каменную печь. Она здорово поможет вам стать сильнее!"}
+{"id":"journey_task_target:8718882395128576","en":"Farm Construction: Elemental Stone Furnace","ru":"Строительство на ферме: печь элементальных камней"}
+{"id":"journey_task_target:8718882395128832","en":"Build and place an Elemental Stone Furnace on the farm.","ru":"Постройте и разместите печь элементальных камней на ферме."}
+{"id":"journey_task_target:8718882395129088","en":"Put the Elemental Stone Furnace to good use. It should be a big help in getting stronger!","ru":"Хорошенько используйте печь элементальных камней. Она здорово поможет вам стать сильнее!"}
 {"id":"journey_task_target:8718882395130624","en":"There is no Workbench on the Farm","ru":"На ферме нет Верстака"}
-{"id":"journey_task_target:8718886690095872","en":"Elemental Particle Conversion","ru":"Преобразование элементарных частиц"}
-{"id":"journey_task_target:8718886690096128","en":"Perform Elemental Particle Conversion at the Elemental Stone Furnace 1 time(s).","ru":"Выполните преобразование элементарных частиц у элементальной каменной печи 1 раз(а)."}
-{"id":"journey_task_target:8718886690096384","en":"Put the Elemental Stone Furnace to good use. It should be a big help in getting stronger!","ru":"Хорошенько используйте элементальную каменную печь. Она здорово поможет вам стать сильнее!"}
-{"id":"journey_task_target:8718886690097920","en":"The farm has no Elemental Stone Furnace.","ru":"На ферме нет элементальной каменной печи."}
+{"id":"journey_task_target:8718886690095872","en":"Elemental Particle Conversion","ru":"Преобразование частиц стихий"}
+{"id":"journey_task_target:8718886690096128","en":"Convert Elemental Particles once at the Elemental Stone Furnace.","ru":"Преобразуйте частицы стихий в печи элементальных камней один раз."}
+{"id":"journey_task_target:8718886690096384","en":"Put the Elemental Stone Furnace to good use. It should be a big help in getting stronger!","ru":"Хорошенько используйте печь элементальных камней. Она здорово поможет вам стать сильнее!"}
+{"id":"journey_task_target:8718886690097920","en":"There is no Elemental Stone Furnace on the farm.","ru":"На ферме нет печи элементальных камней."}
 {"id":"journey_task_target:8718895280030464","en":"Land Reclamation: Fields I","ru":"Освоение земли: поля I"}
 {"id":"journey_task_target:8718895280030720","en":"Reclaim 20 field plot(s) on the farm.","ru":"Освойте 20 участок(ов) поля на ферме."}
 {"id":"journey_task_target:8718895280030976","en":"Till the fields and grow crops. Work hard, or you'll have nothing to eat! As your farm level rises, you can reclaim more land and harvest plenty of ingredients.","ru":"Возделывайте поля и выращивайте урожай. Хорошо потрудитесь, иначе останетесь без еды! С повышением уровня фермы вы сможете осваивать больше земли и собирать много ингредиентов."}
@@ -884,29 +884,29 @@
 {"id":"journey_task_target:8719251762316288","en":"Plant 2 Source Vein Fruit Tree(s) on the farm.","ru":"Посадите 2 фруктовое дерево(деревьев) исходной жилы на ферме."}
 {"id":"journey_task_target:8719251762316544","en":"Sourcefruit harvested from Source Vein Fruit Trees lets you raise a Kibo's Source Vein level. Now, let's cultivate them in Fertile Soil.","ru":"Собранные с фруктовых деревьев исходной жилы плоды истока позволяют повысить уровень исходной жилы кибо. Что ж, давайте вырастим их на плодородной почве."}
 {"id":"journey_task_target:8719251762318080","en":"The farm has no Fertile Soil.","ru":"На ферме нет плодородной почвы."}
-{"id":"journey_task_target:8719256057283328","en":"Cultivate Starful Fruit Trees I","ru":"Выращивание звёздных фруктовых деревьев I"}
-{"id":"journey_task_target:8719256057283584","en":"Plant 1 Starful Fruit Tree(s) on the farm.","ru":"Посадите 1 звёздное фруктовое дерево(деревьев) на ферме."}
-{"id":"journey_task_target:8719256057283840","en":"Starful Fruit from Starful Fruit Trees can level up a Kibo. Now, let's cultivate them in Fertile Soil.","ru":"Собранные со звёздных фруктовых деревьев звёздные плоды позволяют повысить уровень кибо. Что ж, давайте вырастим их на плодородной почве."}
+{"id":"journey_task_target:8719256057283328","en":"Grow Starful Fruit Trees I","ru":"Выращивание звёздных плодовых деревьев I"}
+{"id":"journey_task_target:8719256057283584","en":"Plant 1 Starful Fruit Tree on the farm.","ru":"Посадите на ферме 1 звёздное плодовое дерево."}
+{"id":"journey_task_target:8719256057283840","en":"Starful Fruit helps Kibo level up. Grow a Starful Fruit Tree in Fertile Soil to harvest it.","ru":"Звёздные плоды помогают повышать уровень кибо. Чтобы собрать их, посадите звёздное плодовое дерево на плодородной почве."}
 {"id":"journey_task_target:8719256057285376","en":"The farm has no Fertile Soil.","ru":"На ферме нет плодородной почвы."}
-{"id":"journey_task_target:8719260352250624","en":"Cultivate Starful Fruit Trees II","ru":"Выращивание звёздных фруктовых деревьев II"}
-{"id":"journey_task_target:8719260352250880","en":"Plant 2 Starful Fruit Tree(s) on the farm.","ru":"Посадите 2 звёздное фруктовое дерево(деревьев) на ферме."}
-{"id":"journey_task_target:8719260352251136","en":"Starful Fruit from Starful Fruit Trees can level up a Kibo. Now, let's cultivate them in Fertile Soil.","ru":"Собранные со звёздных фруктовых деревьев звёздные плоды позволяют повысить уровень кибо. Что ж, давайте вырастим их на плодородной почве."}
+{"id":"journey_task_target:8719260352250624","en":"Grow Starful Fruit Trees II","ru":"Выращивание звёздных плодовых деревьев II"}
+{"id":"journey_task_target:8719260352250880","en":"Plant 2 Starful Fruit Trees on the farm.","ru":"Посадите на ферме 2 звёздных плодовых дерева."}
+{"id":"journey_task_target:8719260352251136","en":"Starful Fruit helps Kibo level up. Grow a Starful Fruit Tree in Fertile Soil to harvest it.","ru":"Звёздные плоды помогают повышать уровень кибо. Чтобы собрать их, посадите звёздное плодовое дерево на плодородной почве."}
 {"id":"journey_task_target:8719260352252672","en":"The farm has no Fertile Soil.","ru":"На ферме нет плодородной почвы."}
-{"id":"journey_task_target:8719659784209152","en":"Craft Friendship Dumplings","ru":"Создайте дружелюбные клёцки"}
-{"id":"journey_task_target:8719659784209408","en":"Craft ordinary Friendship Dumplings on the farm 1 time(s).","ru":"Создайте обычные дружелюбные клёцки на ферме 1 раз(а)."}
-{"id":"journey_task_target:8719659784209664","en":"Mastery comes from trial and error, repeated over and over. Try your hand at making Friendship Dumplings.","ru":"Мастерство приходит через повторяющиеся пробы и ошибки. Попробуйте создать дружелюбные клёцки."}
+{"id":"journey_task_target:8719659784209152","en":"Make Friendship Dumplings","ru":"Приготовьте клёцки дружбы"}
+{"id":"journey_task_target:8719659784209408","en":"Make Plain Friendship Dumplings once on the farm.","ru":"Приготовьте обычные клёцки дружбы на ферме один раз."}
+{"id":"journey_task_target:8719659784209664","en":"You learn to cook through trial and error. Try making Friendship Dumplings.","ru":"Кулинарное мастерство приходит с опытом, через пробы и ошибки. Попробуйте приготовить клёцки дружбы."}
 {"id":"journey_task_target:8719659784211200","en":"The farm has no Cooking Pot.","ru":"На ферме нет котелка."}
-{"id":"journey_task_target:8719664079176448","en":"Craft Lucky Steamed Buns","ru":"Создайте счастливые паровые пирожки"}
-{"id":"journey_task_target:8719664079176704","en":"Craft ordinary Lucky Steamed Buns on the farm 1 time(s).","ru":"Создайте обычные счастливые паровые пирожки на ферме 1 раз(а)."}
-{"id":"journey_task_target:8719664079176960","en":"Mastery comes from trial and error, repeated over and over. Try your hand at making Lucky Steamed Buns.","ru":"Мастерство приходит через повторяющиеся пробы и ошибки. Попробуйте создать счастливые паровые пирожки."}
+{"id":"journey_task_target:8719664079176448","en":"Make Lucky Steamed Buns","ru":"Приготовьте паровые булочки удачи"}
+{"id":"journey_task_target:8719664079176704","en":"Make Plain Lucky Steamed Buns once on the farm.","ru":"Приготовьте обычные паровые булочки удачи на ферме один раз."}
+{"id":"journey_task_target:8719664079176960","en":"You learn to cook through trial and error. Try making Lucky Steamed Buns.","ru":"Кулинарное мастерство приходит с опытом, через пробы и ошибки. Попробуйте приготовить паровые булочки удачи."}
 {"id":"journey_task_target:8719664079178496","en":"The farm has no Cooking Pot.","ru":"На ферме нет котелка."}
-{"id":"journey_task_target:8719668374143744","en":"Craft Elder Spirit Dew","ru":"Создайте росу древних духов"}
-{"id":"journey_task_target:8719668374144000","en":"Craft Elder Spirit Dew on the farm 1 time(s).","ru":"Создайте росу древних духов на ферме 1 раз(а)."}
-{"id":"journey_task_target:8719668374144256","en":"Mastery comes from trial and error, repeated over and over. Try your hand at making Elder Spirit Dew.","ru":"Мастерство приходит через повторяющиеся пробы и ошибки. Попробуйте создать росу древних духов."}
+{"id":"journey_task_target:8719668374143744","en":"Craft Elder Spirits' Dew","ru":"Изготовить Росу Древних духов"}
+{"id":"journey_task_target:8719668374144000","en":"Craft Elder Spirits' Dew once on the farm","ru":"Изготовить Росу Древних духов один раз на ферме"}
+{"id":"journey_task_target:8719668374144256","en":"Mastery comes from practice and trial and error. Try crafting Elder Spirits' Dew.","ru":"Мастерство приходит с опытом, методом проб и ошибок. Попробуйте изготовить Росу Древних духов."}
 {"id":"journey_task_target:8719668374145792","en":"The farm has no Alchemy Stand.","ru":"На ферме нет алхимического стола."}
-{"id":"journey_task_target:8719672669111040","en":"Craft Elder Spirit Rain","ru":"Создайте дождь древних духов"}
-{"id":"journey_task_target:8719672669111296","en":"Craft Elder Spirit Rain on the farm 1 time(s).","ru":"Создайте дождь древних духов на ферме 1 раз(а)."}
-{"id":"journey_task_target:8719672669111552","en":"Mastery comes from trial and error, repeated over and over. Try your hand at making Elder Spirit Rain.","ru":"Мастерство приходит через повторяющиеся пробы и ошибки. Попробуйте создать дождь древних духов."}
+{"id":"journey_task_target:8719672669111040","en":"Craft Elder Spirits' Rain","ru":"Изготовить Дождь Древних духов"}
+{"id":"journey_task_target:8719672669111296","en":"Craft Elder Spirits' Rain once on the farm","ru":"Изготовить Дождь Древних духов один раз на ферме"}
+{"id":"journey_task_target:8719672669111552","en":"Mastery comes from practice and trial and error. Try crafting Elder Spirits' Rain.","ru":"Мастерство приходит с опытом, методом проб и ошибок. Попробуйте изготовить Дождь Древних духов."}
 {"id":"journey_task_target:8719672669113088","en":"The farm has no Alchemy Stand.","ru":"На ферме нет алхимического стола."}
 {"id":"journey_task_target:8720076396036864","en":"Farm Construction: Feeding Station","ru":"Строительство фермы: кормушка"}
 {"id":"journey_task_target:8720076396037120","en":"Build and place a Feeding Station on the farm","ru":"Постройте кормушку на ферме и разместите её"}
@@ -932,7 +932,7 @@
 {"id":"journey_task_target:8720505892766976","en":"Strike the hammer, then strike again—that's how equipment is made!","ru":"Бей молотом, бей ещё раз — вот так и создаётся снаряжение!"}
 {"id":"journey_task_target:8720505892768512","en":"There is no Weapon Workshop on the farm","ru":"На ферме нет Оружейной мастерской"}
 {"id":"journey_task_target:8720510187733760","en":"Equipment Crafting II","ru":"Создание снаряжения II"}
-{"id":"journey_task_target:8720510187734016","en":"Craft specified equipment 1 times on the farm","ru":"Создайте указанное снаряжение на ферме: 1"}
+{"id":"journey_task_target:8720510187734016","en":"Choose and craft a specific piece of equipment on the farm once","ru":"Выберите и изготовьте один предмет снаряжения на ферме"}
 {"id":"journey_task_target:8720510187734272","en":"Strike the hammer, then strike again—that's how equipment is made!","ru":"Бей молотом, бей ещё раз — вот так и создаётся снаряжение!"}
 {"id":"journey_task_target:8720510187735808","en":"There is no Weapon Workshop on the farm","ru":"На ферме нет Оружейной мастерской"}
 {"id":"journey_task_target:8720514482701056","en":"Farm Construction: Tanning Bench","ru":"Строительство фермы: кожевенный верстак"}

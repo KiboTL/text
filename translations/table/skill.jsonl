@@ -34,14 +34,14 @@
 {"id":"skill:133145283256124672","en":"Woodspirit Shot","ru":"Снаряд лесного духа"}
 {"id":"skill:133145287551091968","en":"Woodspirit Leaf Blade","ru":"Лиственный клинок лесного духа"}
 {"id":"skill:133167187589334272","en":"Power Emission","ru":"Выброс энергии"}
-{"id":"skill:133167191884301568","en":"Raikoumo Charge","ru":"Рывок Райкоумо"}
-{"id":"skill:133167196179268864","en":"Raikoumo Lightning","ru":"Молния Райкоумо"}
-{"id":"skill:133167200474236160","en":"Raikoumo Lightning Strike","ru":"Удар молнии Райкоумо"}
-{"id":"skill:133167204769203456","en":"Raikoumo Stomp","ru":"Топот Райкоумо"}
+{"id":"skill:133167191884301568","en":"Striyak Charge","ru":"Рывок Стрияка"}
+{"id":"skill:133167196179268864","en":"Striyak Lightning","ru":"Молния Стрияка"}
+{"id":"skill:133167200474236160","en":"Striyak Lightning Strike","ru":"Удар молнии Стрияка"}
+{"id":"skill:133167204769203456","en":"Striyak Stomp","ru":"Топот Стрияка"}
 {"id":"skill:133167209064170752","en":"Thunder Barrage Stomp","ru":"Серия громовых топотов"}
 {"id":"skill:133167213359138048","en":"Thunder Horn","ru":"Громовой рог"}
 {"id":"skill:133167217654105344","en":"Thunder Horn Discharge","ru":"Разряд громового рога"}
-{"id":"skill:133167221949072640","en":"Raikoumo Clash","ru":"Столкновение Райкоумо"}
+{"id":"skill:133167221949072640","en":"Striyak Clash","ru":"Столкновение Стрияка"}
 {"id":"skill:133167226244039936","en":"Thunder Afterimage","ru":"Громовой остаточный образ"}
 {"id":"skill:133167230539007232","en":"Thunderstorm","ru":"Громовая буря"}
 {"id":"skill:133167398042731776","en":"Dire Thunder Ram","ru":"Таран лютого грома"}
@@ -139,9 +139,9 @@
 {"id":"skill:171835658623517952","en":"Wispfire Shadowburn","ru":"Теневое горение призрачного огня"}
 {"id":"skill:171835684393321728","en":"Spirit Talisman Shadow Play","ru":"Тени духовных талисманов"}
 {"id":"skill:171837346546944","en":"Value1","ru":"Значение1"}
-{"id":"skill:171838222718993664","en":"Taurik's Charge","ru":"Натиск Таурика"}
+{"id":"skill:171838222718993664","en":"Taurick's Charge","ru":"Натиск Таурика"}
 {"id":"skill:171838239898862848","en":"Lava Eruption","ru":"Извержение лавы"}
-{"id":"skill:171838278553568512","en":"Taurik's Fierce Strike","ru":"Яростный удар Таурика"}
+{"id":"skill:171838278553568512","en":"Taurick's Fierce Strike","ru":"Яростный удар Таурика"}
 {"id":"skill:171838647920755968","en":"Flurry Slash","ru":"Серия ударов"}
 {"id":"skill:171838656510690560","en":"Iai","ru":"Иай"}
 {"id":"skill:171838669395592448","en":"Ghostflame Blade Intent","ru":"Клинок призрачного пламени"}
@@ -272,7 +272,7 @@
 {"id":"skill:214757873857594624","en":"Farm-Placement","ru":"Ферма-Размещение"}
 {"id":"skill:214757878152561920","en":"Farm-Work Complete","ru":"Ферма-Работа завершена"}
 {"id":"skill:214758260404651264","en":"Mash","ru":"Месиво"}
-{"id":"skill:214758264699618560","en":"Cabbeco's Charge","ru":"Атака Каббеко"}
+{"id":"skill:214758264699618560","en":"Birdling's Charge","ru":"Атака Птенчика"}
 {"id":"skill:214758273289553152","en":"Small Helibird","ru":"Малый хелибёрд"}
 {"id":"skill:214758286174455040","en":"Seed Bomb","ru":"Семенная бомба"}
 {"id":"skill:214758689901380864","en":"Leaf-Flapping Dance","ru":"Пляска хлопанья листьев"}
@@ -588,7 +588,7 @@
 {"id":"skill:214825261894468864","en":"Cheeky's Shadow","ru":"Тень Чики"}
 {"id":"skill:214825266189436160","en":"Sound Wave","ru":"Звуковая волна"}
 {"id":"skill:214825678506296576","en":"Clamor Sound Wave","ru":"Волна шума"}
-{"id":"skill:214825691391198464","en":"Nyabat's Shadow","ru":"Тень Нябата"}
+{"id":"skill:214825691391198464","en":"Titterbat's Shadow","ru":"Тень Титтербэта"}
 {"id":"skill:214825695686165760","en":"Clamor Sound Wave","ru":"Волна шума"}
 {"id":"skill:214826108003026176","en":"Quake Sound Wave","ru":"Волна сейсмоудара"}
 {"id":"skill:214826120887928064","en":"Chesha Bat's Shadow","ru":"Тень Чеша-бата"}
@@ -641,8 +641,8 @@
 {"id":"skill:214841157568431360","en":"Blast Claw","ru":"Взрывной коготь"}
 {"id":"skill:214841161863398656","en":"Explosive Charge","ru":"Взрывной рывок"}
 {"id":"skill:214842858375480576","en":"Nebula Burst","ru":"Небулярный взрыв"}
-{"id":"skill:214842862670447872","en":"Nebulion's Charge","ru":"Рывок Небулиона"}
-{"id":"skill:214842871260382464","en":"Nebulion's Crushing Claw","ru":"Сокрушающий коготь Небулиона"}
+{"id":"skill:214842862670447872","en":"Nebula Eon's Charge","ru":"Рывок Эона туманности"}
+{"id":"skill:214842871260382464","en":"Nebula Eon's Crushing Claw","ru":"Сокрушающий коготь Эона туманности"}
 {"id":"skill:214842879850317056","en":"Nebula Burst","ru":"Небулярный взрыв"}
 {"id":"skill:214847582839506176","en":"Boar King's Fierce Charge","ru":"Яростный натиск кабаньего короля"}
 {"id":"skill:214847595724408064","en":"Raga's Fang","ru":"Клык Раги"}
@@ -650,20 +650,20 @@
 {"id":"skill:214847604314342656","en":"Rock Vein Uplift","ru":"Подъём каменной жилы"}
 {"id":"skill:214847969386562816","en":"Kinglaraga-Only Sowing","ru":"Посев только для Кинглага"}
 {"id":"skill:214847973681530112","en":"Kinglaraga-Only Harvest","ru":"Сбор только для Кинглага"}
-{"id":"skill:214853166296990976","en":"Moomo's Charge","ru":"Рывок Моомо"}
+{"id":"skill:214853166296990976","en":"Flamoo's Charge","ru":"Рывок Фламу"}
 {"id":"skill:214853170591958272","en":"Flame's Heavy Pressure","ru":"Тяжёлый натиск пламени"}
-{"id":"skill:214853179181892864","en":"Moomo's Horn Strike","ru":"Удар рогами Моомо"}
-{"id":"skill:214853183476860160","en":"Moomo's Charge","ru":"Рывок Моомо"}
-{"id":"skill:214853595793720576","en":"Flaimo's Charge","ru":"Рывок Флаймо"}
+{"id":"skill:214853179181892864","en":"Flamoo's Horn Strike","ru":"Удар рогами Фламу"}
+{"id":"skill:214853183476860160","en":"Flamoo's Charge","ru":"Рывок Фламу"}
+{"id":"skill:214853595793720576","en":"Firebull's Charge","ru":"Рывок Файрбулла"}
 {"id":"skill:214853600088687872","en":"Blazing Heavy Pressure","ru":"Пламенный тяжёлый натиск"}
-{"id":"skill:214853608678622464","en":"Flaimo's Horn Strike","ru":"Удар рогами Флаймо"}
-{"id":"skill:214853612973589760","en":"Flaimo's Charge","ru":"Рывок Флаймо"}
-{"id":"skill:214854025290450176","en":"Taurik's Charge","ru":"Рывок Таурика"}
-{"id":"skill:214854029585417472","en":"Taurik's Heavy Pressure","ru":"Тяжёлый натиск Таурика"}
-{"id":"skill:214854038175352064","en":"Taurik's Horn Strike","ru":"Удар рогами Таурика"}
-{"id":"skill:214854042470319360","en":"Taurik's Charge","ru":"Рывок Таурика"}
+{"id":"skill:214853608678622464","en":"Firebull's Horn Strike","ru":"Удар рогами Файрбулла"}
+{"id":"skill:214853612973589760","en":"Firebull's Charge","ru":"Рывок Файрбулла"}
+{"id":"skill:214854025290450176","en":"Taurick's Charge","ru":"Рывок Таурика"}
+{"id":"skill:214854029585417472","en":"Taurick's Heavy Pressure","ru":"Тяжёлый натиск Таурика"}
+{"id":"skill:214854038175352064","en":"Taurick's Horn Strike","ru":"Удар рогами Таурика"}
+{"id":"skill:214854042470319360","en":"Taurick's Charge","ru":"Рывок Таурика"}
 {"id":"skill:214854046765286656","en":"Crimson Flame Blast","ru":"Удар багрового пламени"}
-{"id":"skill:214854063945155840","en":"Taurik's Charge","ru":"Рывок Таурика"}
+{"id":"skill:214854063945155840","en":"Taurick's Charge","ru":"Рывок Таурика"}
 {"id":"skill:214854068240123136","en":"Crimson Lotus Fierce Fist","ru":"Яростный кулак багрового лотоса"}
 {"id":"skill:214854454787179776","en":"Discharge","ru":"Разряд"}
 {"id":"skill:214854467672081664","en":"Frau's Electric Current","ru":"Электрический ток Фрау"}
@@ -686,28 +686,28 @@
 {"id":"skill:214858337437615360","en":"Ice Blast Leap Strike","ru":"Прыжковый удар ледяного взрыва"}
 {"id":"skill:214859179251205376","en":"Breath of New Buds","ru":"Дыхание новых побегов"}
 {"id":"skill:214859183546172672","en":"Hibiscus Leaf Blade","ru":"Листовой клинок гибискуса"}
-{"id":"skill:214859192136107264","en":"Lifo's Tail Sweep","ru":"Хвостовой удар Лифо"}
+{"id":"skill:214859192136107264","en":"Leafox's Tail Sweep","ru":"Хвостовой удар Листолиса"}
 {"id":"skill:214859196431074560","en":"Breath of New Buds","ru":"Дыхание новых побегов"}
 {"id":"skill:214859608747934976","en":"Breath of Young Leaves","ru":"Дыхание молодых листьев"}
 {"id":"skill:214859613042902272","en":"Fleabane Flower Shadow","ru":"Тень цветка блошницы"}
-{"id":"skill:214859621632836864","en":"Fratel's Tail Sweep","ru":"Хвостовой удар Фрателя"}
+{"id":"skill:214859621632836864","en":"Floratail's Tail Sweep","ru":"Хвостовой удар Флоратейла"}
 {"id":"skill:214859625927804160","en":"Breath of Young Leaves","ru":"Дыхание молодых листьев"}
 {"id":"skill:214860038244664576","en":"Breath of Verdure","ru":"Дыхание зелени"}
 {"id":"skill:214860042539631872","en":"Blue Ivy Flourish","ru":"Расцвет синего плюща"}
-{"id":"skill:214860051129566464","en":"Kronneck's Tail Sweep","ru":"Хвостовой удар Кроннека"}
+{"id":"skill:214860051129566464","en":"Corovulpe's Tail Sweep","ru":"Хвостовой удар Коровульпе"}
 {"id":"skill:214860055424533760","en":"Emerald Tail Spin","ru":"Вращение изумрудного хвоста"}
 {"id":"skill:214860274467865856","en":"Breath of Verdure","ru":"Дыхание зелени"}
 {"id":"skill:214860467741394176","en":"Flowing Water Tide Spin","ru":"Вращение водного потока"}
 {"id":"skill:214860472036361472","en":"Water Strike","ru":"Водный удар"}
-{"id":"skill:214860480626296064","en":"Bilibird's Water Flow","ru":"Водный поток Билибёрда"}
+{"id":"skill:214860480626296064","en":"Beaver's Water Flow","ru":"Водный поток Бобра"}
 {"id":"skill:214860484921263360","en":"Water Strike","ru":"Водный удар"}
 {"id":"skill:214860897238123776","en":"River Current Vortex","ru":"Вихрь речного течения"}
 {"id":"skill:214860901533091072","en":"Wave Strike","ru":"Удар волны"}
-{"id":"skill:214860910123025664","en":"Weaver's Water Flow","ru":"Водный поток Уивера"}
+{"id":"skill:214860910123025664","en":"Beaflow's Water Flow","ru":"Водный поток Бифлоу"}
 {"id":"skill:214860914417992960","en":"Wave Strike","ru":"Удар волны"}
 {"id":"skill:214861326734853376","en":"Ocean Current Whirlpool","ru":"Водоворот океанского течения"}
 {"id":"skill:214861331029820672","en":"Raging Torrent Strike","ru":"Удар яростного потока"}
-{"id":"skill:214861339619755264","en":"Mastiva's Water Flow","ru":"Водный поток Мастивы"}
+{"id":"skill:214861339619755264","en":"Master Beaver's Water Flow","ru":"Водный поток Бобра-мастера"}
 {"id":"skill:214861343914722560","en":"Raging Torrent Strike","ru":"Удар яростного потока"}
 {"id":"skill:214861348209689856","en":"Moisture of Blue Waves","ru":"Влага синих волн"}
 {"id":"skill:214874211636741376","en":"Bomark's Stealth","ru":"Скрытность Бомарка"}
@@ -768,7 +768,7 @@
 {"id":"skill:214900423822148864","en":"Nyahho's Hunting Claw","ru":"Охотничий коготь Няхо"}
 {"id":"skill:214900428117116160","en":"Knockdown","ru":"Сбивающий удар"}
 {"id":"skill:214900840433976576","en":"Shadow Knockdown","ru":"Теневой сбивающий удар"}
-{"id":"skill:214900853318878464","en":"Nihtol's Charge","ru":"Натиск Нихтоля"}
+{"id":"skill:214900853318878464","en":"Owlnighter's Charge","ru":"Натиск Оулнайтера"}
 {"id":"skill:214900857613845760","en":"Shadow Knockdown","ru":"Теневой сбивающий удар"}
 {"id":"skill:214900866203780352","en":"Shadow Dive","ru":"Теневой нырок"}
 {"id":"skill:214901269930706176","en":"Ice Pillar Storm","ru":"Шторм ледяных столбов"}
@@ -802,15 +802,15 @@
 {"id":"skill:214906432481395968","en":"Piadd's Attack","ru":"Атака Пиадда"}
 {"id":"skill:214906436776363264","en":"Note Attack","ru":"Нотная атака"}
 {"id":"skill:214906853388190976","en":"Croak-Croak Performance","ru":"Ква-ква выступление"}
-{"id":"skill:214906861978125568","en":"Flogure's Leap","ru":"Прыжок Флогура"}
+{"id":"skill:214906861978125568","en":"Froglee's Leap","ru":"Прыжок Фрогли"}
 {"id":"skill:214906866273092864","en":"Croak-Croak Performance","ru":"Ква-ква выступление"}
 {"id":"skill:214907282884920576","en":"Storm Range","ru":"Штормовой диапазон"}
 {"id":"skill:214907291474855168","en":"Frogremi's Leap","ru":"Прыжок Фрогреми"}
 {"id":"skill:214907295769822464","en":"Storm Range","ru":"Штормовой диапазон"}
 {"id":"skill:214907300064789760","en":"Gentle Company","ru":"Тихое сопровождение"}
-{"id":"skill:214907712381650176","en":"Mokyun's Express","ru":"Экспресс Мокюна"}
-{"id":"skill:214907720971584768","en":"Mokyun's Strike","ru":"Удар Мокюна"}
-{"id":"skill:214907725266552064","en":"Mokyun's Express","ru":"Экспресс Мокюна"}
+{"id":"skill:214907712381650176","en":"Mokoon's Express","ru":"Экспресс Мокуна"}
+{"id":"skill:214907720971584768","en":"Mokoon's Strike","ru":"Удар Мокуна"}
+{"id":"skill:214907725266552064","en":"Mokoon's Express","ru":"Экспресс Мокуна"}
 {"id":"skill:214919738290078976","en":"Life-Giving Cotton","ru":"Жизнетворный хлопок"}
 {"id":"skill:214919746880013568","en":"Clodime's Body Slam","ru":"Таран Клодиме"}
 {"id":"skill:214919751174980864","en":"Life-Giving Cotton","ru":"Жизнетворный хлопок"}
@@ -832,7 +832,7 @@
 {"id":"skill:214949390744290560","en":"Vigorous Dash","ru":"Энергичный рывок"}
 {"id":"skill:214949395039257856","en":"Earthshaking Heavy Strike","ru":"Землетрясный тяжёлый удар"}
 {"id":"skill:214949811651085568","en":"Spin Scythe","ru":"Вращающаяся коса"}
-{"id":"skill:214949828830954752","en":"Scarecrow Kibo's Ambush","ru":"Засада кибо-пугала"}
+{"id":"skill:214949828830954752","en":"Scareclaw's Ambush","ru":"Засада скэркло"}
 {"id":"skill:214949846010823936","en":"Spin Scythe","ru":"Вращающаяся коса"}
 {"id":"skill:214950232557880576","en":"Scythe Storm","ru":"Шторм кос"}
 {"id":"skill:214950258327684352","en":"Otamit's Ambush","ru":"Засада Отамита"}
@@ -900,7 +900,7 @@
 {"id":"skill:215008665587942656","en":"Medical Parcel","ru":"Медицинский набор"}
 {"id":"skill:215008669882909952","en":"Friend of the Wilds","ru":"Друг живых существ"}
 {"id":"skill:215009932603294976","en":"Peach Blossom Spirit Flame","ru":"Духовное пламя персикового цвета"}
-{"id":"skill:215009945488196864","en":"Azure-Blue Fox Kit Strike","ru":"Удар лазурного лисёнка"}
+{"id":"skill:215009945488196864","en":"Jadefox Strike","ru":"Удар нефритового лисёнка"}
 {"id":"skill:215009949783164160","en":"Peach Blossom Spirit Flame","ru":"Духовное пламя персикового цвета"}
 {"id":"skill:215010362100024576","en":"Qifang Ember","ru":"Огонь Цифан"}
 {"id":"skill:215010374984926464","en":"Qihua Spirit Fox Strike","ru":"Удар духовной лисы Цихуа"}
@@ -1974,9 +1974,9 @@
 {"id":"skill:2285111580034304","en":"Cheerful · Common","ru":"Жизнерадостная · обычная"}
 {"id":"skill:2285115875001600","en":"Cheerful · Fine","ru":"Жизнерадостная · хорошая"}
 {"id":"skill:2285120169968896","en":"Cheerful · Excellent","ru":"Жизнерадостная · отличная"}
-{"id":"skill:2285124464936192","en":"Bold · Common","ru":"Дерзкая · обычная"}
-{"id":"skill:2285128759903488","en":"Bold · Fine","ru":"Дерзкая · хорошая"}
-{"id":"skill:2285133054870784","en":"Bold · Excellent","ru":"Дерзкая · отличная"}
+{"id":"skill:2285124464936192","en":"Bold · Normal","ru":"Отвага · обычная"}
+{"id":"skill:2285128759903488","en":"Bold · Fine","ru":"Отвага · хорошая"}
+{"id":"skill:2285133054870784","en":"Bold · Excellent","ru":"Отвага · отличная"}
 {"id":"skill:2285137349838080","en":"Fierce · Common","ru":"Яростная · обычная"}
 {"id":"skill:2285141644805376","en":"Fierce · Fine","ru":"Яростная · хорошая"}
 {"id":"skill:2285145939772672","en":"Fierce · Excellent","ru":"Яростная · отличная"}
@@ -2022,117 +2022,117 @@
 {"id":"skill:2285317738464512","en":"Tenacious · Common","ru":"Упорная · обычная"}
 {"id":"skill:2285322033431808","en":"Tenacious · Fine","ru":"Упорная · хорошая"}
 {"id":"skill:2285326328399104","en":"Tenacious · Excellent","ru":"Упорная · отличная"}
-{"id":"skill:2285330623366400","en":"Unyielding · Common","ru":"Несгибаемая · обычная"}
-{"id":"skill:2285334918333696","en":"Unyielding · Fine","ru":"Несгибаемая · хорошая"}
-{"id":"skill:2285339213300992","en":"Unyielding · Excellent","ru":"Несгибаемая · отличная"}
+{"id":"skill:2285330623366400","en":"Unyielding · Normal","ru":"Непреклонность · обычная"}
+{"id":"skill:2285334918333696","en":"Unyielding · Fine","ru":"Непреклонность · хорошая"}
+{"id":"skill:2285339213300992","en":"Unyielding · Excellent","ru":"Непреклонность · отличная"}
 {"id":"skill:2285343508268288","en":"Enduring · Common","ru":"Терпеливая · обычная"}
 {"id":"skill:2285347803235584","en":"Enduring · Fine","ru":"Терпеливая · хорошая"}
 {"id":"skill:2285352098202880","en":"Enduring · Excellent","ru":"Терпеливая · отличная"}
 {"id":"skill:2285356393170176","en":"Philanthropic · Common","ru":"Великодушная · обычная"}
 {"id":"skill:2285360688137472","en":"Philanthropic · Fine","ru":"Великодушная · хорошая"}
 {"id":"skill:2285364983104768","en":"Philanthropic · Excellent","ru":"Великодушная · отличная"}
-{"id":"skill:2289221863736576","en":"Agility · Common","ru":"Ловкость · обычная"}
+{"id":"skill:2289221863736576","en":"Agility · Normal","ru":"Ловкость · обычная"}
 {"id":"skill:2289226158703872","en":"Agility · Fine","ru":"Ловкость · хорошая"}
 {"id":"skill:2289230453671168","en":"Agility · Excellent","ru":"Ловкость · отличная"}
-{"id":"skill:2289234748638464","en":"Bold · Common","ru":"Отважная · обычная"}
-{"id":"skill:2289239043605760","en":"Bold · Fine","ru":"Отважная · хорошая"}
-{"id":"skill:2289243338573056","en":"Bold · Excellent","ru":"Отважная · отличная"}
-{"id":"skill:2289247633540352","en":"Calm · Common","ru":"Спокойствие · обычное"}
+{"id":"skill:2289234748638464","en":"Bold · Normal","ru":"Отвага · обычная"}
+{"id":"skill:2289239043605760","en":"Bold · Fine","ru":"Отвага · хорошая"}
+{"id":"skill:2289243338573056","en":"Bold · Excellent","ru":"Отвага · отличная"}
+{"id":"skill:2289247633540352","en":"Calm · Normal","ru":"Спокойствие · обычное"}
 {"id":"skill:2289251928507648","en":"Calm · Fine","ru":"Спокойствие · хорошее"}
 {"id":"skill:2289256223474944","en":"Calm · Excellent","ru":"Спокойствие · отличное"}
-{"id":"skill:2289260518442240","en":"Spirited · Common","ru":"Азартная · обычная"}
-{"id":"skill:2289264813409536","en":"Spirited · Fine","ru":"Азартная · хорошая"}
-{"id":"skill:2289269108376832","en":"Spirited · Excellent","ru":"Азартная · отличная"}
-{"id":"skill:2289273403344128","en":"Poise - Normal","ru":"Осанка — обычная"}
-{"id":"skill:2289277698311424","en":"Poise - Good","ru":"Осанка — хорошая"}
-{"id":"skill:2289281993278720","en":"Poise - Excellent","ru":"Осанка — отличная"}
-{"id":"skill:2289286288246016","en":"Diligent · Common","ru":"Усердная · обычная"}
-{"id":"skill:2289290583213312","en":"Diligent · Fine","ru":"Усердная · хорошая"}
-{"id":"skill:2289294878180608","en":"Diligent · Excellent","ru":"Усердная · отличная"}
-{"id":"skill:2289299173147904","en":"Sincerity - Normal","ru":"Искренность — обычная"}
-{"id":"skill:2289303468115200","en":"Sincerity - Good","ru":"Искренность — хорошая"}
-{"id":"skill:2289307763082496","en":"Sincerity - Excellent","ru":"Искренность — отличная"}
-{"id":"skill:2289312058049792","en":"Aloofness - Normal","ru":"Отрешённость — обычная"}
-{"id":"skill:2289316353017088","en":"Aloofness - Good","ru":"Отрешённость — хорошая"}
-{"id":"skill:2289320647984384","en":"Aloofness - Excellent","ru":"Отрешённость — отличная"}
-{"id":"skill:2289324942951680","en":"Prudent - Normal","ru":"Осмотрительность — обычная"}
-{"id":"skill:2289329237918976","en":"Prudent - Good","ru":"Осмотрительность — хорошая"}
-{"id":"skill:2289333532886272","en":"Prudent - Excellent","ru":"Осмотрительность — отличная"}
-{"id":"skill:2289337827853568","en":"Excitement - Normal","ru":"Возбуждение — обычное"}
-{"id":"skill:2289342122820864","en":"Excitement - Good","ru":"Возбуждение — хорошее"}
-{"id":"skill:2289346417788160","en":"Excitement - Excellent","ru":"Возбуждение — отличное"}
-{"id":"skill:2289350712755456","en":"Lighthearted · Common","ru":"Беспечная · обычная"}
-{"id":"skill:2289355007722752","en":"Lighthearted · Fine","ru":"Беспечная · хорошая"}
-{"id":"skill:2289359302690048","en":"Lighthearted · Excellent","ru":"Беспечная · отличная"}
-{"id":"skill:2289363597657344","en":"Warrior - Normal","ru":"Воитель — обычный"}
-{"id":"skill:2289367892624640","en":"Warrior - Good","ru":"Воитель — хороший"}
-{"id":"skill:2289372187591936","en":"Warrior - Excellent","ru":"Воитель — отличный"}
-{"id":"skill:2289376482559232","en":"Cheer - Normal","ru":"Веселье — обычное"}
-{"id":"skill:2289380777526528","en":"Cheer - Good","ru":"Веселье — хорошее"}
-{"id":"skill:2289385072493824","en":"Cheer - Excellent","ru":"Веселье — отличное"}
-{"id":"skill:2289389367461120","en":"Dexterity - Normal","ru":"Ловкость — обычная"}
-{"id":"skill:2289393662428416","en":"Dexterity - Good","ru":"Ловкость — хорошая"}
-{"id":"skill:2289397957395712","en":"Dexterity - Excellent","ru":"Ловкость — отличная"}
-{"id":"skill:2289402252363008","en":"Passion - Normal","ru":"Страсть — обычная"}
-{"id":"skill:2289406547330304","en":"Passion - Good","ru":"Страсть — хорошая"}
-{"id":"skill:2289410842297600","en":"Passion - Excellent","ru":"Страсть — отличная"}
-{"id":"skill:2289415137264896","en":"Gentleness - Normal","ru":"Мягкость — обычная"}
-{"id":"skill:2289419432232192","en":"Gentleness - Good","ru":"Мягкость — хорошая"}
-{"id":"skill:2289423727199488","en":"Gentleness - Excellent","ru":"Мягкость — отличная"}
-{"id":"skill:2289428022166784","en":"Composure - Normal","ru":"Невозмутимость — обычная"}
-{"id":"skill:2289432317134080","en":"Composure - Good","ru":"Невозмутимость — хорошая"}
-{"id":"skill:2289436612101376","en":"Composure - Excellent","ru":"Невозмутимость — отличная"}
-{"id":"skill:2289440907068672","en":"Valiant · Common","ru":"Доблестная · обычная"}
-{"id":"skill:2289445202035968","en":"Valiant · Fine","ru":"Доблестная · хорошая"}
-{"id":"skill:2289449497003264","en":"Valiant · Excellent","ru":"Доблестная · отличная"}
-{"id":"skill:2289453791970560","en":"Unyielding · Common","ru":"Несгибаемая · обычная"}
-{"id":"skill:2289458086937856","en":"Unyielding · Fine","ru":"Несгибаемая · хорошая"}
-{"id":"skill:2289462381905152","en":"Unyielding · Excellent","ru":"Несгибаемая · отличная"}
-{"id":"skill:2289466676872448","en":"Robust · Common","ru":"Крепкая · обычная"}
-{"id":"skill:2289470971839744","en":"Robust · Fine","ru":"Крепкая · хорошая"}
-{"id":"skill:2289475266807040","en":"Robust · Excellent","ru":"Крепкая · отличная"}
-{"id":"skill:2289479561774336","en":"Simplicity - Normal","ru":"Простота — обычная"}
-{"id":"skill:2289483856741632","en":"Simplicity - Good","ru":"Простота — хорошая"}
-{"id":"skill:2289488151708928","en":"Simplicity - Excellent","ru":"Простота — отличная"}
-{"id":"skill:2289492446676224","en":"Tenacity - Normal","ru":"Стойкость — обычная"}
-{"id":"skill:2289496741643520","en":"Tenacity - Good","ru":"Стойкость — хорошая"}
-{"id":"skill:2289501036610816","en":"Tenacity - Excellent","ru":"Стойкость — отличная"}
-{"id":"skill:2289505331578112","en":"Persistence - Normal","ru":"Настойчивость — обычная"}
-{"id":"skill:2289509626545408","en":"Persistence - Good","ru":"Настойчивость — хорошая"}
-{"id":"skill:2289513921512704","en":"Persistence - Excellent","ru":"Настойчивость — отличная"}
-{"id":"skill:2289518216480000","en":"Harmony - Normal","ru":"Ладнота — обычная"}
-{"id":"skill:2289522511447296","en":"Harmony - Good","ru":"Ладнота — хорошая"}
-{"id":"skill:2289526806414592","en":"Harmony - Excellent","ru":"Ладнота — отличная"}
-{"id":"skill:2289531101381888","en":"Friendliness - Normal","ru":"Дружелюбие — обычное"}
-{"id":"skill:2289535396349184","en":"Friendliness - Good","ru":"Дружелюбие — хорошее"}
-{"id":"skill:2289539691316480","en":"Friendliness - Excellent","ru":"Дружелюбие — отличное"}
-{"id":"skill:2289543986283776","en":"Sharpness - Normal","ru":"Острота — обычная"}
-{"id":"skill:2289548281251072","en":"Sharpness - Good","ru":"Острота — хорошая"}
-{"id":"skill:2289552576218368","en":"Sharpness - Excellent","ru":"Острота — отличная"}
-{"id":"skill:2289556871185664","en":"Spirit - Normal","ru":"Боевой дух — обычный"}
-{"id":"skill:2289561166152960","en":"Spirit - Good","ru":"Боевой дух — хороший"}
-{"id":"skill:2289565461120256","en":"Spirit - Excellent","ru":"Боевой дух — отличный"}
-{"id":"skill:2289569756087552","en":"Compassion - Normal","ru":"Душевность — обычная"}
-{"id":"skill:2289574051054848","en":"Compassion - Good","ru":"Душевность — хорошая"}
-{"id":"skill:2289578346022144","en":"Compassion - Excellent","ru":"Душевность — отличная"}
-{"id":"skill:2289582640989440","en":"Sturdiness - Normal","ru":"Крепость — обычная"}
-{"id":"skill:2289586935956736","en":"Sturdiness - Good","ru":"Крепость — хорошая"}
-{"id":"skill:2289591230924032","en":"Sturdiness - Excellent","ru":"Крепость — отличная"}
-{"id":"skill:2289595525891328","en":"Ease - Normal","ru":"Лёгкость — обычная"}
-{"id":"skill:2289599820858624","en":"Ease - Good","ru":"Лёгкость — хорошая"}
-{"id":"skill:2289604115825920","en":"Ease - Excellent","ru":"Лёгкость — отличная"}
-{"id":"skill:2289608410793216","en":"Stubbornness - Normal","ru":"Упрямство — обычное"}
-{"id":"skill:2289612705760512","en":"Stubbornness - Good","ru":"Упрямство — хорошее"}
-{"id":"skill:2289617000727808","en":"Stubbornness - Excellent","ru":"Упрямство — отличное"}
-{"id":"skill:2289621295695104","en":"Aggressive - Normal","ru":"Агрессивный — обычный"}
-{"id":"skill:2289625590662400","en":"Aggressive - Good","ru":"Агрессивный — хороший"}
-{"id":"skill:2289629885629696","en":"Aggressive - Excellent","ru":"Агрессивный — отличный"}
-{"id":"skill:2289634180596992","en":"Insight - Normal","ru":"Проницательность — обычная"}
-{"id":"skill:2289638475564288","en":"Insight - Good","ru":"Проницательность — хорошая"}
-{"id":"skill:2289642770531584","en":"Insight - Excellent","ru":"Проницательность — отличная"}
-{"id":"skill:2289647065498880","en":"Earnestness - Normal","ru":"Серьёзность — обычная"}
-{"id":"skill:2289651360466176","en":"Sincerity - Good","ru":"Искренность — хорошая"}
-{"id":"skill:2289655655433472","en":"Sincerity - Excellent","ru":"Искренность — отличная"}
+{"id":"skill:2289260518442240","en":"Competitive · Normal","ru":"Соперничество · обычное"}
+{"id":"skill:2289264813409536","en":"Competitive · Fine","ru":"Соперничество · хорошее"}
+{"id":"skill:2289269108376832","en":"Competitive · Excellent","ru":"Соперничество · отличное"}
+{"id":"skill:2289273403344128","en":"Poise · Normal","ru":"Величавость · обычная"}
+{"id":"skill:2289277698311424","en":"Poise · Fine","ru":"Величавость · хорошая"}
+{"id":"skill:2289281993278720","en":"Poise · Excellent","ru":"Величавость · отличная"}
+{"id":"skill:2289286288246016","en":"Diligent · Normal","ru":"Трудолюбие · обычное"}
+{"id":"skill:2289290583213312","en":"Diligent · Fine","ru":"Трудолюбие · хорошее"}
+{"id":"skill:2289294878180608","en":"Diligent · Excellent","ru":"Трудолюбие · отличное"}
+{"id":"skill:2289299173147904","en":"Sincere · Normal","ru":"Искренность · обычная"}
+{"id":"skill:2289303468115200","en":"Sincere · Fine","ru":"Искренность · хорошая"}
+{"id":"skill:2289307763082496","en":"Sincere · Excellent","ru":"Искренность · отличная"}
+{"id":"skill:2289312058049792","en":"Solitary · Normal","ru":"Уединение · обычное"}
+{"id":"skill:2289316353017088","en":"Solitary · Fine","ru":"Уединение · хорошее"}
+{"id":"skill:2289320647984384","en":"Solitary · Excellent","ru":"Уединение · отличное"}
+{"id":"skill:2289324942951680","en":"Prudent · Normal","ru":"Осмотрительность · обычная"}
+{"id":"skill:2289329237918976","en":"Prudent · Fine","ru":"Осмотрительность · хорошая"}
+{"id":"skill:2289333532886272","en":"Prudent · Excellent","ru":"Осмотрительность · отличная"}
+{"id":"skill:2289337827853568","en":"Excitement · Normal","ru":"Возбуждение · обычное"}
+{"id":"skill:2289342122820864","en":"Excitement · Fine","ru":"Возбуждение · хорошее"}
+{"id":"skill:2289346417788160","en":"Excitement · Excellent","ru":"Возбуждение · отличное"}
+{"id":"skill:2289350712755456","en":"Lighthearted · Normal","ru":"Лёгкость · обычная"}
+{"id":"skill:2289355007722752","en":"Lighthearted · Fine","ru":"Лёгкость · хорошая"}
+{"id":"skill:2289359302690048","en":"Lighthearted · Excellent","ru":"Лёгкость · отличная"}
+{"id":"skill:2289363597657344","en":"Warrior · Normal","ru":"Воин · обычный"}
+{"id":"skill:2289367892624640","en":"Warrior · Fine","ru":"Воин · хороший"}
+{"id":"skill:2289372187591936","en":"Warrior · Excellent","ru":"Воин · отличный"}
+{"id":"skill:2289376482559232","en":"Cheerful · Normal","ru":"Веселье · обычное"}
+{"id":"skill:2289380777526528","en":"Cheerful · Fine","ru":"Веселье · хорошее"}
+{"id":"skill:2289385072493824","en":"Cheerful · Excellent","ru":"Веселье · отличное"}
+{"id":"skill:2289389367461120","en":"Skillful · Normal","ru":"Сноровка · обычная"}
+{"id":"skill:2289393662428416","en":"Skillful · Fine","ru":"Сноровка · хорошая"}
+{"id":"skill:2289397957395712","en":"Skillful · Excellent","ru":"Сноровка · отличная"}
+{"id":"skill:2289402252363008","en":"Passion · Normal","ru":"Страсть · обычная"}
+{"id":"skill:2289406547330304","en":"Passion · Fine","ru":"Страсть · хорошая"}
+{"id":"skill:2289410842297600","en":"Passion · Excellent","ru":"Страсть · отличная"}
+{"id":"skill:2289415137264896","en":"Gentle · Normal","ru":"Кротость · обычная"}
+{"id":"skill:2289419432232192","en":"Gentle · Fine","ru":"Кротость · хорошая"}
+{"id":"skill:2289423727199488","en":"Gentle · Excellent","ru":"Кротость · отличная"}
+{"id":"skill:2289428022166784","en":"Composed · Normal","ru":"Невозмутимость · обычная"}
+{"id":"skill:2289432317134080","en":"Composed · Fine","ru":"Невозмутимость · хорошая"}
+{"id":"skill:2289436612101376","en":"Composed · Excellent","ru":"Невозмутимость · отличная"}
+{"id":"skill:2289440907068672","en":"Valiant · Normal","ru":"Доблесть · обычная"}
+{"id":"skill:2289445202035968","en":"Valiant · Fine","ru":"Доблесть · хорошая"}
+{"id":"skill:2289449497003264","en":"Valiant · Excellent","ru":"Доблесть · отличная"}
+{"id":"skill:2289453791970560","en":"Unyielding · Normal","ru":"Непреклонность · обычная"}
+{"id":"skill:2289458086937856","en":"Unyielding · Fine","ru":"Непреклонность · хорошая"}
+{"id":"skill:2289462381905152","en":"Unyielding · Excellent","ru":"Непреклонность · отличная"}
+{"id":"skill:2289466676872448","en":"Robust · Normal","ru":"Жизненная сила · обычная"}
+{"id":"skill:2289470971839744","en":"Robust · Fine","ru":"Жизненная сила · хорошая"}
+{"id":"skill:2289475266807040","en":"Robust · Excellent","ru":"Жизненная сила · отличная"}
+{"id":"skill:2289479561774336","en":"Simple · Normal","ru":"Простота · обычная"}
+{"id":"skill:2289483856741632","en":"Simple · Fine","ru":"Простота · хорошая"}
+{"id":"skill:2289488151708928","en":"Simple · Excellent","ru":"Простота · отличная"}
+{"id":"skill:2289492446676224","en":"Sturdy · Normal","ru":"Выносливость · обычная"}
+{"id":"skill:2289496741643520","en":"Sturdy · Fine","ru":"Выносливость · хорошая"}
+{"id":"skill:2289501036610816","en":"Sturdy · Excellent","ru":"Выносливость · отличная"}
+{"id":"skill:2289505331578112","en":"Tenacious · Normal","ru":"Упорство · обычное"}
+{"id":"skill:2289509626545408","en":"Tenacious · Fine","ru":"Упорство · хорошее"}
+{"id":"skill:2289513921512704","en":"Tenacious · Excellent","ru":"Упорство · отличное"}
+{"id":"skill:2289518216480000","en":"Harmonious · Normal","ru":"Гармония · обычная"}
+{"id":"skill:2289522511447296","en":"Harmonious · Fine","ru":"Гармония · хорошая"}
+{"id":"skill:2289526806414592","en":"Harmonious · Excellent","ru":"Гармония · отличная"}
+{"id":"skill:2289531101381888","en":"Friendly · Normal","ru":"Дружелюбие · обычное"}
+{"id":"skill:2289535396349184","en":"Friendly · Fine","ru":"Дружелюбие · хорошее"}
+{"id":"skill:2289539691316480","en":"Friendly · Excellent","ru":"Дружелюбие · отличное"}
+{"id":"skill:2289543986283776","en":"Keen · Normal","ru":"Зоркость · обычная"}
+{"id":"skill:2289548281251072","en":"Keen · Fine","ru":"Зоркость · хорошая"}
+{"id":"skill:2289552576218368","en":"Keen · Excellent","ru":"Зоркость · отличная"}
+{"id":"skill:2289556871185664","en":"Assertive · Normal","ru":"Напористость · обычная"}
+{"id":"skill:2289561166152960","en":"Assertive · Fine","ru":"Напористость · хорошая"}
+{"id":"skill:2289565461120256","en":"Assertive · Excellent","ru":"Напористость · отличная"}
+{"id":"skill:2289569756087552","en":"Kindhearted · Normal","ru":"Добродушие · обычное"}
+{"id":"skill:2289574051054848","en":"Kindhearted · Fine","ru":"Добродушие · хорошее"}
+{"id":"skill:2289578346022144","en":"Kindhearted · Excellent","ru":"Добродушие · отличное"}
+{"id":"skill:2289582640989440","en":"Vigorous · Normal","ru":"Сила · обычная"}
+{"id":"skill:2289586935956736","en":"Vigorous · Fine","ru":"Сила · хорошая"}
+{"id":"skill:2289591230924032","en":"Vigorous · Excellent","ru":"Сила · отличная"}
+{"id":"skill:2289595525891328","en":"Carefree · Normal","ru":"Беззаботность · обычная"}
+{"id":"skill:2289599820858624","en":"Carefree · Fine","ru":"Беззаботность · хорошая"}
+{"id":"skill:2289604115825920","en":"Carefree · Excellent","ru":"Беззаботность · отличная"}
+{"id":"skill:2289608410793216","en":"Stubborn · Normal","ru":"Упрямство · обычное"}
+{"id":"skill:2289612705760512","en":"Stubborn · Fine","ru":"Упрямство · хорошее"}
+{"id":"skill:2289617000727808","en":"Stubborn · Excellent","ru":"Упрямство · отличное"}
+{"id":"skill:2289621295695104","en":"Aggressive · Normal","ru":"Воинственность · обычная"}
+{"id":"skill:2289625590662400","en":"Aggressive · Fine","ru":"Воинственность · хорошая"}
+{"id":"skill:2289629885629696","en":"Aggressive · Excellent","ru":"Воинственность · отличная"}
+{"id":"skill:2289634180596992","en":"Insight · Normal","ru":"Проницательность · обычная"}
+{"id":"skill:2289638475564288","en":"Insight · Fine","ru":"Проницательность · хорошая"}
+{"id":"skill:2289642770531584","en":"Insight · Excellent","ru":"Проницательность · отличная"}
+{"id":"skill:2289647065498880","en":"Earnest · Normal","ru":"Серьёзность · обычная"}
+{"id":"skill:2289651360466176","en":"Earnest · Fine","ru":"Серьёзность · хорошая"}
+{"id":"skill:2289655655433472","en":"Earnest · Excellent","ru":"Серьёзность · отличная"}
 {"id":"skill:2292657837573376","en":"Adventurer","ru":"Искатель приключений"}
 {"id":"skill:2292662132540672","en":"Mischief Maker","ru":"Озорник"}
 {"id":"skill:2292666427507968","en":"Full of Beans","ru":"Полна сил"}
@@ -2223,9 +2223,9 @@
 {"id":"skill:2306543466841344","en":"Attacker I","ru":"Атакующий I"}
 {"id":"skill:2306547761808640","en":"Attacker II","ru":"Атакующий II"}
 {"id":"skill:2306552056775936","en":"Attacker III","ru":"Атакующий III"}
-{"id":"skill:2306556351743232","en":"Poise I","ru":"Осанка I"}
-{"id":"skill:2306560646710528","en":"Poise II","ru":"Осанка II"}
-{"id":"skill:2306564941677824","en":"Poise III","ru":"Осанка III"}
+{"id":"skill:2306556351743232","en":"Poise I","ru":"Величавость I"}
+{"id":"skill:2306560646710528","en":"Poise II","ru":"Величавость II"}
+{"id":"skill:2306564941677824","en":"Poise III","ru":"Величавость III"}
 {"id":"skill:2306590711481600","en":"Protection I","ru":"Покровительство I"}
 {"id":"skill:2306595006448896","en":"Protection II","ru":"Покровительство II"}
 {"id":"skill:2306599301416192","en":"Protection III","ru":"Покровительство III"}
@@ -3136,82 +3136,82 @@
 {"id":"skill:7736107978458368","en":"Turret Type","ru":"Турельный тип"}
 {"id":"skill:7736112273425664","en":"Turret Type","ru":"Турельный тип"}
 {"id":"skill:7736116568392960","en":"Turret Type","ru":"Турельный тип"}
-{"id":"skill:8160910308803840","en":"Abby - Energy Recharge","ru":"Эбби - Подзарядка"}
-{"id":"skill:8160953258476800","en":"Abby - Nom Nom","ru":"Эбби - Ням-ням"}
-{"id":"skill:8161039157822720","en":"Anais - It Doesn't Hurt~♪","ru":"Анаис - Не больно~♪"}
-{"id":"skill:8161253906187520","en":"Faridah: Beneath the Azure Sky","ru":"Фарида: Под лазурным небом"}
+{"id":"skill:8160910308803840","en":"Abby: Energy Recharge","ru":"Эбби: Подзарядка"}
+{"id":"skill:8160953258476800","en":"Abby: Nom Nom Time","ru":"Эбби: Ням-ням"}
+{"id":"skill:8161039157822720","en":"Anais: It Won't Hurt a Bit♪","ru":"Анаис: Совсем не бо-ольно♪"}
+{"id":"skill:8161253906187520","en":"Faridah: Under the Azure Sky","ru":"Фарида: Под лазурным небом"}
 {"id":"skill:8161296855860480","en":"Faridah: Return","ru":"Фарида: Возвращение"}
-{"id":"skill:8161382755206400","en":"Han Youyou: Runaway Mechanical Kite","ru":"Хань Юю: Сбежавший механический коршун"}
-{"id":"skill:8161468654552320","en":"Rubina - Moonlit Secret Rite","ru":"Рубина — тайный обряд под луной"}
-{"id":"skill:8161511604225280","en":"Rubina - Prank Master Plan","ru":"Рубина — большой план шалостей"}
-{"id":"skill:8161640453244160","en":"Cathbelle - A Maid's Respite","ru":"Кэтбелль — Передышка горничной"}
-{"id":"skill:8161812251936000","en":"Lily - Sweets Time","ru":"Лили — время сладостей"}
-{"id":"skill:8161898151281920","en":"Luruka - Call of the Spirits","ru":"Лурука — зов духов"}
-{"id":"skill:8161941100954880","en":"Luruka - A Basket Full of Herbs","ru":"Лурука — полная корзина целебных трав"}
-{"id":"skill:8162155849319680","en":"Mitty: Flight Training","ru":"Митти: Лётная подготовка"}
-{"id":"skill:8162241748665600","en":"Metsa: Rebirth","ru":"Метса: Перерождение"}
-{"id":"skill:8162284698338560","en":"Metsa: Gaze Through the Leaves","ru":"Метса: Взгляд сквозь листву"}
+{"id":"skill:8161382755206400","en":"Han Youyou: Runaway Mechanical Kite","ru":"Хань Юю: Неуправляемый механический коршун"}
+{"id":"skill:8161468654552320","en":"Ruby: Secret Rite Under the Moon","ru":"Руби: Тайный обряд под луной"}
+{"id":"skill:8161511604225280","en":"Ruby: The Great Prank Plan","ru":"Руби: Операция «Розыгрыш»"}
+{"id":"skill:8161640453244160","en":"Cathbelle: A Maid's Respite","ru":"Кэтбелль: Передышка горничной"}
+{"id":"skill:8161812251936000","en":"Lily: Sweet Break","ru":"Лили: Сладкая пауза"}
+{"id":"skill:8161898151281920","en":"Luruka: Call of the Spirits","ru":"Лурука: Зов духов"}
+{"id":"skill:8161941100954880","en":"Luruka: A Basket Full of Herbs","ru":"Лурука: Корзина целебных трав"}
+{"id":"skill:8162155849319680","en":"Mitty: Flight Training","ru":"Митти: Лётная тренировка"}
+{"id":"skill:8162241748665600","en":"Metsa: Rebirth","ru":"Метса: Возрождение"}
+{"id":"skill:8162284698338560","en":"Metsa: A Gaze Through Sunlit Leaves","ru":"Метса: Взгляд в солнечной листве"}
 {"id":"skill:8162370597684480","en":"Morwyn: Kitchen Secrets","ru":"Морвин: Кухонные секреты"}
-{"id":"skill:8162413547357440","en":"Morwyn: Memory of a Starry Night","ru":"Морвин: Воспоминание звёздной ночи"}
-{"id":"skill:8162499446703360","en":"Nono: Knowledge Is Power","ru":"Ноно: Знание — сила"}
+{"id":"skill:8162413547357440","en":"Morwyn: Memory of a Starry Night","ru":"Морвин: Воспоминание о звёздной ночи"}
+{"id":"skill:8162499446703360","en":"Nono: Chishiki Is Power","ru":"Ноно: Тисики — сила"}
 {"id":"skill:8162714195068160","en":"Pengpeng: Essence of Kung Fu","ru":"Пэнпэн: Суть кунг-фу"}
 {"id":"skill:8162800094414080","en":"Terara: Hunting Notes","ru":"Терара: Заметки об охоте"}
 {"id":"skill:8162885993760000","en":"Tushan Xiaoyu: Flower Dance","ru":"Тушань Сяоюй: Танец цветов"}
-{"id":"skill:8162928943432960","en":"Tushan Xiaoyu: Heart Drawn to Fleeting Paper","ru":"Тушань Сяоюй: Сердце, влекомое к мимолётной бумаге"}
+{"id":"skill:8162928943432960","en":"Tushan Xiaoyu: A Heart on Fragile Paper","ru":"Тушань Сяоюй: Сердце на хрупкой бумаге"}
 {"id":"skill:8162971893105920","en":"Tushan Xiaoyu: Peach Blossom Charm","ru":"Тушань Сяоюй: Персиковый талисман"}
-{"id":"skill:8163014842778880","en":"Symphoria: Wish Upon the Wind","ru":"Симфория: Желание, рассказанное ветром"}
-{"id":"skill:8163229591143680","en":"Shalle - Wings of Yearning in the Night","ru":"Шалль — тоска ночных крыльев"}
-{"id":"skill:8163272540816640","en":"Shalle - Memories of Closeness","ru":"Шалль — воспоминания о близости"}
-{"id":"skill:8163315490489600","en":"Shalle: My Body Becomes a Spear","ru":"Шалль: Моё тело станет копьём"}
+{"id":"skill:8163014842778880","en":"Symphoria: A Wish on the Wind","ru":"Симфория: Желание, что шепчет ветер"}
+{"id":"skill:8163229591143680","en":"Shalle: Feelings Take Wing at Night","ru":"Шалль: Чувства, парящие в ночи"}
+{"id":"skill:8163272540816640","en":"Shalle: Memories Held Close","ru":"Шалль: Тёплые воспоминания"}
+{"id":"skill:8163315490489600","en":"Shalle: I Become the Spear","ru":"Шалль: Я стану копьём"}
 {"id":"skill:8163358440162560","en":"Minamoto Chiyo: Phantom Shadow Slash","ru":"Минамото Тиё: Разрез теневого духа"}
 {"id":"skill:8163401389835520","en":"Minamoto Chiyo: Garden of Falling Rain","ru":"Минамото Тиё: Сад под моросящим дождём"}
 {"id":"skill:8163444339508480","en":"Minamoto Chiyo: Mysterious Phantom Market","ru":"Минамото Тиё: Таинственный рынок духов"}
-{"id":"skill:8163616138200320","en":"Katalua - Cute Tree Climbing","ru":"Каталуа — милое лазание по деревьям"}
+{"id":"skill:8163616138200320","en":"Katalua: A Cute Little Climb","ru":"Каталуа: Милое приключение на дереве"}
 {"id":"skill:8163702037546240","en":"Star Seed","ru":"Звёздное семя"}
-{"id":"skill:8163744987219200","en":"Goodnight, My Beloved Child","ru":"Спокойной ночи, моё любимое дитя"}
-{"id":"skill:8163787936892160","en":"Time for Farm Work","ru":"Время работы на ферме"}
-{"id":"skill:8163830886565120","en":"Full of Passion","ru":"Полон пыла"}
-{"id":"skill:8163873836238080","en":"Final Stage","ru":"Финал"}
+{"id":"skill:8163744987219200","en":"Good Night, My Dear Child","ru":"Доброй ночи, моё любимое дитя"}
+{"id":"skill:8163787936892160","en":"Time to Tend the Farm","ru":"Пора за работу на ферме"}
+{"id":"skill:8163830886565120","en":"Full of Zeal","ru":"В пылу работы"}
+{"id":"skill:8163873836238080","en":"Endgame","ru":"Эндшпиль"}
 {"id":"skill:8163916785911040","en":"Legacy","ru":"Предание"}
-{"id":"skill:8163959735584000","en":"Simple Tones","ru":"Простые напевы"}
-{"id":"skill:8164002685256960","en":"Though Our Paths May Part","ru":"Хоть наши пути разойдутся"}
-{"id":"skill:8164045634929920","en":"Soul Pull","ru":"Притяжение души"}
-{"id":"skill:8164088584602880","en":"Forbidden Curse","ru":"Запретное проклятие"}
-{"id":"skill:8164131534275840","en":"Soil That Governs Life","ru":"Земля, дарующая жизнь"}
-{"id":"skill:8164174483948800","en":"Radiance of Days Past","ru":"Блеск былых времён"}
+{"id":"skill:8163959735584000","en":"Pure Melody","ru":"Чистый напев"}
+{"id":"skill:8164002685256960","en":"Though Our Paths Diverge","ru":"Даже если наши пути разойдутся"}
+{"id":"skill:8164045634929920","en":"Soul's Call","ru":"Зов души"}
+{"id":"skill:8164088584602880","en":"Forbidden Spell","ru":"Запретное заклятие"}
+{"id":"skill:8164131534275840","en":"Soil of Life","ru":"Почва жизни"}
+{"id":"skill:8164174483948800","en":"Radiance of Bygone Days","ru":"Блеск былых дней"}
 {"id":"skill:8164217433621760","en":"Voodoo Doll","ru":"Кукла вуду"}
-{"id":"skill:8164260383294720","en":"Abundant Harvest","ru":"Богатый урожай"}
+{"id":"skill:8164260383294720","en":"Bountiful Harvest","ru":"Богатый урожай"}
 {"id":"skill:8164303332967680","en":"Evening Festival","ru":"Вечерний праздник"}
-{"id":"skill:8164346282640640","en":"Little Wooden Carving","ru":"Маленькая деревянная фигурка"}
+{"id":"skill:8164346282640640","en":"Little Woodcarvings","ru":"Маленькие деревянные фигурки"}
 {"id":"skill:8164389232313600","en":"Heaven and Earth","ru":"Небо и земля"}
-{"id":"skill:8164432181986560","en":"Key of Antiquity","ru":"Ключ древности"}
+{"id":"skill:8164432181986560","en":"Ancient Key","ru":"Ключ древности"}
 {"id":"skill:8164475131659520","en":"First Errand","ru":"Первое поручение"}
-{"id":"skill:8164561031005440","en":"Star of the Future","ru":"Звезда будущего"}
-{"id":"skill:8164646930351360","en":"Lurker in the Dark","ru":"Скрывающийся во тьме"}
+{"id":"skill:8164561031005440","en":"Future Star","ru":"Будущая звезда"}
+{"id":"skill:8164646930351360","en":"Lurker in the Dark","ru":"Таящийся во тьме"}
 {"id":"skill:8164732829697280","en":"Dream of a Thousand Covenants","ru":"Сон тысячи заветов"}
 {"id":"skill:8164775779370240","en":"SSR","ru":"SSR"}
 {"id":"skill:8164818729043200","en":"Will of the Stars","ru":"Воля звёзд"}
-{"id":"skill:8164947578062080","en":"Raging Waves of Blue Water","ru":"Бурные волны лазури"}
-{"id":"skill:8164990527735040","en":"Great King of Destruction","ru":"Великий король разрушения"}
-{"id":"skill:8165033477408000","en":"Fierce Onslaught Showdown","ru":"Схватка яростного натиска"}
+{"id":"skill:8164947578062080","en":"Surging Azure Waves","ru":"Бушующие лазурные волны"}
+{"id":"skill:8164990527735040","en":"King of Destruction","ru":"Король разрушения"}
+{"id":"skill:8165033477408000","en":"Fierce Showdown","ru":"Яростная схватка"}
 {"id":"skill:8165076427080960","en":"Forest Ball","ru":"Лесной бал"}
-{"id":"skill:8165119376753920","en":"Voice of the Owl That Dwells in Night","ru":"Голос ночной совы"}
-{"id":"skill:8165162326426880","en":"Farm - Accumulated Effort","ru":"Ферма: накопленные усилия"}
-{"id":"skill:8165205276099840","en":"Farm - Can't Wait","ru":"Ферма: не терпится"}
-{"id":"skill:8165248225772800","en":"Farm - Catch the Sparkle","ru":"Ферма: поймай блеск"}
-{"id":"skill:8165291175445760","en":"Farm - Majesty of the Keen Arrow","ru":"Ферма: величие острой стрелы"}
-{"id":"skill:8165334125118720","en":"Farm - Spinning Warmth","ru":"Ферма: пряжа тепла"}
-{"id":"skill:8165377074791680","en":"Farm - Duru Insight","ru":"Ферма: познания Дуру"}
-{"id":"skill:8165420024464640","en":"Farm - Almost Time for the Feast","ru":"Ферма: ещё чуть-чуть до пира"}
-{"id":"skill:8165462974137600","en":"Farm - Firepower Enhancement","ru":"Ферма: усиление огневой мощи"}
-{"id":"skill:8165505923810560","en":"Farm - Attack and Retreat!","ru":"Ферма: атака и отступление!"}
+{"id":"skill:8165119376753920","en":"Night Owl's Call","ru":"Голос ночной совы"}
+{"id":"skill:8165162326426880","en":"Farm: Steady Effort","ru":"Ферма: Неустанный труд"}
+{"id":"skill:8165205276099840","en":"Farm: Can't Wait","ru":"Ферма: Не терпится"}
+{"id":"skill:8165248225772800","en":"Farm: Catch the \"Sparkle\"","ru":"Ферма: Поймай «блеск»"}
+{"id":"skill:8165291175445760","en":"Farm: The Keen Arrow's Might","ru":"Ферма: Сила острой стрелы"}
+{"id":"skill:8165334125118720","en":"Farm: Spinning Warmth","ru":"Ферма: Нити тепла"}
+{"id":"skill:8165377074791680","en":"Farm: Getting to Know Duru","ru":"Ферма: Повадки дуру"}
+{"id":"skill:8165420024464640","en":"Farm: Almost Time for the Feast","ru":"Ферма: Ещё немного до пиршества"}
+{"id":"skill:8165462974137600","en":"Farm: Firepower Upgrade","ru":"Ферма: Усиление огневой мощи"}
+{"id":"skill:8165505923810560","en":"Farm: A Back-and-Forth Battle!","ru":"Ферма: Бой на равных!"}
 {"id":"skill:8165548873483520","en":"Azure Hawk Totem","ru":"Тотем лазурного ястреба"}
 {"id":"skill:8165591823156480","en":"Wolf Spirit Totem","ru":"Тотем волчьего духа"}
 {"id":"skill:8165634772829440","en":"Night Owl Totem","ru":"Тотем ночной совы"}
 {"id":"skill:8165677722502400","en":"Spirit of the Forest Realm","ru":"Дух лесного края"}
 {"id":"skill:8165720672175360","en":"Water Realm Spirit","ru":"Дух водного царства"}
-{"id":"skill:8165763621848320","en":"Spirit of the Storm Realm","ru":"Дух Штормового предела"}
-{"id":"skill:8165806571521280","en":"Spirit of the flame realm","ru":"дух пламенного предела"}
+{"id":"skill:8165763621848320","en":"Spirit of the Storm Realm","ru":"Дух штормового предела"}
+{"id":"skill:8165806571521280","en":"Spirit of the Flame Realm","ru":"Дух пламенного предела"}
 {"id":"skill:8165849521194240","en":"Dark Star Flower","ru":"Цветок тёмной звезды"}
 {"id":"skill:8165892470867200","en":"Suspicion","ru":"Подозрение"}
 {"id":"skill:85470282982098176","en":"Dancing Star","ru":"Танцующая звезда"}
@@ -3226,8 +3226,8 @@
 {"id":"skill:85470338816673024","en":"Forward Evade","ru":"Уклонение вперёд"}
 {"id":"skill:85470343111640320","en":"Dash Attack","ru":"Рывковая атака"}
 {"id":"skill:85470347406607616","en":"Kibo Command","ru":"Команда кибо"}
-{"id":"skill:85470368881444096","en":"Halo of Starlight","ru":"Кольцо звёздного сияния"}
-{"id":"skill:85470373176411392","en":"Halo of Starlight","ru":"Кольцо звёздного сияния"}
+{"id":"skill:85470368881444096","en":"Ring of Starlight","ru":"Кольцо звёздного сияния"}
+{"id":"skill:85470373176411392","en":"Ring of Starlight","ru":"Кольцо звёздного сияния"}
 {"id":"skill:85470381766345984","en":"Backward Evade","ru":"Уклонение назад"}
 {"id":"skill:85470386061313280","en":"Counter","ru":"Контратака"}
 {"id":"skill:85470390356280576","en":"Co-op Attack Skill","ru":"Навык совместной атаки"}
@@ -3265,8 +3265,8 @@
 {"id":"skill:85470768313402624","en":"Forward Evade","ru":"Уклонение вперёд"}
 {"id":"skill:85470772608369920","en":"Evade Attack","ru":"Атака из уклонения"}
 {"id":"skill:85470776903337216","en":"Skill5 - [Kibo Command]","ru":"Skill5 — [Команда кибо]"}
-{"id":"skill:85470798378173696","en":"Halo of Starlight","ru":"Кольцо звёздного сияния"}
-{"id":"skill:85470802673140992","en":"Halo of Starlight","ru":"Кольцо звёздного сияния"}
+{"id":"skill:85470798378173696","en":"Ring of Starlight","ru":"Кольцо звёздного сияния"}
+{"id":"skill:85470802673140992","en":"Ring of Starlight","ru":"Кольцо звёздного сияния"}
 {"id":"skill:85470811263075584","en":"Backward Evade","ru":"Уклонение назад"}
 {"id":"skill:85470815558042880","en":"Counter","ru":"Контратака"}
 {"id":"skill:85470819853010176","en":"Co-op Attack Skill","ru":"Навык совместной атаки"}
@@ -3423,7 +3423,7 @@
 {"id":"skill:85890777460245760","en":"4 Set: When a Normal Attack hits, your ATK increases by 1% (for 12s; max 10 stacks).","ru":"Комплект 4: при попадании обычной атаки ваша сила атаки повышается на 1% (на 12 с; максимум 10 стака)."}
 {"id":"skill:85890781755213056","en":"4 Set: After the wearer uses a Starecho Skill, restores 8 Ultimate Energy to the whole team.","ru":"Комплект 4: после применения носителем Навыка звёздного эха восстанавливает 8 энергии высшего искусства всему отряду."}
 {"id":"skill:85890786050180352","en":"4 Set: When the wearer heals, the healed character's ATK increases by 14% (for 6s).","ru":"Комплект 4: когда носитель лечит, сила атаки исцелённого персонажа повышается на 14% (на 6 с)."}
-{"id":"skill:85890790345147648","en":"4 Set: When the wearer's Normal Attack or Charged Attack hits a target, applies a debuff to the target, increasing the target's Break Gauge Absorption by 30% (for 8s).","ru":"Комплект 4: при попадании обычной или заряженной атаки носителя по цели накладывает на неё ослабление, повышая поглощение шкалы прорыва цели на 30% (на 8 с)."}
+{"id":"skill:85890790345147648","en":"4-piece set: When the wearer's Normal Attack or Charged Attack hits, it applies a debuff that increases the damage taken by the target's Stance Gauge by 30% for 8s.","ru":"Комплект из 4 предметов: при попадании обычной или заряженной атакой носителя цель получает ослабление. Урон по её шкале стойкости повышается на 30% на 8 с."}
 {"id":"skill:85890794640114944","en":"4 Set Reserve 3","ru":"Комплект 4, резерв 3"}
 {"id":"skill:85890798935082240","en":"4 Set Reserve 4","ru":"Комплект 4, резерв 4"}
 {"id":"skill:85890803230049536","en":"4 Set Reserve 5","ru":"Комплект 4, резерв 5"}
@@ -3458,30 +3458,30 @@
 {"id":"skill:85891275676452096","en":"2 Set (Spare) 15","ru":"Комплект 2 (запасной) 15"}
 {"id":"skill:85891614978868480","en":"EX Intensity +110","ru":"интенсивность EX +110"}
 {"id":"skill:85891619273835776","en":"When the wearer consumes a Sigil, EX Damage dealt increases by 7% for 15s. Max 3 stacks.","ru":"Когда носитель расходует Печать, урон EX повышается на 7% на 15 сек. Макс. зарядов: 3."}
-{"id":"skill:85891623568803072","en":"EX CRIT +8%","ru":"крит. урон EX +8%"}
+{"id":"skill:85891623568803072","en":"EX CRIT Rate +8%","ru":"Шанс крита EX +8%"}
 {"id":"skill:85891627863770368","en":"When the wearer enters the field, their EX Intensity increases by 175 for 15s.\nWhen the wearer activates Overdrive, their DEF Penetration increases by 8% for 15s.","ru":"Когда носитель выходит на поле, его интенсивность EX повышается на 175 на 15 сек.\nКогда носитель активирует Овердрайв, его пробитие защиты повышается на 8% на 15 сек."}
 {"id":"skill:85891632158737664","en":"CRIT Rate +8%","ru":"шанс крита +8%"}
 {"id":"skill:85891636453704960","en":"Each time a CRIT hits, the wearer's Crit DMG increases by 3.5% for 15s, up to 10 stacks.","ru":"При каждом крит. попадании крит. урон носителя повышается на 3.5% на 15 сек. Макс. зарядов: 10."}
 {"id":"skill:85891640748672256","en":"ATK +10%","ru":"сила атаки +10%"}
 {"id":"skill:85891645043639552","en":"When the wearer enters the field, their ATK increases by 12% for 15s.\nWhen dealing damage to a Broken enemy, ATK increases by 8% for 15s.","ru":"Когда носитель выходит на поле, его сила атаки повышается на 12% на 15 сек.\nПри нанесении урона противнику в состоянии Прорыва сила атаки повышается на 8% на 15 сек."}
 {"id":"skill:85891649338606848","en":"ATK +10%","ru":"сила атаки +10%"}
-{"id":"skill:85891653633574144","en":"After the wearer uses a Starecho Skill, all party members' All-Attribute DMG increases by 14% for 24s.","ru":"После использования носителем Навыка звёздного эха урон всех атрибутов всего отряда повышается на 14% на 24 сек."}
+{"id":"skill:85891653633574144","en":"After the wearer uses a Starecho Skill, the whole team gains 14% All-Element DMG Amplification for 24s.","ru":"После применения навыка звёздного эха носителем усиление урона всех элементов у всего отряда повышается на 14% на 24 с."}
 {"id":"skill:85891657928541440","en":"EX Intensity +110","ru":"интенсивность EX +110"}
 {"id":"skill:85891662223508736","en":"After the wearer uses a Starpolar Skill, all party members' EX DMG increases by 18% for 24s.","ru":"После использования носителем Звёзднополярного навыка урон EX всего отряда повышается на 18% на 24 сек."}
 {"id":"skill:85891666518476032","en":"Break Efficiency +15.0%","ru":"Эффективность прорыва +15.0%"}
 {"id":"skill:85891670813443328","en":"Each time the wearer's attack hits, Break Value increases by 5 for 15s, up to 10 stacks.","ru":"При каждом попадании атаки носителя значение прорыва повышается на 5 на 15 сек. Макс. зарядов: 10."}
 {"id":"skill:85891675108410624","en":"Break Efficiency +15.0%","ru":"Эффективность прорыва +15.0%"}
-{"id":"skill:85891679403377920","en":"When the wearer's skill or Charged Attack hits, inflict a debuff on the target that increases Break Gauge Absorption by 30% for 24s. Does not stack.","ru":"При попадании навыка носителя или Заряженной атаки на цель накладывается Ослабление, повышающее Поглощение шкалы прорыва на 30% на 24 сек. Не складывается."}
+{"id":"skill:85891679403377920","en":"When the wearer's skill or Charged Attack hits, it applies a debuff that increases the damage taken by the target's Stance Gauge by 30% for 24s. Does not stack.","ru":"При попадании навыком или заряженной атакой носителя цель получает ослабление. Урон по её шкале стойкости повышается на 30% на 24 с. Эффект не суммируется."}
 {"id":"skill:85891683698345216","en":"Wind DMG+11%\nAdditional Value","ru":"ветряной урон+11%\nдоп. значение"}
 {"id":"skill:85891687993312512","en":"After using Wind EX, EX CRIT Rate increases by +10 and Charged Attack DMG increases by 10% for 15s. Each time a Charged Attack hits, restore 1 Energy.","ru":"После применения ветряного EX шанс крита EX повышается на +10, а урон Заряженной атаки — на 10% на 15 сек. При каждом попадании Заряженной атаки восстанавливается 1 ед. энергии."}
 {"id":"skill:85891692288279808","en":"Dark DMG+11%\nAdditional Value","ru":"тёмный урон+11%\nдоп. значение"}
 {"id":"skill:85891696583247104","en":"Can stack each time the wearer's Normal Attack or Charged Attack hits. Crit DMG increases by 1% and Dark DMG by 1% for 30s, up to 7 stacks. While the party holds 3 Dark Sigils, CRIT Rate increases by +10%.","ru":"Может складываться при каждом попадании Обычной или Заряженной атаки носителя. Крит. урон повышается на 1%, тёмный урон — на 1% на 30 сек. Макс. зарядов: 7. Пока отряд имеет Тёмные печати (3), шанс крита повышается на +10%."}
-{"id":"skill:85891700878214400","en":"Healing Effect Up +24.0%\n Additional Value","ru":"Повышение эффекта лечения +24.0%\n доп. значение"}
+{"id":"skill:85891700878214400","en":"Healing Bonus +24.0%\nAdditional value","ru":"Бонус лечения +24,0%\nДоп. значение"}
 {"id":"skill:85891705173181696","en":"When the wearer heals, the healed target's ATK increases by 12% for 24s. Does not stack.","ru":"Когда носитель лечит, сила атаки исцелённой цели повышается на 12% на 24 сек. Не складывается."}
 {"id":"skill:85891709468148992","en":"DEF +15%, Uses [6]","ru":"защита +15%, использования [6]"}
 {"id":"skill:85891713763116288","en":"While the entire party is Shielded, DMG taken decreases by 4.5% and DMG dealt increases by 12%. Does not stack. Unique.","ru":"Пока весь отряд Под щитом, получаемый урон снижается на 4.5%, а наносимый повышается на 12%. Не складывается. Уникальный эффект."}
 {"id":"skill:85891718058083584","en":"Energy Recharge Efficiency increases by 5%","ru":"Эффективность восстановления энергии повышается на 5%"}
-{"id":"skill:85891722353050880","en":"After the wearer uses a Starecho Skill, the entire party's Ultimate Energy Regen increases by 20% for 12s. Does not stack.","ru":"После использования носителем Навыка звёздного эха Эффективность энергии высшего искусства всего отряда повышается на 20% на 12 сек. Не складывается."}
+{"id":"skill:85891722353050880","en":"After the wearer uses a Starecho Skill, the whole team gains 20% Ultimate Energy Regen for 12s. Does not stack.","ru":"После применения навыка звёздного эха носителем скорость восстановления энергии высшего искусства у всего отряда повышается на 20% на 12 с. Эффект не суммируется."}
 {"id":"skill:85891726648018176","en":"DEF +15%, Uses [6]","ru":"защита +15%, использования [6]"}
 {"id":"skill:85891730942985472","en":"When the active character's HP falls below 30%, DEF increases by 35% and they gain a Shield equal to 1,000% of the wearer's DEF for 30s.\nThis effect can trigger up to 1 times every 60s.\nCan also trigger while off-field. [6]","ru":"Когда здоровье активного персонажа опускается ниже 30%, защита повышается на 35%, и персонаж получает Щит в размере 1,000% от защиты носителя на 30 сек.\nЭффект может срабатывать до 1 раз каждые 60 сек.\nСрабатывает и вне поля. [6]"}
 {"id":"skill:85898920718238976","en":"All-Out Assault","ru":"Всеобщее наступление"}

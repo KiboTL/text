@@ -4,9 +4,9 @@
 {"id":"task_condition:17265828659463936","en":"There is no Exchange on the farm.","ru":"На ферме нет торговой лавки."}
 {"id":"task_condition:344031175379200","en":"Open Area Quests","ru":"Открыть задания области"}
 {"id":"task_condition:3866767646525184","en":"There is no Cooking Pot on the farm.","ru":"На ферме нет котелка."}
-{"id":"task_condition:3866771941492480","en":"There is no cooking station on the farm.","ru":"На ферме нет места для готовки."}
-{"id":"task_condition:3866776236459776","en":"There is no cooking station on the farm.","ru":"На ферме нет места для готовки."}
-{"id":"task_condition:3866780531427072","en":"There is no cooking station on the farm.","ru":"На ферме нет места для готовки."}
+{"id":"task_condition:3866771941492480","en":"There is no Kitchen on the farm.","ru":"На ферме нет кухни."}
+{"id":"task_condition:3866776236459776","en":"There is no Kitchen on the farm.","ru":"На ферме нет кухни."}
+{"id":"task_condition:3866780531427072","en":"There is no Kitchen on the farm.","ru":"На ферме нет кухни."}
 {"id":"task_condition:43035572307712","en":"There is no Cooking Pot on the farm.","ru":"На ферме нет котелка."}
 {"id":"task_condition:43044162242304","en":"There is no Workbench on the farm.","ru":"На ферме нет верстака."}
 {"id":"task_condition:43061342111488","en":"There is no Workbench on the farm.","ru":"На ферме нет верстака."}
@@ -18,7 +18,7 @@
 {"id":"task_condition:43151536424704","en":"There is no Field Cabin on the farm.","ru":"На ферме нет полевой хижины."}
 {"id":"task_condition:43155831392000","en":"There is no Kibo Canteen on the farm.","ru":"На ферме нет столовой для кибо."}
 {"id":"task_condition:43160126359296","en":"There is no Cooking Pot on the farm.","ru":"На ферме нет котелка."}
-{"id":"task_condition:4553103420426496","en":"Quick Craft - Normal Stella Card","ru":"Быстрое ремесло — обычная карта звёзд"}
+{"id":"task_condition:4553103420426496","en":"Quick Craft — Ordinary Stella Card","ru":"Быстрое ремесло — обычная карта звёзд"}
 {"id":"task_condition:4553116305327872","en":"There is no Workbench on the farm.","ru":"На ферме нет верстака."}
 {"id":"task_condition:4553124895262464","en":"There is no Workbench on the farm.","ru":"На ферме нет верстака."}
 {"id":"task_condition:4553129190230272","en":"Open Farm Headquarters","ru":"Открыть фермерский штаб"}

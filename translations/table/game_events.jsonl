@@ -1,7 +1,7 @@
 {"id":"game_events:1245544810808064","en":"Drifting Reverie","ru":"Парящая грёза"}
 {"id":"game_events:1245544810810368","en":"Advance the main story quest.","ru":"Продвиньтесь по сюжетному заданию."}
 {"id":"game_events:1245544810813696","en":"Permanent Event","ru":"Постоянное событие"}
-{"id":"game_events:1245544810814208","en":"Like a lovely afternoon dream drifting across the fields, Starlink with various Kibo to obtain a variety of mounts known as Umi Cars!","ru":"Словно прекрасный послеполуденный сон, парящий над лугами, устанавливайте Звёздную связь с разными кибо и получайте различные средства передвижения — «машины Уми»!"}
+{"id":"game_events:1245544810814208","en":"Starlink with different Kibo to earn a range of Umi Cars. It's like a lovely afternoon dream drifting across the fields!","ru":"Заключайте звёздную связь с разными кибо и получайте Уми-кары. Словно чудесный послеполуденный сон над лугами!"}
 {"id":"game_events:12889196856064","en":"Journey of Sprouting","ru":"Путь пробуждения"}
 {"id":"game_events:12889196858368","en":"Advance the main story quest.","ru":"Продвиньтесь по сюжетному заданию."}
 {"id":"game_events:12889196861696","en":"Permanent Event","ru":"Постоянное событие"}
@@ -16,15 +16,15 @@
 {"id":"game_events:21479131448064","en":"Star Journey Record: Departure","ru":"Записи звёздного пути: Отправление"}
 {"id":"game_events:21479131450368","en":"Advance the main story quest.","ru":"Продвиньтесь по сюжетному заданию."}
 {"id":"game_events:21479131453696","en":"Permanent Event","ru":"Постоянное событие"}
-{"id":"game_events:21479131454208","en":"During Star Journey Record: Departure, complete the specified travel records to obtain key rewards such as Vow of Time and Resonance of the First Kibo. These travel records also accumulate Star Enlightenment EXP and serve as an important bridge to understanding the world.","ru":"В период «Записей звёздного пути: Отправление» выполняйте указанные записи путешествия, чтобы получить важные награды, такие как «Обет времён» и «Резонанс первого кибо». Кроме того, эти записи накапливают опыт звёздного просветления и служат важным мостом к познанию мира."}
-{"id":"game_events:257702332728064","en":"A Fateful Meeting Beneath the Blossoms","ru":"Встреча под цветами"}
+{"id":"game_events:21479131454208","en":"Complete the designated Star Journey Record quests during Star Journey Record: Departure to earn rewards such as Vow of Time and Starter Kibo Resonance. These quests also grant Star Enlightenment EXP and help you learn more about the world.","ru":"За выполнение указанных заданий события «Записи звёздного пути: Отправление» можно получить такие награды, как «Обет времён» и «Резонанс первого кибо». Эти задания также дают опыт звёздного просветления и помогают больше узнать о мире."}
+{"id":"game_events:257702332728064","en":"Blossom-Bound Vows","ru":"Обет среди цветов"}
 {"id":"game_events:257702332730368","en":"Complete the main story quest \"The Girl Who Guards Treasure and the Thieving Rat\"","ru":"Завершите сюжетное задание «Девочка, хранящая сокровище, и вор-крыса»"}
 {"id":"game_events:257702332733696","en":"01.03-10.07","ru":"01.03-10.07"}
 {"id":"game_events:257702332734208","en":"The Peach Blossom Charm brought greetings from Qinghua Township. It also brought unwelcome news: the Training Exam is coming up…","ru":"Персиковый талисман принёс привет из Цинхуа.\nА вместе с ним и неприятную весть: скоро итоговое испытание…"}
 {"id":"game_events:257706627695360","en":"Blades Sing! Hunting Festival","ru":"Звон клинков! Праздник охоты"}
 {"id":"game_events:257706627697664","en":"Complete the main story quest \"Beneath the Storm Clouds\"","ru":"Завершите основную историю «Под грозовыми тучами»"}
 {"id":"game_events:257706627700992","en":"01.03-10.07","ru":"01.03-10.07"}
-{"id":"game_events:257706627701504","en":"The Calamity Beast Hunt Festival is in full swing in Fleece.\nPlacing 1st in the festival earns a reward of 1,000,000 Yuni. Chiyo is determined to claim it no matter what!","ru":"В Флисе вовсю идёт Фестиваль охоты на бедственных зверей.\nЗа 1-е место на фестивале полагается награда в миллион юни. Тиё твёрдо намерена её заполучить!"}
+{"id":"game_events:257706627701504","en":"The Dire Beast Hunting Tournament is in full swing in Fleece.\nPlacing 1st in the tournament earns a reward of 1,000,000 Yuni. Chiyo is determined to claim it no matter what!","ru":"Во Флисе вовсю идёт Турнир охотников на лютых зверей.\nЗа 1-е место на турнире полагается награда в миллион юни. Тиё твёрдо намерена её заполучить!"}
 {"id":"game_events:300652005688064","en":"Little Xia Training","ru":"Воспитание маленького ся"}
 {"id":"game_events:300652005690368","en":"Advance the main story.","ru":"Продвиньтесь по основной истории."}
 {"id":"game_events:300652005693696","en":"Permanent Event","ru":"Постоянное событие"}
@@ -55,7 +55,7 @@
 {"id":"game_events:8598524527360","en":"Starfall Travelogue","ru":"Звёздный дневник путешествия"}
 {"id":"game_events:8598524529664","en":"Advance the main story quest.","ru":"Продвиньтесь по сюжетному заданию."}
 {"id":"game_events:8598524532992","en":"01.01-12.05","ru":"01.01-12.05"}
-{"id":"game_events:8598524533504","en":"During the campaign period, log in for a total of 7 days to obtain 10 Shimmering Traces.\nLight the stars and begin your own adventure across the Starfall Plains!","ru":"В течение периода кампании входите в игру суммарно 7 дней, чтобы получить «Мерцающие следы» (10 шт.).\nЗажгите звёзды и начните собственное приключение в Звёздной равнине!"}
+{"id":"game_events:8598524533504","en":"During the campaign period, log in for a total of 7 days to obtain 10 Sparkling Traces.\nLight the stars and begin your own adventure across the Starfall Plains!","ru":"В течение периода кампании входите в игру суммарно 7 дней, чтобы получить «Мерцающие следы» (10 шт.).\nЗажгите звёзды и начните собственное приключение в Звёздной равнине!"}
 {"id":"game_events:944897100088064","en":"Departure Benefits Guide","ru":"Гид по стартовым наградам"}
 {"id":"game_events:944897100090368","en":"Advance the main story quest.","ru":"Продвиньтесь по сюжетному заданию."}
 {"id":"game_events:944897100093696","en":"Permanent Event","ru":"Постоянное событие"}

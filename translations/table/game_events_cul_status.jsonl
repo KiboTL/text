@@ -220,17 +220,17 @@
 {"id":"game_events_cul_status:86101209383680","en":"Chiyo's work won her employers' approval, and her pay went up! Yuni earned while traveling +20%.","ru":"Труд Тиё получил признание нанимателей, и её оплата выросла! Получение юни во время странствий +20%."}
 {"id":"game_events_cul_status:86105504350720","en":"Angler's Wisdom","ru":"Мудрость рыбака"}
 {"id":"game_events_cul_status:86105504350976","en":"With this tool set, Chiyo can repair what she broke during training herself. Yuni spent during training -50%.","ru":"С этим набором инструментов Тиё сама чинит то, что сломала на тренировке. Расход юни во время тренировки -50%."}
-{"id":"game_events_cul_status:86161338925568","en":"Bargain Charm","ru":"Талисман распродаж"}
+{"id":"game_events_cul_status:86161338925568","en":"Sale Charm","ru":"Талисман распродажи"}
 {"id":"game_events_cul_status:86161338925824","en":"The charm did bring Chiyo the luck to save Yuni! Prices at Meimei House -15%.","ru":"Талисман и правда принёс Тиё удачу и сэкономил юни! Цены в «Доме Мэймэй» -15%."}
-{"id":"game_events_cul_status:86165633892864","en":"Bargain Charm","ru":"Талисман распродаж"}
+{"id":"game_events_cul_status:86165633892864","en":"Sale Charm","ru":"Талисман распродажи"}
 {"id":"game_events_cul_status:86165633893120","en":"The charm did bring Chiyo the luck to save Yuni! Prices at the Colorful Parade Troupe -15%.","ru":"Талисман и правда принёс Тиё удачу и сэкономил юни! Цены у «Красочной парадной труппы» -15%."}
-{"id":"game_events_cul_status:86169928860160","en":"Bargain Charm","ru":"Талисман распродаж"}
+{"id":"game_events_cul_status:86169928860160","en":"Sale Charm","ru":"Талисман распродажи"}
 {"id":"game_events_cul_status:86169928860416","en":"The charm did bring Chiyo the luck to save Yuni! Prices at the Fleece Marché -15%.","ru":"Талисман и правда принёс Тиё удачу и сэкономил юни! Цены на «Марше Флиса» -15%."}
-{"id":"game_events_cul_status:86174223827456","en":"Discount Charm","ru":"Талисман скидок"}
+{"id":"game_events_cul_status:86174223827456","en":"Special Price Charm","ru":"Талисман особой цены"}
 {"id":"game_events_cul_status:86174223827712","en":"A charm can sometimes bring bad luck too... All item prices +5%.","ru":"Иногда талисман приносит и неудачу... Цены на все товары +5%."}
-{"id":"game_events_cul_status:86178518794752","en":"Discount Charm","ru":"Талисман скидок"}
+{"id":"game_events_cul_status:86178518794752","en":"Special Price Charm","ru":"Талисман особой цены"}
 {"id":"game_events_cul_status:86178518795008","en":"The charm brought Chiyo an unexpected windfall. All item prices -10%.","ru":"Талисман принёс Тиё неожиданный доход. Цены на все товары -10%."}
-{"id":"game_events_cul_status:86182813762048","en":"Discount Charm","ru":"Талисман скидок"}
+{"id":"game_events_cul_status:86182813762048","en":"Special Price Charm","ru":"Талисман особой цены"}
 {"id":"game_events_cul_status:86182813762304","en":"The charm brought Chiyo an unexpected windfall. All item prices -20%.","ru":"Талисман принёс Тиё неожиданный доход. Цены на все товары -20%."}
 {"id":"game_events_cul_status:86187108729344","en":"Feast Charm","ru":"Талисман пиршества"}
 {"id":"game_events_cul_status:86187108729600","en":"Wearing the charm sharpened Chiyo's appetite. Cooking purchase limit +1.","ru":"Надев талисман, Тиё обрела больший аппетит. Лимит покупки блюд +1."}
@@ -238,7 +238,7 @@
 {"id":"game_events_cul_status:86191403696896","en":"Wearing the charm sharpened Chiyo's appetite. Sweets purchase limit +1.","ru":"Надев талисман, Тиё обрела больший аппетит. Лимит покупки сладостей +1."}
 {"id":"game_events_cul_status:86195698663936","en":"Feast Charm","ru":"Талисман пиршества"}
 {"id":"game_events_cul_status:86195698664192","en":"Wearing the charm sharpened Chiyo's appetite so much that even during training she thinks only of when she can eat next... Focus consumption during training +10%.","ru":"Надев талисман, Тиё обрела такой аппетит, что даже на тренировке думает лишь о том, когда поест... Расход «Сосредоточения» во время тренировки +10%."}
-{"id":"game_events_cul_status:86199993631232","en":"A Tale of Thrift","ru":"Сказание о бережливости"}
+{"id":"game_events_cul_status:86199993631232","en":"A Tale of Saving","ru":"Сказание об экономии"}
 {"id":"game_events_cul_status:86199993631488","en":"Hearing the legendary tale of this merchant, Chiyo learned a great deal. Yuni spent during training -50%.","ru":"Услышав легендарное сказание об этом торговце, Тиё многому научилась. Расход юни во время тренировки -50%."}
 {"id":"game_events_cul_status:86204288598528","en":"Masterful Technique","ru":"Искусное мастерство"}
 {"id":"game_events_cul_status:86204288598784","en":"Hearing the legendary tale of this adventurer, Chiyo learned a great deal. Focus consumption during training -50%.","ru":"Услышав легендарное сказание об этом искателе приключений, Тиё многому научилась. Расход «Сосредоточения» во время тренировки -50%."}
@@ -320,51 +320,51 @@
 {"id":"game_events_cul_status:86401857094400","en":"Flamraga's Assistance. Stats gained while exploring +5%.","ru":"Помощь Фламраги. Получение характеристик во время странствий +5%."}
 {"id":"game_events_cul_status:86406152061440","en":"Hakukin Oni's Aid","ru":"Содействие Они Хакукин"}
 {"id":"game_events_cul_status:86406152061696","en":"Hakukin Oni's Assistance. Stats gained while exploring +5%.","ru":"Помощь Они Хакукин. Получение характеристик во время странствий +5%."}
-{"id":"game_events_cul_status:86410447028736","en":"Honey-Roasted Corn","ru":"Кукуруза в меду"}
-{"id":"game_events_cul_status:86410447028992","en":"Having finished her meal, Chiyo is full of energy. Focus consumed during training -20%, Yuni consumed +20%.","ru":"Подкрепившись, Тиё полна сил. Расход Сосредоточения во время практики -20%, расход Юни +20%."}
+{"id":"game_events_cul_status:86410447028736","en":"Honey-Roasted Corn","ru":"Кукуруза, запечённая с мёдом"}
+{"id":"game_events_cul_status:86410447028992","en":"After the meal, Chiyo is full of energy. Training Focus cost -20%, Yuni cost +20%.","ru":"Подкрепившись, Тиё полна сил. Расход сосредоточения при тренировках -20%, расход юни +20%."}
 {"id":"game_events_cul_status:86414741996032","en":"Creamy Potato","ru":"Сливочный картофель"}
-{"id":"game_events_cul_status:86414741996288","en":"Her belly full, Chiyo feels refreshed. Stats gained during training +5%, Yuni consumed +10%.","ru":"Сытая Тиё чувствует себя бодрой. Получение характеристик во время практики +5%, расход Юни +10%."}
-{"id":"game_events_cul_status:86419036963328","en":"Wolfrit","ru":"Вулфрит"}
-{"id":"game_events_cul_status:86419036963584","en":"Having finished her meal, Chiyo is full of energy. Focus consumed during training -20%, Yuni consumed +20%.","ru":"Подкрепившись, Тиё полна сил. Расход Сосредоточения во время практики -20%, расход Юни +20%."}
-{"id":"game_events_cul_status:86423331930624","en":"Goldwheat and Ham Sandwich","ru":"Сэндвич с Золотой пшеницей и ветчиной"}
-{"id":"game_events_cul_status:86423331930880","en":"Her belly full, Chiyo feels refreshed. Stats gained during training +5%, Yuni consumed +10%.","ru":"Сытая Тиё чувствует себя бодрой. Получение характеристик во время практики +5%, расход Юни +10%."}
-{"id":"game_events_cul_status:86427626897920","en":"Shrimp Goldwheat Cake","ru":"Лепёшка с креветками и Золотой пшеницей"}
-{"id":"game_events_cul_status:86427626898176","en":"Having eaten her fill, Chiyo feels refreshed. Stats gained during training +5%, Focus consumed +10%.","ru":"Наевшись досыта, Тиё чувствует себя бодрой. Получение характеристик во время практики +5%, расход Сосредоточения +10%."}
-{"id":"game_events_cul_status:86431921865216","en":"Young Fowl Burrito","ru":"Буррито из молодой птицы"}
-{"id":"game_events_cul_status:86431921865472","en":"With a full belly, Chiyo moves with newfound lightness. Yuni consumed during training -20%, Focus consumed +20%.","ru":"Сытая Тиё двигается легко и непринуждённо. Расход Юни во время практики -20%, расход Сосредоточения +20%."}
+{"id":"game_events_cul_status:86414741996288","en":"After eating her fill, Chiyo feels refreshed. Training stat gains +5%, Yuni cost +10%.","ru":"Наевшись досыта, Тиё чувствует себя бодрой. Прирост характеристик при тренировках +5%, расход юни +10%."}
+{"id":"game_events_cul_status:86419036963328","en":"Wolfrit","ru":"Вульфрит"}
+{"id":"game_events_cul_status:86419036963584","en":"After the meal, Chiyo is full of energy. Training Focus cost -20%, Yuni cost +20%.","ru":"Подкрепившись, Тиё полна сил. Расход сосредоточения при тренировках -20%, расход юни +20%."}
+{"id":"game_events_cul_status:86423331930624","en":"Goldwheat and Ham Sandwich","ru":"Сэндвич с золотой пшеницей и ветчиной"}
+{"id":"game_events_cul_status:86423331930880","en":"After eating her fill, Chiyo feels refreshed. Training stat gains +5%, Yuni cost +10%.","ru":"Наевшись досыта, Тиё чувствует себя бодрой. Прирост характеристик при тренировках +5%, расход юни +10%."}
+{"id":"game_events_cul_status:86427626897920","en":"Goldwheat Shrimp Cake","ru":"Креветочная лепёшка из золотой пшеницы"}
+{"id":"game_events_cul_status:86427626898176","en":"After eating her fill, Chiyo feels refreshed. Training stat gains +5%, Focus cost +10%.","ru":"Наевшись досыта, Тиё чувствует себя бодрой. Прирост характеристик при тренировках +5%, расход сосредоточения +10%."}
+{"id":"game_events_cul_status:86431921865216","en":"Young Fowl Burrito","ru":"Буррито с цыплёнком"}
+{"id":"game_events_cul_status:86431921865472","en":"After eating her fill, Chiyo moves more lightly. Training Yuni cost -20%, Focus cost +20%.","ru":"Наевшись досыта, Тиё двигается легче. Расход юни при тренировках -20%, расход сосредоточения +20%."}
 {"id":"game_events_cul_status:86436216832512","en":"Refreshing Leaf Salad","ru":"Освежающий салат из листьев"}
-{"id":"game_events_cul_status:86436216832768","en":"Having eaten her fill, Chiyo is raring to go. Focus consumed during training -20%, Yuni consumed +20%.","ru":"Наевшись досыта, Тиё полна воодушевления. Расход Сосредоточения во время практики -20%, расход Юни +20%."}
-{"id":"game_events_cul_status:86440511799808","en":"Shrimp Refreshing Salad","ru":"Освежающий салат с креветками"}
-{"id":"game_events_cul_status:86440511800064","en":"Having eaten her fill, Chiyo has regained her vigor. Stats gained during training +5%, Yuni consumed +10%.","ru":"Наевшись досыта, Тиё вернула силы. Получение характеристик во время практики +5%, расход Юни +10%."}
-{"id":"game_events_cul_status:86444806767104","en":"New Moon Potato Stew","ru":"Рагу из Картофеля новолуния"}
-{"id":"game_events_cul_status:86444806767360","en":"Having eaten her fill, Chiyo has regained her vigor. Stats gained during training +5%, Focus consumed +10%.","ru":"Наевшись досыта, Тиё вернула силы. Получение характеристик во время практики +5%, расход Сосредоточения +10%."}
-{"id":"game_events_cul_status:86449101734400","en":"Harvest Grill","ru":"Гриль «Урожай»"}
-{"id":"game_events_cul_status:86449101734656","en":"With a full belly, Chiyo is brimming with vitality and motivation. Stats gained during training +10%, Yuni consumed +15%, Focus consumed +15%.","ru":"Сытая Тиё полна жизненных сил и воодушевления. Получение характеристик во время практики +10%, расход Юни +15%, расход Сосредоточения +15%."}
-{"id":"game_events_cul_status:86453396701696","en":"Spicy Triple Delight","ru":"Острое тройное ассорти"}
-{"id":"game_events_cul_status:86453396701952","en":"With a full belly, Chiyo moves with newfound lightness. Yuni consumed during training -20%, Focus consumed +20%.","ru":"Сытая Тиё двигается легко и непринуждённо. Расход Юни во время практики -20%, расход Сосредоточения +20%."}
+{"id":"game_events_cul_status:86436216832768","en":"After eating her fill, Chiyo is raring to go. Training Focus cost -20%, Yuni cost +20%.","ru":"Наевшись досыта, Тиё рвётся в бой. Расход сосредоточения при тренировках -20%, расход юни +20%."}
+{"id":"game_events_cul_status:86440511799808","en":"Refreshing Shrimp Salad","ru":"Освежающий салат с креветками"}
+{"id":"game_events_cul_status:86440511800064","en":"After eating her fill, Chiyo has regained her vigor. Training stat gains +5%, Yuni cost +10%.","ru":"Наевшись досыта, Тиё вновь полна сил. Прирост характеристик при тренировках +5%, расход юни +10%."}
+{"id":"game_events_cul_status:86444806767104","en":"New Moon Potato Stew","ru":"Рагу из картофеля новолуния"}
+{"id":"game_events_cul_status:86444806767360","en":"After eating her fill, Chiyo has regained her vigor. Training stat gains +5%, Focus cost +10%.","ru":"Наевшись досыта, Тиё вновь полна сил. Прирост характеристик при тренировках +5%, расход сосредоточения +10%."}
+{"id":"game_events_cul_status:86449101734400","en":"Harvest Grill","ru":"Жаркое урожая"}
+{"id":"game_events_cul_status:86449101734656","en":"After eating her fill, Chiyo is full of energy and eager to get started. Training stat gains +10%, Yuni cost +15%, Focus cost +15%.","ru":"Наевшись досыта, Тиё полна сил и готова взяться за дело. Прирост характеристик при тренировках +10%, расход юни +15%, расход сосредоточения +15%."}
+{"id":"game_events_cul_status:86453396701696","en":"Spicy Three Delights","ru":"Острое ассорти «Три вкуса»"}
+{"id":"game_events_cul_status:86453396701952","en":"After eating her fill, Chiyo moves more lightly. Training Yuni cost -20%, Focus cost +20%.","ru":"Наевшись досыта, Тиё двигается легче. Расход юни при тренировках -20%, расход сосредоточения +20%."}
 {"id":"game_events_cul_status:86457691668992","en":"Windfeel Pie","ru":"Пирог «Вкус ветра»"}
-{"id":"game_events_cul_status:86457691669248","en":"Having eaten her fill, Chiyo brims with vitality and motivation. Stats gained during training +15%, Yuni consumed +25%, Focus consumed +25%.","ru":"Наевшись досыта, Тиё полна жизненных сил и воодушевления. Получение характеристик во время практики +15%, расход Юни +25%, расход Сосредоточения +25%."}
+{"id":"game_events_cul_status:86457691669248","en":"After eating her fill, Chiyo is full of energy and eager to get started. Training stat gains +15%, Yuni cost +25%, Focus cost +25%.","ru":"Наевшись досыта, Тиё полна сил и готова взяться за дело. Прирост характеристик при тренировках +15%, расход юни +25%, расход сосредоточения +25%."}
 {"id":"game_events_cul_status:86461986636288","en":"Colorful Berry Panna Cotta","ru":"Ягодная панна-котта с украшением"}
-{"id":"game_events_cul_status:86461986636544","en":"Having enjoyed her afternoon tea, Chiyo's heart is sweetly content. Practice Support effect +50%.","ru":"Насладившись послеполуденным чаем, Тиё чувствует сладостное умиротворение. Эффект поддержки практики +50%."}
+{"id":"game_events_cul_status:86461986636544","en":"Afternoon tea leaves Chiyo feeling content. Practice Support effect +50%.","ru":"После чая у Тиё радостно на душе. Эффект поддержки практики +50%."}
 {"id":"game_events_cul_status:86466281603584","en":"Colorful Honey Panna Cotta","ru":"Медовая панна-котта с украшением"}
-{"id":"game_events_cul_status:86466281603840","en":"Having enjoyed her afternoon tea, Chiyo's heart is sweetly content. Practice Support effect +50%.","ru":"Насладившись послеполуденным чаем, Тиё чувствует сладостное умиротворение. Эффект поддержки практики +50%."}
+{"id":"game_events_cul_status:86466281603840","en":"Afternoon tea leaves Chiyo feeling content. Practice Support effect +50%.","ru":"После чая у Тиё радостно на душе. Эффект поддержки практики +50%."}
 {"id":"game_events_cul_status:86470576570880","en":"Flavorful Panna Cotta","ru":"Ароматная панна-котта"}
-{"id":"game_events_cul_status:86470576571136","en":"Having enjoyed afternoon tea, Chiyo is relaxed in body and mind. Stats gained while exploring +10%.","ru":"Насладившись послеполуденным чаем, Тиё расслаблена телом и душой. Получение характеристик во время странствий +10%."}
-{"id":"game_events_cul_status:86474871538176","en":"Wooden Doll Strap","ru":"Подвеска-деревянная кукла"}
+{"id":"game_events_cul_status:86470576571136","en":"After afternoon tea, Chiyo feels relaxed in body and mind. Stat gains during Travel +10%.","ru":"После чая Тиё отдыхает душой и телом. Прирост характеристик во время странствий +10%."}
+{"id":"game_events_cul_status:86474871538176","en":"Wooden Doll Charm","ru":"Подвеска с деревянной куклой"}
 {"id":"game_events_cul_status:86474871538432","en":"The swaying accessory lifts Chiyo's spirits. Stats gained while exploring +{0}%.","ru":"Покачивающийся аксессуар поднимает Тиё настроение. Получение характеристик во время странствий +{0}%."}
-{"id":"game_events_cul_status:86479166505472","en":"Hand Drum Strap","ru":"Подвеска-ручной барабан"}
+{"id":"game_events_cul_status:86479166505472","en":"Hand Drum Charm","ru":"Подвеска-барабанчик"}
 {"id":"game_events_cul_status:86479166505728","en":"The cute charm cheers Chiyo up. Stats gained while exploring +{0}%.","ru":"Милая подвеска подбадривает Тиё. Получение характеристик во время странствий +{0}%."}
-{"id":"game_events_cul_status:86483461472768","en":"Obstacle Fence","ru":"Заграждение с препятствиями"}
+{"id":"game_events_cul_status:86483461472768","en":"Obstacle Fence","ru":"Тренировочное заграждение"}
 {"id":"game_events_cul_status:86483461473024","en":"Harder challenges yield greater rewards. Stats gained during training +{0}%.","ru":"Более трудные испытания приносят больше наград. Получение характеристик во время практики +{0}%."}
-{"id":"game_events_cul_status:86487756440064","en":"Weighted Brick","ru":"Утяжеляющий кирпич"}
+{"id":"game_events_cul_status:86487756440064","en":"Weighted Brick","ru":"Кирпич-утяжелитель"}
 {"id":"game_events_cul_status:86487756440320","en":"Harder challenges yield greater rewards. Stats gained during training +{0}%.","ru":"Более трудные испытания приносят больше наград. Получение характеристик во время практики +{0}%."}
 {"id":"game_events_cul_status:86492051407360","en":"Hunting Guide","ru":"Руководство по охоте"}
 {"id":"game_events_cul_status:86492051407616","en":"Chiyo learned much from the techniques in the book. Travel check value +{0}.","ru":"Тиё многому научилась из описанных в книге приёмов. Значение проверки в странствиях +{0}."}
-{"id":"game_events_cul_status:86496346374656","en":"Hunting Toolbox","ru":"Набор охотничьих инструментов"}
-{"id":"game_events_cul_status:86496346374912","en":"With every high-level hunt, Chiyo senses something new. Stats gained during training +{0}%.","ru":"С каждой сложной охотой Тиё что-то постигает. Получение характеристик во время практики +{0}%."}
-{"id":"game_events_cul_status:86500641341952","en":"Dried Rich Peach","ru":"Сушёный Сочный персик"}
+{"id":"game_events_cul_status:86496346374656","en":"Hunting Toolkit","ru":"Ящик охотника"}
+{"id":"game_events_cul_status:86496346374912","en":"With every Premium Hunt, Chiyo senses something new. Training stat gains +{0}%.","ru":"С каждой «Премиальной охотой» Тиё открывает для себя что-то новое. Прирост характеристик при тренировках +{0}%."}
+{"id":"game_events_cul_status:86500641341952","en":"Dried Rich Peach","ru":"Сушёный сочный персик"}
 {"id":"game_events_cul_status:86500641342208","en":"The sweet-and-sour flavor sharpens the mind. Focus consumed during training -{0}%.","ru":"Кисло-сладкий вкус проясняет сознание. Расход Сосредоточения во время практики -{0}%."}
-{"id":"game_events_cul_status:86504936309248","en":"Secret Book of Moneymaking","ru":"Тайный трактат о наживе"}
+{"id":"game_events_cul_status:86504936309248","en":"Secrets of Making Money","ru":"Секреты заработка"}
 {"id":"game_events_cul_status:86504936309504","en":"Chiyo is itching to try out the book's contents... Yuni gain +{0}%.","ru":"Тиё не терпится опробовать содержание книги... Получение Юни +{0}%."}
 {"id":"game_events_cul_status:86509231276544","en":"Paid by the Work","ru":"Оплата по труду"}
 {"id":"game_events_cul_status:86509231276800","en":"Income from Street Performance increases by 300 Yuni.","ru":"Доход от Уличного выступления увеличивается на 300 Юни."}

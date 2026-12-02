@@ -1,26 +1,26 @@
 {"id":"world_spawner:1030792151296","en":"Ignip","ru":"Игнип"}
 {"id":"world_spawner:1073741824256","en":"Breios","ru":"Брейос"}
-{"id":"world_spawner:107455786778880","en":"Starvein Vortex","ru":"Вихрь звёздного потока"}
-{"id":"world_spawner:107460081746176","en":"Starvein Vortex","ru":"Вихрь звёздного потока"}
-{"id":"world_spawner:107588930765056","en":"Starvein Vortex","ru":"Вихрь звёздного потока"}
-{"id":"world_spawner:107631880438016","en":"Mining Site","ru":"Рудник"}
+{"id":"world_spawner:107455786778880","en":"Star Vessel Vortex","ru":"Вихрь Звёздного сосуда"}
+{"id":"world_spawner:107460081746176","en":"Star Vessel Vortex","ru":"Вихрь Звёздного сосуда"}
+{"id":"world_spawner:107588930765056","en":"Star Vessel Vortex","ru":"Вихрь Звёздного сосуда"}
+{"id":"world_spawner:107631880438016","en":"Mine","ru":"Рудник"}
 {"id":"world_spawner:107674830110976","en":"Lumberyard","ru":"Лесопилка"}
 {"id":"world_spawner:107765024424192","en":"Quarry","ru":"Каменоломня"}
 {"id":"world_spawner:111669149696256","en":"Fishing Spot","ru":"Рыбное место"}
 {"id":"world_spawner:111673444663552","en":"Fishing Spot","ru":"Рыбное место"}
 {"id":"world_spawner:111682034598144","en":"Teleport Point","ru":"Точка телепортации"}
-{"id":"world_spawner:111686329565440","en":"Starvein Node","ru":"Узел звёздного потока"}
+{"id":"world_spawner:111686329565440","en":"Star Vessel Node","ru":"Узел Звёздного сосуда"}
 {"id":"world_spawner:111690624532736","en":"Teleport Point","ru":"Точка телепортации"}
 {"id":"world_spawner:111694919500032","en":"Commission","ru":"Поручение"}
 {"id":"world_spawner:111699214467328","en":"Teleporter","ru":"Телепорт"}
-{"id":"world_spawner:111703509434624","en":"Starvein Node","ru":"Узел звёздного потока"}
+{"id":"world_spawner:111703509434624","en":"Star Vessel Node","ru":"Узел Звёздного сосуда"}
 {"id":"world_spawner:111712099369216","en":"Warp Point","ru":"Точка перемещения"}
 {"id":"world_spawner:111716394336512","en":"Warp Point","ru":"Точка перемещения"}
 {"id":"world_spawner:111720689303808","en":"Warp Point","ru":"Точка перемещения"}
 {"id":"world_spawner:111724984271104","en":"Repair","ru":"Восстановить"}
 {"id":"world_spawner:111729279238400","en":"Teleporter","ru":"Телепорт"}
 {"id":"world_spawner:111733574205696","en":"Dragon Ruins Door","ru":"Дверь руин драконов"}
-{"id":"world_spawner:111737869172992","en":"Starvein Node","ru":"Узел звёздного потока"}
+{"id":"world_spawner:111737869172992","en":"Star Vessel Node","ru":"Узел Звёздного сосуда"}
 {"id":"world_spawner:111750754074880","en":"Warp Point","ru":"Точка перемещения"}
 {"id":"world_spawner:116002771697920","en":"Elemental Altar","ru":"Элементальный алтарь"}
 {"id":"world_spawner:116011361632512","en":"Pocket Watch","ru":"Карманные часы"}
@@ -35,26 +35,26 @@
 {"id":"world_spawner:116105850913024","en":"Sacred Tree Wedge","ru":"Клин священного древа"}
 {"id":"world_spawner:116110145880320","en":"Sacred Tree Wedge","ru":"Клин священного древа"}
 {"id":"world_spawner:116114440847616","en":"Whitestone","ru":"Белый камень"}
-{"id":"world_spawner:116127325749504","en":"Mirror Iron Ore","ru":"Зеркальная железная руда"}
+{"id":"world_spawner:116127325749504","en":"Mirror Iron Ore","ru":"Руда зеркального железа"}
 {"id":"world_spawner:116131620716800","en":"Pocket Watch","ru":"Карманные часы"}
-{"id":"world_spawner:116445153329408","en":"Lifo","ru":"Лифо"}
-{"id":"world_spawner:116449448296704","en":"Moomo","ru":"Моомо"}
-{"id":"world_spawner:116453743264000","en":"Bilibird","ru":"Билибёрд"}
+{"id":"world_spawner:116445153329408","en":"Leafox","ru":"Листолис"}
+{"id":"world_spawner:116449448296704","en":"Flamoo","ru":"Фламу"}
+{"id":"world_spawner:116453743264000","en":"Beaver","ru":"Бобёр"}
 {"id":"world_spawner:116488103002368","en":"Minerals","ru":"Минералы"}
-{"id":"world_spawner:116500987904256","en":"Feeding Ground","ru":"Место кормления"}
-{"id":"world_spawner:116509577838848","en":"Gathering Hut","ru":"Хижина сборщика"}
+{"id":"world_spawner:116500987904256","en":"Feeding Ground","ru":"Кормушка"}
+{"id":"world_spawner:116509577838848","en":"Gathering Hut","ru":"Хижина собирателей"}
 {"id":"world_spawner:116513872806144","en":"Lumberyard","ru":"Лесопилка"}
 {"id":"world_spawner:116518167773440","en":"Quarry","ru":"Каменоломня"}
-{"id":"world_spawner:116522462740736","en":"Mining Site","ru":"Рудник"}
+{"id":"world_spawner:116522462740736","en":"Mine","ru":"Рудник"}
 {"id":"world_spawner:116531052675328","en":"Elemental Altar","ru":"Элементальный алтарь"}
-{"id":"world_spawner:116535347642624","en":"Feeding Ground","ru":"Место кормления"}
-{"id":"world_spawner:116543937577216","en":"Gathering Hut","ru":"Хижина сборщика"}
-{"id":"world_spawner:116548232544512","en":"Featherleaf Windmill Tower","ru":"Башня-мельница Перистого листа"}
-{"id":"world_spawner:116552527511808","en":"Featherleaf Windmill Tower","ru":"Башня-мельница Перистого листа"}
+{"id":"world_spawner:116535347642624","en":"Feeding Ground","ru":"Кормушка"}
+{"id":"world_spawner:116543937577216","en":"Gathering Hut","ru":"Хижина собирателей"}
+{"id":"world_spawner:116548232544512","en":"Featherleaf Windmill Tower","ru":"Башня-мельница из перистого листа"}
+{"id":"world_spawner:116552527511808","en":"Featherleaf Windmill Tower","ru":"Башня-мельница из перистого листа"}
 {"id":"world_spawner:1185410973952","en":"Crucible","ru":"Тигель"}
 {"id":"world_spawner:1189705941248","en":"Hawkul","ru":"Хоукл"}
 {"id":"world_spawner:1194000908544","en":"Skyhawk","ru":"Небесный ястреб"}
-{"id":"world_spawner:1198295875840","en":"Cabbeco","ru":"Каббеко"}
+{"id":"world_spawner:1198295875840","en":"Birdling","ru":"Птенчик"}
 {"id":"world_spawner:1206885810432","en":"Cabbird","ru":"Капустокрыл"}
 {"id":"world_spawner:1228360646912","en":"Cabbird God","ru":"Бог Капустокрыл"}
 {"id":"world_spawner:1232655614208","en":"Gururu","ru":"Гуруру"}
@@ -143,7 +143,7 @@
 {"id":"world_spawner:14603167979274496","en":"Schnelf","ru":"Шнельф"}
 {"id":"world_spawner:14603172274241792","en":"Rex","ru":"Рекс"}
 {"id":"world_spawner:14903536517376","en":"Tsurnephi","ru":"Цурнефи"}
-{"id":"world_spawner:15036680503552","en":"Mokyun","ru":"Мокюн"}
+{"id":"world_spawner:15036680503552","en":"Mokoon","ru":"Мокун"}
 {"id":"world_spawner:15079630176512","en":"Drogeko","ru":"Дрогеко"}
 {"id":"world_spawner:15083925143808","en":"Towtow","ru":"Таутау"}
 {"id":"world_spawner:15092515078400","en":"Little One","ru":"Малыш"}
@@ -153,7 +153,7 @@
 {"id":"world_spawner:15109694947584","en":"Blue Signa","ru":"Синяя Сигна"}
 {"id":"world_spawner:15113989914880","en":"Screine","ru":"Скрэйн"}
 {"id":"world_spawner:15118284882176","en":"Ponyro","ru":"Пониро"}
-{"id":"world_spawner:15126874816768","en":"Flogure","ru":"Флогур"}
+{"id":"world_spawner:15126874816768","en":"Froglee","ru":"Фрогли"}
 {"id":"world_spawner:15131169784064","en":"Glenard","ru":"Гленард"}
 {"id":"world_spawner:15135464751360","en":"Molt Cutter","ru":"Линялый резак"}
 {"id":"world_spawner:15139759718656","en":"Howapo","ru":"Ховапо"}
@@ -171,7 +171,7 @@
 {"id":"world_spawner:15199889260800","en":"Senzaro","ru":"Сендзаро"}
 {"id":"world_spawner:15208479195392","en":"Otamit","ru":"Отамит"}
 {"id":"world_spawner:15212774162688","en":"Tsurnephi","ru":"Цурнефи"}
-{"id":"world_spawner:15217069129984","en":"Nebulion","ru":"Небулион"}
+{"id":"world_spawner:15217069129984","en":"Nebula Eon","ru":"Эон туманности"}
 {"id":"world_spawner:15221364097280","en":"Clodime","ru":"Клодиме"}
 {"id":"world_spawner:15225659064576","en":"Didi","ru":"Диди"}
 {"id":"world_spawner:15229954031872","en":"Meluppo","ru":"Мелуппо"}
@@ -184,7 +184,7 @@
 {"id":"world_spawner:15260018802944","en":"Rokkoro","ru":"Роккоро"}
 {"id":"world_spawner:15264313770240","en":"Senzaro","ru":"Сендзаро"}
 {"id":"world_spawner:15268608737536","en":"Granzalos","ru":"Гранзалос"}
-{"id":"world_spawner:15272903704832","en":"Raikoumo","ru":"Райкоумо"}
+{"id":"world_spawner:15272903704832","en":"Striyak","ru":"Стрияк"}
 {"id":"world_spawner:15277198672128","en":"Grainy","ru":"Грейни"}
 {"id":"world_spawner:15281493639424","en":"Frau","ru":"Фрау"}
 {"id":"world_spawner:15285788606720","en":"Melalied","ru":"Мелэлид"}
@@ -195,7 +195,7 @@
 {"id":"world_spawner:15307263443200","en":"Dealgarm","ru":"Дигалм"}
 {"id":"world_spawner:15311558410496","en":"Maze Keeper","ru":"Хранитель лабиринта"}
 {"id":"world_spawner:15315853377792","en":"Maze Gazer","ru":"Созерцатель лабиринта"}
-{"id":"world_spawner:15320148345088","en":"Nyabat","ru":"Нябат"}
+{"id":"world_spawner:15320148345088","en":"Titterbat","ru":"Титтербэт"}
 {"id":"world_spawner:15324443312384","en":"Evolution Cult Priestess","ru":"жрица Культа эволюции"}
 {"id":"world_spawner:15328738279680","en":"Evolution Cult Apologist","ru":"Апологет культа эволюции"}
 {"id":"world_spawner:15333033246976","en":"Evolution Cult Preacher","ru":"Проповедник культа эволюции"}
@@ -214,7 +214,7 @@
 {"id":"world_spawner:15388867821824","en":"Gartiger","ru":"Гартигер"}
 {"id":"world_spawner:15393162789120","en":"Nyibat","ru":"Ниибат"}
 {"id":"world_spawner:15397457756416","en":"Sunya Dragoon","ru":"Драгун Суньи"}
-{"id":"world_spawner:15401752723712","en":"Nihtol","ru":"Нихтоль"}
+{"id":"world_spawner:15401752723712","en":"Owlnighter","ru":"Оулнайтер"}
 {"id":"world_spawner:15406047691008","en":"Drazure","ru":"Лазуродракон"}
 {"id":"world_spawner:15436112462080","en":"Crucible","ru":"Тигель"}
 {"id":"world_spawner:15440407429376","en":"Suspicious Person","ru":"Подозрительная личность"}
@@ -231,10 +231,10 @@
 {"id":"world_spawner:172893908500736","en":"Airship Sail Wreckage","ru":"Обломки паруса воздушного корабля"}
 {"id":"world_spawner:172898203468032","en":"Featherleaf","ru":"Перистый лист"}
 {"id":"world_spawner:172902498435328","en":"Rich Peach","ru":"Сочный персик"}
-{"id":"world_spawner:172906793402624","en":"Buried Cabbeco","ru":"Каббеко в земле"}
-{"id":"world_spawner:172911088369920","en":"Lifo","ru":"Лифо"}
-{"id":"world_spawner:172915383337216","en":"Moomo","ru":"Моомо"}
-{"id":"world_spawner:172919678304512","en":"Bilibird","ru":"Билибёрд"}
+{"id":"world_spawner:172906793402624","en":"Buried Birdling","ru":"Птенчик в земле"}
+{"id":"world_spawner:172911088369920","en":"Leafox","ru":"Листолис"}
+{"id":"world_spawner:172915383337216","en":"Flamoo","ru":"Фламу"}
+{"id":"world_spawner:172919678304512","en":"Beaver","ru":"Бобёр"}
 {"id":"world_spawner:172923973271808","en":"Fence","ru":"Забор"}
 {"id":"world_spawner:172928268239104","en":"Fence","ru":"Забор"}
 {"id":"world_spawner:172932563206400","en":"Orchard Entrance","ru":"Вход в сад"}
@@ -245,8 +245,8 @@
 {"id":"world_spawner:172954038042880","en":"Skyhawk Nest","ru":"Гнездо небесного ястреба"}
 {"id":"world_spawner:172958333010176","en":"Rock","ru":"Камень"}
 {"id":"world_spawner:172962627977472","en":"Rock","ru":"Камень"}
-{"id":"world_spawner:172966922944768","en":"apple","ru":"яблоко"}
-{"id":"world_spawner:172971217912064","en":"Moomo's Apple","ru":"Яблоко Моомо"}
+{"id":"world_spawner:172966922944768","en":"Apple","ru":"Яблоко"}
+{"id":"world_spawner:172971217912064","en":"Flamoo's Apple","ru":"Яблоко Фламу"}
 {"id":"world_spawner:173134426669312","en":"Tent","ru":"Палатка"}
 {"id":"world_spawner:173164491440384","en":"Penny","ru":"Пенни"}
 {"id":"world_spawner:173203146146048","en":"Schnelf","ru":"Шнельф"}
@@ -255,7 +255,7 @@
 {"id":"world_spawner:173216031047936","en":"Tantaroma","ru":"Тантарома"}
 {"id":"world_spawner:173220326015232","en":"Dark Cloud","ru":"Тёмная туча"}
 {"id":"world_spawner:173228915949824","en":"Wimble","ru":"Вимбель"}
-{"id":"world_spawner:173233210917120","en":"Bowl Moss","ru":"Чашевидный мох"}
+{"id":"world_spawner:173233210917120","en":"Bowlgrass","ru":"Чашечник"}
 {"id":"world_spawner:173237505884416","en":"Firefly Flower","ru":"Цветок светлячка"}
 {"id":"world_spawner:173297635426560","en":"Karma Drainer","ru":"Похититель кармы"}
 {"id":"world_spawner:173306225361152","en":"Black Smoke","ru":"Чёрный дым"}
@@ -271,9 +271,9 @@
 {"id":"world_spawner:173589693202688","en":"Whisper Leaf","ru":"Лист шёпота"}
 {"id":"world_spawner:173611168039168","en":"Tree Root Obstacle","ru":"Заслон из корней"}
 {"id":"world_spawner:173615463006464","en":"Boulder","ru":"Валун"}
-{"id":"world_spawner:173619757973760","en":"apple","ru":"яблоко"}
+{"id":"world_spawner:173619757973760","en":"Apple","ru":"Яблоко"}
 {"id":"world_spawner:173624052941056","en":"Thorns","ru":"Шипы"}
-{"id":"world_spawner:173649822744832","en":"Featherleaf Windmill Tower","ru":"Башня-мельница «Перистый лист»"}
+{"id":"world_spawner:173649822744832","en":"Featherleaf Windmill Tower","ru":"Башня-мельница из перистого листа"}
 {"id":"world_spawner:173658412679424","en":"Clay Tablet","ru":"Глиняная табличка"}
 {"id":"world_spawner:173662707646720","en":"Dragonborn Artifact","ru":"Драконорождённая находка"}
 {"id":"world_spawner:173675592548608","en":"Metal Fragment1","ru":"Обломок металла1"}
@@ -281,7 +281,7 @@
 {"id":"world_spawner:173684182483200","en":"Metal Fragment3","ru":"Обломок металла3"}
 {"id":"world_spawner:1846835937536","en":"Chiruru's Mellowmie","ru":"Меллоуми Тируру"}
 {"id":"world_spawner:1851130904832","en":"Mellowmie","ru":"Меллоуми"}
-{"id":"world_spawner:1894080577792","en":"Scarecrow Kibo","ru":"Кибо-пугало"}
+{"id":"world_spawner:1894080577792","en":"Scareclaw","ru":"Скэркло"}
 {"id":"world_spawner:1898375545088","en":"Otamit","ru":"Отамит"}
 {"id":"world_spawner:1902670512384","en":"Heavyro","ru":"Хэвиро"}
 {"id":"world_spawner:1906965479680","en":"Passerby","ru":"Прохожий"}
@@ -335,39 +335,39 @@
 {"id":"world_spawner:2362232012800256","en":"Decorative Egg","ru":"Декоративное яйцо"}
 {"id":"world_spawner:2362236307767552","en":"Common Blessed Egg","ru":"Обычное яйцо благодати"}
 {"id":"world_spawner:2362240602734848","en":"Special Blessed Egg","ru":"Особое яйцо благодати"}
-{"id":"world_spawner:2362244897702144","en":"Common Kibo Egg - Fire","ru":"Яйцо кибо - огонь"}
-{"id":"world_spawner:2362249192669440","en":"Common Kibo Egg - Water","ru":"Яйцо кибо - вода"}
-{"id":"world_spawner:2362253487636736","en":"Common Kibo Egg - Ice","ru":"Яйцо кибо - лёд"}
-{"id":"world_spawner:2362257782604032","en":"Common Kibo Egg - Wind","ru":"Яйцо кибо - ветер"}
-{"id":"world_spawner:2362262077571328","en":"Common Kibo Egg - Nature","ru":"Яйцо кибо - Природа"}
-{"id":"world_spawner:2362266372538624","en":"Common Kibo Egg - Earth","ru":"Обычное яйцо кибо · земля"}
-{"id":"world_spawner:2362270667505920","en":"Common Kibo Egg - Lightning","ru":"Яйцо кибо - молния"}
-{"id":"world_spawner:2362274962473216","en":"Common Kibo Egg - Light","ru":"Яйцо кибо - свет"}
-{"id":"world_spawner:2362279257440512","en":"Common Kibo Egg - Dark","ru":"Яйцо кибо - тьма"}
-{"id":"world_spawner:2362283552407808","en":"Shining Kibo Egg - Fire","ru":"Яйцо сияющего кибо - огонь"}
-{"id":"world_spawner:2362287847375104","en":"Shining Kibo Egg - Fire","ru":"Яйцо сияющего кибо - огонь"}
-{"id":"world_spawner:2362292142342400","en":"Shining Kibo Egg - Water","ru":"Яйцо сияющего кибо - вода"}
-{"id":"world_spawner:2362296437309696","en":"Shining Kibo Egg - Ice","ru":"Яйцо сияющего кибо - лёд"}
-{"id":"world_spawner:2362300732276992","en":"Shining Kibo Egg - Wind","ru":"Яйцо сияющего кибо - ветер"}
-{"id":"world_spawner:2362305027244288","en":"Shining Kibo Egg - Lightning","ru":"Яйцо сияющего кибо - молния"}
-{"id":"world_spawner:2362309322211584","en":"Common Fertility Kibo Egg","ru":"Яйцо кибо обычного плодородия"}
+{"id":"world_spawner:2362244897702144","en":"Common Kibo Egg · Fire","ru":"Обычное яйцо кибо · огонь"}
+{"id":"world_spawner:2362249192669440","en":"Common Kibo Egg · Water","ru":"Обычное яйцо кибо · вода"}
+{"id":"world_spawner:2362253487636736","en":"Common Kibo Egg · Ice","ru":"Обычное яйцо кибо · лёд"}
+{"id":"world_spawner:2362257782604032","en":"Common Kibo Egg · Wind","ru":"Обычное яйцо кибо · ветер"}
+{"id":"world_spawner:2362262077571328","en":"Common Kibo Egg · Nature","ru":"Обычное яйцо кибо · природа"}
+{"id":"world_spawner:2362266372538624","en":"Common Kibo Egg · Earth","ru":"Обычное яйцо кибо · земля"}
+{"id":"world_spawner:2362270667505920","en":"Common Kibo Egg · Lightning","ru":"Обычное яйцо кибо · молния"}
+{"id":"world_spawner:2362274962473216","en":"Common Kibo Egg · Light","ru":"Обычное яйцо кибо · свет"}
+{"id":"world_spawner:2362279257440512","en":"Common Kibo Egg · Dark","ru":"Обычное яйцо кибо · тьма"}
+{"id":"world_spawner:2362283552407808","en":"Shining Kibo Egg · Fire","ru":"Сияющее яйцо кибо · огонь"}
+{"id":"world_spawner:2362287847375104","en":"Shining Kibo Egg · Fire","ru":"Сияющее яйцо кибо · огонь"}
+{"id":"world_spawner:2362292142342400","en":"Shining Kibo Egg · Water","ru":"Сияющее яйцо кибо · вода"}
+{"id":"world_spawner:2362296437309696","en":"Shining Kibo Egg · Ice","ru":"Сияющее яйцо кибо · лёд"}
+{"id":"world_spawner:2362300732276992","en":"Shining Kibo Egg · Wind","ru":"Сияющее яйцо кибо · ветер"}
+{"id":"world_spawner:2362305027244288","en":"Shining Kibo Egg · Lightning","ru":"Сияющее яйцо кибо · молния"}
+{"id":"world_spawner:2362309322211584","en":"Common Fertile Egg","ru":"Обычное яйцо плодородия"}
 {"id":"world_spawner:2362313617178880","en":"Unique Fertility Kibo Egg","ru":"Яйцо кибо редкого плодородия"}
-{"id":"world_spawner:2362317912146176","en":"Common Kibo Egg - Fire","ru":"Яйцо кибо - огонь"}
-{"id":"world_spawner:2362322207113472","en":"Common Kibo Egg - Water","ru":"Яйцо кибо - вода"}
-{"id":"world_spawner:2362326502080768","en":"Common Kibo Egg - Ice","ru":"Яйцо кибо - лёд"}
-{"id":"world_spawner:2362330797048064","en":"Common Kibo Egg - Wind","ru":"Яйцо кибо - ветер"}
-{"id":"world_spawner:2362335092015360","en":"Common Kibo Egg - Nature","ru":"Яйцо кибо - Природа"}
-{"id":"world_spawner:2362339386982656","en":"Common Kibo Egg - Earth","ru":"Обычное яйцо кибо · земля"}
-{"id":"world_spawner:2362343681949952","en":"Common Kibo Egg - Lightning","ru":"Яйцо кибо - молния"}
-{"id":"world_spawner:2362347976917248","en":"Common Kibo Egg - Light","ru":"Яйцо кибо - свет"}
-{"id":"world_spawner:2362352271884544","en":"Common Kibo Egg - Dark","ru":"Яйцо кибо - тьма"}
-{"id":"world_spawner:2362356566851840","en":"Shining Kibo Egg - Fire","ru":"Яйцо сияющего кибо - огонь"}
-{"id":"world_spawner:2362360861819136","en":"Shining Kibo Egg - Fire","ru":"Яйцо сияющего кибо - огонь"}
-{"id":"world_spawner:2362365156786432","en":"Shining Kibo Egg - Water","ru":"Яйцо сияющего кибо - вода"}
-{"id":"world_spawner:2362369451753728","en":"Shining Kibo Egg - Ice","ru":"Яйцо сияющего кибо - лёд"}
-{"id":"world_spawner:2362373746721024","en":"Shining Kibo Egg - Wind","ru":"Яйцо сияющего кибо - ветер"}
-{"id":"world_spawner:2362378041688320","en":"Shining Kibo Egg - Lightning","ru":"Яйцо сияющего кибо - молния"}
-{"id":"world_spawner:2366956476825856","en":"Common Kibo Egg - Cabbeco","ru":"Яйцо кибо - Каббеко"}
+{"id":"world_spawner:2362317912146176","en":"Common Kibo Egg · Fire","ru":"Обычное яйцо кибо · огонь"}
+{"id":"world_spawner:2362322207113472","en":"Common Kibo Egg · Water","ru":"Обычное яйцо кибо · вода"}
+{"id":"world_spawner:2362326502080768","en":"Common Kibo Egg · Ice","ru":"Обычное яйцо кибо · лёд"}
+{"id":"world_spawner:2362330797048064","en":"Common Kibo Egg · Wind","ru":"Обычное яйцо кибо · ветер"}
+{"id":"world_spawner:2362335092015360","en":"Common Kibo Egg · Nature","ru":"Обычное яйцо кибо · природа"}
+{"id":"world_spawner:2362339386982656","en":"Common Kibo Egg · Earth","ru":"Обычное яйцо кибо · земля"}
+{"id":"world_spawner:2362343681949952","en":"Common Kibo Egg · Lightning","ru":"Обычное яйцо кибо · молния"}
+{"id":"world_spawner:2362347976917248","en":"Common Kibo Egg · Light","ru":"Обычное яйцо кибо · свет"}
+{"id":"world_spawner:2362352271884544","en":"Common Kibo Egg · Dark","ru":"Обычное яйцо кибо · тьма"}
+{"id":"world_spawner:2362356566851840","en":"Shining Kibo Egg · Fire","ru":"Сияющее яйцо кибо · огонь"}
+{"id":"world_spawner:2362360861819136","en":"Shining Kibo Egg · Fire","ru":"Сияющее яйцо кибо · огонь"}
+{"id":"world_spawner:2362365156786432","en":"Shining Kibo Egg · Water","ru":"Сияющее яйцо кибо · вода"}
+{"id":"world_spawner:2362369451753728","en":"Shining Kibo Egg · Ice","ru":"Сияющее яйцо кибо · лёд"}
+{"id":"world_spawner:2362373746721024","en":"Shining Kibo Egg · Wind","ru":"Сияющее яйцо кибо · ветер"}
+{"id":"world_spawner:2362378041688320","en":"Shining Kibo Egg · Lightning","ru":"Сияющее яйцо кибо · молния"}
+{"id":"world_spawner:2366956476825856","en":"Common Kibo Egg - Birdling","ru":"Обычное яйцо кибо — Птенчик"}
 {"id":"world_spawner:2366960771793152","en":"Common Kibo Egg - Windy","ru":"Яйцо кибо - Винди"}
 {"id":"world_spawner:2366965066760448","en":"Common Kibo Egg - Icy","ru":"Яйцо кибо - Айси"}
 {"id":"world_spawner:2366969361727744","en":"Common Kibo Egg - Woody","ru":"Яйцо кибо - Вуди"}
@@ -482,7 +482,7 @@
 {"id":"world_spawner:25856948662436096","en":"Flower Bud","ru":"Цветочный бутон"}
 {"id":"world_spawner:25856991612109056","en":"Shattered Rock","ru":"Расколотая скала"}
 {"id":"world_spawner:25859998089216256","en":"Hollow Stele","ru":"Пустая стела"}
-{"id":"world_spawner:25859998089472","en":"Nihtol","ru":"Нихтоль"}
+{"id":"world_spawner:25859998089472","en":"Owlnighter","ru":"Оулнайтер"}
 {"id":"world_spawner:25860041038889216","en":"Floating Crystal","ru":"Парящий кристалл"}
 {"id":"world_spawner:25860083988562176","en":"Stream Shrine","ru":"Святилище потока"}
 {"id":"world_spawner:25860126938235136","en":"Candelabrum Vista","ru":"Вид на канделябр"}
@@ -537,7 +537,7 @@
 {"id":"world_spawner:25993142075648","en":"Maephi","ru":"Мэффи"}
 {"id":"world_spawner:25997437042944","en":"Mephon","ru":"Мефон"}
 {"id":"world_spawner:26001732010240","en":"Piadd","ru":"Пиадд"}
-{"id":"world_spawner:26006026977536","en":"Flogure","ru":"Флогур"}
+{"id":"world_spawner:26006026977536","en":"Froglee","ru":"Фрогли"}
 {"id":"world_spawner:26010321944832","en":"Frogremi","ru":"Фрогреми"}
 {"id":"world_spawner:26014616912128","en":"Pikarin","ru":"Пикарин"}
 {"id":"world_spawner:26018911879424","en":"Fial","ru":"Фиаль"}
@@ -730,7 +730,7 @@
 {"id":"world_spawner:3007610978566400","en":"Banana","ru":"Банана"}
 {"id":"world_spawner:3007615273533696","en":"Pariri","ru":"Парири"}
 {"id":"world_spawner:3007619568500992","en":"Bowbow","ru":"Баубау"}
-{"id":"world_spawner:3007623863468288","en":"Coco","ru":"Коко"}
+{"id":"world_spawner:3007623863468288","en":"Cocco","ru":"Коко"}
 {"id":"world_spawner:3007628158435584","en":"Libby","ru":"Либи"}
 {"id":"world_spawner:3007632453402880","en":"Ronald","ru":"Рональд"}
 {"id":"world_spawner:3007636748370176","en":"Timo","ru":"Тимо"}
@@ -810,7 +810,7 @@
 {"id":"world_spawner:3008461382091008","en":"Danhalei","ru":"Данхалей"}
 {"id":"world_spawner:3008465677058304","en":"Palka","ru":"Палка"}
 {"id":"world_spawner:3008469972025600","en":"Sesa","ru":"Сеса"}
-{"id":"world_spawner:3008474266992896","en":"Boney","ru":"Боуни"}
+{"id":"world_spawner:3008474266992896","en":"Bonei","ru":"Боней"}
 {"id":"world_spawner:3008478561960192","en":"Leian","ru":"Леан"}
 {"id":"world_spawner:3008482856927488","en":"Laksha","ru":"Лакша"}
 {"id":"world_spawner:3008495741829376","en":"Mine Guard","ru":"Охранник рудника"}
@@ -1014,7 +1014,7 @@
 {"id":"world_spawner:302120884502784","en":"Town Child","ru":"Городской ребёнок"}
 {"id":"world_spawner:302125179470080","en":"Mysterious Food Merchant","ru":"Таинственный торговец провизией"}
 {"id":"world_spawner:302163834175744","en":"Leon","ru":"Леон"}
-{"id":"world_spawner:302172424110336","en":"Boney","ru":"Боней"}
+{"id":"world_spawner:302172424110336","en":"Bonei","ru":"Боней"}
 {"id":"world_spawner:302262618423552","en":"Toy Shop Owner","ru":"Владелец магазина игрушек"}
 {"id":"world_spawner:302266913390848","en":"Ilne","ru":"Илне"}
 {"id":"world_spawner:302271208358144","en":"Petal","ru":"Петаль"}
@@ -1287,12 +1287,12 @@
 {"id":"world_spawner:468151435520","en":"Duru","ru":"Дуру"}
 {"id":"world_spawner:4685809320192","en":"Rurif","ru":"Руриф"}
 {"id":"world_spawner:4690104287488","en":"Rurunei","ru":"Рурунэй"}
-{"id":"world_spawner:47244640256256","en":"apple","ru":"яблоко"}
+{"id":"world_spawner:47244640256256","en":"Apple","ru":"Яблоко"}
 {"id":"world_spawner:472446402816","en":"Duru","ru":"Дуру"}
-{"id":"world_spawner:47248935223552","en":"apple","ru":"яблоко"}
-{"id":"world_spawner:47253230190848","en":"apple","ru":"яблоко"}
-{"id":"world_spawner:47257525158144","en":"apple","ru":"яблоко"}
-{"id":"world_spawner:47261820125440","en":"apple","ru":"яблоко"}
+{"id":"world_spawner:47248935223552","en":"Apple","ru":"Яблоко"}
+{"id":"world_spawner:47253230190848","en":"Apple","ru":"Яблоко"}
+{"id":"world_spawner:47257525158144","en":"Apple","ru":"Яблоко"}
+{"id":"world_spawner:47261820125440","en":"Apple","ru":"Яблоко"}
 {"id":"world_spawner:47287589929216","en":"Youthberry","ru":"Ягода юности"}
 {"id":"world_spawner:47330539602176","en":"Rich Peach","ru":"Сочный персик"}
 {"id":"world_spawner:47373489275136","en":"Red Chishiki","ru":"Красный тисики"}
@@ -1300,7 +1300,7 @@
 {"id":"world_spawner:47459388621056","en":"Aeruta","ru":"Аэрута"}
 {"id":"world_spawner:47519518163200","en":"Alb Mushroom","ru":"Альб-гриб"}
 {"id":"world_spawner:47523813130496","en":"Alb Mushroom","ru":"Альб-гриб"}
-{"id":"world_spawner:47545287966976","en":"Mandrake","ru":"мандрагора"}
+{"id":"world_spawner:47545287966976","en":"Mandrake","ru":"Мандрагора"}
 {"id":"world_spawner:47588237639936","en":"New Moon Potato","ru":"Картофель новолуния"}
 {"id":"world_spawner:47631187312896","en":"Swaying Tree","ru":"Качающееся дерево"}
 {"id":"world_spawner:47635482280192","en":"Swaying Tree","ru":"Качающееся дерево"}
@@ -1310,8 +1310,8 @@
 {"id":"world_spawner:47760036331776","en":"Featherleaf","ru":"Перистый лист"}
 {"id":"world_spawner:47802986004736","en":"Seelily","ru":"Силили"}
 {"id":"world_spawner:47845935677696","en":"Daroma Grass","ru":"Трава дарома"}
-{"id":"world_spawner:47888885350656","en":"Stancia","ru":"Станция"}
-{"id":"world_spawner:47931835023616","en":"Frostkaya","ru":"фросткая"}
+{"id":"world_spawner:47888885350656","en":"Stancia","ru":"Стансия"}
+{"id":"world_spawner:47931835023616","en":"Frostkaya","ru":"Фросткая"}
 {"id":"world_spawner:47974784696576","en":"Flammule","ru":"Фламмуль"}
 {"id":"world_spawner:48060684042496","en":"Shrub","ru":"Кустарник"}
 {"id":"world_spawner:48064979009792","en":"Shrub","ru":"Кустарник"}
@@ -1340,31 +1340,31 @@
 {"id":"world_spawner:48404281426176","en":"Silver Ore","ru":"Серебряная руда"}
 {"id":"world_spawner:48408576393472","en":"Silver Ore","ru":"Серебряная руда"}
 {"id":"world_spawner:485331304704","en":"Meimei","ru":"Мэймэй"}
-{"id":"world_spawner:48704929136896","en":"Mushroom","ru":"Гриб"}
+{"id":"world_spawner:48704929136896","en":"Mistshroom","ru":"Туманный гриб"}
 {"id":"world_spawner:48833778155776","en":"Full-Belly Corn","ru":"Сытная кукуруза"}
 {"id":"world_spawner:48876727828736","en":"Juicy Tomato","ru":"Сочный томат"}
-{"id":"world_spawner:48919677501696","en":"Crimson Sweet Radish","ru":"красный сладкий редис"}
+{"id":"world_spawner:48919677501696","en":"Crimson Sweet Radish","ru":"Красный сладкий редис"}
 {"id":"world_spawner:48962627174656","en":"Goldwheat","ru":"Золотая пшеница"}
 {"id":"world_spawner:489626272000","en":"Ballmow","ru":"Боллмоу"}
 {"id":"world_spawner:49005576847616","en":"Letchulf","ru":"Летчульф"}
-{"id":"world_spawner:49048526520576","en":"Windiel","ru":"Виндиэль"}
+{"id":"world_spawner:49048526520576","en":"Windybell","ru":"Виндибелл"}
 {"id":"world_spawner:49091476193536","en":"Swiftie","ru":"Свифти"}
 {"id":"world_spawner:49134425866496","en":"Gold Drop","ru":"Золотая капля"}
 {"id":"world_spawner:49177375539456","en":"Kaduria","ru":"Кадурия"}
 {"id":"world_spawner:49220325212416","en":"Aroma Tree","ru":"Аромадрево"}
 {"id":"world_spawner:49263274885376","en":"Aura Berry","ru":"Ягода ауры"}
 {"id":"world_spawner:49306224558336","en":"Moonberry","ru":"Лунная ягода"}
-{"id":"world_spawner:49392123904256","en":"Flash Tin Ore","ru":"Вспышечная оловянная руда"}
+{"id":"world_spawner:49392123904256","en":"Flash Tin Ore","ru":"Мерцающая оловянная руда"}
 {"id":"world_spawner:493921239296","en":"Greatarg","ru":"Греатарг"}
-{"id":"world_spawner:49396418871552","en":"Flash Tin Ore","ru":"Вспышечная оловянная руда"}
+{"id":"world_spawner:49396418871552","en":"Flash Tin Ore","ru":"Мерцающая оловянная руда"}
 {"id":"world_spawner:49435073577216","en":"Moonlight Hemp","ru":"Лунная конопля"}
-{"id":"world_spawner:49478023250176","en":"Flameglow stone","ru":"камень пламенного света"}
-{"id":"world_spawner:49482318217472","en":"Flameglow stone","ru":"камень пламенного света"}
-{"id":"world_spawner:49486613184768","en":"Flameglow stone","ru":"камень пламенного света"}
-{"id":"world_spawner:49520972923136","en":"Spotted Mushroom","ru":"Пятнистый гриб"}
-{"id":"world_spawner:49525267890432","en":"Spotted Mushroom","ru":"Пятнистый гриб"}
-{"id":"world_spawner:49529562857728","en":"Spotted Mushroom","ru":"Пятнистый гриб"}
-{"id":"world_spawner:49533857825024","en":"Spotted Mushroom","ru":"Пятнистый гриб"}
+{"id":"world_spawner:49478023250176","en":"Flameglow Stone","ru":"Камень пламенного света"}
+{"id":"world_spawner:49482318217472","en":"Flameglow Stone","ru":"Камень пламенного света"}
+{"id":"world_spawner:49486613184768","en":"Flameglow Stone","ru":"Камень пламенного света"}
+{"id":"world_spawner:49520972923136","en":"Speckled Mushroom","ru":"Пятнистый гриб"}
+{"id":"world_spawner:49525267890432","en":"Speckled Mushroom","ru":"Пятнистый гриб"}
+{"id":"world_spawner:49529562857728","en":"Speckled Mushroom","ru":"Пятнистый гриб"}
+{"id":"world_spawner:49533857825024","en":"Speckled Mushroom","ru":"Пятнистый гриб"}
 {"id":"world_spawner:49563922596096","en":"Sweetcabbage","ru":"Сладкая капуста"}
 {"id":"world_spawner:49568217563392","en":"Sweetcabbage","ru":"Сладкая капуста"}
 {"id":"world_spawner:49572512530688","en":"Sweetcabbage","ru":"Сладкая капуста"}
@@ -1374,21 +1374,21 @@
 {"id":"world_spawner:49589692399872","en":"Sweetcabbage","ru":"Сладкая капуста"}
 {"id":"world_spawner:49593987367168","en":"Sweetcabbage","ru":"Сладкая капуста"}
 {"id":"world_spawner:49598282334464","en":"Sweetcabbage","ru":"Сладкая капуста"}
-{"id":"world_spawner:49606872269056","en":"Spiderfluff","ru":"Паутинный пух"}
-{"id":"world_spawner:49611167236352","en":"Spiderfluff","ru":"Паутинный пух"}
-{"id":"world_spawner:49615462203648","en":"Spiderfluff","ru":"Паутинный пух"}
-{"id":"world_spawner:49649821942016","en":"sweet water chestnut","ru":"сладкий водяной орех"}
-{"id":"world_spawner:49654116909312","en":"sweet water chestnut","ru":"сладкий водяной орех"}
-{"id":"world_spawner:49658411876608","en":"sweet water chestnut","ru":"сладкий водяной орех"}
+{"id":"world_spawner:49606872269056","en":"Cloudfluff","ru":"Облачный пух"}
+{"id":"world_spawner:49611167236352","en":"Cloudfluff","ru":"Облачный пух"}
+{"id":"world_spawner:49615462203648","en":"Cloudfluff","ru":"Облачный пух"}
+{"id":"world_spawner:49649821942016","en":"Sweet Water Chestnut","ru":"Сладкий водяной орех"}
+{"id":"world_spawner:49654116909312","en":"Sweet Water Chestnut","ru":"Сладкий водяной орех"}
+{"id":"world_spawner:49658411876608","en":"Sweet Water Chestnut","ru":"Сладкий водяной орех"}
 {"id":"world_spawner:49735721287936","en":"Golden Pumpkin","ru":"Золотая тыква"}
 {"id":"world_spawner:49740016255232","en":"Golden Pumpkin","ru":"Золотая тыква"}
 {"id":"world_spawner:49744311222528","en":"Golden Pumpkin","ru":"Золотая тыква"}
 {"id":"world_spawner:49761491091712","en":"Whitestone","ru":"Белый камень"}
 {"id":"world_spawner:49765786059008","en":"Whitestone","ru":"Белый камень"}
-{"id":"world_spawner:49770081026304","en":"Azure Flame Ore","ru":"Лазурно-пламенная руда"}
-{"id":"world_spawner:49774375993600","en":"Azure Flame Ore","ru":"Лазурно-пламенная руда"}
-{"id":"world_spawner:49778670960896","en":"Flash Saltpeter","ru":"Вспышечная селитра"}
-{"id":"world_spawner:49782965928192","en":"Flash Saltpeter","ru":"Вспышечная селитра"}
+{"id":"world_spawner:49770081026304","en":"Azure Flame Ore","ru":"Руда лазурного пламени"}
+{"id":"world_spawner:49774375993600","en":"Azure Flame Ore","ru":"Руда лазурного пламени"}
+{"id":"world_spawner:49778670960896","en":"Flash Saltpeter","ru":"Мерцающая селитра"}
+{"id":"world_spawner:49782965928192","en":"Flash Saltpeter","ru":"Мерцающая селитра"}
 {"id":"world_spawner:49787260895488","en":"Sky Iron Ore","ru":"Руда небесного железа"}
 {"id":"world_spawner:49791555862784","en":"Hardrock","ru":"Твёрдый камень"}
 {"id":"world_spawner:49795850830080","en":"Red Oak","ru":"Красный дуб"}
@@ -1399,9 +1399,9 @@
 {"id":"world_spawner:49821620633856","en":"Gold Essence Ore","ru":"Золотая эссенция"}
 {"id":"world_spawner:4982162063616","en":"Enkaku's Ailo","ru":"Айло Энкаку"}
 {"id":"world_spawner:498216206592","en":"Kuck","ru":"Кукк"}
-{"id":"world_spawner:49830210568448","en":"Hawk Beans","ru":"Соколиные бобы"}
-{"id":"world_spawner:49834505535744","en":"Mirror Iron Ore","ru":"Зеркальная железная руда"}
-{"id":"world_spawner:49838800503040","en":"Mirror Iron Ore","ru":"Зеркальная железная руда"}
+{"id":"world_spawner:49830210568448","en":"Hawk Beans","ru":"Ястребиные бобы"}
+{"id":"world_spawner:49834505535744","en":"Mirror Iron Ore","ru":"Руда зеркального железа"}
+{"id":"world_spawner:49838800503040","en":"Mirror Iron Ore","ru":"Руда зеркального железа"}
 {"id":"world_spawner:49843095470336","en":"Root Obstacle","ru":"Корневое препятствие"}
 {"id":"world_spawner:49847390437632","en":"Boulder","ru":"Валун"}
 {"id":"world_spawner:49851685404928","en":"Tantaroma","ru":"Тантарома"}
@@ -1435,9 +1435,9 @@
 {"id":"world_spawner:6270652252416","en":"Village Chief's Almaro","ru":"Альмаро старосты"}
 {"id":"world_spawner:6575594930432","en":"Rubitz","ru":"Рубиц"}
 {"id":"world_spawner:691489734912","en":"Rainel","ru":"Райнел"}
-{"id":"world_spawner:7301444403456","en":"Lifo","ru":"Лифо"}
-{"id":"world_spawner:7305739370752","en":"Lifo","ru":"Лифо"}
-{"id":"world_spawner:7344394076416","en":"Moomo","ru":"Моомо"}
+{"id":"world_spawner:7301444403456","en":"Leafox","ru":"Листолис"}
+{"id":"world_spawner:7305739370752","en":"Leafox","ru":"Листолис"}
+{"id":"world_spawner:7344394076416","en":"Flamoo","ru":"Фламу"}
 {"id":"world_spawner:734439407872","en":"Tidalest","ru":"Тидалест"}
 {"id":"world_spawner:734615501275392","en":"Book","ru":"Книга"}
 {"id":"world_spawner:734619796242688","en":"Book","ru":"Книга"}
@@ -1464,7 +1464,7 @@
 {"id":"world_spawner:734735760359680","en":"Book","ru":"Книга"}
 {"id":"world_spawner:735126602383616","en":"Evolution Cult Altar","ru":"Алтарь культа эволюции"}
 {"id":"world_spawner:735169552056576","en":"Evolution Cult Altar","ru":"Алтарь культа эволюции"}
-{"id":"world_spawner:7387343749376","en":"Bilibird","ru":"Билибёрд"}
+{"id":"world_spawner:7387343749376","en":"Beaver","ru":"Бобёр"}
 {"id":"world_spawner:7391638716672","en":"Kinglaraga","ru":"Кинглага"}
 {"id":"world_spawner:7730941133056","en":"Seedro","ru":"Сидро"}
 {"id":"world_spawner:7735236100352","en":"Seerock","ru":"Сирок"}

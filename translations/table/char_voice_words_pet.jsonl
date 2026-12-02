@@ -8,7 +8,7 @@
 {"id":"char_voice_words_pet:2147569547346176","en":"Mofunga","ru":"Мофунга"}
 {"id":"char_voice_words_pet:2147573842313472","en":"Easgal","ru":"Исгаль"}
 {"id":"char_voice_words_pet:2147578137280768","en":"Luporime","ru":"Инееволк"}
-{"id":"char_voice_words_pet:2147582432248064","en":"Cabbeco","ru":"Каббеко"}
+{"id":"char_voice_words_pet:2147582432248064","en":"Birdling","ru":"Птенчик"}
 {"id":"char_voice_words_pet:2147586727215360","en":"Cabbird","ru":"Капустокрыл"}
 {"id":"char_voice_words_pet:2147591022182656","en":"Boaraga","ru":"Боарага"}
 {"id":"char_voice_words_pet:2147595317149952","en":"Drazure","ru":"Лазуродракон"}
@@ -47,7 +47,7 @@
 {"id":"char_voice_words_pet:2147822950416640","en":"Snowbow","ru":"Сноубоу"}
 {"id":"char_voice_words_pet:2147827245383936","en":"Snoomy","ru":"Снуми"}
 {"id":"char_voice_words_pet:2147831540351232","en":"Shalbit","ru":"Шалбит"}
-{"id":"char_voice_words_pet:2147835835318528","en":"Raikoumo","ru":"Райкоумо"}
+{"id":"char_voice_words_pet:2147835835318528","en":"Striyak","ru":"Стрияк"}
 {"id":"char_voice_words_pet:2147840130285824","en":"Grago","ru":"Граго"}
 {"id":"char_voice_words_pet:2147844425253120","en":"Almaro","ru":"Альмаро"}
 {"id":"char_voice_words_pet:2147848720220416","en":"Magmalos","ru":"Магмалос"}
@@ -98,7 +98,7 @@
 {"id":"char_voice_words_pet:2148230972309760","en":"Sandel","ru":"Сандель"}
 {"id":"char_voice_words_pet:2148235267277056","en":"Voltest","ru":"Вольтест"}
 {"id":"char_voice_words_pet:2148252447146240","en":"Cheeky","ru":"Чики"}
-{"id":"char_voice_words_pet:2148256742113536","en":"Nyabat","ru":"Нябат"}
+{"id":"char_voice_words_pet:2148256742113536","en":"Titterbat","ru":"Титтербэт"}
 {"id":"char_voice_words_pet:2148261037080832","en":"Chesha Bat","ru":"Чеша-бат"}
 {"id":"char_voice_words_pet:2148265332048128","en":"Didi","ru":"Диди"}
 {"id":"char_voice_words_pet:2148278216950016","en":"Phantomfly","ru":"Призракрыл"}
@@ -114,7 +114,7 @@
 {"id":"char_voice_words_pet:2148402771001600","en":"Monya","ru":"Моня"}
 {"id":"char_voice_words_pet:2148407065968896","en":"Melalied","ru":"Мелэлид"}
 {"id":"char_voice_words_pet:2148411360936192","en":"Leoburnd","ru":"Леобёрнд"}
-{"id":"char_voice_words_pet:2148428540805376","en":"Nebulion","ru":"Небулион"}
+{"id":"char_voice_words_pet:2148428540805376","en":"Nebula Eon","ru":"Эон туманности"}
 {"id":"char_voice_words_pet:2148432835772672","en":"Shimo","ru":"Шимо"}
 {"id":"char_voice_words_pet:2148437130739968","en":"Shirriff","ru":"Ширрифф"}
 {"id":"char_voice_words_pet:2148441425707264","en":"Silnefi","ru":"Сильнефи"}
@@ -122,26 +122,26 @@
 {"id":"char_voice_words_pet:2148450015641856","en":"Haliff","ru":"Халифф"}
 {"id":"char_voice_words_pet:2148454310609152","en":"Halnefi","ru":"Хальнефи"}
 {"id":"char_voice_words_pet:2148475785445632","en":"Kinglaraga","ru":"Кинглага"}
-{"id":"char_voice_words_pet:2148531620020480","en":"Moomo","ru":"Моомо"}
-{"id":"char_voice_words_pet:2148535914987776","en":"Flaimo","ru":"Флаймо"}
-{"id":"char_voice_words_pet:2148540209955072","en":"Taurik","ru":"Таурик"}
+{"id":"char_voice_words_pet:2148531620020480","en":"Flamoo","ru":"Фламу"}
+{"id":"char_voice_words_pet:2148535914987776","en":"Firebull","ru":"Файрбулл"}
+{"id":"char_voice_words_pet:2148540209955072","en":"Taurick","ru":"Таурик"}
 {"id":"char_voice_words_pet:2148544504922368","en":"Frau","ru":"Фрау"}
 {"id":"char_voice_words_pet:2148548799889664","en":"Ballmow","ru":"Боллмоу"}
 {"id":"char_voice_words_pet:2148553094856960","en":"Froufous","ru":"Фруфус"}
 {"id":"char_voice_words_pet:2148574569693440","en":"Chiiko","ru":"Тико"}
 {"id":"char_voice_words_pet:2148578864660736","en":"Tiga","ru":"Тига"}
 {"id":"char_voice_words_pet:2148583159628032","en":"Gartiger","ru":"Гартигер"}
-{"id":"char_voice_words_pet:2148591749562624","en":"Lifo","ru":"Лифо"}
-{"id":"char_voice_words_pet:2148596044529920","en":"Fratel","ru":"Фратель"}
-{"id":"char_voice_words_pet:2148600339497216","en":"Kronneck","ru":"Кроннек"}
-{"id":"char_voice_words_pet:2148604634464512","en":"Bilibird","ru":"Билибёрд"}
-{"id":"char_voice_words_pet:2148608929431808","en":"Weaver","ru":"Уивер"}
-{"id":"char_voice_words_pet:2148613224399104","en":"Mastiva","ru":"Мастива"}
+{"id":"char_voice_words_pet:2148591749562624","en":"Leafox","ru":"Листолис"}
+{"id":"char_voice_words_pet:2148596044529920","en":"Floratail","ru":"Флоратейл"}
+{"id":"char_voice_words_pet:2148600339497216","en":"Corovulpe","ru":"Коровульпе"}
+{"id":"char_voice_words_pet:2148604634464512","en":"Beaver","ru":"Бобёр"}
+{"id":"char_voice_words_pet:2148608929431808","en":"Beaflow","ru":"Бифлоу"}
+{"id":"char_voice_words_pet:2148613224399104","en":"Master Beaver","ru":"Бобёр-мастер"}
 {"id":"char_voice_words_pet:2148742073417984","en":"Bomark","ru":"Бомарк"}
 {"id":"char_voice_words_pet:2148746368385280","en":"Rajark","ru":"Райарк"}
 {"id":"char_voice_words_pet:2148750663352576","en":"Maeljark","ru":"Мэйлджарк"}
 {"id":"char_voice_words_pet:2148754958319872","en":"Pamola","ru":"Памола"}
-{"id":"char_voice_words_pet:2148759253287168","en":"Cabbeco","ru":"Каббеко"}
+{"id":"char_voice_words_pet:2148759253287168","en":"Birdling","ru":"Птенчик"}
 {"id":"char_voice_words_pet:2148763548254464","en":"Cabbird","ru":"Капустокрыл"}
 {"id":"char_voice_words_pet:2148789318058240","en":"Kuck","ru":"Кукк"}
 {"id":"char_voice_words_pet:2148793613025536","en":"Kuckle","ru":"Какл"}
@@ -152,7 +152,7 @@
 {"id":"char_voice_words_pet:2148862332502272","en":"Prison Oni Mask","ru":"Тюремная маска они"}
 {"id":"char_voice_words_pet:2148999771455744","en":"Shurak","ru":"Шурак"}
 {"id":"char_voice_words_pet:2149004066423040","en":"Nyahho","ru":"Няхо"}
-{"id":"char_voice_words_pet:2149008361390336","en":"Nihtol","ru":"Нихтоль"}
+{"id":"char_voice_words_pet:2149008361390336","en":"Owlnighter","ru":"Оулнайтер"}
 {"id":"char_voice_words_pet:2149012656357632","en":"Great Wolf Ur","ru":"Великий волк Ур"}
 {"id":"char_voice_words_pet:2149016951324928","en":"Popoti","ru":"Попоти"}
 {"id":"char_voice_words_pet:2149021246292224","en":"Howapo","ru":"Ховапо"}
@@ -162,22 +162,22 @@
 {"id":"char_voice_words_pet:2149055606030592","en":"Fial","ru":"Фиаль"}
 {"id":"char_voice_words_pet:2149059900997888","en":"Speakle","ru":"Спикл"}
 {"id":"char_voice_words_pet:2149064195965184","en":"Piadd","ru":"Пиадд"}
-{"id":"char_voice_words_pet:2149068490932480","en":"Flogure","ru":"Флогур"}
+{"id":"char_voice_words_pet:2149068490932480","en":"Froglee","ru":"Фрогли"}
 {"id":"char_voice_words_pet:2149072785899776","en":"Frogremi","ru":"Фрогреми"}
-{"id":"char_voice_words_pet:2149077080867072","en":"Mokyun","ru":"Мокюн"}
+{"id":"char_voice_words_pet:2149077080867072","en":"Mokoon","ru":"Мокун"}
 {"id":"char_voice_words_pet:2149197339951360","en":"Clodime","ru":"Клодиме"}
 {"id":"char_voice_words_pet:2149283239297280","en":"Grainy","ru":"Грейни"}
 {"id":"char_voice_words_pet:2149287534264576","en":"Glenard","ru":"Гленард"}
 {"id":"char_voice_words_pet:2149291829231872","en":"Greatarg","ru":"Греатарг"}
 {"id":"char_voice_words_pet:2149489397727488","en":"Ponyro","ru":"Пониро"}
 {"id":"char_voice_words_pet:2149493692694784","en":"Heavyro","ru":"Хэвиро"}
-{"id":"char_voice_words_pet:2149497987662080","en":"Scarecrow Kibo","ru":"Кибо-пугало"}
+{"id":"char_voice_words_pet:2149497987662080","en":"Scareclaw","ru":"Скэркло"}
 {"id":"char_voice_words_pet:2149502282629376","en":"Otamit","ru":"Отамит"}
 {"id":"char_voice_words_pet:2149588181975296","en":"Azarei","ru":"Азарей"}
 {"id":"char_voice_words_pet:2149699851124992","en":"Udda","ru":"Удда"}
 {"id":"char_voice_words_pet:2149704146092288","en":"Lindy","ru":"Линди"}
 {"id":"char_voice_words_pet:2149708441059584","en":"Folly","ru":"Фолли"}
-{"id":"char_voice_words_pet:2149790045438208","en":"Ceresha","ru":"Цереша"}
+{"id":"char_voice_words_pet:2149790045438208","en":"Krisha","ru":"Криша"}
 {"id":"char_voice_words_pet:2149875944784128","en":"Xiaohei Xiaobai","ru":"Сяохэй Сяобай"}
 {"id":"char_voice_words_pet:2149880239751424","en":"Monochrome","ru":"Чёрно-белый"}
 {"id":"char_voice_words_pet:2149944664260864","en":"Batti","ru":"Батти"}
@@ -190,7 +190,7 @@
 {"id":"char_voice_words_pet:2150069218312448","en":"Mimic","ru":"Мимик"}
 {"id":"char_voice_words_pet:2150082103214336","en":"Tsuichi","ru":"Цуити"}
 {"id":"char_voice_words_pet:2150086398181632","en":"Homierow","ru":"Хомироу"}
-{"id":"char_voice_words_pet:2150099283083520","en":"Azure-Blue Fox Kit","ru":"Лазурный лисёнок"}
+{"id":"char_voice_words_pet:2150099283083520","en":"Jadefox","ru":"Нефритовый лисёнок"}
 {"id":"char_voice_words_pet:2150103578050816","en":"Qihua Spirit Fox","ru":"Духовная лиса Цихуа"}
 {"id":"char_voice_words_pet:2150107873018112","en":"Nine-Tailed Dreamflower","ru":"Девятихвостая греза цветка"}
 {"id":"char_voice_words_pet:2150228132102400","en":"Hakukin Oni","ru":"Они Хакукин"}

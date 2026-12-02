@@ -19,9 +19,9 @@
 {"id":"pet_dna:2285111580033280","en":"Cheerful - Normal","ru":"Жизнерадостность · обычно"}
 {"id":"pet_dna:2285115875000576","en":"Cheerful - Good","ru":"Жизнерадостность · хорошо"}
 {"id":"pet_dna:2285120169967872","en":"Cheerful - Excellent","ru":"Жизнерадостность · отлично"}
-{"id":"pet_dna:2285124464935168","en":"Bold - Normal","ru":"Отвага · обычно"}
-{"id":"pet_dna:2285128759902464","en":"Bold - Good","ru":"Отвага · хорошо"}
-{"id":"pet_dna:2285133054869760","en":"Bold - Excellent","ru":"Отвага · отлично"}
+{"id":"pet_dna:2285124464935168","en":"Bold · Normal","ru":"Отвага · обычная"}
+{"id":"pet_dna:2285128759902464","en":"Bold · Fine","ru":"Отвага · хорошая"}
+{"id":"pet_dna:2285133054869760","en":"Bold · Excellent","ru":"Отвага · отличная"}
 {"id":"pet_dna:2285137349837056","en":"Fierce - Normal","ru":"Неистовство · обычно"}
 {"id":"pet_dna:2285141644804352","en":"Fierce - Good","ru":"Неистовство · хорошо"}
 {"id":"pet_dna:2285145939771648","en":"Fierce - Excellent","ru":"Неистовство · отлично"}
@@ -67,117 +67,117 @@
 {"id":"pet_dna:2285317738463488","en":"Tenacious · Normal","ru":"Упорный · Обычный"}
 {"id":"pet_dna:2285322033430784","en":"Tenacious · Fine","ru":"Упорный · Хороший"}
 {"id":"pet_dna:2285326328398080","en":"Tenacious · Excellent","ru":"Упорный · Отличный"}
-{"id":"pet_dna:2285330623365376","en":"Unyielding · Common","ru":"Непреклонность · Обычное"}
-{"id":"pet_dna:2285334918332672","en":"Unyielding · Fine","ru":"Непреклонность · Отличное"}
-{"id":"pet_dna:2285339213299968","en":"Unyielding · Superior","ru":"Непреклонность · Превосходное"}
+{"id":"pet_dna:2285330623365376","en":"Unyielding · Normal","ru":"Непреклонность · обычная"}
+{"id":"pet_dna:2285334918332672","en":"Unyielding · Fine","ru":"Непреклонность · хорошая"}
+{"id":"pet_dna:2285339213299968","en":"Unyielding · Excellent","ru":"Непреклонность · отличная"}
 {"id":"pet_dna:2285343508267264","en":"Endurance · Common","ru":"Выносливость · Обычное"}
 {"id":"pet_dna:2285347803234560","en":"Endurance · Fine","ru":"Выносливость · Отличное"}
 {"id":"pet_dna:2285352098201856","en":"Endurance · Superior","ru":"Выносливость · Превосходное"}
 {"id":"pet_dna:2285356393169152","en":"Benevolence · Common","ru":"Великодушие · Обычное"}
 {"id":"pet_dna:2285360688136448","en":"Benevolence · Fine","ru":"Великодушие · Отличное"}
 {"id":"pet_dna:2285364983103744","en":"Benevolence · Superior","ru":"Великодушие · Превосходное"}
-{"id":"pet_dna:2289221863735552","en":"Agility · Common","ru":"Ловкость · Обычное"}
-{"id":"pet_dna:2289226158702848","en":"Agility · Fine","ru":"Ловкость · Отличное"}
-{"id":"pet_dna:2289230453670144","en":"Agility · Superior","ru":"Ловкость · Превосходное"}
-{"id":"pet_dna:2289234748637440","en":"Bold · Normal","ru":"Отважный · Обычный"}
-{"id":"pet_dna:2289239043604736","en":"Bold · Fine","ru":"Отважный · Хороший"}
-{"id":"pet_dna:2289243338572032","en":"Bold · Excellent","ru":"Отважный · Отличный"}
-{"id":"pet_dna:2289247633539328","en":"Calm · Common","ru":"Спокойствие · Обычное"}
-{"id":"pet_dna:2289251928506624","en":"Calm · Fine","ru":"Спокойствие · Отличное"}
-{"id":"pet_dna:2289256223473920","en":"Calm · Superior","ru":"Спокойствие · Превосходное"}
-{"id":"pet_dna:2289260518441216","en":"Competitive · Normal","ru":"Азартный · Обычный"}
-{"id":"pet_dna:2289264813408512","en":"Competitive · Fine","ru":"Азартный · Хороший"}
-{"id":"pet_dna:2289269108375808","en":"Competitive · Excellent","ru":"Азартный · Отличный"}
-{"id":"pet_dna:2289273403343104","en":"Poise · Common","ru":"Осанка · Обычное"}
-{"id":"pet_dna:2289277698310400","en":"Poise · Fine","ru":"Осанка · Отличное"}
-{"id":"pet_dna:2289281993277696","en":"Poise · Superior","ru":"Осанка · Превосходное"}
-{"id":"pet_dna:2289286288244992","en":"Diligent · Normal","ru":"Усердный · Обычный"}
-{"id":"pet_dna:2289290583212288","en":"Diligent · Fine","ru":"Усердный · Хороший"}
-{"id":"pet_dna:2289294878179584","en":"Diligent · Excellent","ru":"Усердный · Отличный"}
-{"id":"pet_dna:2289299173146880","en":"Sincere · Common","ru":"Искренность · Обычное"}
-{"id":"pet_dna:2289303468114176","en":"Sincere · Fine","ru":"Искренность · Отличное"}
-{"id":"pet_dna:2289307763081472","en":"Sincere · Superior","ru":"Искренность · Превосходное"}
-{"id":"pet_dna:2289312058048768","en":"Solitary · Common","ru":"Отрешённость · Обычное"}
-{"id":"pet_dna:2289316353016064","en":"Solitary · Fine","ru":"Отрешённость · Отличное"}
-{"id":"pet_dna:2289320647983360","en":"Solitary · Superior","ru":"Отрешённость · Превосходное"}
-{"id":"pet_dna:2289324942950656","en":"Prudent · Common","ru":"Осмотрительность · Обычное"}
-{"id":"pet_dna:2289329237917952","en":"Prudent · Fine","ru":"Осмотрительность · Отличное"}
-{"id":"pet_dna:2289333532885248","en":"Prudent · Superior","ru":"Осмотрительность · Превосходное"}
-{"id":"pet_dna:2289337827852544","en":"Excitement: Normal","ru":"Возбуждение: обычное"}
-{"id":"pet_dna:2289342122819840","en":"Excitement: Fine","ru":"Возбуждение: хорошее"}
-{"id":"pet_dna:2289346417787136","en":"Excitement: Excellent","ru":"Возбуждение: отличное"}
-{"id":"pet_dna:2289350712754432","en":"Lighthearted · Normal","ru":"Беспечный · Обычный"}
-{"id":"pet_dna:2289355007721728","en":"Lighthearted · Fine","ru":"Беспечный · Хороший"}
-{"id":"pet_dna:2289359302689024","en":"Lighthearted · Excellent","ru":"Беспечный · Отличный"}
-{"id":"pet_dna:2289363597656320","en":"Warrior: Normal","ru":"Воин: обычный"}
-{"id":"pet_dna:2289367892623616","en":"Warrior: Fine","ru":"Воин: хороший"}
-{"id":"pet_dna:2289372187590912","en":"Warrior: Excellent","ru":"Воин: отличный"}
-{"id":"pet_dna:2289376482558208","en":"Cheerful: Normal","ru":"Веселье: обычное"}
-{"id":"pet_dna:2289380777525504","en":"Cheerful: Fine","ru":"Веселье: хорошее"}
-{"id":"pet_dna:2289385072492800","en":"Cheerful: Excellent","ru":"Веселье: отличное"}
-{"id":"pet_dna:2289389367460096","en":"Skillful: Normal","ru":"Мастерство: обычное"}
-{"id":"pet_dna:2289393662427392","en":"Skillful: Fine","ru":"Мастерство: хорошее"}
-{"id":"pet_dna:2289397957394688","en":"Skillful: Excellent","ru":"Мастерство: отличное"}
-{"id":"pet_dna:2289402252361984","en":"Passion: Normal","ru":"Страсть: обычная"}
-{"id":"pet_dna:2289406547329280","en":"Passion: Fine","ru":"Страсть: хорошая"}
-{"id":"pet_dna:2289410842296576","en":"Passion: Excellent","ru":"Страсть: отличная"}
-{"id":"pet_dna:2289415137263872","en":"Gentle: Normal","ru":"Мягкость: обычная"}
-{"id":"pet_dna:2289419432231168","en":"Gentle: Fine","ru":"Мягкость: хорошая"}
-{"id":"pet_dna:2289423727198464","en":"Gentle: Excellent","ru":"Мягкость: отличная"}
-{"id":"pet_dna:2289428022165760","en":"Composed: Normal","ru":"Невозмутимость: обычная"}
-{"id":"pet_dna:2289432317133056","en":"Composed: Fine","ru":"Невозмутимость: хорошая"}
-{"id":"pet_dna:2289436612100352","en":"Composed: Excellent","ru":"Невозмутимость: отличная"}
-{"id":"pet_dna:2289440907067648","en":"Valiant · Normal","ru":"Доблестный · Обычный"}
-{"id":"pet_dna:2289445202034944","en":"Valiant · Fine","ru":"Доблестный · Хороший"}
-{"id":"pet_dna:2289449497002240","en":"Valiant · Excellent","ru":"Доблестный · Отличный"}
-{"id":"pet_dna:2289453791969536","en":"Unyielding · Normal","ru":"Несгибаемый · Обычный"}
-{"id":"pet_dna:2289458086936832","en":"Unyielding · Fine","ru":"Несгибаемый · Хороший"}
-{"id":"pet_dna:2289462381904128","en":"Unyielding · Excellent","ru":"Несгибаемый · Отличный"}
-{"id":"pet_dna:2289466676871424","en":"Robust · Normal","ru":"Крепкий · Обычный"}
-{"id":"pet_dna:2289470971838720","en":"Robust · Fine","ru":"Крепкий · Хороший"}
-{"id":"pet_dna:2289475266806016","en":"Robust · Excellent","ru":"Крепкий · Отличный"}
-{"id":"pet_dna:2289479561773312","en":"Simple - Normal","ru":"простота — обычная"}
-{"id":"pet_dna:2289483856740608","en":"Simple - Good","ru":"простота — хорошая"}
-{"id":"pet_dna:2289488151707904","en":"Simple - Excellent","ru":"простота — отличная"}
-{"id":"pet_dna:2289492446675200","en":"Sturdy - Normal","ru":"крепость — обычная"}
-{"id":"pet_dna:2289496741642496","en":"Sturdy - Good","ru":"крепость — хорошая"}
-{"id":"pet_dna:2289501036609792","en":"Sturdy - Excellent","ru":"крепость — отличная"}
-{"id":"pet_dna:2289505331577088","en":"Tenacious - Normal","ru":"упорство — обычное"}
-{"id":"pet_dna:2289509626544384","en":"Tenacious - Good","ru":"упорство — хорошее"}
-{"id":"pet_dna:2289513921511680","en":"Tenacious - Excellent","ru":"упорство — отличное"}
-{"id":"pet_dna:2289518216478976","en":"Harmonious - Normal","ru":"лад — обычный"}
-{"id":"pet_dna:2289522511446272","en":"Harmonious - Good","ru":"лад — хороший"}
-{"id":"pet_dna:2289526806413568","en":"Harmonious - Excellent","ru":"лад — отличный"}
-{"id":"pet_dna:2289531101380864","en":"Friendly · Normal","ru":"Дружелюбный · Обычный"}
-{"id":"pet_dna:2289535396348160","en":"Friendly · Fine","ru":"Дружелюбный · Хороший"}
-{"id":"pet_dna:2289539691315456","en":"Friendly - Excellent","ru":"дружелюбие — отличное"}
-{"id":"pet_dna:2289543986282752","en":"Keen - Normal","ru":"зоркость — обычная"}
-{"id":"pet_dna:2289548281250048","en":"Keen - Good","ru":"зоркость — хорошая"}
-{"id":"pet_dna:2289552576217344","en":"Keen - Excellent","ru":"зоркость — отличная"}
-{"id":"pet_dna:2289556871184640","en":"Spirited - Normal","ru":"задор — обычный"}
-{"id":"pet_dna:2289561166151936","en":"Spirited - Good","ru":"задор — хороший"}
-{"id":"pet_dna:2289565461119232","en":"Spirited - Excellent","ru":"задор — отличный"}
-{"id":"pet_dna:2289569756086528","en":"Gentle - Normal","ru":"мягкость — обычная"}
-{"id":"pet_dna:2289574051053824","en":"Gentle - Good","ru":"мягкость — хорошая"}
-{"id":"pet_dna:2289578346021120","en":"Gentle - Excellent","ru":"мягкость — отличная"}
-{"id":"pet_dna:2289582640988416","en":"Robust - Normal","ru":"мощь — обычная"}
-{"id":"pet_dna:2289586935955712","en":"Robust - Good","ru":"мощь — хорошая"}
-{"id":"pet_dna:2289591230923008","en":"Robust - Excellent","ru":"мощь — отличная"}
-{"id":"pet_dna:2289595525890304","en":"Easygoing - Normal","ru":"безмятежность — обычная"}
-{"id":"pet_dna:2289599820857600","en":"Easygoing - Good","ru":"безмятежность — хорошая"}
-{"id":"pet_dna:2289604115824896","en":"Easygoing - Excellent","ru":"безмятежность — отличная"}
-{"id":"pet_dna:2289608410792192","en":"Stubborn - Normal","ru":"упрямство — обычное"}
-{"id":"pet_dna:2289612705759488","en":"Stubborn - Good","ru":"упрямство — хорошее"}
-{"id":"pet_dna:2289617000726784","en":"Stubborn - Excellent","ru":"упрямство — отличное"}
-{"id":"pet_dna:2289621295694080","en":"Aggressive - Normal","ru":"агрессивность — обычная"}
-{"id":"pet_dna:2289625590661376","en":"Aggressive - Good","ru":"агрессивность — хорошая"}
-{"id":"pet_dna:2289629885628672","en":"Aggressive - Excellent","ru":"агрессивность — отличная"}
-{"id":"pet_dna:2289634180595968","en":"Insight - Normal","ru":"проницательность — обычная"}
-{"id":"pet_dna:2289638475563264","en":"Insight - Good","ru":"проницательность — хорошая"}
-{"id":"pet_dna:2289642770530560","en":"Insight - Excellent","ru":"проницательность — отличная"}
-{"id":"pet_dna:2289647065497856","en":"Earnest - Normal","ru":"серьёзность — обычная"}
-{"id":"pet_dna:2289651360465152","en":"Earnest - Good","ru":"серьёзность — хорошая"}
-{"id":"pet_dna:2289655655432448","en":"Earnest - Excellent","ru":"серьёзность — отличная"}
+{"id":"pet_dna:2289221863735552","en":"Agility · Normal","ru":"Ловкость · обычная"}
+{"id":"pet_dna:2289226158702848","en":"Agility · Fine","ru":"Ловкость · хорошая"}
+{"id":"pet_dna:2289230453670144","en":"Agility · Excellent","ru":"Ловкость · отличная"}
+{"id":"pet_dna:2289234748637440","en":"Bold · Normal","ru":"Отвага · обычная"}
+{"id":"pet_dna:2289239043604736","en":"Bold · Fine","ru":"Отвага · хорошая"}
+{"id":"pet_dna:2289243338572032","en":"Bold · Excellent","ru":"Отвага · отличная"}
+{"id":"pet_dna:2289247633539328","en":"Calm · Normal","ru":"Спокойствие · обычное"}
+{"id":"pet_dna:2289251928506624","en":"Calm · Fine","ru":"Спокойствие · хорошее"}
+{"id":"pet_dna:2289256223473920","en":"Calm · Excellent","ru":"Спокойствие · отличное"}
+{"id":"pet_dna:2289260518441216","en":"Competitive · Normal","ru":"Соперничество · обычное"}
+{"id":"pet_dna:2289264813408512","en":"Competitive · Fine","ru":"Соперничество · хорошее"}
+{"id":"pet_dna:2289269108375808","en":"Competitive · Excellent","ru":"Соперничество · отличное"}
+{"id":"pet_dna:2289273403343104","en":"Poise · Normal","ru":"Величавость · обычная"}
+{"id":"pet_dna:2289277698310400","en":"Poise · Fine","ru":"Величавость · хорошая"}
+{"id":"pet_dna:2289281993277696","en":"Poise · Excellent","ru":"Величавость · отличная"}
+{"id":"pet_dna:2289286288244992","en":"Diligent · Normal","ru":"Трудолюбие · обычное"}
+{"id":"pet_dna:2289290583212288","en":"Diligent · Fine","ru":"Трудолюбие · хорошее"}
+{"id":"pet_dna:2289294878179584","en":"Diligent · Excellent","ru":"Трудолюбие · отличное"}
+{"id":"pet_dna:2289299173146880","en":"Sincere · Normal","ru":"Искренность · обычная"}
+{"id":"pet_dna:2289303468114176","en":"Sincere · Fine","ru":"Искренность · хорошая"}
+{"id":"pet_dna:2289307763081472","en":"Sincere · Excellent","ru":"Искренность · отличная"}
+{"id":"pet_dna:2289312058048768","en":"Solitary · Normal","ru":"Уединение · обычное"}
+{"id":"pet_dna:2289316353016064","en":"Solitary · Fine","ru":"Уединение · хорошее"}
+{"id":"pet_dna:2289320647983360","en":"Solitary · Excellent","ru":"Уединение · отличное"}
+{"id":"pet_dna:2289324942950656","en":"Prudent · Normal","ru":"Осмотрительность · обычная"}
+{"id":"pet_dna:2289329237917952","en":"Prudent · Fine","ru":"Осмотрительность · хорошая"}
+{"id":"pet_dna:2289333532885248","en":"Prudent · Excellent","ru":"Осмотрительность · отличная"}
+{"id":"pet_dna:2289337827852544","en":"Excitement · Normal","ru":"Возбуждение · обычное"}
+{"id":"pet_dna:2289342122819840","en":"Excitement · Fine","ru":"Возбуждение · хорошее"}
+{"id":"pet_dna:2289346417787136","en":"Excitement · Excellent","ru":"Возбуждение · отличное"}
+{"id":"pet_dna:2289350712754432","en":"Lighthearted · Normal","ru":"Лёгкость · обычная"}
+{"id":"pet_dna:2289355007721728","en":"Lighthearted · Fine","ru":"Лёгкость · хорошая"}
+{"id":"pet_dna:2289359302689024","en":"Lighthearted · Excellent","ru":"Лёгкость · отличная"}
+{"id":"pet_dna:2289363597656320","en":"Warrior · Normal","ru":"Воин · обычный"}
+{"id":"pet_dna:2289367892623616","en":"Warrior · Fine","ru":"Воин · хороший"}
+{"id":"pet_dna:2289372187590912","en":"Warrior · Excellent","ru":"Воин · отличный"}
+{"id":"pet_dna:2289376482558208","en":"Cheerful · Normal","ru":"Веселье · обычное"}
+{"id":"pet_dna:2289380777525504","en":"Cheerful · Fine","ru":"Веселье · хорошее"}
+{"id":"pet_dna:2289385072492800","en":"Cheerful · Excellent","ru":"Веселье · отличное"}
+{"id":"pet_dna:2289389367460096","en":"Skillful · Normal","ru":"Сноровка · обычная"}
+{"id":"pet_dna:2289393662427392","en":"Skillful · Fine","ru":"Сноровка · хорошая"}
+{"id":"pet_dna:2289397957394688","en":"Skillful · Excellent","ru":"Сноровка · отличная"}
+{"id":"pet_dna:2289402252361984","en":"Passion · Normal","ru":"Страсть · обычная"}
+{"id":"pet_dna:2289406547329280","en":"Passion · Fine","ru":"Страсть · хорошая"}
+{"id":"pet_dna:2289410842296576","en":"Passion · Excellent","ru":"Страсть · отличная"}
+{"id":"pet_dna:2289415137263872","en":"Gentle · Normal","ru":"Кротость · обычная"}
+{"id":"pet_dna:2289419432231168","en":"Gentle · Fine","ru":"Кротость · хорошая"}
+{"id":"pet_dna:2289423727198464","en":"Gentle · Excellent","ru":"Кротость · отличная"}
+{"id":"pet_dna:2289428022165760","en":"Composed · Normal","ru":"Невозмутимость · обычная"}
+{"id":"pet_dna:2289432317133056","en":"Composed · Fine","ru":"Невозмутимость · хорошая"}
+{"id":"pet_dna:2289436612100352","en":"Composed · Excellent","ru":"Невозмутимость · отличная"}
+{"id":"pet_dna:2289440907067648","en":"Valiant · Normal","ru":"Доблесть · обычная"}
+{"id":"pet_dna:2289445202034944","en":"Valiant · Fine","ru":"Доблесть · хорошая"}
+{"id":"pet_dna:2289449497002240","en":"Valiant · Excellent","ru":"Доблесть · отличная"}
+{"id":"pet_dna:2289453791969536","en":"Unyielding · Normal","ru":"Непреклонность · обычная"}
+{"id":"pet_dna:2289458086936832","en":"Unyielding · Fine","ru":"Непреклонность · хорошая"}
+{"id":"pet_dna:2289462381904128","en":"Unyielding · Excellent","ru":"Непреклонность · отличная"}
+{"id":"pet_dna:2289466676871424","en":"Robust · Normal","ru":"Жизненная сила · обычная"}
+{"id":"pet_dna:2289470971838720","en":"Robust · Fine","ru":"Жизненная сила · хорошая"}
+{"id":"pet_dna:2289475266806016","en":"Robust · Excellent","ru":"Жизненная сила · отличная"}
+{"id":"pet_dna:2289479561773312","en":"Simple · Normal","ru":"Простота · обычная"}
+{"id":"pet_dna:2289483856740608","en":"Simple · Fine","ru":"Простота · хорошая"}
+{"id":"pet_dna:2289488151707904","en":"Simple · Excellent","ru":"Простота · отличная"}
+{"id":"pet_dna:2289492446675200","en":"Sturdy · Normal","ru":"Выносливость · обычная"}
+{"id":"pet_dna:2289496741642496","en":"Sturdy · Fine","ru":"Выносливость · хорошая"}
+{"id":"pet_dna:2289501036609792","en":"Sturdy · Excellent","ru":"Выносливость · отличная"}
+{"id":"pet_dna:2289505331577088","en":"Tenacious · Normal","ru":"Упорство · обычное"}
+{"id":"pet_dna:2289509626544384","en":"Tenacious · Fine","ru":"Упорство · хорошее"}
+{"id":"pet_dna:2289513921511680","en":"Tenacious · Excellent","ru":"Упорство · отличное"}
+{"id":"pet_dna:2289518216478976","en":"Harmonious · Normal","ru":"Гармония · обычная"}
+{"id":"pet_dna:2289522511446272","en":"Harmonious · Fine","ru":"Гармония · хорошая"}
+{"id":"pet_dna:2289526806413568","en":"Harmonious · Excellent","ru":"Гармония · отличная"}
+{"id":"pet_dna:2289531101380864","en":"Friendly · Normal","ru":"Дружелюбие · обычное"}
+{"id":"pet_dna:2289535396348160","en":"Friendly · Fine","ru":"Дружелюбие · хорошее"}
+{"id":"pet_dna:2289539691315456","en":"Friendly · Excellent","ru":"Дружелюбие · отличное"}
+{"id":"pet_dna:2289543986282752","en":"Keen · Normal","ru":"Зоркость · обычная"}
+{"id":"pet_dna:2289548281250048","en":"Keen · Fine","ru":"Зоркость · хорошая"}
+{"id":"pet_dna:2289552576217344","en":"Keen · Excellent","ru":"Зоркость · отличная"}
+{"id":"pet_dna:2289556871184640","en":"Assertive · Normal","ru":"Напористость · обычная"}
+{"id":"pet_dna:2289561166151936","en":"Assertive · Fine","ru":"Напористость · хорошая"}
+{"id":"pet_dna:2289565461119232","en":"Assertive · Excellent","ru":"Напористость · отличная"}
+{"id":"pet_dna:2289569756086528","en":"Kindhearted · Normal","ru":"Добродушие · обычное"}
+{"id":"pet_dna:2289574051053824","en":"Kindhearted · Fine","ru":"Добродушие · хорошее"}
+{"id":"pet_dna:2289578346021120","en":"Kindhearted · Excellent","ru":"Добродушие · отличное"}
+{"id":"pet_dna:2289582640988416","en":"Vigorous · Normal","ru":"Сила · обычная"}
+{"id":"pet_dna:2289586935955712","en":"Vigorous · Fine","ru":"Сила · хорошая"}
+{"id":"pet_dna:2289591230923008","en":"Vigorous · Excellent","ru":"Сила · отличная"}
+{"id":"pet_dna:2289595525890304","en":"Carefree · Normal","ru":"Беззаботность · обычная"}
+{"id":"pet_dna:2289599820857600","en":"Carefree · Fine","ru":"Беззаботность · хорошая"}
+{"id":"pet_dna:2289604115824896","en":"Carefree · Excellent","ru":"Беззаботность · отличная"}
+{"id":"pet_dna:2289608410792192","en":"Stubborn · Normal","ru":"Упрямство · обычное"}
+{"id":"pet_dna:2289612705759488","en":"Stubborn · Fine","ru":"Упрямство · хорошее"}
+{"id":"pet_dna:2289617000726784","en":"Stubborn · Excellent","ru":"Упрямство · отличное"}
+{"id":"pet_dna:2289621295694080","en":"Aggressive · Normal","ru":"Воинственность · обычная"}
+{"id":"pet_dna:2289625590661376","en":"Aggressive · Fine","ru":"Воинственность · хорошая"}
+{"id":"pet_dna:2289629885628672","en":"Aggressive · Excellent","ru":"Воинственность · отличная"}
+{"id":"pet_dna:2289634180595968","en":"Insight · Normal","ru":"Проницательность · обычная"}
+{"id":"pet_dna:2289638475563264","en":"Insight · Fine","ru":"Проницательность · хорошая"}
+{"id":"pet_dna:2289642770530560","en":"Insight · Excellent","ru":"Проницательность · отличная"}
+{"id":"pet_dna:2289647065497856","en":"Earnest · Normal","ru":"Серьёзность · обычная"}
+{"id":"pet_dna:2289651360465152","en":"Earnest · Fine","ru":"Серьёзность · хорошая"}
+{"id":"pet_dna:2289655655432448","en":"Earnest · Excellent","ru":"Серьёзность · отличная"}
 {"id":"pet_dna:2292657837572352","en":"Adventurer","ru":"Искатель приключений"}
 {"id":"pet_dna:2292662132539648","en":"Mischief Maker","ru":"Озорник"}
 {"id":"pet_dna:2292666427506944","en":"Full of Beans","ru":"Полна сил"}

@@ -25,7 +25,7 @@
 {"id":"journey_task:128879083652096","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
 {"id":"journey_task:128879083652352","en":"Refining Bronze Ingots and Crafting Moonlight Hemp Cloth","ru":"Выплавка бронзовых слитков и изготовление ткани из лунной конопли"}
 {"id":"journey_task:128879083654144","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:128879083654400","en":"Crafting a Rare Stella Card","ru":"Создание редкой Карты звёзд"}
+{"id":"journey_task:128879083654400","en":"Craft a Rare Stella Card","ru":"Создать редкую карту звёзд"}
 {"id":"journey_task:128887673586688","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:128887673586944","en":"30","ru":"30"}
 {"id":"journey_task:128887673588736","en":"Farm of Dreams","ru":"Ферма мечты"}
@@ -37,31 +37,31 @@
 {"id":"journey_task:128896263521280","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
 {"id":"journey_task:128896263521536","en":"Mining Efficiency Upgrade: 2","ru":"Повышение эффективности добычи: 2"}
 {"id":"journey_task:128896263523328","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:128896263523584","en":"Farm Construction: Refinery","ru":"Строительство фермы: рафинировочная"}
+{"id":"journey_task:128896263523584","en":"Farm Construction: Refinery","ru":"Строительство фермы: плавильня"}
 {"id":"journey_task:128900558488576","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
-{"id":"journey_task:128900558488832","en":"Farm Construction: Refinery","ru":"Строительство фермы: рафинировочная"}
+{"id":"journey_task:128900558488832","en":"Farm Construction: Refinery","ru":"Строительство фермы: плавильня"}
 {"id":"journey_task:128900558490624","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:128900558490880","en":"Refine a Mirror Iron Ingot","ru":"Выплавка слитка зеркального железа"}
+{"id":"journey_task:128900558490880","en":"Smelt a Mirror Iron Ingot","ru":"Выплавка слитка зеркального железа"}
 {"id":"journey_task:128904853455872","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
-{"id":"journey_task:128904853456128","en":"Craft a rare Stella Card","ru":"Создание редкой карты звёзд"}
+{"id":"journey_task:128904853456128","en":"Craft a Rare Stella Card","ru":"Создать редкую карту звёзд"}
 {"id":"journey_task:128904853457920","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:128904853458176","en":"Craft a fine Stella Card","ru":"Создание качественной карты звёзд"}
+{"id":"journey_task:128904853458176","en":"Craft a Fine Stella Card","ru":"Создать качественную карту звёзд"}
 {"id":"journey_task:128922033325056","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
 {"id":"journey_task:128922033325312","en":"Farm Construction: Workshop","ru":"Строительство фермы: мастерская"}
 {"id":"journey_task:128922033327104","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:128922033327360","en":"Cultivation and Harvesting: Spiderfluff","ru":"Выращивание и сбор: паутинный пух"}
+{"id":"journey_task:128922033327360","en":"Cultivation and Harvesting: Cloudfluff","ru":"Выращивание и сбор: облачный пух"}
 {"id":"journey_task:128926328292352","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
-{"id":"journey_task:128926328292608","en":"Cultivation and Harvesting: Spiderfluff","ru":"Выращивание и сбор: паутинный пух"}
+{"id":"journey_task:128926328292608","en":"Cultivation and Harvesting: Cloudfluff","ru":"Выращивание и сбор: облачный пух"}
 {"id":"journey_task:128926328294400","en":"Farm of Dreams","ru":"Ферма мечты"}
 {"id":"journey_task:128926328294656","en":"Farm Construction: Weaving Workshop","ru":"Строительство фермы: ткацкая мастерская"}
 {"id":"journey_task:128930623259648","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
 {"id":"journey_task:128930623259904","en":"Farm Construction: Weaving Workshop","ru":"Строительство фермы: ткацкая мастерская"}
 {"id":"journey_task:128930623261696","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:128930623261952","en":"Craft Spiderfluff Cloth","ru":"Создание ткани из паутинного пуха"}
+{"id":"journey_task:128930623261952","en":"Craft Cloudfluff Cloth","ru":"Создание ткани из облачного пуха"}
 {"id":"journey_task:128934918226944","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:128934918227200","en":"35","ru":"35"}
 {"id":"journey_task:128934918228992","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:128934918229248","en":"Craft a Radiant Stella Card","ru":"Создание сияющей карты звёзд"}
+{"id":"journey_task:128934918229248","en":"Craft a Gleaming Stella Card","ru":"Создание сверкающей карты звёзд"}
 {"id":"journey_task:128939213194240","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:128939213194496","en":"10","ru":"10"}
 {"id":"journey_task:128939213196288","en":"Farm of Dreams","ru":"Ферма мечты"}
@@ -73,11 +73,11 @@
 {"id":"journey_task:128947803128832","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:128947803129088","en":"15","ru":"15"}
 {"id":"journey_task:128947803130880","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:128947803131136","en":"Farm Construction: Elemental Stone Furnace","ru":"Строительство фермы: печь элементального камня"}
+{"id":"journey_task:128947803131136","en":"Farm Construction: Elemental Stone Furnace","ru":"Строительство фермы: печь элементальных камней"}
 {"id":"journey_task:128952098096128","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
-{"id":"journey_task:128952098096384","en":"Farm Construction: Elemental Stone Furnace","ru":"Строительство фермы: печь элементального камня"}
+{"id":"journey_task:128952098096384","en":"Farm Construction: Elemental Stone Furnace","ru":"Строительство фермы: печь элементальных камней"}
 {"id":"journey_task:128952098098176","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:128952098098432","en":"Elemental Particle Conversion","ru":"Преобразование элементарных частиц"}
+{"id":"journey_task:128952098098432","en":"Elemental Particle Conversion","ru":"Преобразование частиц стихий"}
 {"id":"journey_task:128960688030720","en":"Unlocks when Farm Level reaches {0}","ru":"Открывается при достижении уровня фермы {0}"}
 {"id":"journey_task:128960688030976","en":"13","ru":"13"}
 {"id":"journey_task:128960688032768","en":"Farm of Dreams","ru":"Ферма мечты"}
@@ -168,27 +168,27 @@
 {"id":"journey_task:129321465283584","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:129321465283840","en":"20","ru":"20"}
 {"id":"journey_task:129321465285632","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:129321465285888","en":"Grow Starful Fruit Trees: 1","ru":"Выращивание звездоплодных деревьев: 1"}
+{"id":"journey_task:129321465285888","en":"Grow Starful Fruit Trees I","ru":"Выращивание звёздных плодовых деревьев I"}
 {"id":"journey_task:129325760250880","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
-{"id":"journey_task:129325760251136","en":"Grow Starful Fruit Trees: 1","ru":"Выращивание звездоплодных деревьев: 1"}
+{"id":"journey_task:129325760251136","en":"Grow Starful Fruit Trees I","ru":"Выращивание звёздных плодовых деревьев I"}
 {"id":"journey_task:129325760252928","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:129325760253184","en":"Grow Starful Fruit Trees: 2","ru":"Выращивание звездоплодных деревьев: 2"}
+{"id":"journey_task:129325760253184","en":"Grow Starful Fruit Trees II","ru":"Выращивание звёздных плодовых деревьев II"}
 {"id":"journey_task:129725192209408","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:129725192209664","en":"25","ru":"25"}
 {"id":"journey_task:129725192211456","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:129725192211712","en":"Craft a Friendship Dumpling","ru":"Создание дружелюбной клёцки"}
+{"id":"journey_task:129725192211712","en":"Make Friendship Dumplings","ru":"Приготовьте клёцки дружбы"}
 {"id":"journey_task:129729487176704","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:129729487176960","en":"25","ru":"25"}
 {"id":"journey_task:129729487178752","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:129729487179008","en":"Craft a Lucky Steamed Bun","ru":"Создание счастливого парового пирожка"}
+{"id":"journey_task:129729487179008","en":"Make Lucky Steamed Buns","ru":"Приготовьте паровые булочки удачи"}
 {"id":"journey_task:129733782144000","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:129733782144256","en":"10","ru":"10"}
 {"id":"journey_task:129733782146048","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:129733782146304","en":"Craft Elder Spirit Dew","ru":"Создание росы древних духов"}
+{"id":"journey_task:129733782146304","en":"Craft Elder Spirits' Dew","ru":"Изготовить Росу Древних духов"}
 {"id":"journey_task:129738077111296","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:129738077111552","en":"10","ru":"10"}
 {"id":"journey_task:129738077113344","en":"Farm of Dreams","ru":"Ферма мечты"}
-{"id":"journey_task:129738077113600","en":"Craft Elder Spirit Rain","ru":"Создание дождя древних духов"}
+{"id":"journey_task:129738077113600","en":"Craft Elder Spirits' Rain","ru":"Изготовить Дождь Древних духов"}
 {"id":"journey_task:130141804037120","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:130141804037376","en":"15","ru":"15"}
 {"id":"journey_task:130141804039168","en":"Farm of Dreams","ru":"Ферма мечты"}
@@ -349,7 +349,7 @@
 {"id":"journey_task:172271138243584","en":"Unlocks after completing the main quest \"{0}\"","ru":"Открывается после завершения основного задания «{0}»"}
 {"id":"journey_task:172271138243840","en":"The Wolf's Guidance","ru":"Волчье руководство"}
 {"id":"journey_task:172271138245632","en":"Path of Trials","ru":"Путь испытаний"}
-{"id":"journey_task:172271138245888","en":"Thousand Hammers, Hundred Refinements","ru":"Тысяча молотов, сто закалок"}
+{"id":"journey_task:172271138245888","en":"Thousand-Fold Refinement","ru":"Тысячекратная ковка"}
 {"id":"journey_task:172275433210880","en":"Unlocks after completing the main quest \"{0}\"","ru":"Открывается после завершения основного задания «{0}»"}
 {"id":"journey_task:172275433211136","en":"The Wolf's Guidance","ru":"Волчье руководство"}
 {"id":"journey_task:172275433212928","en":"Path of Trials","ru":"Путь испытаний"}
@@ -681,7 +681,7 @@
 {"id":"journey_task:257732397499392","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:257732397499648","en":"25","ru":"25"}
 {"id":"journey_task:257732397501440","en":"Companion's Notes","ru":"Записки спутника"}
-{"id":"journey_task:257732397501696","en":"Starlink · Ceresha","ru":"Звёздная связь · Цереша"}
+{"id":"journey_task:257732397501696","en":"Starlink · Krisha","ru":"Звёздная связь · Криша"}
 {"id":"journey_task:257736692468736","en":"Companion's Notes","ru":"Записки спутника"}
 {"id":"journey_task:257736692468992","en":"Kibo Companion · 1","ru":"Напарник-кибо · 1"}
 {"id":"journey_task:257740987433984","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
@@ -814,7 +814,7 @@
 {"id":"journey_task:300682070459392","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:300682070459648","en":"25","ru":"25"}
 {"id":"journey_task:300682070461440","en":"Great Adventurer","ru":"Великий искатель приключений"}
-{"id":"journey_task:300682070461696","en":"Defeat Boss Nihtol","ru":"Победите босса Нихтоля"}
+{"id":"journey_task:300682070461696","en":"Defeat Boss Owlnighter","ru":"Победите босса Оулнайтера"}
 {"id":"journey_task:300686365426688","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:300686365426944","en":"25","ru":"25"}
 {"id":"journey_task:300686365428736","en":"Great Adventurer","ru":"Великий искатель приключений"}
@@ -850,7 +850,7 @@
 {"id":"journey_task:300720725165056","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:300720725165312","en":"25","ru":"25"}
 {"id":"journey_task:300720725167104","en":"Great Adventurer","ru":"Великий искатель приключений"}
-{"id":"journey_task:300720725167360","en":"Victory over Raikoumo","ru":"Одержите победу над Райкоумо"}
+{"id":"journey_task:300720725167360","en":"Victory over Striyak","ru":"Одержите победу над Стрияком"}
 {"id":"journey_task:300725020132352","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:300725020132608","en":"25","ru":"25"}
 {"id":"journey_task:300725020134400","en":"Great Adventurer","ru":"Великий искатель приключений"}
@@ -858,7 +858,7 @@
 {"id":"journey_task:300729315099648","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:300729315099904","en":"25","ru":"25"}
 {"id":"journey_task:300729315101696","en":"Great Adventurer","ru":"Великий искатель приключений"}
-{"id":"journey_task:300729315101952","en":"Victory over Ceresha","ru":"Одержите победу над Церешей"}
+{"id":"journey_task:300729315101952","en":"Victory over Krisha","ru":"Одержите победу над Кришей"}
 {"id":"journey_task:300733610066944","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:300733610067200","en":"25","ru":"25"}
 {"id":"journey_task:300733610068992","en":"Great Adventurer","ru":"Великий искатель приключений"}
@@ -956,19 +956,19 @@
 {"id":"journey_task:301987740519424","en":"Great Adventurer","ru":"Великий искатель приключений"}
 {"id":"journey_task:301987740519680","en":"Hatching Hope 3","ru":"Рождение надежды 3"}
 {"id":"journey_task:301992035486720","en":"Great Adventurer","ru":"Великий искатель приключений"}
-{"id":"journey_task:301992035486976","en":"Star Vessel Connections — Sprout Valley","ru":"Сеть звёздных сосудов — Долина Ростков"}
+{"id":"journey_task:301992035486976","en":"Star Vessel Connections — Sprout Valley","ru":"Сеть Звёздных сосудов — Долина Ростков"}
 {"id":"journey_task:301996330451968","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:301996330452224","en":"25","ru":"25"}
 {"id":"journey_task:301996330454016","en":"Great Adventurer","ru":"Великий искатель приключений"}
-{"id":"journey_task:301996330454272","en":"Star Vessel Penetration: Fleece","ru":"Проникновение в Звёздный сосуд: Флис"}
+{"id":"journey_task:301996330454272","en":"Star Vessel Connections — Fleece","ru":"Сеть Звёздных сосудов — Флис"}
 {"id":"journey_task:302000625421312","en":"Great Adventurer","ru":"Великий искатель приключений"}
 {"id":"journey_task:302000625421568","en":"Sprout Valley Expedition Complete","ru":"Долина Ростков пройдена"}
 {"id":"journey_task:302004920388608","en":"Great Adventurer","ru":"Великий искатель приключений"}
-{"id":"journey_task:302004920388864","en":"Star Rhythm Collection: Sprout Valley","ru":"Сбор звёздного ритма: Долина Ростков"}
+{"id":"journey_task:302004920388864","en":"Rhythm of the Stars Collection: Sprout Valley","ru":"Сбор Ритма звёзд: Долина Ростков"}
 {"id":"journey_task:302009215353856","en":"Unlocks at Star Knowledge Level {0}.","ru":"Открывается на уровне звёздных знаний {0}."}
 {"id":"journey_task:302009215354112","en":"25","ru":"25"}
 {"id":"journey_task:302009215355904","en":"Great Adventurer","ru":"Великий искатель приключений"}
-{"id":"journey_task:302009215356160","en":"Star Rhythm Collection: Fleece","ru":"Сбор звёздного ритма: Флис"}
+{"id":"journey_task:302009215356160","en":"Rhythm of the Stars Collection: Fleece","ru":"Сбор Ритма звёзд: Флис"}
 {"id":"journey_task:302369992606720","en":"Advance the main story","ru":"Продвиньтесь по основной сюжетной линии"}
 {"id":"journey_task:302369992608768","en":"Great Adventurer","ru":"Великий искатель приключений"}
 {"id":"journey_task:302369992609024","en":"Moments Traveled Together","ru":"Мгновения, проведённые вместе"}

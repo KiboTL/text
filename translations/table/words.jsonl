@@ -52,7 +52,7 @@
 {"id":"words:-117362095513159188","en":"You can change your selection at any time. Progress toward ★5 is not reset.","ru":"Выбор можно изменить в любой момент. Прогресс до ★5 не сбрасывается."}
 {"id":"words:-1175983435658218566","en":"Available from {0} to {1}.","ru":"Доступно с {0} до {1}."}
 {"id":"words:-1179525225930111279","en":"Create and Track","ru":"Создать и отслеживать"}
-{"id":"words:-1194240364723344380","en":"Warp to the Starvein Node near the current marker?","ru":"Переместиться к Узлу звёздного потока рядом с текущим маркером?"}
+{"id":"words:-1194240364723344380","en":"Warp to the Star Vessel Node near the current marker?","ru":"Переместиться к Узлу Звёздного сосуда рядом с текущим маркером?"}
 {"id":"words:-1194688767467097950","en":"Hunting Points","ru":"Охотничьи очки"}
 {"id":"words:-1195322622125535631","en":"Locked equipment cannot be selected.","ru":"Нельзя выбрать заблокированное снаряжение."}
 {"id":"words:-1195340417464015627","en":"Invite Kibo to the Ranch, and they'll drop useful items at regular intervals!","ru":"Пригласите кибо в Загон, и они будут регулярно оставлять полезные предметы!"}
@@ -146,7 +146,7 @@
 {"id":"words:-1467035160541870641","en":"When checked, previously read story within stages will be skipped automatically during this login session.","ru":"Если установить этот флажок, уже прочитанные истории на этапах будут автоматически пропускаться в течение текущего сеанса."}
 {"id":"words:-1475166351222085919","en":"The current team's average level is too low. Continue?","ru":"Средний уровень текущей команды слишком низок. Продолжить?"}
 {"id":"words:-1477377661815558723","en":"Please select a set of equipment.","ru":"Выберите комплект экипировки."}
-{"id":"words:-1478437917534748402","en":"Mend the Starlaw's Rhythm","ru":"Восстановить ритм Звёздного закона"}
+{"id":"words:-1478437917534748402","en":"Mend the Rhythm of the Stars","ru":"Восстановить ритм звёзд"}
 {"id":"words:-1480674619826713228","en":"Enter a Player ID to add a friend.","ru":"Введите ID игрока, чтобы добавить друга."}
 {"id":"words:-1482219382139521875","en":"Use an Anima with the same name to Rank Up.","ru":"Используйте аниму с тем же названием для повышения ранга."}
 {"id":"words:-1486741789936733192","en":"Too many friend requests.","ru":"Слишком много запросов в друзья."}
@@ -188,7 +188,7 @@
 {"id":"words:-1596081933088256250","en":"Perfect Form","ru":"Совершенная форма"}
 {"id":"words:-1596722570397643401","en":"Cancel Dispatch","ru":"Отменить отправку"}
 {"id":"words:-1598076124080239326","en":"Enemy Summon","ru":"Призыв врага"}
-{"id":"words:-1598995362486070733","en":"Storage for some Elemental Particles is full. Collect them?\nOnly Elemental Particles below their storage limit can be collected.","ru":"Хранилище некоторых элементарных частиц заполнено. Забрать их?\nМожно забрать только те элементарные частицы, чьё хранилище не заполнено."}
+{"id":"words:-1598995362486070733","en":"Storage is full for some elements. Collect anyway?\nOnly particles below their storage limit can be collected.","ru":"Хранилище частиц некоторых стихий заполнено. Всё равно забрать?\nВы получите частицы только тех стихий, для которых ещё есть место."}
 {"id":"words:-1602211849949705082","en":"You have reached the maximum number of Kibo.","ru":"Достигнут предел числа кибо."}
 {"id":"words:-1604897405980780101","en":"A Story Written in Starlight","ru":"История, написанная звёздным светом"}
 {"id":"words:-1605401791530441339","en":"Shadow Seek","ru":"Поиск теней"}
@@ -939,7 +939,7 @@
 {"id":"words:-3770606787848165190","en":"This facility has reached its construction limit.","ru":"Это сооружение достигло предела строительства."}
 {"id":"words:-3772324953867505571","en":"{0}{1}","ru":"{0}{1}"}
 {"id":"words:-3775482927127828823","en":"Change Target Dungeon","ru":"Сменить целевое подземелье"}
-{"id":"words:-3777859196565090450","en":"%s Affection +%s","ru":"%s: симпатия +%s"}
+{"id":"words:-3777859196565090450","en":"%s Affection +%s","ru":"%s: привязанность +%s"}
 {"id":"words:-3783251674430221258","en":"Animation speed up","ru":"Ускорить анимацию"}
 {"id":"words:-3785954356430435627","en":"EXP required to level up: {0}","ru":"Опыт для повышения уровня: {0}"}
 {"id":"words:-3787252918882719984","en":"Reward Details","ru":"Содержание награды"}
@@ -966,7 +966,7 @@
 {"id":"words:-3857097362548024833","en":"Go to Enhance","ru":"К усилению"}
 {"id":"words:-3859293393797050508","en":"Please select.","ru":"Пожалуйста, выберите."}
 {"id":"words:-3861358988866735799","en":"Dispatch","ru":"Отправить"}
-{"id":"words:-3874310374853134493","en":"Departure Trunk - Light","ru":"Дорожный сундук · лёгкий"}
+{"id":"words:-3874310374853134493","en":"Departure Trunk: Light Pack","ru":"Дорожный сундук: лёгкий набор"}
 {"id":"words:-3876851974411462356","en":"Dispatched","ru":"В отправке"}
 {"id":"words:-3882317519155238392","en":"{0} Resonance Bell","ru":"{0} Колокольчик резонанса"}
 {"id":"words:-388421645995603238","en":"Link Power Effects","ru":"Влияние силы связи"}
@@ -1016,7 +1016,7 @@
 {"id":"words:-3981109624967828527","en":"No set effect","ru":"Нет эффекта комплекта"}
 {"id":"words:-3981715312595095645","en":"Video saved to album.","ru":"Видео сохранено в альбом."}
 {"id":"words:-3983498169275507707","en":"Press the unlock button","ru":"Нажмите кнопку разблокировки"}
-{"id":"words:-3985008232771042296","en":"Not enough Sourcefruit","ru":"Недостаточно Плодов истока"}
+{"id":"words:-3985008232771042296","en":"Not enough Sourcefruit","ru":"Недостаточно плодов истока"}
 {"id":"words:-3988398303138056368","en":"Single/Multiplayer Mode","ru":"Одиночный/Многопользовательский режим"}
 {"id":"words:-3994390440856852786","en":"View 01","ru":"Ракурс 01"}
 {"id":"words:-3996485416963733471","en":"Repair Totem","ru":"Починка тотема"}
@@ -1095,7 +1095,7 @@
 {"id":"words:-4188359283510895182","en":"Save","ru":"Сохранить"}
 {"id":"words:-4190824683725640730","en":"The previous stage has not been completed.","ru":"Предыдущий этап не пройден."}
 {"id":"words:-4191255670562295066","en":"Listen to the Phantom","ru":"Вслушаться в фантом"}
-{"id":"words:-4192132980866210070","en":"You have collected all the Star Rhythms in this area.","ru":"Вы собрали все звёздные ритмы в этой области."}
+{"id":"words:-4192132980866210070","en":"You've collected every fragment of the Rhythm of the Stars in this area.","ru":"Вы собрали все фрагменты Ритма звёзд в этой области."}
 {"id":"words:-4192550818984321082","en":"Kibo Level","ru":"Уровень кибо"}
 {"id":"words:-419700092791044886","en":"Kibo's Other Skills","ru":"Прочие навыки кибо"}
 {"id":"words:-419862386860631347","en":"Duel Training","ru":"Тренировочный поединок"}
@@ -1447,7 +1447,7 @@
 {"id":"words:-5264541762782741454","en":"Forge Count","ru":"Количество ковки"}
 {"id":"words:-5266639300879663848","en":"Characters & Anima","ru":"Персонажи и анима"}
 {"id":"words:-5267785929488578244","en":"'CHECK IN","ru":"'ОТМЕТИТЬСЯ"}
-{"id":"words:-5268440428306042379","en":"Elemental Particle storage limit increased.","ru":"Увеличен лимит хранения элементарных частиц."}
+{"id":"words:-5268440428306042379","en":"Elemental Particle storage limit increased.","ru":"Увеличен лимит хранения частиц стихий."}
 {"id":"words:-5271006495720431045","en":"Lv. MAX","ru":"Макс. ур."}
 {"id":"words:-527423583859296318","en":"The Anima {0} you plan to use is already enhanced/ranked up. Are you sure?","ru":"Анима {0}, которую вы собираетесь использовать, уже усилена/повышена в ранге. Вы уверены?"}
 {"id":"words:-5275298444825731501","en":"Delete all chat history?","ru":"Удалить всю историю чата?"}
@@ -1505,7 +1505,7 @@
 {"id":"words:-5433415955586118812","en":"Rotate clockwise","ru":"Повернуть по часовой стрелке"}
 {"id":"words:-5441221615978227803","en":"{0} {1} Layer","ru":"{0} {1}-й слой"}
 {"id":"words:-5443190684837927926","en":"Low","ru":"Низкий"}
-{"id":"words:-544451072638996057","en":"This is a Shiny Kibo, so a Prismatic Stella Card cannot be used for Starlink.","ru":"Это сияющий кибо, поэтому Призматическую звёздную карту нельзя использовать для Звёздной связи."}
+{"id":"words:-544451072638996057","en":"You can't use a Prismatic Stella Card to Starlink with a Shiny Kibo.","ru":"С сияющим кибо нельзя установить звёздную связь с помощью призматической карты звёзд."}
 {"id":"words:-5450012904404401128","en":"Switched to {0} form.","ru":"Переключено на форму {0}."}
 {"id":"words:-5454963739597405199","en":"You have reached today's purchase limit for Primordial Tide.","ru":"Достигнут дневной лимит покупок Первозданного прилива."}
 {"id":"words:-5456596502958528317","en":"Development failed because the friend has reached the development limit.","ru":"Развитие не удалось: друг достиг предела развития."}
@@ -1739,7 +1739,7 @@
 {"id":"words:-6285309302428755597","en":"Scroll quickly","ru":"Быстрая прокрутка"}
 {"id":"words:-6285740894130878739","en":"Image upload failed due to a network error.","ru":"Не удалось загрузить изображение из-за сетевой ошибки."}
 {"id":"words:-628598503666568829","en":"Cannot level up Tuning while mounted.","ru":"Нельзя повысить уровень настройки верхом."}
-{"id":"words:-6290171787745860657","en":"To use the tracking feature in this area, you must unlock at least 1 Starvein Nodes.","ru":"Чтобы использовать отслеживание в этой области, нужно разблокировать как минимум 1 узлов звёздного потока."}
+{"id":"words:-6290171787745860657","en":"To track targets in this area, unlock at least one Star Vessel Node.","ru":"Чтобы отслеживать цели в этой области, откройте хотя бы один узел Звёздного сосуда."}
 {"id":"words:-6301910836083199507","en":"Cannot send because it contains prohibited characters.","ru":"Отправка невозможна: текст содержит запрещённые символы."}
 {"id":"words:-6307378892240864968","en":"【Level {0}】","ru":"【Уровень {0}】"}
 {"id":"words:-6314049486815233829","en":"Pack Contents","ru":"Содержимое набора"}
@@ -1773,7 +1773,7 @@
 {"id":"words:-6407780524632281737","en":"Use the Starpolar Skill to deal damage to enemies, restore the whole team's HP, and simultaneously generate \"Butterfly Seed\" and \"Spiritwood Seed\".","ru":"Используйте звёзднополярный навык, чтобы нанести урон врагам, восстановить ОЗ всей команды и одновременно создать «Семя бабочки» и «Семя духодрева»."}
 {"id":"words:-6408574480978888015","en":"The Tidal Ring has been updated.","ru":"Кольцо приливов обновлено."}
 {"id":"words:-6409180651830047717","en":"Mount and Begin Flying","ru":"Сесть верхом и начать полёт"}
-{"id":"words:-6413322252870543969","en":"You cannot change the Starvein Activity level while transformed.","ru":"Во время превращения нельзя изменить уровень активности звёздного потока."}
+{"id":"words:-6413322252870543969","en":"You cannot change the Star Vessel activity level while transformed.","ru":"Во время превращения нельзя изменить уровень активности Звёздного сосуда."}
 {"id":"words:-6421542179438993078","en":": Activate Kibo Puzzle skill","ru":"Активировать навык головоломки кибо"}
 {"id":"words:-6428107653724937751","en":"Purchase Level","ru":"Купить уровень"}
 {"id":"words:-6431643018924114689","en":"Footprints of Adventure","ru":"Следы приключений"}
@@ -1956,7 +1956,7 @@
 {"id":"words:-7021594646051376532","en":"Not enough Yuni.","ru":"Недостаточно Юни."}
 {"id":"words:-7023028209666018790","en":"*This option cannot be enabled on your device.","ru":"*Эта опция недоступна на вашем устройстве."}
 {"id":"words:-7025572730058850407","en":"You have contacted customer support. Please upload the file.","ru":"Вы связались со службой поддержки. Пожалуйста, загрузите файл."}
-{"id":"words:-7026566526076074618","en":"Affection with {0} +","ru":"Симпатия с {0} +"}
+{"id":"words:-7026566526076074618","en":"Affection with {0} +","ru":"{0}: привязанность +"}
 {"id":"words:-7026897621120284697","en":"Can be achieved between %s and %s on the day %s days from now","ru":"Можно выполнить между %s и %s через %s дн."}
 {"id":"words:-7030406861866118229","en":"Successfully weakened Aeolian's Wind Charge","ru":"Ослабление ветряного заряда Эолиана успешно"}
 {"id":"words:-7034949382276265791","en":"View Item Details","ru":"Просмотреть сведения о предмете"}
@@ -1973,7 +1973,7 @@
 {"id":"words:-7062367225823074365","en":"Prefix","ru":"Префикс"}
 {"id":"words:-7069344923891884541","en":"Activate stage 2 of the enhanced skill {0}/{1}","ru":"Активируйте ступень 2 усиленного навыка {0}/{1}"}
 {"id":"words:-7070132699090633479","en":"You cannot edit your team composition on the current map.","ru":"На текущей карте нельзя изменить состав команды."}
-{"id":"words:-7071928402108265848","en":"You do not possess the Star Rhythm for the current region.","ru":"У вас нет звёздного ритма текущего региона."}
+{"id":"words:-7071928402108265848","en":"You don't have any Rhythm of the Stars for this area.","ru":"У вас нет Ритма звёзд для этой области."}
 {"id":"words:-707407074945765527","en":"Achieve endings with different training approaches","ru":"Достигните концовок с разными подходами к тренировкам"}
 {"id":"words:-7074360615905468017","en":"Move the buttons to adjust their positions","ru":"Передвиньте кнопки, чтобы настроить их расположение"}
 {"id":"words:-7075456058687591324","en":"Long-press a seed icon and drag it to the shortcut bar.","ru":"Зажмите значок семени и перетащите его на панель быстрого доступа."}
@@ -2093,7 +2093,7 @@
 {"id":"words:-7385258023245759058","en":"You were just short of the trial objective. Better luck next round!","ru":"До выполнения цели испытания совсем немного не хватило. Постарайтесь в следующем раунде!"}
 {"id":"words:-7389598299283928247","en":"You cannot switch characters right now.","ru":"Сейчас нельзя сменить персонажа."}
 {"id":"words:-7393950534542180565","en":"Style 5","ru":"Стиль 5"}
-{"id":"words:-7396356572818793654","en":"You've reached the Elemental Particles storage limit, so you can't receive them right now.","ru":"Достигнут предел хранения элементарных частиц, поэтому сейчас их нельзя получить."}
+{"id":"words:-7396356572818793654","en":"Your Elemental Particle storage is full. You can't collect any more right now.","ru":"Хранилище частиц стихий заполнено. Сейчас получить их нельзя."}
 {"id":"words:-7396707151087033713","en":"After the 4th or 5th hit of a Normal Attack, hold the attack button to use a Derived Charged Attack {0}/{1}","ru":"После 4-го или 5-го удара обычной атаки удерживайте кнопку атаки, чтобы применить производную заряженную атаку {0}/{1}"}
 {"id":"words:-739769353749240280","en":"You cannot ride: you have not obtained {name}.","ru":"Вы не можете ехать верхом: {name} не получен."}
 {"id":"words:-7404080778442035974","en":"Found Ruby.","ru":"Руби найдена."}
@@ -2269,7 +2269,7 @@
 {"id":"words:-7964479684398393268","en":"Let's search for where the <color=#DAA520>Fuumo</color> are!","ru":"Давай поищем, где находится <color=#DAA520>Фуумо</color>!"}
 {"id":"words:-7965924569538219350","en":"Cancel tracking of the collectible \"{0}\"?","ru":"Отменить отслеживание ресурса «{0}»?"}
 {"id":"words:-7966027490828200805","en":"The current commander has no soldiers that can be saved.","ru":"У текущего командира нет солдат, которых можно сохранить."}
-{"id":"words:-7967983726458123111","en":"Unlock the Premium Travelogue and reach Level 30 to choose and obtain 1 5★ Anima.","ru":"Откройте премиальный дневник и достигните уровня 30, чтобы выбрать и получить аниму 5★ в количестве 1 шт."}
+{"id":"words:-7967983726458123111","en":"Unlock the Premium Travelogue and reach level 30 to choose a 5★ Anima.","ru":"Откройте премиальный дневник и достигните 30-го уровня, чтобы выбрать одну аниму 5★."}
 {"id":"words:-7968770064948884833","en":"Please enter a valid name.","ru":"Введите правильное имя."}
 {"id":"words:-7971526331906709685","en":"You are sending invitations too frequently. Please wait {0} seconds before inviting again.","ru":"Приглашения отправляются слишком часто. Подождите {0} с и повторите попытку."}
 {"id":"words:-797322013961377365","en":"Show All Sword Arts","ru":"Показать всё искусство меча"}
@@ -2304,7 +2304,7 @@
 {"id":"words:-809321210340849824","en":"Buildings List","ru":"Список построек"}
 {"id":"words:-8098801781791049576","en":"NOT READY","ru":"НЕ ГОТОВО"}
 {"id":"words:-8098818555028770257","en":"After gaining Fire Sigil, consuming it on the 5th hit of a Normal Attack deals Fire Attribute EX Damage {0}/{1}","ru":"После получения Огненной печати её расход на 5-м ударе Обычной атаки наносит урон EX Огненного атрибута {0}/{1}"}
-{"id":"words:-8098939414715986271","en":"Starvein Chronicles","ru":"Тайны звёздного потока"}
+{"id":"words:-8098939414715986271","en":"Star Vessel Chronicles","ru":"Тайны Звёздного сосуда"}
 {"id":"words:-8100303919703825123","en":"Back","ru":"Назад"}
 {"id":"words:-8102102202678194602","en":"Not enough Satiety to use the skill.","ru":"Недостаточно Сытости для применения навыка."}
 {"id":"words:-8104521903779152319","en":"Exit the game?","ru":"Выйти из игры?"}
@@ -2390,7 +2390,7 @@
 {"id":"words:-8356852684829313712","en":"Please select a Phantom Vessel.","ru":"Выберите фантомный сосуд."}
 {"id":"words:-8357180063182217053","en":"View ","ru":"Вид "}
 {"id":"words:-8362117410205764604","en":"This page shows your gacha history for the past 6 months. It may take about 1 hours for history to update. If your data does not appear, please check again later. The following times are displayed in the server time of the server you are playing on.","ru":"На этой странице отображается история гачи за последние 6 месяцев. Обновление истории может занять около 1 часов. Если данные не отображаются, проверьте снова позже. Указанное время отображается по серверному времени сервера, на котором вы играете."}
-{"id":"words:-8362961252255786945","en":"Currently Held 【{0}】 Starlaw","ru":"В наличии звёздный закон: 【{0}】"}
+{"id":"words:-8362961252255786945","en":"Rhythm of the Stars held in 【{0}】","ru":"Ритм звёзд в наличии — 【{0}】"}
 {"id":"words:-8363720568176928841","en":"Please enter a valid phone number.","ru":"Введите корректный номер телефона."}
 {"id":"words:-8368589809556274478","en":"Place","ru":"Разместить"}
 {"id":"words:-8371478929844169038","en":"Bond gained: {0}","ru":"Получены узы «{0}»"}
@@ -2483,7 +2483,7 @@
 {"id":"words:-8639119761293529555","en":"Cannot be placed here.","ru":"Здесь разместить нельзя."}
 {"id":"words:-8645349775665728159","en":"Daily","ru":"Ежедневное"}
 {"id":"words:-8648424174259107332","en":"Process","ru":"Обработка"}
-{"id":"words:-8650061064450159252","en":"Level up Starvein Activity Level? This level-up has no cooldown.","ru":"Повысить уровень активности звёздного потока? У этого повышения нет времени ожидания."}
+{"id":"words:-8650061064450159252","en":"Raise Star Vessel activity? This increase has no cooldown.","ru":"Повысить активность Звёздного сосуда? Это повышение не запустит таймер ожидания."}
 {"id":"words:-8650712283097326274","en":"Please enter a plan name.","ru":"Введите название плана."}
 {"id":"words:-8658530228152624736","en":"Completed","ru":"Завершено"}
 {"id":"words:-8660183371818107455","en":"Job · {0}","ru":"Профессия · {0}"}
@@ -2631,7 +2631,7 @@
 {"id":"words:-9070515266624212617","en":"Appears near <color=#d89503>{0}</color>","ru":"Появляется рядом с <color=#d89503>{0}</color>"}
 {"id":"words:-9070936231903369261","en":"This is not a valid time to complete the quest.","ru":"Сейчас нельзя выполнить задание."}
 {"id":"words:-907388884384736117","en":"Must be planted in {2} at {0}x{1}.","ru":"Нужно посадить в {2} на участке {0}x{1}."}
-{"id":"words:-9075449115633442893","en":"Starvein Energy is full. Please try again later.","ru":"Энергия звёздного потока заполнена. Попробуйте позже."}
+{"id":"words:-9075449115633442893","en":"Star Vessel Energy is full. Please try again later.","ru":"Энергия Звёздного сосуда заполнена. Попробуйте позже."}
 {"id":"words:-9084047139779387869","en":"There are no Kibo to feed.","ru":"Нет кибо, которых можно покормить."}
 {"id":"words:-9084838233954609489","en":"Sort Priority","ru":"Приоритет сортировки"}
 {"id":"words:-9086447507900110365","en":"Kibo Hut","ru":"Хижина кибо"}
@@ -2665,7 +2665,7 @@
 {"id":"words:-9178477750930899288","en":"Activate a Starecho Skill to summon Wooden Coffin: Initial Form {0}/{1}","ru":"Активируйте навык звёздного эха, чтобы призвать деревянный гроб: начальная форма {0}/{1}"}
 {"id":"words:-9183291323385591679","en":"Single","ru":"Одиночный"}
 {"id":"words:-9183923426459488275","en":"The ground has the NotWalkable flag set.","ru":"На земле установлен флаг NotWalkable."}
-{"id":"words:-9188099398147438137","en":"Some Elemental Particles have reached their limit. Claim them anyway?\nThe overflow will be lost.","ru":"Некоторые элементарные частицы достигли предела. Всё равно получить их?\nИзбыток будет утрачен."}
+{"id":"words:-9188099398147438137","en":"Storage is full for some elements. Collect anyway?\nAny excess particles will be lost.","ru":"Хранилище частиц некоторых стихий заполнено. Всё равно забрать?\nЛишние частицы пропадут."}
 {"id":"words:-9189848031588896616","en":"While holding any direction key, rapidly press the attack button to trigger a moving shot during a Normal Attack combo {0}/{1}","ru":"Удерживая любую клавишу направления, быстро нажимайте кнопку атаки, чтобы применить стрельбу в движении во время серии обычных атак {0}/{1}"}
 {"id":"words:-9190294174485010706","en":"Change Appearance","ru":"Изменить внешность"}
 {"id":"words:-9195050097104908856","en":"2 days later","ru":"Через 2 дн."}
@@ -2825,7 +2825,7 @@
 {"id":"words:1352921643161222718","en":"Building an <color=#D37F25>efficiency-boosting facility</color> in the field increases the Fine Particles holding limit.","ru":"Постройка на поле <color=#D37F25>сооружения для повышения эффективности</color> повышает предел хранения Мелких частиц."}
 {"id":"words:1357128594880740853","en":"Confirm","ru":"Подтвердить"}
 {"id":"words:1357185410311541576","en":"Bond Lv. {0}","ru":"Уровень связи {0}"}
-{"id":"words:1357459147604909620","en":"Not enough Insight points.","ru":"Недостаточно очков познаний."}
+{"id":"words:1357459147604909620","en":"Not enough Insight Points.","ru":"Недостаточно очков познаний."}
 {"id":"words:1359194421928898681","en":"Mass Appearance Countdown","ru":"Отсчёт массового появления"}
 {"id":"words:1359204797629580640","en":"The encyclopedia information for this Shiny Kibo has not been unlocked yet.","ru":"Информация в справочнике об этом Сияющем кибо ещё не разблокирована."}
 {"id":"words:1359375897944974741","en":"{0}/{1}","ru":"{0}/{1}"}
@@ -2878,7 +2878,7 @@
 {"id":"words:1531184784620282369","en":"Lure the Spitehorn to the endpoint","ru":"Заманить Спайтхорна к конечной точке"}
 {"id":"words:1535289714277173146","en":"Do Not Calculate","ru":"Не рассчитывать"}
 {"id":"words:1542282636167664469","en":"·Hatching a Kibo Egg grants the corresponding Kibo.\n·The possible hatch results may differ for each Kibo Egg. Please check the details screen.","ru":"·Вылупление Яйца кибо даёт соответствующего кибо.\n·Возможные результаты вылупления могут отличаться для каждого Яйца кибо. Проверьте информацию на экране сведений."}
-{"id":"words:1548042695927129009","en":"Not enough Hunting Points.","ru":"Недостаточно Охотничьих очков."}
+{"id":"words:1548042695927129009","en":"Not enough Hunting Points.","ru":"Недостаточно охотничьих очков."}
 {"id":"words:1548426514462613461","en":"You still have Action Points left today. Leaving will prevent you from continuing your journey. Continue?","ru":"У вас ещё остались Очки действий на сегодня. Если выйти, продолжить странствие не удастся. Продолжить?"}
 {"id":"words:1549777925353037173","en":"Rock","ru":"Рок"}
 {"id":"words:1551391571386743154","en":"Interact","ru":"Взаимодействовать"}
@@ -3052,7 +3052,7 @@
 {"id":"words:2142291055452859947","en":"Temporarily gathering","ru":"Идёт временный сбор"}
 {"id":"words:2142708354724035024","en":"Current placeable facilities: %s/%s","ru":"Доступно для размещения объектов: %s/%s"}
 {"id":"words:2143213533033514624","en":"Loading...{0}%","ru":"Загрузка...{0}%"}
-{"id":"words:2143393599180765655","en":"Tree","ru":"Дерево"}
+{"id":"words:2143393599180765655","en":"Nature","ru":"Природа"}
 {"id":"words:2153675182157135326","en":"Use the left and right arrows to change pages. Close when you're done reading.","ru":"Стрелки влево и вправо переключают страницы. После прочтения можно закрыть."}
 {"id":"words:2154077859145001175","en":"Please complete the current placement action.","ru":"Завершите текущее действие размещения."}
 {"id":"words:2161262573650261500","en":"Stealth","ru":"Скрытность"}
@@ -3129,7 +3129,7 @@
 {"id":"words:2417380085249015630","en":"Next Level Effect","ru":"Эффект следующего уровня"}
 {"id":"words:2425909771831217581","en":"*Can skip in {0} seconds.","ru":"*Пропуск возможен через {0} сек."}
 {"id":"words:2426329624528978001","en":"Checking resource integrity","ru":"Проверка целостности ресурсов"}
-{"id":"words:2433118147010468781","en":"This chat bubble is in use","ru":"Этот пузырь чата используется"}
+{"id":"words:2433118147010468781","en":"This chat bubble is in use","ru":"Это облачко чата используется"}
 {"id":"words:2437949424025504098","en":"Unlocked by obtaining more Anima","ru":"Открывается при получении большего количества анимы"}
 {"id":"words:2439272967157599604","en":"Seasonal","ru":"Сезонные"}
 {"id":"words:2444635546137593160","en":"Colossal","ru":"Колоссальный"}
@@ -3318,7 +3318,7 @@
 {"id":"words:3084473141403983586","en":"The Wheel cannot be edited right now, so your changes were saved automatically.","ru":"Сейчас Колесо нельзя изменить, поэтому изменения сохранены автоматически."}
 {"id":"words:3084817826292471286","en":"You can invite team members or use matchmaking.","ru":"Можно пригласить участников команды или подобрать игроков."}
 {"id":"words:3094385881121636292","en":"Highest ★ Rank: {0}","ru":"Наивысший ★ ранг: {0}"}
-{"id":"words:3094750383501687249","en":"Mining Site","ru":"Рудник"}
+{"id":"words:3094750383501687249","en":"Mine","ru":"Рудник"}
 {"id":"words:3099455389004785332","en":"You can't ride in your current state.","ru":"В текущем состоянии нельзя ехать верхом."}
 {"id":"words:3111924596401403735","en":"You cannot switch actions while mounted.","ru":"Во время езды нельзя менять действия."}
 {"id":"words:3116095219334090685","en":"E","ru":"E"}
@@ -3380,7 +3380,7 @@
 {"id":"words:3305781499216215805","en":"Special","ru":"Особое"}
 {"id":"words:330939022707289687","en":"Team 2","ru":"Отряд 2"}
 {"id":"words:3311288622293095381","en":"Can be upgraded once the character reaches Level {0}.","ru":"Улучшение доступно, когда персонаж достигает Уровня {0}."}
-{"id":"words:3317326384110766681","en":"Each time Starvein Activity Level rises by 1, enemy difficulty increases and drop rewards improve.\nStarvein Activity Level does not affect enemy levels or drops in dungeons or quests.","ru":"С каждым повышением Уровня активности звёздного потока на 1 сложность врагов растёт, а добыча улучшается.\nУровень активности звёздного потока не влияет на уровень врагов и добычу в подземельях и заданиях."}
+{"id":"words:3317326384110766681","en":"Each Star Vessel activity level makes enemies tougher and improves drops.\nStar Vessel activity does not affect enemy levels or drops in dungeons or quests.","ru":"С каждым повышением уровня активности Звёздного сосуда враги становятся сильнее, а добыча — лучше.\nАктивность Звёздного сосуда не влияет на уровень врагов и добычу в подземельях и заданиях."}
 {"id":"words:3323937319830436371","en":"Leaving combat will count this challenge as failed. Are you sure you want to leave?","ru":"Если вы покинете бой, испытание будет считаться проваленным. Действительно выйти?"}
 {"id":"words:3331229441247098740","en":"You cannot switch your active character while in Rest Mode.","ru":"В режиме отдыха нельзя сменить управляемого персонажа."}
 {"id":"words:3337383991231206486","en":"The Farm and Ranch dispatch slots have reached their limit.","ru":"Лимит ячеек отправки на Ферме и в Загоне достигнут."}
@@ -3517,7 +3517,7 @@
 {"id":"words:3720267121380226569","en":"Check complete. Please restart the game manually. Missing resources will download after restart.","ru":"Проверка завершена. Перезапустите игру вручную. После перезапуска недостающие ресурсы будут загружены."}
 {"id":"words:3722496422457492325","en":"Select who to Starlink with.","ru":"Выберите, с кем установить звёздную связь."}
 {"id":"words:372375003578117817","en":"Map Selection","ru":"Выбор карты"}
-{"id":"words:3724859381010746602","en":"Kibo's EXP is maxed out, so they can't eat any more Starful Fruit.","ru":"Опыт кибо достиг максимума, поэтому больше нельзя давать им звёздный плод."}
+{"id":"words:3724859381010746602","en":"This Kibo has reached max EXP and can't eat any more Starful Fruit.","ru":"Опыт кибо достиг максимума. Ему больше нельзя давать звёздные плоды."}
 {"id":"words:3727108276636689987","en":"Hatching complete!","ru":"Вылупление завершено!"}
 {"id":"words:3728434107915382207","en":"Rename Kibo","ru":"Переименовать кибо"}
 {"id":"words:3730045321192026062","en":"No title set","ru":"Титул не установлен"}
@@ -3725,7 +3725,7 @@
 {"id":"words:4416837074141192028","en":"Visit another player's farm","ru":"Посетить ферму другого игрока"}
 {"id":"words:4422362993167328718","en":"Water","ru":"Полив"}
 {"id":"words:4424053853853582185","en":"Conditions Not Met","ru":"Условия не выполнены"}
-{"id":"words:442417150810696214","en":"After purchasing the \"Departure Trunk: Light Pack\" bundle, log in for a total of 3 days to claim all rewards.","ru":"После покупки набора «Сундук странника: лёгкий» входите в игру суммарно 3 дн., чтобы получить все награды."}
+{"id":"words:442417150810696214","en":"After buying the \"Departure Trunk: Light Pack,\" log in on 3 days to claim all rewards.","ru":"После покупки набора «Дорожный сундук: лёгкий набор» войдите в игру в любые 3 дня, чтобы получить все награды."}
 {"id":"words:4426426140489371784","en":"After switching to Pengpeng and triggering her Entry Skill, immediately use a Starecho Skill to consume {1}/{2} Sigils and deal damage to enemies {1}/{2} times","ru":"После переключения на Пэнпэн и активации навыка появления сразу примените навык звёздного эха, чтобы потратить {1}/{2} печать и нанести урон врагам {1}/{2} раз"}
 {"id":"words:4426993253554046182","en":"Claim Attached Items","ru":"Получить приложенные предметы"}
 {"id":"words:4429518773102503150","en":"Crafting","ru":"Изготовление"}
@@ -4356,7 +4356,7 @@
 {"id":"words:6310508433232572397","en":"Search","ru":"Поиск"}
 {"id":"words:6311536815846800230","en":"Take Out Ball","ru":"Достать мяч"}
 {"id":"words:6312384115283251946","en":"Are you sure you want to cancel?","ru":"Вы уверены, что хотите отменить?"}
-{"id":"words:6312966406372071671","en":"Subjugate Raikoumo","ru":"Истребить Райкоумо"}
+{"id":"words:6312966406372071671","en":"Subjugate Striyak","ru":"Истребить Стрияка"}
 {"id":"words:6314818564712832148","en":"Focus","ru":"Сосредоточение"}
 {"id":"words:6315232111975545675","en":"All {0} quests are complete.","ru":"Все квесты {0} выполнены."}
 {"id":"words:6315675865702977395","en":"Facilities remaining: %s","ru":"Осталось объектов: %s"}
@@ -4418,7 +4418,7 @@
 {"id":"words:6496153195783636023","en":"Requires {0}","ru":"Требуется {0}"}
 {"id":"words:6505531415384347120","en":"Cancel production","ru":"Отменить производство"}
 {"id":"words:6506875814691051907","en":"Training Failed","ru":"Тренировка не удалась"}
-{"id":"words:6510810956985064106","en":"Find and destroy the Formation Talismans to stop Lan Xiangzi's technique.","ru":"Найдите и уничтожьте формационные талисманы, чтобы остановить технику Лань Сянцзы."}
+{"id":"words:6510810956985064106","en":"Find and destroy the formation talismans to stop Lan Xiangzi from casting her technique.","ru":"Найдите и уничтожьте талисманы формации, чтобы Лань Сянцзы не смогла применить свою технику."}
 {"id":"words:6513254959579967909","en":"You have no Mounts that can be fed right now.","ru":"Нет скакунов, которых сейчас можно накормить."}
 {"id":"words:6516099147693710624","en":"Visibility is off, so camera adjustment is disabled.","ru":"Отображение отключено, поэтому настройка камеры недоступна."}
 {"id":"words:6522731331478255508","en":"Advanced Hunt","ru":"Продвинутая охота"}
@@ -4587,7 +4587,7 @@
 {"id":"words:6966649865280056674","en":"Friend List","ru":"Список друзей"}
 {"id":"words:6968223649462968693","en":"Style 10","ru":"Стиль 10"}
 {"id":"words:6973824172153208848","en":"Your opponent declined the rematch invitation.","ru":"Соперник отклонил приглашение на повторный бой."}
-{"id":"words:697452736694168617","en":"The Starvein Node healed your wounds.","ru":"Узел звёздного потока исцелил ваши раны."}
+{"id":"words:697452736694168617","en":"The Star Vessel Node healed your wounds.","ru":"Узел Звёздного сосуда исцелил ваши раны."}
 {"id":"words:6978111486987060225","en":"Destroy Phantomfly's tornado with Vespervamp's flying blades to interrupt the skill","ru":"Уничтожьте смерч Призракрыла летящими клинками Сумерокрыла, чтобы прервать навык"}
 {"id":"words:6980315110128958402","en":"Hold the attack button and hit an enemy with a Charged Attack charged to stage 3. {0}/{1}","ru":"Удерживайте кнопку атаки и попадите по врагу заряженной атакой, заряженной до ступени 3. {0}/{1}"}
 {"id":"words:6990166681333536560","en":"Construction materials","ru":"Строительные материалы"}
@@ -4783,7 +4783,7 @@
 {"id":"words:7493847506992055258","en":"Leave the hunt?","ru":"Покинуть охоту?"}
 {"id":"words:7494062828537688396","en":"Enhance","ru":"Усиление"}
 {"id":"words:7499127815967842361","en":"Mount equipment removed","ru":"Снаряжение скакуна снято"}
-{"id":"words:7503026138120621936","en":"Storage for some Elemental Particles is at capacity. Keep that in mind.","ru":"Хранилище некоторых Элементарных частиц заполнено. Учтите это."}
+{"id":"words:7503026138120621936","en":"Storage is full for some Elemental Particles.","ru":"Хранилище частиц некоторых стихий заполнено. Учтите это."}
 {"id":"words:7503424416211140886","en":"Retry","ru":"Повторить"}
 {"id":"words:7504593358283024140","en":"Eyebrows","ru":"Брови"}
 {"id":"words:7509868815113033551","en":"Select","ru":"Выбрать"}
@@ -5124,7 +5124,7 @@
 {"id":"words:8509686455939661751","en":"Open","ru":"Открыть"}
 {"id":"words:8521904314170549697","en":"Weapon","ru":"Оружие"}
 {"id":"words:8534471952023528629","en":"Bonus List","ru":"Список бонусов"}
-{"id":"words:8534752890494479184","en":"Factor Berry","ru":"Ягода фактора"}
+{"id":"words:8534752890494479184","en":"Factor Fruit","ru":"Плод фактора"}
 {"id":"words:8537931848328864997","en":"Exit Dungeon","ru":"Покинуть подземелье"}
 {"id":"words:8543322769026764892","en":"Level {0}","ru":"Уровень {0}"}
 {"id":"words:8544341687354276326","en":"Select the Kibo to swap in from the list on the left","ru":"Выберите кибо для смены в списке слева"}
@@ -5266,7 +5266,7 @@
 {"id":"words:8955085163461421914","en":"Durability","ru":"Прочность"}
 {"id":"words:8961598245733363287","en":"%.2fkg","ru":"%.2f кг"}
 {"id":"words:8962888687635571601","en":"Exchange successful! The item has been sent to your mailbox.","ru":"Обмен выполнен! Предмет отправлен вам на почту."}
-{"id":"words:8970960026444042392","en":"Starvein Vortex: Kibo gather somewhere in the field in 1 minute.","ru":"Вихрь звёздного потока: кибо соберутся где-нибудь на поле через 1 минуту."}
+{"id":"words:8970960026444042392","en":"Star Vessel Vortex: Kibo gather somewhere in the field in 1 minute.","ru":"Вихрь Звёздного сосуда: кибо соберутся где-нибудь на поле через 1 минуту."}
 {"id":"words:8971854514224406452","en":"No title set","ru":"Титул не установлен"}
 {"id":"words:898055302469937907","en":"Confirm","ru":"Подтвердить"}
 {"id":"words:8984986049975455960","en":"Your equipment bag is currently full. Please organize your bag before proceeding with the Commission.","ru":"Сумка для снаряжения заполнена. Приведите сумку в порядок, прежде чем переходить к поручению."}
@@ -5374,4 +5374,4 @@
 {"id":"words:985582372090569750","en":"No facilities.","ru":"Нет устройств."}
 {"id":"words:990428885047630659","en":"Star Blessing","ru":"Звёздное благословение"}
 {"id":"words:992207149529979915","en":"An NPC is on the way. Please try again later.","ru":"NPC уже в пути. Попробуйте позже."}
-{"id":"words:996440784238431602","en":"Tree","ru":"Дерево"}
+{"id":"words:996440784238431602","en":"Nature","ru":"Природа"}
