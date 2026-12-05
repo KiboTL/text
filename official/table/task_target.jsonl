@@ -1901,7 +1901,7 @@
 {"id":"task_target:86760508337684992","locale":"jp","text":"ワオッキーを倒す"}
 {"id":"task_target:86760508337686016","locale":"jp","text":"戦闘"}
 {"id":"task_target:86760512632652288","locale":"jp","text":"ブルーダの後を追う"}
-{"id":"task_target:86760516927619584","locale":"jp","text":"カスカード湖のほとりに来た"}
+{"id":"task_target:86760516927619584","locale":"jp","text":"カスカード湖のほとりへ"}
 {"id":"task_target:86760516927620608","locale":"jp","text":"会話"}
 {"id":"task_target:86760521222586880","locale":"jp","text":"ポリーと話す"}
 {"id":"task_target:86760521222587904","locale":"jp","text":"会話"}
@@ -2008,10 +2008,10 @@
 {"id":"task_target:87189579865522688","locale":"jp","text":"赤蠍団を一掃する"}
 {"id":"task_target:87189579865523712","locale":"jp","text":"赤蠍団を倒す"}
 {"id":"task_target:87189584160489984","locale":"jp","text":"エレキカッターが求めるエネルギー装置を見つける"}
-{"id":"task_target:87189584160491008","locale":"jp","text":"エネルギー装置を見つける"}
-{"id":"task_target:87189588455457280","locale":"jp","text":"エレキカッターにエネルギー装置を渡す"}
-{"id":"task_target:87189588455458304","locale":"jp","text":"エネルギー装置をプレゼントする"}
-{"id":"task_target:87189588455458816","locale":"jp","text":"エネルギー装置をエレキカッターに渡す。"}
+{"id":"task_target:87189584160491008","locale":"jp","text":"エネルギーコアを見つける"}
+{"id":"task_target:87189588455457280","locale":"jp","text":"エレキカッターにエネルギーコアを渡す"}
+{"id":"task_target:87189588455458304","locale":"jp","text":"エネルギーコアをプレゼントする"}
+{"id":"task_target:87189588455458816","locale":"jp","text":"エネルギーコアをエレキカッターに渡す"}
 {"id":"task_target:87191272082637312","locale":"jp","text":"ロフィと話す"}
 {"id":"task_target:87191272082638336","locale":"jp","text":"会話"}
 {"id":"task_target:87191276377604608","locale":"jp","text":"みんなが何を話しているか聞く"}
@@ -2378,7 +2378,7 @@
 {"id":"task_target:91055492813555200","locale":"jp","text":"戦闘"}
 {"id":"task_target:91055497108521472","locale":"jp","text":"バレットを探す"}
 {"id":"task_target:91055497108522496","locale":"jp","text":"状況を確認する"}
-{"id":"task_target:91055501403488768","locale":"jp","text":"マンドラゴンを提出する"}
+{"id":"task_target:91055501403488768","locale":"jp","text":"マンドラゴンを渡す"}
 {"id":"task_target:91055501403489792","locale":"jp","text":"渡す"}
 {"id":"task_target:91055501403490304","locale":"jp","text":"マンドラゴンをバレットに渡す。"}
 {"id":"task_target:91055505698456064","locale":"jp","text":"密猟者と話す"}

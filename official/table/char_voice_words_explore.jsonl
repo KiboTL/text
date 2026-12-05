@@ -301,7 +301,7 @@
 {"id":"char_voice_words_explore:433851826451200","locale":"jp","text":"呪符を濡らしてはいけませんね……"}
 {"id":"char_voice_words_explore:433851826451456","locale":"jp","text":"大丈夫……お、溺れたりしない、はず……"}
 {"id":"char_voice_words_explore:433851826451712","locale":"jp","text":"ここは、あなたにお任せしますね。"}
-{"id":"char_voice_words_explore:433851826451968","locale":"jp","text":"一緒に行きましょう。"}
+{"id":"char_voice_words_explore:433851826451968","locale":"jp","text":"一緒に参りましょう。"}
 {"id":"char_voice_words_explore:433851826452224","locale":"jp","text":"また、新しい思い出が、できるでしょうか。"}
 {"id":"char_voice_words_explore:433851826452480","locale":"jp","text":"故郷では、わたくしはもう、故人でしょうね。"}
 {"id":"char_voice_words_explore:433851826452992","locale":"jp","text":"方位は……はい、覚えました。"}
@@ -740,7 +740,7 @@
 {"id":"char_voice_words_explore:463860762950400","locale":"jp","text":"ぜ～んぶ見えてるぞ！"}
 {"id":"char_voice_words_explore:463860762950656","locale":"jp","text":"最強のハンターのキボになれ！"}
 {"id":"char_voice_words_explore:463860762950912","locale":"jp","text":"ぴょんっ。"}
-{"id":"char_voice_words_explore:463860762951168","locale":"jp","text":"うっ！？|わっ……！"}
+{"id":"char_voice_words_explore:463860762951168","locale":"jp","text":"わっ……！"}
 {"id":"char_voice_words_explore:463860762951424","locale":"jp","text":"とうっ。"}
 {"id":"char_voice_words_explore:463860762951680","locale":"jp","text":"それっ！"}
 {"id":"char_voice_words_explore:463860762951936","locale":"jp","text":"ぴょんっ。"}
@@ -1256,7 +1256,7 @@
 {"id":"char_voice_words_explore:854702786875136","locale":"jp","text":"ん……すこし採っていこっか？"}
 {"id":"char_voice_words_explore:854702786875392","locale":"jp","text":"おもしろいものが見つかったね。"}
 {"id":"char_voice_words_explore:854702786875648","locale":"jp","text":"使えそうだね。"}
-{"id":"char_voice_words_explore:854702786875904","locale":"jp","text":"運がいいわね。"}
+{"id":"char_voice_words_explore:854702786875904","locale":"jp","text":"ラッキー。"}
 {"id":"char_voice_words_explore:854702786876160","locale":"jp","text":"楽勝楽勝。"}
 {"id":"char_voice_words_explore:854702786876416","locale":"jp","text":"よし。"}
 {"id":"char_voice_words_explore:854702786876672","locale":"jp","text":"なにかが足りないのかな？"}
@@ -1312,16 +1312,16 @@
 {"id":"char_voice_words_explore:854707081841408","locale":"jp","text":"全部もらったよ！"}
 {"id":"char_voice_words_explore:854707081841664","locale":"jp","text":"こんなものかぁ……"}
 {"id":"char_voice_words_explore:854707081841920","locale":"jp","text":"箱はいらないかな。"}
-{"id":"char_voice_words_explore:854707081842176","locale":"jp","text":"役に立ちそうなもの、あるかな？"}
+{"id":"char_voice_words_explore:854707081842176","locale":"jp","text":"役に立ちそうなものはあるかな？"}
 {"id":"char_voice_words_explore:854707081842432","locale":"jp","text":"一応、採っておこうか。"}
 {"id":"char_voice_words_explore:854707081842688","locale":"jp","text":"よし、採れた。"}
 {"id":"char_voice_words_explore:854707081842944","locale":"jp","text":"悪くないね。"}
-{"id":"char_voice_words_explore:854707081843200","locale":"jp","text":"運がいいわね。"}
+{"id":"char_voice_words_explore:854707081843200","locale":"jp","text":"ラッキー。"}
 {"id":"char_voice_words_explore:854707081843456","locale":"jp","text":"ふむふむ、これで解決か。"}
 {"id":"char_voice_words_explore:854707081843712","locale":"jp","text":"よし。"}
 {"id":"char_voice_words_explore:854707081843968","locale":"jp","text":"なにかが足りないのかな？"}
-{"id":"char_voice_words_explore:854707081844224","locale":"jp","text":"いったいなにが足りないっていうの……"}
-{"id":"char_voice_words_explore:854707081844480","locale":"jp","text":"ここにいるよ。"}
+{"id":"char_voice_words_explore:854707081844224","locale":"jp","text":"いったいなにが足りないんだ……"}
+{"id":"char_voice_words_explore:854707081844480","locale":"jp","text":"僕がいく。"}
 {"id":"char_voice_words_explore:854707081844736","locale":"jp","text":"ここは……"}
 {"id":"char_voice_words_explore:854707081844992","locale":"jp","text":"変わった見た目だね？"}
 {"id":"char_voice_words_explore:854707081845248","locale":"jp","text":"このあたりは危険かも。"}
@@ -1334,8 +1334,8 @@
 {"id":"char_voice_words_explore:854707081847040","locale":"jp","text":"油断した……もっと慎重に行かないと。"}
 {"id":"char_voice_words_explore:854707081847296","locale":"jp","text":"ありがとう、きみのおかげで助かったよ。"}
 {"id":"char_voice_words_explore:854707081847552","locale":"jp","text":"みんな、お疲れさま。"}
-{"id":"char_voice_words_explore:854707081847808","locale":"jp","text":"うん、私たちの勝ち！"}
-{"id":"char_voice_words_explore:854707081848064","locale":"jp","text":"すこし休んだほうがいいかも。"}
+{"id":"char_voice_words_explore:854707081847808","locale":"jp","text":"うん、僕たちの勝ちだ！"}
+{"id":"char_voice_words_explore:854707081848064","locale":"jp","text":"すこし休んだほうがいいよ。"}
 {"id":"char_voice_words_explore:854707081848320","locale":"jp","text":"僕に任せて。"}
 {"id":"char_voice_words_explore:854707081848576","locale":"jp","text":"うん。完了だ！"}
 {"id":"char_voice_words_explore:854707081848832","locale":"jp","text":"順調だったね。"}
@@ -1352,7 +1352,7 @@
 {"id":"char_voice_words_explore:854707081851648","locale":"jp","text":"流れにのって……"}
 {"id":"char_voice_words_explore:854707081851904","locale":"jp","text":"はあ、こんな景色が……"}
 {"id":"char_voice_words_explore:854707081852160","locale":"jp","text":"ちょっと手伝ってくれない？"}
-{"id":"char_voice_words_explore:854707081852416","locale":"jp","text":"一緒に行きましょう。"}
+{"id":"char_voice_words_explore:854707081852416","locale":"jp","text":"行くよ。"}
 {"id":"char_voice_words_explore:854707081852672","locale":"jp","text":"行くべき場所は、たくさんあるんだ。"}
 {"id":"char_voice_words_explore:854707081853440","locale":"jp","text":"これで楽に移動できる。"}
 {"id":"char_voice_words_explore:854707081853696","locale":"jp","text":"そろそろ新しい場所に行こ。"}

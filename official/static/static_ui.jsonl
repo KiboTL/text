@@ -9,7 +9,7 @@
 {"id":"static:00DCF32C","locale":"jp","text":"必要数：0/25"}
 {"id":"static:01132943","locale":"jp","text":"大型"}
 {"id":"static:0122D2D0","locale":"jp","text":"jp六个字六个字"}
-{"id":"static:01247419","locale":"jp","text":"2セット：会心+15%\\\n2セット：会心+15%"}
+{"id":"static:01247419","locale":"jp","text":"2セット：会心+15%\\n2セット：会心+15%"}
 {"id":"static:01285E09","locale":"jp","text":"お試し"}
 {"id":"static:01317419","locale":"jp","text":"jp01分30秒"}
 {"id":"static:0133E40B","locale":"jp","text":"近くに珍しいキボを発見"}
@@ -36,7 +36,7 @@
 {"id":"static:02574CF1","locale":"jp","text":"獲得"}
 {"id":"static:026092E7","locale":"jp","text":"テララの寮"}
 {"id":"static:02901F71","locale":"jp","text":"回転をリセット"}
-{"id":"static:0294E48E","locale":"jp","text":"決闘\\xB7キボファイト"}
+{"id":"static:0294E48E","locale":"jp","text":"決闘·キボファイト"}
 {"id":"static:0294EDF7","locale":"jp","text":"最大段階のプレビュー"}
 {"id":"static:029E42B9","locale":"jp","text":"祭器の効果、上には金色の花と蔓の装飾があり、とても雅！祭器の効果、上には金色の花と蔓の装飾があり、とても雅！また泣く放甲の上に右フルネームの竜星"}
 {"id":"static:02A21777","locale":"jp","text":"イベントルール"}
@@ -62,7 +62,7 @@
 {"id":"static:03813AE3","locale":"jp","text":"クイックバッグ"}
 {"id":"static:039445AE","locale":"jp","text":"23秒後に再度準備を呼びかけることができます。"}
 {"id":"static:0398B981","locale":"jp","text":"異脈の星巣"}
-{"id":"static:03AF8168","locale":"jp","text":"旅はまだ終わらない、星々の物語は新たな章を待っている……旅はまだ終わらない、星々の物語は新た\\\nな章を待っている……"}
+{"id":"static:03AF8168","locale":"jp","text":"旅はまだ終わらない。星々が紡ぐ物語は、これから新たな幕を開ける……旅はまだ終わらない。星々が紡ぐ物語は、これから新たな幕を開ける……"}
 {"id":"static:03C7C0AC","locale":"jp","text":"s"}
 {"id":"static:03F38597","locale":"jp","text":"速さ"}
 {"id":"static:04183FF6","locale":"jp","text":"確率詳細"}
@@ -73,7 +73,7 @@
 {"id":"static:047F7871","locale":"jp","text":"異彩"}
 {"id":"static:048AEB42","locale":"jp","text":"jp属性克制伤害"}
 {"id":"static:04F11051","locale":"jp","text":"キャラクターの最大HPの9%を回復し、さらにHPを4000回復する1"}
-{"id":"static:04FEBE01","locale":"jp","text":"'lv:'"}
+{"id":"static:04FEBE01","locale":"jp","text":"lv:"}
 {"id":"static:0530287B","locale":"jp","text":"平原エリア"}
 {"id":"static:0537A64D","locale":"jp","text":"クイック選択"}
 {"id":"static:0541026D","locale":"jp","text":"X3"}
@@ -101,7 +101,7 @@
 {"id":"static:070F558E","locale":"jp","text":"購入後7日を超えた場合、またはメールボックスからアイテムを受け取った場合、\nまたアイテムを使用した場合は、\nキャンセル（返金）できません。\n保護者の同意がない未成年者による決済（支払い）は、\nキャンセルすることができます。<link=http://m.nexon.com/terms/60><color=#ffae3b><u>[キャンセル規定の確認]</u></color></link>"}
 {"id":"static:0715E74C","locale":"jp","text":"マッチング成功"}
 {"id":"static:07348D3D","locale":"jp","text":"収穫物から種を自動で受け取る"}
-{"id":"static:07569551","locale":"jp","text":"討伐\\xB7アウラ"}
+{"id":"static:07569551","locale":"jp","text":"討伐·フォーレ"}
 {"id":"static:078C9865","locale":"jp","text":"偽キャバード、真ボアラーガ"}
 {"id":"static:07AE4EB6","locale":"jp","text":"七文字のお名前"}
 {"id":"static:07B1830E","locale":"jp","text":"操作キャラクターを選択"}
@@ -255,7 +255,7 @@
 {"id":"static:1278FDBD","locale":"jp","text":"キボ（3番目）"}
 {"id":"static:12795470","locale":"jp","text":"Dialogue option is an optiona 15-character option"}
 {"id":"static:12918B4E","locale":"jp","text":"建築に切り替え"}
-{"id":"static:12982FAE","locale":"jp","text":"'Space\n\n\n'"}
+{"id":"static:12982FAE","locale":"jp","text":"Space\\n\\n\\n"}
 {"id":"static:12B942D8","locale":"jp","text":"殺意の剣気00000000000"}
 {"id":"static:12C19AB0","locale":"jp","text":"華麗なカゴ？？"}
 {"id":"static:12D317C1","locale":"jp","text":"メインストーリーを進め、星識レベルを上げると、より高いマップレベルが解放されます"}
@@ -266,7 +266,7 @@
 {"id":"static:1318633C","locale":"jp","text":"完了！"}
 {"id":"static:131F6F6B","locale":"jp","text":"露出"}
 {"id":"static:1327D7A0","locale":"jp","text":"チーム脱退"}
-{"id":"static:132BF2BE","locale":"jp","text":"'Q\n\n\n'"}
+{"id":"static:132BF2BE","locale":"jp","text":"Q\\n\\n\\n"}
 {"id":"static:13333600","locale":"jp","text":"マーカー編集"}
 {"id":"static:133E95A5","locale":"jp","text":"MI_準備"}
 {"id":"static:133FD33A","locale":"jp","text":"星祝を完了すると以下のアイテムを消費します。一括で星祝を行いますか？"}
@@ -379,7 +379,7 @@
 {"id":"static:19BF4B07","locale":"jp","text":"最近の実績"}
 {"id":"static:19C4ABB7","locale":"jp","text":"jp完整观看剧情更有助于了解接故事发展，是否确认跳过?"}
 {"id":"static:19C8AC3E","locale":"jp","text":"簡易説明"}
-{"id":"static:19C948BA","locale":"jp","text":"ボス\\xB7紹介"}
+{"id":"static:19C948BA","locale":"jp","text":"ボス·紹介"}
 {"id":"static:19CE51D2","locale":"jp","text":"ここへドラッグしてキボを外す"}
 {"id":"static:19DC74FC","locale":"jp","text":"使用できるスタンプがありません"}
 {"id":"static:19E81448","locale":"jp","text":"jp进入弗里地区后开启下一章节"}
@@ -466,7 +466,7 @@
 {"id":"static:1F97BB83","locale":"jp","text":"栽培ポイント"}
 {"id":"static:1F9CD81D","locale":"jp","text":"共鳴の鈴"}
 {"id":"static:1FB68761","locale":"jp","text":"GENE"}
-{"id":"static:1FC508FB","locale":"jp","text":"外出中\\\nあとで戻ります"}
+{"id":"static:1FC508FB","locale":"jp","text":"外出中\\nあとで戻ります"}
 {"id":"static:1FD104E5","locale":"jp","text":"先週の管理協力プレイヤー一覧"}
 {"id":"static:1FF34386","locale":"jp","text":"通常攻撃の3段目で範囲火炎ダメージを与え、命中した対象を燃やし、1秒ごとに攻撃力の30%のダメージを与える（8秒間）。"}
 {"id":"static:20083A6B","locale":"jp","text":"紫ボタンの効果音"}
@@ -478,7 +478,7 @@
 {"id":"static:209070F7","locale":"jp","text":"MI_レベルアップ"}
 {"id":"static:2099860A","locale":"jp","text":"jp灵子预览"}
 {"id":"static:209DE650","locale":"jp","text":"未来予告"}
-{"id":"static:20A88686","locale":"jp","text":"作業台\\xB7加速Ⅰ"}
+{"id":"static:20A88686","locale":"jp","text":"作業台·加速Ⅰ"}
 {"id":"static:20A97224","locale":"jp","text":"操作キャラクターを選択"}
 {"id":"static:20CE7470","locale":"jp","text":"現在収穫可能"}
 {"id":"static:211CC22E","locale":"jp","text":"Lv.9"}
@@ -701,7 +701,7 @@
 {"id":"static:30A2A61D","locale":"jp","text":"jp多属性克制效果叠加"}
 {"id":"static:30A4B140","locale":"jp","text":"レベル差による抑制"}
 {"id":"static:30AC1A33","locale":"jp","text":"獲得経験値："}
-{"id":"static:30ACC1AC","locale":"jp","text":"'MAX\n\n\n'"}
+{"id":"static:30ACC1AC","locale":"jp","text":"MAX\\n\\n\\n"}
 {"id":"static:30CF3873","locale":"jp","text":"派遣へ"}
 {"id":"static:30D92BC2","locale":"jp","text":"キャラクター専用のテーマシーンとモーション"}
 {"id":"static:30E2A471","locale":"jp","text":"ゲーム内で星臨者の外見を変更できます"}
@@ -835,7 +835,7 @@
 {"id":"static:3A8A2231","locale":"jp","text":"終了して結果を確認"}
 {"id":"static:3A9CB790","locale":"jp","text":"レベルアップ報酬"}
 {"id":"static:3AA5ABB3","locale":"jp","text":"jp曼德拉草 lv.1"}
-{"id":"static:3AB24C01","locale":"jp","text":"- S E N T -'"}
+{"id":"static:3AB24C01","locale":"jp","text":"- S E N T -"}
 {"id":"static:3AD2CBA2","locale":"jp","text":"マッチングキャンセル"}
 {"id":"static:3B226098","locale":"jp","text":"連勝"}
 {"id":"static:3B415FBA","locale":"jp","text":"1111111111111111111111111111111111111111111111111111111111111111111111111111111111111"}
@@ -1099,7 +1099,7 @@
 {"id":"static:4CCC7E14","locale":"jp","text":"このステージを一時退出"}
 {"id":"static:4CEDCCA7","locale":"jp","text":"一括装備"}
 {"id":"static:4CFBF646","locale":"jp","text":"イベント説明"}
-{"id":"static:4D19A07C","locale":"jp","text":"手作り\\xB7武器"}
+{"id":"static:4D19A07C","locale":"jp","text":"手作り·武器"}
 {"id":"static:4D26AEF9","locale":"jp","text":"完結"}
 {"id":"static:4D2F066D","locale":"jp","text":"jp进行中..."}
 {"id":"static:4D419CA9","locale":"jp","text":"使用中"}
@@ -1124,7 +1124,7 @@
 {"id":"static:4EE984F0","locale":"jp","text":"今回消費する追加報酬回数：1"}
 {"id":"static:4EEAF2E4","locale":"jp","text":"種まき"}
 {"id":"static:4EEF8918","locale":"jp","text":"3P"}
-{"id":"static:4EF62A0D","locale":"jp","text":"先天因子変異\\xB7昇格"}
+{"id":"static:4EF62A0D","locale":"jp","text":"先天因子変異·昇格"}
 {"id":"static:4EFE9AA0","locale":"jp","text":"バッグ"}
 {"id":"static:4F061AAD","locale":"jp","text":"変更をキャンセル"}
 {"id":"static:4F199B62","locale":"jp","text":"星源の雫"}
@@ -1197,7 +1197,7 @@
 {"id":"static:54E63F84","locale":"jp","text":"分解"}
 {"id":"static:54E68CDD","locale":"jp","text":"jp击败！"}
 {"id":"static:54F9F5AE","locale":"jp","text":"切り替え"}
-{"id":"static:5510FD2C","locale":"jp","text":"\\xB7本日未解放\\xB7"}
+{"id":"static:5510FD2C","locale":"jp","text":"·本日未解放·"}
 {"id":"static:5513149D","locale":"jp","text":"図鑑選択"}
 {"id":"static:551E964A","locale":"jp","text":"キボファイトを開始"}
 {"id":"static:551F2862","locale":"jp","text":"クールタイム：1日1時間20秒"}
@@ -1224,7 +1224,7 @@
 {"id":"static:563AFAFA","locale":"jp","text":"テストテキスト"}
 {"id":"static:5642EFEA","locale":"jp","text":"ボーナス"}
 {"id":"static:56439B10","locale":"jp","text":"単独行動"}
-{"id":"static:565A9460","locale":"jp","text":"異生類\\xB7翼形族"}
+{"id":"static:565A9460","locale":"jp","text":"異生類·翼形族"}
 {"id":"static:567896CA","locale":"jp","text":"旅団編成"}
 {"id":"static:568D666F","locale":"jp","text":"クリア後に獲得できるポイント"}
 {"id":"static:5690440E","locale":"jp","text":"jp初级锯木台\\xB7Ⅳ"}
@@ -1304,7 +1304,7 @@
 {"id":"static:5BD93974","locale":"jp","text":"HDFXCHF JDJ"}
 {"id":"static:5C00308B","locale":"jp","text":"毎秒、現在HPの10%分のダメージを与え、さらに闇属性ダメージ+35%を付与する。"}
 {"id":"static:5C1E16E0","locale":"jp","text":"空室"}
-{"id":"static:5C380FA5","locale":"jp","text":"討伐\\xB7ギガンシャウラ"}
+{"id":"static:5C380FA5","locale":"jp","text":"討伐·ギガンシャウラ"}
 {"id":"static:5C46CB96","locale":"jp","text":"千里の彼方へ想いを寄せる千里の彼方へ想いを寄せる千里の彼方へ想いを寄せる"}
 {"id":"static:5C5219C0","locale":"jp","text":"キボファイト"}
 {"id":"static:5C532DED","locale":"jp","text":"孵化プレビュー"}
@@ -1317,7 +1317,7 @@
 {"id":"static:5CD6DC81","locale":"jp","text":"一括解放"}
 {"id":"static:5CD8CB2B","locale":"jp","text":"現在のレベル"}
 {"id":"static:5CF0D356","locale":"jp","text":"キボシリーズ"}
-{"id":"static:5CF6A9BB","locale":"jp","text":"\\\\xA530"}
+{"id":"static:5CF6A9BB","locale":"jp","text":"\\xA530"}
 {"id":"static:5D066CAE","locale":"jp","text":"キャラクターは万全の状態です。"}
 {"id":"static:5D097238","locale":"jp","text":"ロジニア連邦"}
 {"id":"static:5D3D1089","locale":"jp","text":"昇臨プレビュー"}
@@ -1357,7 +1357,7 @@
 {"id":"static:5F61D5EB","locale":"jp","text":"残り交換時間："}
 {"id":"static:5F8A70DB","locale":"jp","text":"ピックアップに指定するアニマを1つ選ぶ"}
 {"id":"static:5FB17797","locale":"jp","text":"jp与通用"}
-{"id":"static:5FD1CB10","locale":"jp","text":"星辞\\xB7星Ⅰ"}
+{"id":"static:5FD1CB10","locale":"jp","text":"星辞·星Ⅰ"}
 {"id":"static:5FDDB1B9","locale":"jp","text":"jp将从南方山谷处取回的 【火辣红果x5】\n将从南方山谷处取回的\n【火辣红果x5】"}
 {"id":"static:6007945A","locale":"jp","text":"物語の展開を選択"}
 {"id":"static:600E29E6","locale":"jp","text":"野生のキボの平均資質"}
@@ -1473,10 +1473,10 @@
 {"id":"static:68A31BD0","locale":"jp","text":"群狼の力"}
 {"id":"static:68B14D6B","locale":"jp","text":"産出"}
 {"id":"static:68B6C810","locale":"jp","text":"完了"}
-{"id":"static:68E5696C","locale":"jp","text":"APPVER:'"}
+{"id":"static:68E5696C","locale":"jp","text":"APPVER:"}
 {"id":"static:68E69347","locale":"jp","text":"~作成~"}
 {"id":"static:68F414A8","locale":"jp","text":"毎年恒例のフリスアマチュア低木剪定コンテストが予定通り開催されたが、今回は驚くべき出来事が起きた。駆け出しの新人記者である筆者にとって、この天から降ってきたようなスクープはまさに天からの恵みであり、筆者はフォローグが餌に飛びつくように、跳ねるように現場へ駆けつけた。\nロージア帝国から来たパルムさんは、友人に誘われて今回のコンテストに参加し、作品『完璧な四角』で歴代最高得点を獲得し優勝を果たした。しかし祝福すべきだったその瞬間、彼は受賞直後、園芸ハサミを手に、二位作品の前に突進した。たった三回の剪定で、二位作品『踊る小桃』が『つるつるの小玉』と化し、すべての枝が切り落とされ、低木は真ん丸な球体になってしまった。\n結果、パルムさんは他者作品への故意の破壊行為により、出場資格と優勝資格が剥奪された。\n大会後、本人にその動機を尋ねると、実はちょっと神経質で……と答えてくれた。\n「友人に誘われて出場したんだ。『あれを四角に刈ればユニが稼げる』と言われた。そう難しくないからすぐに終わったけど、隣の人が切ったものがね、どうしても我慢できなくて。余計な枝を見てモヤモヤしないのか？ああ、こっちは冷や汗が止まらないほど不快だった……」\n「黙れ！」\nインタビューの合間に、『踊る小桃』の作者が駆け寄ってきて、\n「あれは小玉じゃなくて小桃だ！あの枝も余分なものじゃない！小桃の触手を抽象的に表現したものなんだ！」\n激しい言い争いに、周囲のほかの選手とコンテストを見に来た観客たちが次々と振り返った。おっと、また殴り合いが始まったようだ。これなら次号のネタには困らなそうだ。\nとにかく、優勝は実質三位だった――フリス在住の少年ポールに決定した。彼の作品は『燃ゆる芸術』と題されて、非常に独創的で園芸ハサミを使わず、炎で低木を剪定するという手法で作り上げたもの。青々と茂った低木に点在する焦げ跡は、炎の中で植物が引き裂かれた傷跡で、傷と共に上へ伸びる残された枝葉は、不屈の生命力を示し、見る者に強い衝撃を与えた。この作品はまさに、成長の痛みを最も具体的に表現したものだ。"}
-{"id":"static:68F9741E","locale":"jp","text":"職種\\xB7伐採"}
+{"id":"static:68F9741E","locale":"jp","text":"職種·伐採"}
 {"id":"static:69221112","locale":"jp","text":"jp此处暂时无用"}
 {"id":"static:692E6C27","locale":"jp","text":"孵化中"}
 {"id":"static:6930057B","locale":"jp","text":"因子の実"}
@@ -1491,7 +1491,7 @@
 {"id":"static:69D00534","locale":"jp","text":"牧場ポイント"}
 {"id":"static:69D2660B","locale":"jp","text":"おすすめ"}
 {"id":"static:69F2CB34","locale":"jp","text":"風"}
-{"id":"static:69FA973D","locale":"jp","text":"必修旅録\\xB7序"}
+{"id":"static:69FA973D","locale":"jp","text":"必修旅録·序"}
 {"id":"static:6A061313","locale":"jp","text":"MAX"}
 {"id":"static:6A078DE1","locale":"jp","text":"ログイン"}
 {"id":"static:6A131121","locale":"jp","text":"2日24時間後に更新されます。"}
@@ -1563,7 +1563,7 @@
 {"id":"static:6F4FB3FF","locale":"jp","text":"111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"}
 {"id":"static:6F5AF718","locale":"jp","text":"待機"}
 {"id":"static:6F66D5FE","locale":"jp","text":"初回無料受取"}
-{"id":"static:6F7765E1","locale":"jp","text":"アンバーパインの試練\\xB7上級"}
+{"id":"static:6F7765E1","locale":"jp","text":"アンボソンの試練·上級"}
 {"id":"static:6F8E7B9D","locale":"jp","text":"ぷんぷん"}
 {"id":"static:6F8F5771","locale":"jp","text":"m"}
 {"id":"static:6F912673","locale":"jp","text":"装備"}
@@ -1637,7 +1637,7 @@
 {"id":"static:7475871F","locale":"jp","text":"N0.22"}
 {"id":"static:747E9276","locale":"jp","text":"彫像を下ろす"}
 {"id":"static:74882600","locale":"jp","text":"テストテキスト"}
-{"id":"static:74A643B7","locale":"jp","text":"掃討機能・解放済み"}
+{"id":"static:74A643B7","locale":"jp","text":"掃討機能·解放済み"}
 {"id":"static:74AFE095","locale":"jp","text":"星の躍動"}
 {"id":"static:74DECD73","locale":"jp","text":"指定"}
 {"id":"static:74E7E077","locale":"jp","text":"スキル名"}
@@ -1646,7 +1646,7 @@
 {"id":"static:751A3CC7","locale":"jp","text":"ステージ名"}
 {"id":"static:751D31DD","locale":"jp","text":"05"}
 {"id":"static:7533EFC2","locale":"jp","text":"背部"}
-{"id":"static:7536BA42","locale":"jp","text":"TIME:'"}
+{"id":"static:7536BA42","locale":"jp","text":"TIME:"}
 {"id":"static:7547C4A4","locale":"jp","text":"通常攻撃の3段目で範囲火炎ダメージを与え、命中した対象に燃焼効果を付与する。対象は毎秒攻撃力の30%のダメージを受ける（8秒間）。"}
 {"id":"static:757F1AB3","locale":"jp","text":"設定へ"}
 {"id":"static:758520CB","locale":"jp","text":"ALLIY MISSION"}
@@ -1674,7 +1674,7 @@
 {"id":"static:774D2547","locale":"jp","text":"ASSISTWORK"}
 {"id":"static:774E1765","locale":"jp","text":"交換"}
 {"id":"static:7767A38E","locale":"jp","text":"過去最高："}
-{"id":"static:777EDEF2","locale":"jp","text":"火\\xB7雷神"}
+{"id":"static:777EDEF2","locale":"jp","text":"火·雷神"}
 {"id":"static:77A390AF","locale":"jp","text":"農業の心得"}
 {"id":"static:77A9B5BA","locale":"jp","text":"育成ルート"}
 {"id":"static:77ABD210","locale":"jp","text":"テンプレートとして保存"}
@@ -1689,7 +1689,7 @@
 {"id":"static:786CCB51","locale":"jp","text":"募集情報を公開"}
 {"id":"static:78720FED","locale":"jp","text":"キボレベルアップ"}
 {"id":"static:787B5677","locale":"jp","text":"性別"}
-{"id":"static:787C9A8E","locale":"jp","text":"'E\n\n\n'"}
+{"id":"static:787C9A8E","locale":"jp","text":"E\\n\\n\\n"}
 {"id":"static:789A9E7F","locale":"jp","text":"採集の心得"}
 {"id":"static:78B41BD8","locale":"jp","text":"職種経験値なし"}
 {"id":"static:78BC9108","locale":"jp","text":"スタック数"}
@@ -1745,7 +1745,7 @@
 {"id":"static:7BEF7725","locale":"jp","text":"jp通关"}
 {"id":"static:7BF54E28","locale":"jp","text":"選択済み"}
 {"id":"static:7C02B9CE","locale":"jp","text":"ワープ"}
-{"id":"static:7C1C4CFA","locale":"jp","text":"祭器の詳細な説明。山林に由来し、パミー族が代々守ってきた宝\\\n物。山林に由来し、パミー族が代々守ってきた宝物。"}
+{"id":"static:7C1C4CFA","locale":"jp","text":"祭器の詳細な説明。山林に由来し、パミー族が代々守ってきた宝物。\\n山林に由来し、パミー族が代々守ってきた宝物。"}
 {"id":"static:7C1D8628","locale":"jp","text":"期間限定クエストをすべて完了する"}
 {"id":"static:7C1F079A","locale":"jp","text":"基本戦闘テクニック"}
 {"id":"static:7C254EBF","locale":"jp","text":"初期設定に戻す"}
@@ -1810,7 +1810,7 @@
 {"id":"static:806BB06D","locale":"jp","text":"DAMAGE"}
 {"id":"static:8079033E","locale":"jp","text":"異象"}
 {"id":"static:807D41C3","locale":"jp","text":"フィルター"}
-{"id":"static:807E4C14","locale":"jp","text":"装備\\xB7トップス"}
+{"id":"static:807E4C14","locale":"jp","text":"装備·トップス"}
 {"id":"static:8084859C","locale":"jp","text":"jp星沙刻痕"}
 {"id":"static:808D70A7","locale":"jp","text":"農園で<color=#D37F25>元素操作</color>レベルを強化すると、元素の微粒子の所持上限を増やせます。"}
 {"id":"static:808EC01A","locale":"jp","text":"キャラクターの満腹度が1～33の時、2秒ごとにHPを2%回復する。"}
@@ -1822,7 +1822,7 @@
 {"id":"static:81233D75","locale":"jp","text":"拒否済み"}
 {"id":"static:81251103","locale":"jp","text":"優れた遺伝子"}
 {"id":"static:81469CC7","locale":"jp","text":"指定した味方単体のHPを使用者の最大HPの30%分回復し、さらにHPを300回復する。"}
-{"id":"static:81785B94","locale":"jp","text":"喚霊\\xB7蘇生"}
+{"id":"static:81785B94","locale":"jp","text":"霊の呼び声·蘇生"}
 {"id":"static:81C14E3A","locale":"jp","text":"攻撃力上昇"}
 {"id":"static:81C287D5","locale":"jp","text":"Lv.100 名前テキスト"}
 {"id":"static:81C8E07B","locale":"jp","text":"このエリアはまだ解放されていません"}
@@ -1835,7 +1835,7 @@
 {"id":"static:8266A6AE","locale":"jp","text":"スタンド"}
 {"id":"static:82849E6E","locale":"jp","text":"未発見"}
 {"id":"static:82931AFC","locale":"jp","text":"59/60"}
-{"id":"static:82962A88","locale":"jp","text":"シャル\\xB7エンシス"}
+{"id":"static:82962A88","locale":"jp","text":"シャル·エンシス"}
 {"id":"static:8296DF05","locale":"jp","text":"ステージギミック"}
 {"id":"static:82CAD191","locale":"jp","text":"チャージ攻撃ダメージが50%上昇。チャージ攻撃発動後、キャラの属性に対応する刻印を1つ改行する"}
 {"id":"static:82D9312C","locale":"jp","text":"jp天赋名字"}
@@ -1927,7 +1927,7 @@
 {"id":"static:8A325B12","locale":"jp","text":"主人公の装飾品\n体力回復薬"}
 {"id":"static:8A402EB0","locale":"jp","text":"全員加速中……"}
 {"id":"static:8A429BB8","locale":"jp","text":"jp（大聪明）"}
-{"id":"static:8A6D988E","locale":"jp","text":"霹靂\\xB7一閃"}
+{"id":"static:8A6D988E","locale":"jp","text":"霹靂·一閃"}
 {"id":"static:8A6E61D0","locale":"jp","text":"ほかにもあるかな？"}
 {"id":"static:8A770FF5","locale":"jp","text":"アイテムを購入"}
 {"id":"static:8AA54BD9","locale":"jp","text":"追加待ち"}
@@ -2025,7 +2025,7 @@
 {"id":"static:91054A56","locale":"jp","text":"飼育飼育"}
 {"id":"static:9107D4DA","locale":"jp","text":"期間限定報酬"}
 {"id":"static:91091FA3","locale":"jp","text":"RACE"}
-{"id":"static:9128999D","locale":"jp","text":"難易度Ⅱ\\xB7宝箱プレビュー"}
+{"id":"static:9128999D","locale":"jp","text":"難易度Ⅱ·宝箱プレビュー"}
 {"id":"static:912EC803","locale":"jp","text":"asdf"}
 {"id":"static:9133CC2C","locale":"jp","text":"Lv.2  |"}
 {"id":"static:91399C48","locale":"jp","text":"MI_満杯状態"}
@@ -2154,7 +2154,7 @@
 {"id":"static:986FFB30","locale":"jp","text":"選択済み："}
 {"id":"static:9875E246","locale":"jp","text":"後に報酬リセット"}
 {"id":"static:98AB49E4","locale":"jp","text":"一括装備"}
-{"id":"static:98C521BC","locale":"jp","text":"'Lv.60\n\n\n'"}
+{"id":"static:98C521BC","locale":"jp","text":"Lv.60\\n\\n\\n"}
 {"id":"static:98C8D052","locale":"jp","text":"青ボタン"}
 {"id":"static:98D8CCAC","locale":"jp","text":"雪晶石の聖剣<color=#3c749b>+3</color>"}
 {"id":"static:98F13708","locale":"jp","text":"20"}
@@ -2203,7 +2203,7 @@
 {"id":"static:9CCF6202","locale":"jp","text":"jp说明标题"}
 {"id":"static:9CDFCE42","locale":"jp","text":"プリセット"}
 {"id":"static:9CFA84CB","locale":"jp","text":"カメラ距離："}
-{"id":"static:9D5E42C0","locale":"jp","text":"'''Up to seven characters '''"}
+{"id":"static:9D5E42C0","locale":"jp","text":"Up to seven characters"}
 {"id":"static:9D5ED678","locale":"jp","text":"B"}
 {"id":"static:9D8EB4B2","locale":"jp","text":"成熟期"}
 {"id":"static:9DC2CDD4","locale":"jp","text":"有効化済みポイント"}
@@ -2248,7 +2248,7 @@
 {"id":"static:A03A2340","locale":"jp","text":"星辰伝"}
 {"id":"static:A05128ED","locale":"jp","text":"総所要時間"}
 {"id":"static:A06C3285","locale":"jp","text":"待機中"}
-{"id":"static:A078EB5E","locale":"jp","text":"\\xB7 新しいクエスト！"}
+{"id":"static:A078EB5E","locale":"jp","text":"·新しいクエスト！"}
 {"id":"static:A08D2FC4","locale":"jp","text":"すべて交換"}
 {"id":"static:A09002EC","locale":"jp","text":"［元素の嵐］"}
 {"id":"static:A0B1A25F","locale":"jp","text":"2P"}
@@ -2302,7 +2302,7 @@
 {"id":"static:A5326065","locale":"jp","text":"マウスの左ボタン"}
 {"id":"static:A53CB810","locale":"jp","text":"シャルル村"}
 {"id":"static:A53CBD5C","locale":"jp","text":"千代のスタミナが回復し、いくらかの通貨を獲得した。"}
-{"id":"static:A5636BCD","locale":"jp","text":"星祝\\xB7攻撃\\xB7Ⅳ"}
+{"id":"static:A5636BCD","locale":"jp","text":"星祝·攻撃·Ⅳ"}
 {"id":"static:A56A24F0","locale":"jp","text":"ステージシミュレーター"}
 {"id":"static:A5A60458","locale":"jp","text":"jp找找乌咪藏在哪?"}
 {"id":"static:A5B02B88","locale":"jp","text":"鎌鼬の王（ボス）を倒す"}
@@ -2327,7 +2327,7 @@
 {"id":"static:A7BA4711","locale":"jp","text":"録画を停止"}
 {"id":"static:A7BDEE32","locale":"jp","text":"Lv."}
 {"id":"static:A7BE4215","locale":"jp","text":"追加サービス"}
-{"id":"static:A7BF38D6","locale":"jp","text":"霹靂\\xB7雷神"}
+{"id":"static:A7BF38D6","locale":"jp","text":"霹靂·雷神"}
 {"id":"static:A7C802CE","locale":"jp","text":"jp天地万象"}
 {"id":"static:A7E3C506","locale":"jp","text":"ARCHIVES"}
 {"id":"static:A7ECCF6B","locale":"jp","text":"星巣ショップ"}
@@ -2370,13 +2370,13 @@
 {"id":"static:AA4A2216","locale":"jp","text":"シーンを読み込み中です。しばらくお待ちください"}
 {"id":"static:AA527D8B","locale":"jp","text":"魚肉を加工"}
 {"id":"static:AA5DE111","locale":"jp","text":"今週のスターリンク可能回数"}
-{"id":"static:AA8104FB","locale":"jp","text":"指定の消耗素材"}
+{"id":"static:AA8104FB","locale":"jp","text":"消費アイテム"}
 {"id":"static:AA8343BA","locale":"jp","text":"HAIR"}
 {"id":"static:AA8FB77E","locale":"jp","text":"completed"}
 {"id":"static:AA9BF9C8","locale":"jp","text":"プレゼントできる贈りものはありません。"}
 {"id":"static:AAA46765","locale":"jp","text":"6日5時間32分"}
 {"id":"static:AAAB9C59","locale":"jp","text":"テストテキスト"}
-{"id":"static:AAAF2515","locale":"jp","text":"FOV:'"}
+{"id":"static:AAAF2515","locale":"jp","text":"FOV:"}
 {"id":"static:AAB32389","locale":"jp","text":"14"}
 {"id":"static:AAE35592","locale":"jp","text":"会心率 + 5%"}
 {"id":"static:AAE886B2","locale":"jp","text":"指定"}
@@ -2396,7 +2396,7 @@
 {"id":"static:AC12CDE8","locale":"jp","text":"jp翻到星之手册\\xB7其三,你已经逐渐习惯在这片大陆的生活这片大陆还有许多新鲜事等待探索\n但这片大陆还有许多新鲜事等待探索者去发现去发现和体会。"}
 {"id":"static:AC30C16B","locale":"jp","text":"Lv.<size=24>16</size>"}
 {"id":"static:AC37387A","locale":"jp","text":"種族：森のクマ"}
-{"id":"static:AC3F595D","locale":"jp","text":"先天\\xB7雷神"}
+{"id":"static:AC3F595D","locale":"jp","text":"固有·雷神"}
 {"id":"static:AC45D51B","locale":"jp","text":"生産"}
 {"id":"static:AC48E202","locale":"jp","text":"入居時間▲"}
 {"id":"static:AC781A49","locale":"jp","text":"カメラを正しい位置に移動してください。"}
@@ -2490,7 +2490,7 @@
 {"id":"static:B2598F04","locale":"jp","text":"称号"}
 {"id":"static:B2786200","locale":"jp","text":"NOW"}
 {"id":"static:B27893BF","locale":"jp","text":"Lv.60"}
-{"id":"static:B29BC907","locale":"jp","text":"メイン\\\nストーリー"}
+{"id":"static:B29BC907","locale":"jp","text":"メイン\\nストーリー"}
 {"id":"static:B2AEE036","locale":"jp","text":"孵化について"}
 {"id":"static:B2AFE1D1","locale":"jp","text":"部位を選択"}
 {"id":"static:B2C70337","locale":"jp","text":"UI非表示"}
@@ -2502,7 +2502,7 @@
 {"id":"static:B31F98D1","locale":"jp","text":"難易度Ⅰ"}
 {"id":"static:B333B63B","locale":"jp","text":"予想収入"}
 {"id":"static:B343EE64","locale":"jp","text":"報酬の受取に必要："}
-{"id":"static:B3495CC2","locale":"jp","text":"討伐\\xB7ハリネズミの巨獣"}
+{"id":"static:B3495CC2","locale":"jp","text":"討伐·ハリネズミの巨獣"}
 {"id":"static:B35E6EA3","locale":"jp","text":"クエスト完了"}
 {"id":"static:B370CE69","locale":"jp","text":"jp属性被克伤害"}
 {"id":"static:B37410A1","locale":"jp","text":"赤ボタンの効果音"}
@@ -2531,7 +2531,7 @@
 {"id":"static:B50339A1","locale":"jp","text":"NONE"}
 {"id":"static:B53171DB","locale":"jp","text":"採鉱場に派遣すると、鉱石の採掘時間が5%短縮されます。"}
 {"id":"static:B539D1CF","locale":"jp","text":"専用アイコン"}
-{"id":"static:B544585E","locale":"jp","text":"あなたがキャバードと打ち解けたことで、キャバードたちは大喜び。そして、たくさんの\\\nタマゴを産み、さらにあなたに2つプレゼントした！\n\\\n50%の確率で欠片100個とランダムな★1～★3の聖物を2個獲得する。\n\\\n25%の確率で★3の聖物を1個失う。\n\\\n25%の確率でなにも起こらない。"}
+{"id":"static:B544585E","locale":"jp","text":"あなたがキャバードと打ち解けたことで、キャバードたちは大喜び。そして、たくさんのタマゴを産み、さらにあなたに2つプレゼントした！\\n50%の確率で欠片100個とランダムな★1～★3の聖物を2個獲得する。\\n25%の確率で★3の聖物を1個失う。\\n25%の確率でなにも起こらない。"}
 {"id":"static:B568A7D0","locale":"jp","text":"因子詳細"}
 {"id":"static:B56CAAB2","locale":"jp","text":"任意の場所をタップして閉じる"}
 {"id":"static:B58C7549","locale":"jp","text":"追加"}
@@ -2542,7 +2542,7 @@
 {"id":"static:B5C744DB","locale":"jp","text":"飛んでくる短いアニメーション"}
 {"id":"static:B5ED6096","locale":"jp","text":"必要数：<color=#ff5f5f>0</color>/2"}
 {"id":"static:B608A362","locale":"jp","text":"UI非表示時にstackEffectを表示"}
-{"id":"static:B60C4DAA","locale":"jp","text":"農園内の建築\\xB7第Ⅰ段階"}
+{"id":"static:B60C4DAA","locale":"jp","text":"農園内の建築·第Ⅰ段階"}
 {"id":"static:B60DB3EB","locale":"jp","text":"マーカーを置き換える"}
 {"id":"static:B6112DB6","locale":"jp","text":"jp出发"}
 {"id":"static:B62D8DEE","locale":"jp","text":"購入後、以下の報酬を獲得"}
@@ -2575,7 +2575,7 @@
 {"id":"static:B8F00A13","locale":"jp","text":"キボの牧場"}
 {"id":"static:B90C7559","locale":"jp","text":"続"}
 {"id":"static:B9377DD2","locale":"jp","text":"表紙を変更"}
-{"id":"static:B9733B11","locale":"jp","text":"誘敵\\xB7パワー"}
+{"id":"static:B9733B11","locale":"jp","text":"誘敵·パワー"}
 {"id":"static:B999D23C","locale":"jp","text":"育成目標を選択"}
 {"id":"static:B9A47CC7","locale":"jp","text":"変異結果を確認"}
 {"id":"static:B9A942B9","locale":"jp","text":"確率アップ"}
@@ -2659,7 +2659,7 @@
 {"id":"static:BE4AA35C","locale":"jp","text":"スタイル切り替え"}
 {"id":"static:BE4CD65B","locale":"jp","text":"現在使用中"}
 {"id":"static:BE5FBBE3","locale":"jp","text":"保存"}
-{"id":"static:BE81245C","locale":"jp","text":"消耗"}
+{"id":"static:BE81245C","locale":"jp","text":"消費"}
 {"id":"static:BE9A7AEA","locale":"jp","text":"星響スキル"}
 {"id":"static:BEC33D31","locale":"jp","text":"ローディング済み"}
 {"id":"static:BEC436CB","locale":"jp","text":"お別れする"}
@@ -2668,7 +2668,7 @@
 {"id":"static:BED9EC1E","locale":"jp","text":"写真"}
 {"id":"static:BEDA72A7","locale":"jp","text":"装備中"}
 {"id":"static:BEDE9B24","locale":"jp","text":"EVENT STORE"}
-{"id":"static:BF20FECF","locale":"jp","text":"エリート\\xB7霊蝶のタイトル"}
+{"id":"static:BF20FECF","locale":"jp","text":"エリート·モルフォーレ"}
 {"id":"static:BF2C7B79","locale":"jp","text":"リサイクル"}
 {"id":"static:BF3C6A10","locale":"jp","text":"未獲得"}
 {"id":"static:BF3DBE61","locale":"jp","text":"左側のキャバードの群れに入る"}
@@ -2723,7 +2723,7 @@
 {"id":"static:C279861E","locale":"jp","text":"雪晶石の聖剣+10"}
 {"id":"static:C27F0E6E","locale":"jp","text":"<size=50>Lv.</size><size=100>10</size>"}
 {"id":"static:C2850A36","locale":"jp","text":"jp帕米最害怕的生物排行前19位，有这显著的三角锥前肢令大多数智慧种族感到害怕"}
-{"id":"static:C28CACC0","locale":"jp","text":"\\xB7先天因子は入れ替え不可"}
+{"id":"static:C28CACC0","locale":"jp","text":"·固有因子は入れ替え不可"}
 {"id":"static:C29E4097","locale":"jp","text":"合成"}
 {"id":"static:C2D06DF0","locale":"jp","text":"//通常攻撃の3段目で範囲火炎ダメージを与え、命中した対象に燃焼効果を付与する。対象は毎秒攻撃力の30%のダメージを受ける（8秒間）。"}
 {"id":"static:C2D7F1AF","locale":"jp","text":"初めて"}
@@ -2768,7 +2768,7 @@
 {"id":"static:C5C75EF1","locale":"jp","text":"ライトを選択"}
 {"id":"static:C5DF2D64","locale":"jp","text":"料理"}
 {"id":"static:C5E1F01E","locale":"jp","text":"タップして選択"}
-{"id":"static:C5E2B926","locale":"jp","text":"Lv.35'"}
+{"id":"static:C5E2B926","locale":"jp","text":"Lv.35"}
 {"id":"static:C5E323E5","locale":"jp","text":"jp喂食奇波"}
 {"id":"static:C5EA2CA1","locale":"jp","text":"ステータス情報"}
 {"id":"static:C5F3AE50","locale":"jp","text":"jp固定特性"}
@@ -2963,7 +2963,7 @@
 {"id":"static:D678FFDE","locale":"jp","text":"終 了"}
 {"id":"static:D679CA86","locale":"jp","text":"獲得可能"}
 {"id":"static:D685150A","locale":"jp","text":"残り時間："}
-{"id":"static:D6C9CD8D","locale":"jp","text":"エリート\\xB7未知"}
+{"id":"static:D6C9CD8D","locale":"jp","text":"エリート·未知"}
 {"id":"static:D6D2E5C2","locale":"jp","text":"捨てる聖紋を選択してください。"}
 {"id":"static:D6D93D98","locale":"jp","text":"設置エリアを超えています。"}
 {"id":"static:D6DF6D7B","locale":"jp","text":"マンドラゴラ"}
@@ -2980,7 +2980,7 @@
 {"id":"static:D7EC2D3F","locale":"jp","text":"名称"}
 {"id":"static:D81BB206","locale":"jp","text":"無"}
 {"id":"static:D8217811","locale":"jp","text":"装備強化レベル"}
-{"id":"static:D83D5389","locale":"jp","text":"討伐\\xB7キングラーガ"}
+{"id":"static:D83D5389","locale":"jp","text":"討伐·キングラーガ"}
 {"id":"static:D83E7DD6","locale":"jp","text":"専用"}
 {"id":"static:D84CE27F","locale":"jp","text":"在庫 156/600"}
 {"id":"static:D84FF70C","locale":"jp","text":"固有演出："}
@@ -3079,7 +3079,7 @@
 {"id":"static:E008E6FB","locale":"jp","text":"報酬をランダムで1つ獲得"}
 {"id":"static:E017AE58","locale":"jp","text":"チームへの招待"}
 {"id":"static:E0200AB2","locale":"jp","text":"指を離すと切り替えられます"}
-{"id":"static:E02CE2F7","locale":"jp","text":"討伐\\xB7キングラーガ"}
+{"id":"static:E02CE2F7","locale":"jp","text":"討伐·キングラーガ"}
 {"id":"static:E03200A6","locale":"jp","text":"レベルを上げる"}
 {"id":"static:E0545759","locale":"jp","text":"x 500"}
 {"id":"static:E06A970E","locale":"jp","text":"必要なアイテム数             :"}
@@ -3161,7 +3161,7 @@
 {"id":"static:E500B4CE","locale":"jp","text":"調査開始"}
 {"id":"static:E52ACE0E","locale":"jp","text":"エリアボス"}
 {"id":"static:E5359E65","locale":"jp","text":"旅の完了"}
-{"id":"static:E5452BF7","locale":"jp","text":"討伐\\xB7刺尾の大鷲"}
+{"id":"static:E5452BF7","locale":"jp","text":"討伐·スパイトホーン"}
 {"id":"static:E5586CEA","locale":"jp","text":"すべて交換しました。"}
 {"id":"static:E5739F0A","locale":"jp","text":"jp添加会话对象"}
 {"id":"static:E5857BDA","locale":"jp","text":"BATTLE     CLEAR"}
@@ -3202,14 +3202,14 @@
 {"id":"static:E7574F0C","locale":"jp","text":"解放-芽吹の谷-飛行権限"}
 {"id":"static:E76C4927","locale":"jp","text":"キボの因子の品質"}
 {"id":"static:E774F642","locale":"jp","text":"建物をアップグレード"}
-{"id":"static:E77B9028","locale":"jp","text":"勢中刀\\xB7百斬一瞬"}
+{"id":"static:E77B9028","locale":"jp","text":"勢中刀·百斬一瞬"}
 {"id":"static:E7BBA992","locale":"jp","text":"通常攻撃が命中した時、一定時間攻撃力が上昇する。"}
 {"id":"static:E7C23911","locale":"jp","text":"ライティングのパラメータ"}
 {"id":"static:E7CF0E00","locale":"jp","text":"過去の収入"}
 {"id":"static:E7E35CF1","locale":"jp","text":"MI_未建設"}
 {"id":"static:E7F8CBD8","locale":"jp","text":"jptab"}
 {"id":"static:E83A256E","locale":"jp","text":"確認"}
-{"id":"static:E868DA28","locale":"jp","text":"- COMPLETED -'"}
+{"id":"static:E868DA28","locale":"jp","text":"- COMPLETED -"}
 {"id":"static:E868F29A","locale":"jp","text":"77mm"}
 {"id":"static:E869E776","locale":"jp","text":"追跡解除"}
 {"id":"static:E8704720","locale":"jp","text":"降臨日"}
@@ -3325,7 +3325,7 @@
 {"id":"static:F0409ECF","locale":"jp","text":"未選択"}
 {"id":"static:F047EF69","locale":"jp","text":"<color=green>12+1</color>/12"}
 {"id":"static:F0523BF3","locale":"jp","text":"ボス"}
-{"id":"static:F0591C80","locale":"jp","text":"THE CHAPTER '"}
+{"id":"static:F0591C80","locale":"jp","text":"THE CHAPTER"}
 {"id":"static:F0705F3D","locale":"jp","text":"所要時間"}
 {"id":"static:F08AFD1F","locale":"jp","text":"選択済み"}
 {"id":"static:F094E416","locale":"jp","text":"今期のバフ"}
@@ -3355,7 +3355,7 @@
 {"id":"static:F23C5F60","locale":"jp","text":"MORE"}
 {"id":"static:F2535079","locale":"jp","text":"チーム全員のHPを100回復する。"}
 {"id":"static:F259FC6A","locale":"jp","text":"~建設~"}
-{"id":"static:F260AFC4","locale":"jp","text":"幽光の炎核\\xB7勇気を5個製作する"}
+{"id":"static:F260AFC4","locale":"jp","text":"幽光の炎核·勇気を5個製作する"}
 {"id":"static:F26225BD","locale":"jp","text":"詳細"}
 {"id":"static:F275BF1C","locale":"jp","text":"バフを有効化しました"}
 {"id":"static:F27AB93D","locale":"jp","text":"【鍵x1】を消費して宝箱を開けますか？"}
@@ -3429,7 +3429,7 @@
 {"id":"static:F6C2363E","locale":"jp","text":"スキップしますか？"}
 {"id":"static:F6EBF8F5","locale":"jp","text":"有効"}
 {"id":"static:F6EDFE55","locale":"jp","text":"スキル詳細"}
-{"id":"static:F6F2572C","locale":"jp","text":"'UP\n\n\n'"}
+{"id":"static:F6F2572C","locale":"jp","text":"UP\\n\\n\\n"}
 {"id":"static:F6F9D7A8","locale":"jp","text":"<color=#f45757>20</color>/10"}
 {"id":"static:F737DC80","locale":"jp","text":"毎週月・水・金曜日は2倍になります"}
 {"id":"static:F74F1E0B","locale":"jp","text":"獲得アイテム一覧"}

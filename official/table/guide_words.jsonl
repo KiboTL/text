@@ -1233,8 +1233,8 @@
 {"id":"guide_words:21477018323387392","locale":"jp","text":"立ち止まるのと怠けるのは違うの。つぎに力を発揮するためなんだにゃ！"}
 {"id":"guide_words:21477018323387648","locale":"jp","text":"立ち止まるのと怠けるのは違うの。つぎに力を発揮するためなんだにゃ！"}
 {"id":"guide_words:21477018323387904","locale":"jp","text":"立ち止まるのと怠けるのは違うの。つぎに力を発揮するためなんだにゃ！"}
-{"id":"guide_words:21477022618354688","locale":"jp","text":"<color={highlight}>大道芸</color>を押してください"}
-{"id":"guide_words:21477022618354944","locale":"jp","text":"<color={highlight}>大道芸</color>を押してください"}
+{"id":"guide_words:21477022618354688","locale":"jp","text":"<color={highlight}>大道芸</color>を押してみて！"}
+{"id":"guide_words:21477022618354944","locale":"jp","text":"<color={highlight}>大道芸</color>を押してみて！"}
 {"id":"guide_words:21477022618355200","locale":"jp","text":"<actionkey>UI/Submit</actionkey> で<color={highlight}>大道芸</color>を選択"}
 {"id":"guide_words:21477417755345920","locale":"jp","text":"もう<color={highlight}>出征日</color>がやって来ちゃったね！"}
 {"id":"guide_words:21477417755346176","locale":"jp","text":"もう<color={highlight}>出征日</color>がやって来ちゃったね！"}
@@ -1305,36 +1305,36 @@
 {"id":"guide_words:21479565238993920","locale":"jp","text":"見て。千代さんと知り合ったよき友が助けに来てくれたにゃ！"}
 {"id":"guide_words:21479565238994176","locale":"jp","text":"見て。千代さんと知り合ったよき友が助けに来てくれたにゃ！"}
 {"id":"guide_words:21479565238994432","locale":"jp","text":"見て。千代さんと知り合ったよき友が助けに来てくれたにゃ！"}
-{"id":"guide_words:21479569533961216","locale":"jp","text":"よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>好感度サポート</color>が発生します"}
-{"id":"guide_words:21479569533961472","locale":"jp","text":"よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>好感度サポート</color>が発生します"}
-{"id":"guide_words:21479569533961728","locale":"jp","text":"よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>好感度サポート</color>が発生します"}
-{"id":"guide_words:21479573828928512","locale":"jp","text":"好感度サポートは、今回の修習の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させます"}
-{"id":"guide_words:21479573828928768","locale":"jp","text":"好感度サポートは、今回の修習の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させます"}
-{"id":"guide_words:21479573828929024","locale":"jp","text":"好感度サポートは、今回の修習の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させます"}
+{"id":"guide_words:21479569533961216","locale":"jp","text":"よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>好感度サポート</color>が発生するよ！"}
+{"id":"guide_words:21479569533961472","locale":"jp","text":"よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>好感度サポート</color>が発生するよ！"}
+{"id":"guide_words:21479569533961728","locale":"jp","text":"よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>好感度サポート</color>が発生するよ！"}
+{"id":"guide_words:21479573828928512","locale":"jp","text":"好感度サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させるの。"}
+{"id":"guide_words:21479573828928768","locale":"jp","text":"好感度サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させるの。"}
+{"id":"guide_words:21479573828929024","locale":"jp","text":"好感度サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させるの。"}
 {"id":"guide_words:21479578123895808","locale":"jp","text":"よき友の助けで千代さんがどんな修行の成果を得られるか、見に行こう！"}
 {"id":"guide_words:21479578123896064","locale":"jp","text":"よき友の助けで千代さんがどんな修行の成果を得られるか、見に行こう！"}
 {"id":"guide_words:21479578123896320","locale":"jp","text":"よき友の助けで千代さんがどんな修行の成果を得られるか、見に行こう！"}
 {"id":"guide_words:21479994735723520","locale":"jp","text":"冒険者ギルドから新しい狩猟クエストが発行されたよ。確認しに行こう！"}
 {"id":"guide_words:21479994735723776","locale":"jp","text":"冒険者ギルドから新しい狩猟クエストが発行されたよ。確認しに行こう！"}
-{"id":"guide_words:21479994735724032","locale":"jp","text":"冒険者ギルドが新しい狩猟クエストを発行しました。<actionkey>UI/Submit</actionkey> で確認しに行きましょう！"}
+{"id":"guide_words:21479994735724032","locale":"jp","text":"冒険者ギルドが新しい狩猟クエストを発行したよ！<actionkey>UI/Submit</actionkey> で確認しに行こう！"}
 {"id":"guide_words:21479999030690816","locale":"jp","text":"迷跡の森の奥深くには封印された秘宝が隠されていて、強力なキボたちに守られてるの。"}
 {"id":"guide_words:21479999030691072","locale":"jp","text":"迷跡の森の奥深くには封印された秘宝が隠されていて、強力なキボたちに守られてるの。"}
 {"id":"guide_words:21479999030691328","locale":"jp","text":"迷跡の森の奥深くには封印された秘宝が隠されていて、強力なキボたちに守られてるの。"}
 {"id":"guide_words:21480003325658112","locale":"jp","text":"そんなキボを狩猟することが、ギルドから出された新しいクエストだよ。"}
 {"id":"guide_words:21480003325658368","locale":"jp","text":"そんなキボを狩猟することが、ギルドから出された新しいクエストだよ。"}
 {"id":"guide_words:21480003325658624","locale":"jp","text":"そんなキボを狩猟することが、ギルドから出された新しいクエストだよ。"}
-{"id":"guide_words:21480007620625408","locale":"jp","text":"<color={highlight}>クエスト確認</color>を押してください"}
-{"id":"guide_words:21480007620625664","locale":"jp","text":"<color={highlight}>クエスト確認</color>を押してください"}
-{"id":"guide_words:21480007620625920","locale":"jp","text":"<actionkey>UI/Submit</actionkey> で<color={highlight}>クエストを確認</color>"}
+{"id":"guide_words:21480007620625408","locale":"jp","text":"<color={highlight}>狩猟パス</color>を押して確認！"}
+{"id":"guide_words:21480007620625664","locale":"jp","text":"<color={highlight}>狩猟パス</color>を押して確認！"}
+{"id":"guide_words:21480007620625920","locale":"jp","text":"<actionkey>UI/Submit</actionkey> で<color={highlight}>狩猟パス</color>を確認！"}
 {"id":"guide_words:21480011915592704","locale":"jp","text":"ただし、迷跡の森は危険だから、入って狩猟するには救助サービス付きの高級狩猟許可証を購入する必要があるの。"}
 {"id":"guide_words:21480011915592960","locale":"jp","text":"ただし、迷跡の森は危険だから、入って狩猟するには救助サービス付きの高級狩猟許可証を購入する必要があるの。"}
 {"id":"guide_words:21480011915593216","locale":"jp","text":"ただし、迷跡の森は危険だから、入って狩猟するには救助サービス付きの高級狩猟許可証を購入する必要があるの。"}
 {"id":"guide_words:21480016210560000","locale":"jp","text":"この許可証を侮っちゃだめだにゃ。危険な時にすっごく役立つんだから！"}
 {"id":"guide_words:21480016210560256","locale":"jp","text":"この許可証を侮っちゃだめだにゃ。危険な時にすっごく役立つんだから！"}
 {"id":"guide_words:21480016210560512","locale":"jp","text":"この許可証を侮っちゃだめだにゃ。危険な時にすっごく役立つんだから！"}
-{"id":"guide_words:21480020505527296","locale":"jp","text":"<color={highlight}>購入</color>を押してください"}
-{"id":"guide_words:21480020505527552","locale":"jp","text":"<color={highlight}>購入</color>を押してください"}
-{"id":"guide_words:21480020505527808","locale":"jp","text":"<actionkey>UI/Submit</actionkey> で<color={highlight}>購入</color>"}
+{"id":"guide_words:21480020505527296","locale":"jp","text":"ここを押すと<color={highlight}>購入</color>できるにゃ！"}
+{"id":"guide_words:21480020505527552","locale":"jp","text":"ここを押すと<color={highlight}>購入</color>できるにゃ！"}
+{"id":"guide_words:21480020505527808","locale":"jp","text":"<actionkey>UI/Submit</actionkey> で<color={highlight}>購入</color>できるにゃ！"}
 {"id":"guide_words:21480024800494592","locale":"jp","text":"宝の地図はこの場所を示してるね。ボタンを押して、『行動力』を消費して狩りに向かおう！"}
 {"id":"guide_words:21480024800494848","locale":"jp","text":"宝の地図はこの場所を示してるね。ボタンを押して、『行動力』を消費して狩りに向かおう！"}
 {"id":"guide_words:21480024800495104","locale":"jp","text":"宝の地図がこの地点を示しています。「行動力」を消費して狩猟に向かいましょう！"}
@@ -1347,9 +1347,9 @@
 {"id":"guide_words:21480428527420416","locale":"jp","text":"ここを押して、<color={highlight}>『カラフルパレード団』</color>に入って！"}
 {"id":"guide_words:21480428527420672","locale":"jp","text":"ここを押して、<color={highlight}>『カラフルパレード団』</color>に入って！"}
 {"id":"guide_words:21480428527420928","locale":"jp","text":"<actionkey>GamepadUI/GamepadUI_R1</actionkey> で、<color={highlight}>「カラフルパレード団」</color>に入ります"}
-{"id":"guide_words:21480432822387712","locale":"jp","text":"『カラフルパレード団』では<color={highlight}>絵彩</color>、<color={highlight}>護符</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。"}
-{"id":"guide_words:21480432822387968","locale":"jp","text":"『カラフルパレード団』では<color={highlight}>絵彩</color>、<color={highlight}>護符</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。"}
-{"id":"guide_words:21480432822388224","locale":"jp","text":"『カラフルパレード団』では<color={highlight}>絵彩</color>、<color={highlight}>護符</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。"}
+{"id":"guide_words:21480432822387712","locale":"jp","text":"『カラフルパレード団』では<color={highlight}>絵具</color>、<color={highlight}>お守り</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。"}
+{"id":"guide_words:21480432822387968","locale":"jp","text":"『カラフルパレード団』では<color={highlight}>絵具</color>、<color={highlight}>お守り</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。"}
+{"id":"guide_words:21480432822388224","locale":"jp","text":"『カラフルパレード団』では<color={highlight}>絵具</color>、<color={highlight}>お守り</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。"}
 {"id":"guide_words:21480437117355008","locale":"jp","text":"ここの商品は<color={highlight}>能力を高めたり</color>、千代さんに<color={highlight}>一時的な幸運</color>をもたらしたりしてくれるんだ！"}
 {"id":"guide_words:21480437117355264","locale":"jp","text":"ここの商品は<color={highlight}>能力を高めたり</color>、千代さんに<color={highlight}>一時的な幸運</color>をもたらしたりしてくれるんだ！"}
 {"id":"guide_words:21480437117355520","locale":"jp","text":"ここの商品は<color={highlight}>能力を高めたり</color>、千代さんに<color={highlight}>一時的な幸運</color>をもたらしたりしてくれるんだ！"}

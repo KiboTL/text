@@ -4,6 +4,7 @@
 {"id":"ui_top_bar:111669150464","locale":"jp","text":"編成"}
 {"id":"ui_top_bar:115964117760","locale":"jp","text":"クイック編成"}
 {"id":"ui_top_bar:120259085056","locale":"jp","text":"アニマ"}
+{"id":"ui_top_bar:1211180778240","locale":"jp","text":"キボの衣替え"}
 {"id":"ui_top_bar:124554052352","locale":"jp","text":"キャラクター"}
 {"id":"ui_top_bar:124554052353","locale":"jp","text":"レベルアップ"}
 {"id":"ui_top_bar:124554052354","locale":"jp","text":"プレビュー"}
@@ -65,7 +66,7 @@
 {"id":"ui_top_bar:403726926592","locale":"jp","text":"調律"}
 {"id":"ui_top_bar:412316861184","locale":"jp","text":"設備管理"}
 {"id":"ui_top_bar:416611828480","locale":"jp","text":"災厄の残影"}
-{"id":"ui_top_bar:425201763072","locale":"jp","text":"キボスキン"}
+{"id":"ui_top_bar:425201763072","locale":"jp","text":"キボの衣替え"}
 {"id":"ui_top_bar:429496730368","locale":"jp","text":"キャラクタースキン"}
 {"id":"ui_top_bar:42949673728","locale":"jp","text":"アニマ"}
 {"id":"ui_top_bar:433791697664","locale":"jp","text":"シングル挑戦"}
@@ -79,7 +80,7 @@
 {"id":"ui_top_bar:47244641024","locale":"jp","text":"ヘルプ"}
 {"id":"ui_top_bar:476741370624","locale":"jp","text":"ショップ"}
 {"id":"ui_top_bar:481036337920","locale":"jp","text":"キャラクタースキン"}
-{"id":"ui_top_bar:485331305216","locale":"jp","text":"キボスキン"}
+{"id":"ui_top_bar:485331305216","locale":"jp","text":"キボの衣替え"}
 {"id":"ui_top_bar:489626272512","locale":"jp","text":"ランク報酬"}
 {"id":"ui_top_bar:493921239808","locale":"jp","text":"星臨者スキン"}
 {"id":"ui_top_bar:498216207104","locale":"jp","text":"星灯り交換所"}

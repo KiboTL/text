@@ -2236,11 +2236,11 @@
 {"id":"story_convenient:130138806148924672","locale":"jp","text":"{playerName}"}
 {"id":"story_convenient:130138806148924928","locale":"jp","text":"（鎌はすっかり錆びついてるし、手入れが必要そうだね。錆び止め油が必要なのかも）"}
 {"id":"story_convenient:130138810443891968","locale":"jp","text":"{playerName}"}
-{"id":"story_convenient:130138810443892224","locale":"jp","text":"（麦畑にぽつんと立ってて、なんだか顔はしょんぼりしてるね。……ってあのオータミット、ほかのキボたちが遊んでいる方を見てるね。もしかして、キボの友達が欲しいのかも）"}
+{"id":"story_convenient:130138810443892224","locale":"jp","text":"（麦畑にぽつんと立ってて、なんだか顔はしょんぼりしてるね。\n……ってあのオータミット、ほかのキボたちが遊んでいる方を見てるね。\nもしかして、キボの友達が欲しいのかも）"}
 {"id":"story_convenient:130139231350686976","locale":"jp","text":"{playerName}"}
 {"id":"story_convenient:130139231350687232","locale":"jp","text":"（鎌はすっかり錆びついてるし、手入れが必要そうだね。錆び止め油が必要なのかも）"}
 {"id":"story_convenient:130139660847416576","locale":"jp","text":"{playerName}"}
-{"id":"story_convenient:130139660847416832","locale":"jp","text":"（麦畑にぽつんと立ってて、なんだか顔はしょんぼりしてるね。……ってあのオータミット、ほかのキボたちが遊んでいる方を見てるね。もしかして、キボの友達が欲しいのかも）"}
+{"id":"story_convenient:130139660847416832","locale":"jp","text":"（麦畑にぽつんと立ってて、なんだか顔はしょんぼりしてるね。\n……ってあのオータミット、ほかのキボたちが遊んでいる方を見てるね。\nもしかして、キボの友達が欲しいのかも）"}
 {"id":"story_convenient:130140090344146176","locale":"jp","text":"リビー"}
 {"id":"story_convenient:130140090344146432","locale":"jp","text":"『ダダ』なの！"}
 {"id":"story_convenient:130140094639113472","locale":"jp","text":"リビー"}
@@ -6687,7 +6687,7 @@
 {"id":"story_convenient:215212655059666176","locale":"jp","text":"鉄牙"}
 {"id":"story_convenient:215212655059666432","locale":"jp","text":"こんにちは、なにか手伝うことはあるか？"}
 {"id":"story_convenient:215213084556395776","locale":"jp","text":"ロッチ"}
-{"id":"story_convenient:215213084556396032","locale":"jp","text":"会話……いつでもできるように準備しておかないと。……って、ひゃっ！わ、私に話しかけてるの？えっと、こ、こんにちは、よ、ようこそ……うぅ、やっぱりやめておこう……"}
+{"id":"story_convenient:215213084556396032","locale":"jp","text":"はあ……いつ話しかけられてもいいように、準備しておかないと。\n……って、わあっ！えっと、こ、こんにちは、ようこそ……うぅ、やっぱりこんなんじゃ……"}
 {"id":"story_convenient:215213514053125376","locale":"jp","text":"ヴォロ"}
 {"id":"story_convenient:215213514053125632","locale":"jp","text":"自分はこの村で一番役に立つから、なにかあったらいつでも声をかけて！"}
 {"id":"story_convenient:215213943549854976","locale":"jp","text":"シャール"}
@@ -11252,7 +11252,7 @@
 {"id":"story_convenient:2233898402880423168","locale":"jp","text":"{playerName}"}
 {"id":"story_convenient:2233898402880423424","locale":"jp","text":"自分の目でたしかめればわかるよ。"}
 {"id":"story_convenient:2233898823787218176","locale":"jp","text":"ルミィ"}
-{"id":"story_convenient:2233898823787218432","locale":"jp","text":"アマルテイアか……このまえ、火を消しに現れたときはけっこう格好よかったのだ。にしても、雨を降らせるだけじゃなく、作物を成長させる力まであるとは……"}
+{"id":"story_convenient:2233898823787218432","locale":"jp","text":"アマルテイアか……このまえ、火を消しに現れたときはけっこう格好よかったのだ。\nにしても、雨を降らせるだけじゃなく、作物を成長させる力まであるとは……"}
 {"id":"story_convenient:2233898828082185472","locale":"jp","text":"{playerName}"}
 {"id":"story_convenient:2233898828082185728","locale":"jp","text":"きっと、フリスの『豊穣の女神』と仲がいいんだろうね。"}
 {"id":"story_convenient:2233898832377152768","locale":"jp","text":"シロロ"}
@@ -11859,7 +11859,7 @@
 {"id":"story_convenient:2233958957624329472","locale":"jp","text":"リビー"}
 {"id":"story_convenient:2233958957624329728","locale":"jp","text":"この服をあげるの！"}
 {"id":"story_convenient:2233958961919296768","locale":"jp","text":"リビー"}
-{"id":"story_convenient:2233958961919297024","locale":"jp","text":"このさび止め油2本をあげるの！"}
+{"id":"story_convenient:2233958961919297024","locale":"jp","text":"この錆止め油2本をあげるの！"}
 {"id":"story_convenient:2233958966214264064","locale":"jp","text":"リビー"}
 {"id":"story_convenient:2233958966214264320","locale":"jp","text":"<size=40>この新しいお友達を受け取ってほしいの！</size>"}
 {"id":"story_convenient:2233958970509231360","locale":"jp","text":"リビー"}
@@ -11981,7 +11981,7 @@
 {"id":"story_convenient:2234004054780937472","locale":"jp","text":"{playerName}"}
 {"id":"story_convenient:2234004054780937728","locale":"jp","text":"僕宛ての手紙？どれどれ……|私宛ての手紙？どれどれ……"}
 {"id":"story_convenient:2234004479982699776","locale":"jp","text":"シロロ"}
-{"id":"story_convenient:2234004479982700032","locale":"jp","text":"あっ、ありました！ほら、そこに！"}
+{"id":"story_convenient:2234004479982700032","locale":"jp","text":"あっ、いました！ほら、そこに！"}
 {"id":"story_convenient:2234242421170898176","locale":"jp","text":"マスターチャレンジ受付"}
 {"id":"story_convenient:2234242421170898432","locale":"jp","text":"キボファイト協会、金穂の家へようこそ！"}
 {"id":"story_convenient:2234242425465865472","locale":"jp","text":"マスターチャレンジ受付"}
@@ -11993,7 +11993,7 @@
 {"id":"story_convenient:2234242854962595072","locale":"jp","text":"マスターチャレンジ受付"}
 {"id":"story_convenient:2234242854962595328","locale":"jp","text":"ファイターさん、挑戦の準備はよろしいですか？"}
 {"id":"story_convenient:2234242854962595584","locale":"jp","text":"はい。"}
-{"id":"story_convenient:2234242854962596096","locale":"jp","text":"いいえ"}
+{"id":"story_convenient:2234242854962596096","locale":"jp","text":"いいえ。"}
 {"id":"story_convenient:2234242859257562368","locale":"jp","text":"マスターチャレンジ受付"}
 {"id":"story_convenient:2234242859257562624","locale":"jp","text":"フリスバトル協会のファイターには、ほかに本業を持つ方が多いんです。\nでも、だからといって侮れませんよ。"}
 {"id":"story_convenient:2234242863552529664","locale":"jp","text":"マスターチャレンジ受付"}
