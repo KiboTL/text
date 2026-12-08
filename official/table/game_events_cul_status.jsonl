@@ -159,7 +159,7 @@
 {"id":"game_events_cul_status:85972360364544","locale":"jp","text":"飛珠濺玉"}
 {"id":"game_events_cul_status:85972360364800","locale":"jp","text":"師匠と一緒にリラックスして、千代はやる気が湧いてきた！修行時の居合ステータス獲得量+15%。"}
 {"id":"game_events_cul_status:85976655331840","locale":"jp","text":"風そよぐ麦穂の波"}
-{"id":"game_events_cul_status:85976655332096","locale":"jp","text":"師匠とリラックスして、千代のやる気もアップ！修行時の返し刀ステータス獲得量+15%。"}
+{"id":"game_events_cul_status:85976655332096","locale":"jp","text":"師匠とリラックスして、千代のやる気もアップ！修行時の返技ステータス獲得量+15%。"}
 {"id":"game_events_cul_status:85980950299136","locale":"jp","text":"生い茂る緑"}
 {"id":"game_events_cul_status:85980950299392","locale":"jp","text":"師匠と一緒にリラックスして、千代はもっとやる気が出てきた！修行時の制敵ステータス獲得量+15%。"}
 {"id":"game_events_cul_status:85985245266432","locale":"jp","text":"花散る刹那"}
@@ -169,7 +169,7 @@
 {"id":"game_events_cul_status:85993835201024","locale":"jp","text":"極焔乱舞！星墜閃！"}
 {"id":"game_events_cul_status:85993835201280","locale":"jp","text":"ルビーナの説得により、千代はもうなにも恐れない！修行時の居合ステータス獲得量+5%。"}
 {"id":"game_events_cul_status:85998130168320","locale":"jp","text":"王の武芸"}
-{"id":"game_events_cul_status:85998130168576","locale":"jp","text":"王の闘技場の出場者たちと技を競い合い、千代は多くのことを学んだ。修行時の返し刀ステータス獲得量+5%。"}
+{"id":"game_events_cul_status:85998130168576","locale":"jp","text":"王の闘技場の出場者たちと技を競い合い、千代は多くのことを学んだ。修行時の返技ステータス獲得量+5%。"}
 {"id":"game_events_cul_status:86002425135616","locale":"jp","text":"長夜の月影"}
 {"id":"game_events_cul_status:86002425135872","locale":"jp","text":"師匠のトレーニングメニューのおかげで、千代は雑念を払い、心境が澄み渡った。修行時の制敵ステータス獲得量+5%。"}
 {"id":"game_events_cul_status:86006720102912","locale":"jp","text":"下ごしらえの名手"}
@@ -183,7 +183,7 @@
 {"id":"game_events_cul_status:86023899972096","locale":"jp","text":"科学の剣技革命"}
 {"id":"game_events_cul_status:86023899972352","locale":"jp","text":"ルビーナの技術の『助け』により、千代の剣技は飛躍的に向上した……修行時の居合ステータス獲得量+30%。"}
 {"id":"game_events_cul_status:86028194939392","locale":"jp","text":"刃なき大剣"}
-{"id":"game_events_cul_status:86028194939648","locale":"jp","text":"大剣での修行は、やはり大いに益がある。修行時の返し刀ステータス獲得量+30%。"}
+{"id":"game_events_cul_status:86028194939648","locale":"jp","text":"大剣での修行は、やはり大いに益がある。修行時の返技ステータス獲得量+30%。"}
 {"id":"game_events_cul_status:86032489906688","locale":"jp","text":"好敵手"}
 {"id":"game_events_cul_status:86032489906944","locale":"jp","text":"舞台の演技とはいえ、千代はそこから多くのことを学んだ。修行時の制敵ステータス獲得量+30%。"}
 {"id":"game_events_cul_status:86036784873984","locale":"jp","text":"影の戦術"}
@@ -211,7 +211,7 @@
 {"id":"game_events_cul_status:86084029514240","locale":"jp","text":"一瞬千閃"}
 {"id":"game_events_cul_status:86084029514496","locale":"jp","text":"書物から得た知識により、千代は居合術への理解を深めた。修行時の居合ステータス獲得量+10%。"}
 {"id":"game_events_cul_status:86088324481536","locale":"jp","text":"力を逆手に取る"}
-{"id":"game_events_cul_status:86088324481792","locale":"jp","text":"本に記された知識が、千代に何らかの気づきを与えた。修行時の返し刀ステータス獲得量+10%。"}
+{"id":"game_events_cul_status:86088324481792","locale":"jp","text":"本に記された知識が、千代に何らかの気づきを与えた。修行時の返技ステータス獲得量+10%。"}
 {"id":"game_events_cul_status:86092619448832","locale":"jp","text":"難なく解決"}
 {"id":"game_events_cul_status:86092619449088","locale":"jp","text":"書物から得た知識により、千代はひらめきを得た。修行時の制敵ステータス獲得量+10%。"}
 {"id":"game_events_cul_status:86096914416128","locale":"jp","text":"無痕の一閃"}
@@ -271,7 +271,7 @@
 {"id":"game_events_cul_status:86298777879040","locale":"jp","text":"赤き幻影"}
 {"id":"game_events_cul_status:86298777879296","locale":"jp","text":"ルビーナの協力。修行時の居合ステータス+20%。"}
 {"id":"game_events_cul_status:86303072846336","locale":"jp","text":"騎士の約束"}
-{"id":"game_events_cul_status:86303072846592","locale":"jp","text":"シャルの協力。修行時の返し刀ステータス+20%。"}
+{"id":"game_events_cul_status:86303072846592","locale":"jp","text":"シャルの協力。修行時の返技ステータス+20%。"}
 {"id":"game_events_cul_status:86307367813632","locale":"jp","text":"警官の鋭さ"}
 {"id":"game_events_cul_status:86307367813888","locale":"jp","text":"シロロの協力。修行時の心眼ステータス+20%。"}
 {"id":"game_events_cul_status:86311662780928","locale":"jp","text":"受付の親切心"}

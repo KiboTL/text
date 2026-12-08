@@ -42,6 +42,9 @@
 {"id":"game_events:38663295599360","locale":"jp","text":"千糸で繋ぐ桃縁"}
 {"id":"game_events:38663295601664","locale":"jp","text":"メインストーリークエスト「宝を守る少女と泥棒ネズミ」をクリア"}
 {"id":"game_events:38663295604992","locale":"jp","text":"11.26-12.17"}
+{"id":"game_events:4286381656376064","locale":"jp","text":"観測開催予告"}
+{"id":"game_events:4286381656378368","locale":"jp","text":"メインストーリークエストを進めてください。"}
+{"id":"game_events:4286381656381696","locale":"jp","text":"01.01-12.05"}
 {"id":"game_events:472450697528064","locale":"jp","text":"星影の予兆"}
 {"id":"game_events:472450697530368","locale":"jp","text":"メインストーリークエストを進めてください。"}
 {"id":"game_events:472450697533696","locale":"jp","text":"04.30-05.25"}

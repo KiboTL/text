@@ -1974,9 +1974,9 @@
 {"id":"skill:2285111580034304","locale":"jp","text":"愉快・普通"}
 {"id":"skill:2285115875001600","locale":"jp","text":"愉快・優良"}
 {"id":"skill:2285120169968896","locale":"jp","text":"愉快・卓越"}
-{"id":"skill:2285124464936192","locale":"jp","text":"剛胆・普通"}
-{"id":"skill:2285128759903488","locale":"jp","text":"剛胆・優良"}
-{"id":"skill:2285133054870784","locale":"jp","text":"剛胆・卓越"}
+{"id":"skill:2285124464936192","locale":"jp","text":"胆力・普通"}
+{"id":"skill:2285128759903488","locale":"jp","text":"胆力・優良"}
+{"id":"skill:2285133054870784","locale":"jp","text":"胆力・卓越"}
 {"id":"skill:2285137349838080","locale":"jp","text":"猛烈・普通"}
 {"id":"skill:2285141644805376","locale":"jp","text":"猛烈・優良"}
 {"id":"skill:2285145939772672","locale":"jp","text":"猛烈・卓越"}
@@ -2022,9 +2022,9 @@
 {"id":"skill:2285317738464512","locale":"jp","text":"粘り強い・普通"}
 {"id":"skill:2285322033431808","locale":"jp","text":"粘り強い・優良"}
 {"id":"skill:2285326328399104","locale":"jp","text":"粘り強い・卓越"}
-{"id":"skill:2285330623366400","locale":"jp","text":"不屈・普通"}
-{"id":"skill:2285334918333696","locale":"jp","text":"不屈・優良"}
-{"id":"skill:2285339213300992","locale":"jp","text":"不屈・卓越"}
+{"id":"skill:2285330623366400","locale":"jp","text":"不撓・普通"}
+{"id":"skill:2285334918333696","locale":"jp","text":"不撓・優良"}
+{"id":"skill:2285339213300992","locale":"jp","text":"不撓・卓越"}
 {"id":"skill:2285343508268288","locale":"jp","text":"忍耐・普通"}
 {"id":"skill:2285347803235584","locale":"jp","text":"忍耐・優良"}
 {"id":"skill:2285352098202880","locale":"jp","text":"忍耐・卓越"}

@@ -28,10 +28,10 @@
 {"id":"game_events_cul_starting:30064774657","locale":"jp","text":"最初の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>20,000</color></cspace>ユニの返済が必要。"}
 {"id":"game_events_cul_starting:30064774658","locale":"jp","text":"二度目の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>40,000</color></cspace>ユニの返済が必要。"}
 {"id":"game_events_cul_starting:30064774659","locale":"jp","text":"最後の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>50,000</color></cspace>ユニの返済が必要。"}
-{"id":"game_events_cul_starting:34359739648","locale":"jp","text":"返し刀"}
+{"id":"game_events_cul_starting:34359739648","locale":"jp","text":"返技"}
 {"id":"game_events_cul_starting:34359739904","locale":"jp","text":"任意のエンディング達成で解放"}
 {"id":"game_events_cul_starting:34359741696","locale":"jp","text":"初期サポート仲間「<cspace=-0.06em><color=#5d7bb0>星臨者</color></cspace>」、「<cspace=-0.06em><color=#5d7bb0>シャル</color></cspace>」。"}
-{"id":"game_events_cul_starting:34359741697","locale":"jp","text":"初期「返し刀」ステータスが<cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace>ポイント上昇する。"}
+{"id":"game_events_cul_starting:34359741697","locale":"jp","text":"初期「返技」ステータスが<cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace>ポイント上昇する。"}
 {"id":"game_events_cul_starting:34359741698","locale":"jp","text":"さらに<cspace=-0.06em><b><color=#5d7bb0>3</color></b></cspace>人の初期サポート仲間と知り合う。"}
 {"id":"game_events_cul_starting:34359741952","locale":"jp","text":"資金<cspace=-0.06em><color=#5d7bb0>10,000</color></cspace>ユニ。"}
 {"id":"game_events_cul_starting:34359741953","locale":"jp","text":"最初の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>20,000</color></cspace>ユニの返済が必要。"}
@@ -66,10 +66,10 @@
 {"id":"game_events_cul_starting:47244643841","locale":"jp","text":"最初の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>30,000</color></cspace>ユニの返済が必要。"}
 {"id":"game_events_cul_starting:47244643842","locale":"jp","text":"二度目の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>60,000</color></cspace>ユニの返済が必要。"}
 {"id":"game_events_cul_starting:47244643843","locale":"jp","text":"最後の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>80,000</color></cspace>ユニの返済が必要。"}
-{"id":"game_events_cul_starting:51539608832","locale":"jp","text":"返し刀"}
+{"id":"game_events_cul_starting:51539608832","locale":"jp","text":"返技"}
 {"id":"game_events_cul_starting:51539609088","locale":"jp","text":"エンディング「万物を剣とする」達成後に解放"}
 {"id":"game_events_cul_starting:51539610880","locale":"jp","text":"初期サポート仲間「<cspace=-0.06em><color=#5d7bb0>星臨者</color></cspace>」、「<cspace=-0.06em><color=#5d7bb0>シャル</color></cspace>」。"}
-{"id":"game_events_cul_starting:51539610881","locale":"jp","text":"初期「返し刀」ステータスが<cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace>ポイント上昇する。"}
+{"id":"game_events_cul_starting:51539610881","locale":"jp","text":"初期「返技」ステータスが<cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace>ポイント上昇する。"}
 {"id":"game_events_cul_starting:51539610882","locale":"jp","text":"さらに<cspace=-0.06em><b><color=#5d7bb0>3</color></b></cspace>人の初期サポート仲間と知り合う。"}
 {"id":"game_events_cul_starting:51539611136","locale":"jp","text":"資金<cspace=-0.06em><color=#5d7bb0>15,000</color></cspace>ユニ。"}
 {"id":"game_events_cul_starting:51539611137","locale":"jp","text":"最初の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>30,000</color></cspace>ユニの返済が必要。"}

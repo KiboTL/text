@@ -47,7 +47,7 @@
 {"id":"game_events_cul_eventoption:14194866913282048","locale":"jp","text":"イベントに参加する"}
 {"id":"game_events_cul_eventoption:14194871208249344","locale":"jp","text":"心眼検定"}
 {"id":"game_events_cul_eventoption:14194871208249600","locale":"jp","text":"エツィオの小細工に気づく。"}
-{"id":"game_events_cul_eventoption:14194875503216640","locale":"jp","text":"返し刀試験"}
+{"id":"game_events_cul_eventoption:14194875503216640","locale":"jp","text":"返技試験"}
 {"id":"game_events_cul_eventoption:14194875503216896","locale":"jp","text":"商品が地面に落ちるまえにキャッチする。"}
 {"id":"game_events_cul_eventoption:14199161880578048","locale":"jp","text":"イベントに参加する"}
 {"id":"game_events_cul_eventoption:14199166175545344","locale":"jp","text":"心眼検定"}
@@ -80,12 +80,12 @@
 {"id":"game_events_cul_eventoption:14224940274288640","locale":"jp","text":"名無しの友役を演じる。"}
 {"id":"game_events_cul_eventoption:14229226651650048","locale":"jp","text":"イベントに参加する"}
 {"id":"game_events_cul_eventoption:14229230946617344","locale":"jp","text":"制敵の剣術で戦う。"}
-{"id":"game_events_cul_eventoption:14229235241584640","locale":"jp","text":"返し刀の剣術で戦う。"}
+{"id":"game_events_cul_eventoption:14229235241584640","locale":"jp","text":"返技の剣術で戦う。"}
 {"id":"game_events_cul_eventoption:14233521618946048","locale":"jp","text":"イベントに参加する"}
 {"id":"game_events_cul_eventoption:14233525913913344","locale":"jp","text":"夜の市の散策中に、心眼を修練する方法を尋ねる。"}
-{"id":"game_events_cul_eventoption:14233530208880640","locale":"jp","text":"夜の市の散策中に、返し刀を修得する方法を尋ねる。"}
+{"id":"game_events_cul_eventoption:14233530208880640","locale":"jp","text":"夜の市の散策中に、返技を修得する方法を尋ねる。"}
 {"id":"game_events_cul_eventoption:14237816586242048","locale":"jp","text":"イベントに参加する"}
-{"id":"game_events_cul_eventoption:14237820881209344","locale":"jp","text":"返し刀試験"}
+{"id":"game_events_cul_eventoption:14237820881209344","locale":"jp","text":"返技試験"}
 {"id":"game_events_cul_eventoption:14237820881209600","locale":"jp","text":"より重い武器で訓練してみる。"}
 {"id":"game_events_cul_eventoption:14237825176176640","locale":"jp","text":"シャルのようにもっとたくさん食べてみる。"}
 {"id":"game_events_cul_eventoption:14242111553538048","locale":"jp","text":"イベントに参加する"}

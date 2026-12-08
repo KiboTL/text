@@ -686,9 +686,9 @@
 {"id":"task_target:43813068760678912","locale":"jp","text":"トランゴを連れて帰る"}
 {"id":"task_target:43813068760679936","locale":"jp","text":"トランゴを連れて帰る"}
 {"id":"task_target:43813073055646208","locale":"jp","text":"荘園へ向かう"}
-{"id":"task_target:43813073055647232","locale":"jp","text":"農園に入る"}
+{"id":"task_target:43813073055647232","locale":"jp","text":"荘園に入る"}
 {"id":"task_target:43813077350613504","locale":"jp","text":"荘園へ向かう"}
-{"id":"task_target:43813077350614528","locale":"jp","text":"農園に入る"}
+{"id":"task_target:43813077350614528","locale":"jp","text":"荘園に入る"}
 {"id":"task_target:43813081645580800","locale":"jp","text":"リリィを探す"}
 {"id":"task_target:43813081645581824","locale":"jp","text":"リリィを探す"}
 {"id":"task_target:43813085940548096","locale":"jp","text":"リリィを探す"}
@@ -2127,9 +2127,9 @@
 {"id":"task_target:88476785859102208","locale":"jp","text":"戦闘"}
 {"id":"task_target:88476790154068480","locale":"jp","text":"ボアラーガの牙を拾う"}
 {"id":"task_target:88476790154069504","locale":"jp","text":"ボアラーガの牙を拾う"}
-{"id":"task_target:88476794449035776","locale":"jp","text":"ボアラーガをヴォルフに渡す"}
+{"id":"task_target:88476794449035776","locale":"jp","text":"ボアラーガの牙をウォルフに渡す"}
 {"id":"task_target:88476794449036800","locale":"jp","text":"渡す"}
-{"id":"task_target:88476794449037312","locale":"jp","text":"ボアラーガをヴォルフに渡す。"}
+{"id":"task_target:88476794449037312","locale":"jp","text":"ボアラーガの牙をウォルフに渡す。"}
 {"id":"task_target:88476798744003072","locale":"jp","text":"柵を突き破る"}
 {"id":"task_target:88476798744004096","locale":"jp","text":"柵を突き破る"}
 {"id":"task_target:88476803038970368","locale":"jp","text":"果樹園に入る"}

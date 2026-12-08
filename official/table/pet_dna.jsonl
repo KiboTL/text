@@ -19,9 +19,9 @@
 {"id":"pet_dna:2285111580033280","locale":"jp","text":"愉快・普通"}
 {"id":"pet_dna:2285115875000576","locale":"jp","text":"愉快・優良"}
 {"id":"pet_dna:2285120169967872","locale":"jp","text":"愉快・卓越"}
-{"id":"pet_dna:2285124464935168","locale":"jp","text":"剛胆・普通"}
-{"id":"pet_dna:2285128759902464","locale":"jp","text":"剛胆・優良"}
-{"id":"pet_dna:2285133054869760","locale":"jp","text":"剛胆・卓越"}
+{"id":"pet_dna:2285124464935168","locale":"jp","text":"胆力・普通"}
+{"id":"pet_dna:2285128759902464","locale":"jp","text":"胆力・優良"}
+{"id":"pet_dna:2285133054869760","locale":"jp","text":"胆力・卓越"}
 {"id":"pet_dna:2285137349837056","locale":"jp","text":"猛烈・普通"}
 {"id":"pet_dna:2285141644804352","locale":"jp","text":"猛烈・優良"}
 {"id":"pet_dna:2285145939771648","locale":"jp","text":"猛烈・卓越"}
@@ -67,9 +67,9 @@
 {"id":"pet_dna:2285317738463488","locale":"jp","text":"粘り強い・普通"}
 {"id":"pet_dna:2285322033430784","locale":"jp","text":"粘り強い・優良"}
 {"id":"pet_dna:2285326328398080","locale":"jp","text":"粘り強い・卓越"}
-{"id":"pet_dna:2285330623365376","locale":"jp","text":"不屈・普通"}
-{"id":"pet_dna:2285334918332672","locale":"jp","text":"不屈・優良"}
-{"id":"pet_dna:2285339213299968","locale":"jp","text":"不屈・卓越"}
+{"id":"pet_dna:2285330623365376","locale":"jp","text":"不撓・普通"}
+{"id":"pet_dna:2285334918332672","locale":"jp","text":"不撓・優良"}
+{"id":"pet_dna:2285339213299968","locale":"jp","text":"不撓・卓越"}
 {"id":"pet_dna:2285343508267264","locale":"jp","text":"忍耐・普通"}
 {"id":"pet_dna:2285347803234560","locale":"jp","text":"忍耐・優良"}
 {"id":"pet_dna:2285352098201856","locale":"jp","text":"忍耐・卓越"}

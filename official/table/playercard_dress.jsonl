@@ -182,7 +182,7 @@
 {"id":"playercard_dress:43555263350528","locale":"jp","text":"アイコン「未完のオレンジの詩篇」"}
 {"id":"playercard_dress:43555263350784","locale":"jp","text":"ルビーナの調律「未完のオレンジの詩篇」を解放で獲得"}
 {"id":"playercard_dress:43555263351040","locale":"jp","text":"「今日は、あたしと一緒に次回作の設計を考えてもらっちゃおうかな！フフン、そこらへんの凡人と一緒にしないでよね。あたしは簡単に満足なんてしないんだから」"}
-{"id":"playercard_dress:43555263353088","locale":"jp","text":"「今日は、あたしと一緒に次回作の設計を考えてもらうわ！フフン、そこらへんのヤツと違って、あたしはそう簡単に満足なんてしないからね」\nルビーナの調律「未完のオレンジの詩篇」を解放すると獲得"}
+{"id":"playercard_dress:43555263353088","locale":"jp","text":"「今日は、あたしと一緒に次回作の設計を考えてもらっちゃおうかな！フフン、そこらへんの凡人と一緒にしないでよね。あたしは簡単に満足なんてしないんだから。」\nルビーナの調律「未完のオレンジの詩篇」を解放すると獲得"}
 {"id":"playercard_dress:43559558316544","locale":"jp","text":"風の囁き"}
 {"id":"playercard_dress:43559558317824","locale":"jp","text":"アイコン「風の囁き」"}
 {"id":"playercard_dress:43559558318080","locale":"jp","text":"シンフォーリアの調律「風の囁き」を解放で獲得"}
@@ -227,7 +227,7 @@
 {"id":"playercard_dress:43593918056192","locale":"jp","text":"アイコン「栄光の名を戴く」"}
 {"id":"playercard_dress:43593918056448","locale":"jp","text":"シャルの調律「栄光の名を戴く」を解放で獲得"}
 {"id":"playercard_dress:43593918056704","locale":"jp","text":"「お目覚めですか？よく眠れたでしょうか？ふふ、悪夢なんて見るはずがありません。私がここにいるのですから。安心してお眠りください」"}
-{"id":"playercard_dress:43593918058752","locale":"jp","text":"「お目覚めですか？よく眠れたでしょうか？ふふ、悪夢なんて見るはずがありませんよ。私がここにいるのですから。安心してお眠りください」\nシャルの調律「栄光の名を戴く」を解放すると獲得"}
+{"id":"playercard_dress:43593918058752","locale":"jp","text":"「お目覚めですか？よく眠れたでしょうか？ふふ、悪夢なんて見るはずがありません。私がここにいるのですから。安心してお眠りください。」\nシャルの調律「栄光の名を戴く」を解放すると獲得"}
 {"id":"playercard_dress:43598213022208","locale":"jp","text":"鷹主の決意"}
 {"id":"playercard_dress:43598213023488","locale":"jp","text":"アイコン「鷹主の決意」"}
 {"id":"playercard_dress:43598213023744","locale":"jp","text":"ファランタの調律「鷹主の決意」を解放で獲得"}
@@ -428,11 +428,11 @@
 {"id":"playercard_dress:86771224283136","locale":"jp","text":"まだ名前のない金色の綿草。すべての植物と同じように、いつか自分だけの名前を持つだろう。"}
 {"id":"playercard_dress:86771224283392","locale":"jp","text":"まだ名前のない金色の綿草。すべての植物と同じように、いつか自分だけの名前を持つだろう。"}
 {"id":"playercard_dress:86771224285440","locale":"jp","text":"まだ名前のない金色の綿草。すべての植物と同じように、いつか自分だけの名前を持つだろう。"}
-{"id":"playercard_dress:86775519248896","locale":"jp","text":"繊羽の木飾り"}
-{"id":"playercard_dress:86775519250176","locale":"jp","text":"バックボード「繊羽の木飾り」"}
-{"id":"playercard_dress:86775519250432","locale":"jp","text":"繊羽の木の標本で作られた飾り。"}
-{"id":"playercard_dress:86775519250688","locale":"jp","text":"繊羽の木の標本で作られた飾り。"}
-{"id":"playercard_dress:86775519252736","locale":"jp","text":"繊羽の木の標本で作られた飾り。"}
+{"id":"playercard_dress:86775519248896","locale":"jp","text":"フェザーリーフの飾り"}
+{"id":"playercard_dress:86775519250176","locale":"jp","text":"バックボード「フェザーリーフの飾り」"}
+{"id":"playercard_dress:86775519250432","locale":"jp","text":"フェザーリーフの標本で作られた飾り。"}
+{"id":"playercard_dress:86775519250688","locale":"jp","text":"フェザーリーフの標本で作られた飾り。"}
+{"id":"playercard_dress:86775519252736","locale":"jp","text":"フェザーリーフの標本で作られた飾り。"}
 {"id":"playercard_dress:86779814216192","locale":"jp","text":"アンボソンの葉羽\n飾り"}
 {"id":"playercard_dress:86779814217472","locale":"jp","text":"バックボード「アンボソンの葉羽飾り」"}
 {"id":"playercard_dress:86779814217728","locale":"jp","text":"アンボソンの葉羽の標本で作られた飾り。"}
