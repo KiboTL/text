@@ -43082,9 +43082,9 @@
 {"id":"story_text:89637260252676864","en":"Wolf","ru":"Вольф"}
 {"id":"story_text:89637260252677120","en":"Look over there, those round eyes! That's the metal demon! ...It's still slicing up metal!","ru":"Глянь туда, эти круглые глаза! Это металлический демон! ...Он всё ещё режет металл!"}
 {"id":"story_text:89637264547644160","en":"Leon","ru":"Леон"}
-{"id":"story_text:89637264547644416","en":"Now I remember! That’s an Electro Cutter.\nAnd is that an Elekri beside it? That’s what they look like when they’re young.\nThey’re quite rare, and they draw energy from inorganic matter!","ru":"Вспомнил! Это Электрокрыл.\nА рядом с ним Элекри, молодая особь того же вида.\nЭти редкие кибо получают энергию из неорганических веществ!"}
+{"id":"story_text:89637264547644416","en":"Now I remember! That’s a Boltantis.\nAnd is that an Elekri beside it? That’s what they look like when they’re young.\nThey’re quite rare, and they draw energy from inorganic matter!","ru":"Вспомнил! Это Болтантис.\nА рядом с ним Элекри, молодая особь того же вида.\nЭти редкие кибо получают энергию из неорганических веществ!"}
 {"id":"story_text:89637268842611456","en":"Wolf","ru":"Вольф"}
-{"id":"story_text:89637268842611712","en":"An E-Electro Cutter? It’s not going to attack us… is it?","ru":"Э-Электрокрыл? Он же не набросится на нас?.."}
+{"id":"story_text:89637268842611712","en":"A B-Boltantis? It’s not going to attack us… is it?","ru":"Б-Болтантис? Он же не набросится на нас?.."}
 {"id":"story_text:89637268842612224","en":"I don't think so.","ru":"Не думаю."}
 {"id":"story_text:89637268842612736","en":"It hasn't noticed us.","ru":"Он нас не заметил."}
 {"id":"story_text:89637273137578752","en":"Leon","ru":"Леон"}
@@ -43099,7 +43099,7 @@
 {"id":"story_text:89637290317448192","en":"...Whoa, the detector's going wild... It's picking up a strong current...","ru":"...Ох, детектор просто с ума сходит... Похоже, он уловил сильный ток..."}
 {"id":"story_text:89637294612415232","en":"Han Youyou","ru":"Хань Юю"}
 {"id":"story_text:89637294612415488","en":"It seems to be coming from the metal pieces those little guys gathered...","ru":"Кажется, источник — металлические обломки, которые собрали эти малыши..."}
-{"id":"story_text:89637298907382528","en":"Electro Cutter","ru":"Электрокрыл"}
+{"id":"story_text:89637298907382528","en":"Boltantis","ru":"Болтантис"}
 {"id":"story_text:89637298907382784","en":"Kyuon...","ru":"Кьюон..."}
 {"id":"story_text:89637303202349824","en":"Han Youyou","ru":"Хань Юю"}
 {"id":"story_text:89637303202350080","en":"Now I see why it’s been cutting up metal!\nIt’s building a natural power grid, a circuit for electricity to flow through!","ru":"Вот зачем он кромсает металл!\nОн строит природную энергосеть. По этому контуру будет идти ток!"}
@@ -43122,12 +43122,12 @@
 {"id":"story_text:89637698339341312","en":"And how do we do that?","ru":"И как же?"}
 {"id":"story_text:89637702634308352","en":"Han Youyou","ru":"Хань Юю"}
 {"id":"story_text:89637702634308608","en":"I modified a little device to send signals at a specific frequency.\nWith any luck, they’ll understand we mean no harm.","ru":"Я переделала один прибор. Теперь он передаёт сигналы на определённой частоте.\nМожет, так они поймут, что мы не хотим им навредить."}
-{"id":"story_text:89637706929275904","en":"Han Youyou pulls out a small device and operates it.\nSoon the electric light fades from the Electro Cutter's antennae, and it stops to receive the signal.","ru":"Хань Юю достаёт небольшой прибор и включает его.\nСвечение на усиках Электрокрыла гаснет. Он замирает и начинает принимать сигнал."}
+{"id":"story_text:89637706929275904","en":"Han Youyou pulls out a small device and operates it.\nSoon the electric light fades from the Boltantis's antennae, and it stops to receive the signal.","ru":"Хань Юю достаёт небольшой прибор и включает его.\nСвечение на усиках Болтантиса гаснет. Он замирает и начинает принимать сигнал."}
 {"id":"story_text:89637711224242944","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:89637711224243200","en":"It's listening... Looks like it actually understands what we mean!","ru":"Он слушает... Похоже, он действительно понимает, что мы имеем в виду!"}
 {"id":"story_text:89637715519210240","en":"Wolf","ru":"Вольф"}
 {"id":"story_text:89637715519210496","en":"Please… I really don’t want another shock…","ru":"Пожалуйста… Не хочу, чтобы меня снова ударило током…"}
-{"id":"story_text:89637719814177536","en":"Electro Cutter","ru":"Электрокрыл"}
+{"id":"story_text:89637719814177536","en":"Boltantis","ru":"Болтантис"}
 {"id":"story_text:89637719814177792","en":"Kyuon...","ru":"Кьюон..."}
 {"id":"story_text:89637724109144832","en":"Leon","ru":"Леон"}
 {"id":"story_text:89637724109145088","en":"They've started lining up metal pieces again. So I guess that means we've made peace.","ru":"Они снова начали раскладывать металлические обломки. Значит, мы помирились."}
@@ -43140,17 +43140,17 @@
 {"id":"story_text:89637741289014016","en":"Han Youyou","ru":"Хань Юю"}
 {"id":"story_text:89637741289014272","en":"Pieces of metal can’t create lightning on their own.\nThey just collect it when laid out in an array like this.\nThese two eat electricity, so that makes the array their cafeteria.","ru":"Куски металла сами по себе не могут вызвать молнию.\nВ таком контуре они только собирают разряды.\nЭти двое питаются электричеством, так что контур для них вроде столовой."}
 {"id":"story_text:89637745583981312","en":"Han Youyou","ru":"Хань Юю"}
-{"id":"story_text:89637745583981568","en":"There isn’t enough energy in the air for this array to produce lightning.\nSomething unusual nearby must have drawn the Electro Cutter here.","ru":"Энергии в воздухе не хватит, чтобы этот контур вызвал молнию.\nДумаю, Электрокрыла сюда привлекло что-то необычное."}
-{"id":"story_text:89637749878948608","en":"Electro Cutter","ru":"Электрокрыл"}
+{"id":"story_text:89637745583981568","en":"There isn’t enough energy in the air for this array to produce lightning.\nSomething unusual nearby must have drawn the Boltantis here.","ru":"Энергии в воздухе не хватит, чтобы этот контур вызвал молнию.\nДумаю, Болтантиса сюда привлекло что-то необычное."}
+{"id":"story_text:89637749878948608","en":"Boltantis","ru":"Болтантис"}
 {"id":"story_text:89637749878948864","en":"Kyuon...","ru":"Кьюон..."}
 {"id":"story_text:89637754173915904","en":"Han Youyou","ru":"Хань Юю"}
-{"id":"story_text:89637754173916160","en":"I think someone hid something here.\nNothing that would attract an Electro Cutter occurs naturally at Melt Lake.","ru":"Скорее всего, здесь что-то спрятали.\nСамо по себе у озера Мелт-Лейк ничего такого, что приманило бы Электрокрыла, не появится."}
+{"id":"story_text:89637754173916160","en":"I think someone hid something here.\nNothing that would attract a Boltantis occurs naturally at Melt Lake.","ru":"Скорее всего, здесь что-то спрятали.\nСамо по себе у озера Мелт-Лейк ничего такого, что приманило бы Болтантиса, не появится."}
 {"id":"story_text:89637758468883200","en":"Han Youyou","ru":"Хань Юю"}
-{"id":"story_text:89637758468883456","en":"If we find it, maybe we can get the Electro Cutter to leave peacefully.","ru":"Если найдём эту вещь, может, удастся увести Электрокрыла отсюда без драки."}
+{"id":"story_text:89637758468883456","en":"If we find it, maybe we can get the Boltantis to leave peacefully.","ru":"Если найдём эту вещь, может, удастся увести Болтантиса отсюда без драки."}
 {"id":"story_text:89637762763850496","en":"Red Scorpion Member","ru":"Член «Красного скорпиона»"}
-{"id":"story_text:89637762763850752","en":"Boss! Someone beat us to the Electro Cutter!","ru":"Босс! Похоже, кто-то нашёл Электрокрыла раньше нас!"}
+{"id":"story_text:89637762763850752","en":"Boss! Someone beat us to the Boltantis!","ru":"Босс! Похоже, кто-то нашёл Болтантиса раньше нас!"}
 {"id":"story_text:89637767058817792","en":"Red Scorpion Squad Leader","ru":"Командир отряда «Красного скорпиона»"}
-{"id":"story_text:89637767058818048","en":"Damn it! If we’d left on time, we’d have it by now… Wait, are these people after the Electro Cutter too?","ru":"Чёрт! Вышли бы вовремя, он был бы уже у нас… Погоди, они тоже охотятся на Электрокрыла?"}
+{"id":"story_text:89637767058818048","en":"Damn it! If we’d left on time, we’d have it by now… Wait, are these people after the Boltantis too?","ru":"Чёрт! Вышли бы вовремя, он был бы уже у нас… Погоди, они тоже охотятся на Болтантиса?"}
 {"id":"story_text:89637771353785088","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:89637771353785344","en":"The poachers came out on their own... Time to turn yourselves in!","ru":"Браконьеры сами вышли... Пора сдаваться!"}
 {"id":"story_text:89638119246136064","en":"Wolf","ru":"Вольф"}
@@ -43167,19 +43167,19 @@
 {"id":"story_text:89638140720972800","en":"Y-yeah, just like you said, boss!","ru":"Д-да, как ты и говорил, босс!"}
 {"id":"story_text:89638145015939840","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:89638145015940096","en":"Save your twisted logic for the Watch, will you?","ru":"Приберегите эти уловки для Стражи, хорошо?"}
-{"id":"story_text:89638149310907136","en":"Electro Cutter","ru":"Электрокрыл"}
+{"id":"story_text:89638149310907136","en":"Boltantis","ru":"Болтантис"}
 {"id":"story_text:89638149310907392","en":"Kyu-kyu-kyu-kyuon!","ru":"Кью-кью-кью-кьюон!"}
-{"id":"story_text:89638153605874688","en":"The Watch soon arrives and drags away the Red Scorpion Gang members, who have been paralyzed by the Electro Cutter.","ru":"Вскоре подоспела Стража и увела членов «Красного скорпиона», парализованных Электрокрылом."}
+{"id":"story_text:89638153605874688","en":"The Watch soon arrives and drags away the Red Scorpion Gang members, who have been paralyzed by the Boltantis.","ru":"Вскоре подоспела Стража и увела членов «Красного скорпиона», парализованных Болтантисом."}
 {"id":"story_text:89638157900841728","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:89638157900841984","en":"So the poachers were behind all this.\nThey used a small device to lure the Electro Cutter here.","ru":"Значит, это всё дело рук браконьеров.\nОни приманили Электрокрыла небольшим устройством."}
+{"id":"story_text:89638157900841984","en":"So the poachers were behind all this.\nThey used a small device to lure the Boltantis here.","ru":"Значит, это всё дело рук браконьеров.\nОни приманили Болтантиса небольшим устройством."}
 {"id":"story_text:89638162195809024","en":"Wolf","ru":"Вольф"}
 {"id":"story_text:89638162195809280","en":"If we find the device, do you think the two of them will leave?","ru":"Если найдём устройство, думаешь, эти двое уйдут?"}
 {"id":"story_text:89638166490776320","en":"Han Youyou","ru":"Хань Юю"}
-{"id":"story_text:89638166490776576","en":"With any luck, the Electro Cutter will take the device back to its den.\nSome Kibo carry their food home to eat, you know.","ru":"Если повезёт, Электрокрыл заберёт устройство к себе.\nНекоторые кибо ведь уносят еду в гнездо."}
+{"id":"story_text:89638166490776576","en":"With any luck, the Boltantis will take the device back to its den.\nSome Kibo carry their food home to eat, you know.","ru":"Если повезёт, Болтантис заберёт устройство к себе.\nНекоторые кибо ведь уносят еду в гнездо."}
 {"id":"story_text:89638170785743616","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:89638170785743872","en":"Then let's go find that device.","ru":"Тогда пойдём искать это устройство."}
 {"id":"story_text:89638548742865664","en":"Han Youyou","ru":"Хань Юю"}
-{"id":"story_text:89638548742865920","en":"So this is where they hid it. They disguised the whole area, too…\nNo wonder the Electro Cutter couldn’t find it.","ru":"Вот где его спрятали. Да ещё и всё вокруг замаскировали…\nНеудивительно, что Электрокрыл его не нашёл."}
+{"id":"story_text:89638548742865920","en":"So this is where they hid it. They disguised the whole area, too…\nNo wonder the Boltantis couldn’t find it.","ru":"Вот где его спрятали. Да ещё и всё вокруг замаскировали…\nНеудивительно, что Болтантис его не нашёл."}
 {"id":"story_text:89638553037832960","en":"Leon","ru":"Леон"}
 {"id":"story_text:89638553037833216","en":"I can't believe the Red Scorpion Gang made this. Both the device and the camouflage are too sophisticated...","ru":"Не верится, что это сделали парни из «Красного скорпиона». И само устройство, и маскировка слишком сложные..."}
 {"id":"story_text:89638557332800256","en":"Han Youyou","ru":"Хань Юю"}
@@ -43187,12 +43187,12 @@
 {"id":"story_text:89638561627767552","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:89638561627767808","en":"We’ll keep catching poachers. Sooner or later, whoever’s behind this will slip up.","ru":"Будем и дальше ловить браконьеров. Рано или поздно тот, кто за ними стоит, себя выдаст."}
 {"id":"story_text:89638565922734848","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:89638565922735104","en":"For now, let's just focus on solving the Electro Cutter problem.","ru":"А пока разберёмся, как помочь Электрокрылу."}
+{"id":"story_text:89638565922735104","en":"For now, let's just focus on solving the Boltantis problem.","ru":"А пока разберёмся, как помочь Болтантису."}
 {"id":"story_text:89638978239595264","en":"Han Youyou","ru":"Хань Юю"}
-{"id":"story_text:89638978239595520","en":"Here you go, Electro Cutter. This is what you wanted, right?","ru":"Держи, Электрокрыл. Ты ведь этого хотел, верно?"}
+{"id":"story_text:89638978239595520","en":"Here you go, Boltantis. This is what you wanted, right?","ru":"Держи, Болтантис. Ты ведь этого хотел, верно?"}
 {"id":"story_text:89638982534562560","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:89638982534562816","en":"Find a quiet place and eat in peace.\nAnd be careful not to get tricked by bad people again, okay?","ru":"Найди тихое место и спокойно поешь.\nИ будь осторожен, чтобы плохие люди снова тебя не обманули, хорошо?"}
-{"id":"story_text:89638986829529856","en":"Electro Cutter","ru":"Электрокрыл"}
+{"id":"story_text:89638986829529856","en":"Boltantis","ru":"Болтантис"}
 {"id":"story_text:89638986829530112","en":"...Kyun.","ru":"...Кьюн."}
 {"id":"story_text:89638991124497152","en":"Wolf","ru":"Вольф"}
 {"id":"story_text:89638991124497408","en":"It's so calm, kind of mysterious, and its back gives off this \"lone wolf\" vibe...\nIt's so cool...","ru":"Такой спокойный, загадочный… И уходит так, будто ему никто на свете не нужен.\nДо чего же круто…"}
@@ -43209,13 +43209,13 @@
 {"id":"story_text:89639016894300928","en":"Leon","ru":"Леон"}
 {"id":"story_text:89639016894301184","en":"Huh?","ru":"А?"}
 {"id":"story_text:89639021189268224","en":"Han Youyou","ru":"Хань Юю"}
-{"id":"story_text:89639021189268480","en":"Right before it left, the Electro Cutter signaled that there was something at its feet.\nAnd when I looked closer, I found this!","ru":"Перед уходом Электрокрыл подал знак, что у его ног что-то есть.\nА когда я присмотрелась, я нашла вот это!"}
+{"id":"story_text:89639021189268480","en":"Right before it left, the Boltantis signaled that there was something at its feet.\nAnd when I looked closer, I found this!","ru":"Перед уходом Болтантис подал знак, что у его ног что-то есть.\nА когда я присмотрелась, я нашла вот это!"}
 {"id":"story_text:89639025484235520","en":"Han Youyou","ru":"Хань Юю"}
-{"id":"story_text:89639025484235776","en":"The fact that the Electro Cutter didn't take it means it's a gift for us, right?\nThen we'd better accept it gratefully!","ru":"Раз Электрокрыл не забрал это с собой, значит, это подарок нам, верно?\nТогда примем его с благодарностью!"}
+{"id":"story_text:89639025484235776","en":"The fact that the Boltantis didn't take it means it's a gift for us, right?\nThen we'd better accept it gratefully!","ru":"Раз Болтантис не забрал это с собой, значит, это подарок нам, верно?\nТогда примем его с благодарностью!"}
 {"id":"story_text:89639029779202816","en":"Wolf","ru":"Вольф"}
 {"id":"story_text:89639029779203072","en":"Amazing! A souvenir from our adventure!","ru":"Здорово! Будет что оставить на память о приключении!"}
 {"id":"story_text:89639038369137408","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:89639038369137664","en":"It's like... a present from the Electro Cutter.","ru":"Это словно... подарок от Электрокрыла."}
+{"id":"story_text:89639038369137664","en":"It's like... a present from the Boltantis.","ru":"Это словно... подарок от Болтантиса."}
 {"id":"story_text:89639042664104704","en":"Han Youyou","ru":"Хань Юю"}
 {"id":"story_text:89639042664104960","en":"Hehe, maybe it is!","ru":"Хе-хе, может, так и есть!"}
 {"id":"story_text:89639046959072000","en":"Han Youyou","ru":"Хань Юю"}

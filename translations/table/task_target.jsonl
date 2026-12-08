@@ -2002,16 +2002,16 @@
 {"id":"task_target:87189566980620800","en":"Head to Melt Lake and assess the situation","ru":"Отправляйтесь к озеру Мелт-Лейк и оцените обстановку"}
 {"id":"task_target:87189566980621824","en":"Head to Melt Lake","ru":"Отправиться к озеру Мелт-Лейк"}
 {"id":"task_target:87189571275588096","en":"Find the Kibo Wolf mentioned","ru":"Найдите кибо, о котором говорил Вольф"}
-{"id":"task_target:87189571275589120","en":"Find the Electro Cutter and Elekri","ru":"Найдите Электрокрыла и Элекри"}
-{"id":"task_target:87189575570555392","en":"Defeat the Electro Cutter and Elekri","ru":"Одолейте Электрокрыла и Элекри"}
-{"id":"task_target:87189575570556416","en":"Defeat the Electro Cutter","ru":"Одолеть Электрокрыла"}
+{"id":"task_target:87189571275589120","en":"Find the Boltantis and Elekri","ru":"Найдите Болтантиса и Элекри"}
+{"id":"task_target:87189575570555392","en":"Defeat the Boltantis and Elekri","ru":"Одолейте Болтантиса и Элекри"}
+{"id":"task_target:87189575570556416","en":"Defeat the Boltantis","ru":"Одолеть Болтантиса"}
 {"id":"task_target:87189579865522688","en":"Drive off the Red Scorpion Gang","ru":"Прогоните банду «Красный скорпион»"}
 {"id":"task_target:87189579865523712","en":"Defeat the Red Scorpion Gang","ru":"Одолеть банду «Красный скорпион»"}
-{"id":"task_target:87189584160489984","en":"Find the energy device the Electro Cutter seeks","ru":"Найдите энергетическое устройство, которое ищет Электрокрыл"}
+{"id":"task_target:87189584160489984","en":"Find the energy device the Boltantis seeks","ru":"Найдите энергетическое устройство, которое ищет Болтантис"}
 {"id":"task_target:87189584160491008","en":"Find the energy device","ru":"Найти энергетическое устройство"}
-{"id":"task_target:87189588455457280","en":"Give the energy device to the Electro Cutter","ru":"Отдайте энергетическое устройство Электрокрылу"}
+{"id":"task_target:87189588455457280","en":"Give the energy device to the Boltantis","ru":"Отдайте энергетическое устройство Болтантису"}
 {"id":"task_target:87189588455458304","en":"Give the device","ru":"Подарить устройство"}
-{"id":"task_target:87189588455458816","en":"Give the energy device to the Electro Cutter.","ru":"Отдайте энергетическое устройство Электрокрылу."}
+{"id":"task_target:87189588455458816","en":"Give the energy device to the Boltantis.","ru":"Отдайте энергетическое устройство Болтантису."}
 {"id":"task_target:87191272082637312","en":"Talk to Rofi","ru":"Поговорите с Рофи"}
 {"id":"task_target:87191272082638336","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:87191276377604608","en":"Hear what everyone is talking about","ru":"Послушайте, о чём говорят люди"}
