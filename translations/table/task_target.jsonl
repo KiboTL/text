@@ -686,9 +686,9 @@
 {"id":"task_target:43813068760678912","en":"Bring the Towtow back","ru":"Приведите таутау обратно"}
 {"id":"task_target:43813068760679936","en":"Bring the Towtow back","ru":"Приведите таутау обратно"}
 {"id":"task_target:43813073055646208","en":"Head for the manor","ru":"Направляйтесь в поместье"}
-{"id":"task_target:43813073055647232","en":"Enter the farm","ru":"Войдите на ферму"}
+{"id":"task_target:43813073055647232","en":"Enter the manor","ru":"Войдите в поместье"}
 {"id":"task_target:43813077350613504","en":"Head for the manor","ru":"Направляйтесь в поместье"}
-{"id":"task_target:43813077350614528","en":"Enter the farm","ru":"Войдите на ферму"}
+{"id":"task_target:43813077350614528","en":"Enter the manor","ru":"Войдите в поместье"}
 {"id":"task_target:43813081645580800","en":"Search for Lily","ru":"Найдите Лили"}
 {"id":"task_target:43813081645581824","en":"Search for Lily","ru":"Найдите Лили"}
 {"id":"task_target:43813085940548096","en":"Search for Lily","ru":"Найдите Лили"}
@@ -2125,11 +2125,11 @@
 {"id":"task_target:88476781564134912","en":"Head to the orchard","ru":"Отправиться в сад"}
 {"id":"task_target:88476785859101184","en":"Drive off the Boaraga","ru":"Прогнать боарагу"}
 {"id":"task_target:88476785859102208","en":"Fight","ru":"Бой"}
-{"id":"task_target:88476790154068480","en":"Pick up the Boar Tusk","ru":"Подобрать кабаний клык"}
-{"id":"task_target:88476790154069504","en":"Pick up the Boar Tusk","ru":"Подобрать кабаний клык"}
-{"id":"task_target:88476794449035776","en":"Give Wolf the Boar Tusk","ru":"Отдать Вольфу кабаний клык"}
+{"id":"task_target:88476790154068480","en":"Pick up the Boaraga Tusk","ru":"Подобрать клык боараги"}
+{"id":"task_target:88476790154069504","en":"Pick up the Boaraga Tusk","ru":"Подобрать клык боараги"}
+{"id":"task_target:88476794449035776","en":"Give Wolf the Boaraga Tusk","ru":"Отдать Вольфу клык боараги"}
 {"id":"task_target:88476794449036800","en":"Give","ru":"Отдать"}
-{"id":"task_target:88476794449037312","en":"Give Wolf the Boar Tusk.","ru":"Отдать Вольфу кабаний клык."}
+{"id":"task_target:88476794449037312","en":"Give Wolf the Boaraga Tusk.","ru":"Отдать Вольфу клык боараги."}
 {"id":"task_target:88476798744003072","en":"Break through the fence","ru":"Сломать ограду"}
 {"id":"task_target:88476798744004096","en":"Break through the fence","ru":"Сломать ограду"}
 {"id":"task_target:88476803038970368","en":"Enter the orchard","ru":"Войти в сад"}

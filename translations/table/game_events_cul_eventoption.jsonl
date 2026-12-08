@@ -47,7 +47,7 @@
 {"id":"game_events_cul_eventoption:14194866913282048","en":"Join the event","ru":"Принять участие в мероприятии"}
 {"id":"game_events_cul_eventoption:14194871208249344","en":"Mind's Eye Test","ru":"Проверка Внутреннего ока"}
 {"id":"game_events_cul_eventoption:14194871208249600","en":"Notice Ezio's trickery.","ru":"Заметить уловку Эцио."}
-{"id":"game_events_cul_eventoption:14194875503216640","en":"Counter Slash Test","ru":"Проверка Ответного разреза"}
+{"id":"game_events_cul_eventoption:14194875503216640","en":"Counter Technique Test","ru":"Проверка Контрприёма"}
 {"id":"game_events_cul_eventoption:14194875503216896","en":"Catch the merchandise before it hits the ground.","ru":"Поймать товар, прежде чем он упадёт на землю."}
 {"id":"game_events_cul_eventoption:14199161880578048","en":"Join the event","ru":"Принять участие в мероприятии"}
 {"id":"game_events_cul_eventoption:14199166175545344","en":"Mind's Eye Test","ru":"Проверка Внутреннего ока"}
@@ -80,12 +80,12 @@
 {"id":"game_events_cul_eventoption:14224940274288640","en":"Play the part of Nameless's friend.","ru":"Сыграть роль друга Безымянного."}
 {"id":"game_events_cul_eventoption:14229226651650048","en":"Join the event","ru":"Принять участие в мероприятии"}
 {"id":"game_events_cul_eventoption:14229230946617344","en":"Fight using the Subdue sword style.","ru":"Сражаться в стиле меча «Подавление»."}
-{"id":"game_events_cul_eventoption:14229235241584640","en":"Fight using the Counter Slash sword style.","ru":"Сражаться в стиле меча «Ответный разрез»."}
+{"id":"game_events_cul_eventoption:14229235241584640","en":"Fight using the Counter Technique sword style.","ru":"Сражаться в стиле меча «Контрприём»."}
 {"id":"game_events_cul_eventoption:14233521618946048","en":"Join the event","ru":"Принять участие в мероприятии"}
 {"id":"game_events_cul_eventoption:14233525913913344","en":"While strolling through the night market, ask how to train the Mind's Eye.","ru":"Во время прогулки по ночному рынку спросить, как тренировать Внутреннее око."}
-{"id":"game_events_cul_eventoption:14233530208880640","en":"While strolling through the night market, ask how to learn Counter Slash.","ru":"Во время прогулки по ночному рынку спросить, как освоить Ответный разрез."}
+{"id":"game_events_cul_eventoption:14233530208880640","en":"While strolling through the night market, ask how to learn Counter Technique.","ru":"Во время прогулки по ночному рынку спросить, как освоить Контрприём."}
 {"id":"game_events_cul_eventoption:14237816586242048","en":"Join the event","ru":"Принять участие в мероприятии"}
-{"id":"game_events_cul_eventoption:14237820881209344","en":"Counter Slash Test","ru":"Проверка Ответного разреза"}
+{"id":"game_events_cul_eventoption:14237820881209344","en":"Counter Technique Test","ru":"Проверка Контрприёма"}
 {"id":"game_events_cul_eventoption:14237820881209600","en":"Try training with a heavier weapon.","ru":"Попробовать тренироваться с более тяжёлым оружием."}
 {"id":"game_events_cul_eventoption:14237825176176640","en":"Try eating as much as Shalle does.","ru":"Попробовать есть столько же, сколько Шалль."}
 {"id":"game_events_cul_eventoption:14242111553538048","en":"Join the event","ru":"Принять участие в мероприятии"}

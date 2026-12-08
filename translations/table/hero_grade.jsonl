@@ -23,7 +23,7 @@
 {"id":"hero_grade:128849021184","en":"The Urge to Protect","ru":"Желание защищать"}
 {"id":"hero_grade:128849021440","en":"Accompanying you is part of my mission too. So... please don't stray too far from me, all right?","ru":"Сопровождать вас — тоже часть моей задачи. Так что... пожалуйста, не отходите от меня слишком далеко, хорошо?"}
 {"id":"hero_grade:128849021696","en":"Don't worry. I'm right here with you.","ru":"Не волнуйтесь, я рядом."}
-{"id":"hero_grade:12884902912","en":"Shoulder Cut","ru":"Удар в плечо"}
+{"id":"hero_grade:12884902912","en":"Cleave","ru":"Рассечение"}
 {"id":"hero_grade:12884903168","en":"When Morwyn deals EX Damage, her EX Intensity is increased by 20% (duration: 15 sec). She also restores 3 Starpolar Charge.","ru":"Когда Морвин наносит урон EX, её интенсивность EX повышается на 20% (длительность: 15 сек). Она также восстанавливает 3 Звёзднополярного заряда."}
 {"id":"hero_grade:133143987200","en":"Intertwining Branches and Leaves","ru":"Переплетение ветвей и листвы"}
 {"id":"hero_grade:133143987456","en":"Symphoria also gains Wind Words when moving and firing during her Normal Attack (stacks).\nWhen she gains Breath of Wind, EX Intensity increases by 150 (duration: 15 sec).","ru":"Симфория также получает «Слова ветра» при стрельбе на ходу во время обычной атаки (складывается).\nПри получении «Дыхания ветра» интенсивность EX повышается на 150 (длительность: 15 сек.)."}
@@ -457,11 +457,11 @@
 {"id":"hero_grade:601295422464","en":"Unfinished Orange Poem","ru":"Незаконченная оранжевая поэма"}
 {"id":"hero_grade:601295422720","en":"Ruby's Enhanced Normal Attack DMG multiplier increases by 15%.\n For the rest of this battle, each time she uses an Enhanced Normal Attack, her DEF Penetration increases by 0.6% (max 50 stacks). Lasts until the battle ends.","ru":"Множитель урона усиленной обычной атаки Руби повышается на 15%.\n До конца этого боя каждый раз после усиленной обычной атаки её пробивание защиты повышается на 0.6% (макс. 50 стаков). Действует до окончания боя."}
 {"id":"hero_grade:601295423744","en":"A Moment in the Workshop","ru":"Мгновение в мастерской"}
-{"id":"hero_grade:601295424000","en":"Today you're going to study the design of my next work together with me! Hee hee, unlike the others, I won't be satisfied so easily.","ru":"Сегодня ты вместе со мной займёшься проектом моей следующей работы! Хи-хи, я не из тех, кого так просто удовлетворить."}
+{"id":"hero_grade:601295424000","en":"How about you help me design my next creation today? Hmph! Don't lump me in with those ordinary folks. I'm hard to please.","ru":"Сегодня ты поможешь мне придумать следующий проект! Хм, не ровняй меня с заурядными людьми. Мне не так-то просто угодить!"}
 {"id":"hero_grade:60129543168","en":"Bearer of a Glorious Name","ru":"Носительница славного имени"}
 {"id":"hero_grade:60129543424","en":"Shalle's DMG dealt increases by 20%.\nWhen attacking a Break enemy, her DMG dealt increases further by 20%.","ru":"Урон, наносимый Шалль, повышается на 20%.\nПри атаке врага в состоянии Прорыва её наносимый урон дополнительно повышается на 20%."}
 {"id":"hero_grade:60129544448","en":"Knight of Beautiful Dreams","ru":"Рыцарь прекрасных снов"}
-{"id":"hero_grade:60129544704","en":"Are you awake? Did you sleep well? Hee hee, there's no way you'd have nightmares. Not while I'm here. So please, rest easy.","ru":"Вы уже проснулись? Хорошо ли спалось? Хи-хи, какие уж тут кошмары. Ведь я рядом. Так что спите спокойно."}
+{"id":"hero_grade:60129544704","en":"You’re awake? Did you sleep well? Hehe, there’s no reason to have nightmares with me here. Rest easy.","ru":"Вы уже проснулись? Хорошо спалось? Хи-хи, какие уж тут кошмары. Я ведь рядом. Спите спокойно."}
 {"id":"hero_grade:605590389760","en":"-","ru":"-"}
 {"id":"hero_grade:609885357056","en":"Sprouting Horns","ru":"Прорастающие рога"}
 {"id":"hero_grade:609885357312","en":"The Shield gained from Katalua's skill lasts permanently.\n While that Shield is active, Break Efficiency increases by 10%.","ru":"Щит, полученный от навыка Каталуа, действует бессрочно.\n Пока этот щит активен, эффективность прорыва повышается на 10%."}
@@ -558,7 +558,7 @@
 {"id":"hero_grade:85899348480","en":"She's absurdly lucky and often stumbles upon treasure by sheer chance. No matter how cornered she gets, she always manages to escape trouble.","ru":"Ей невероятно везёт, и сокровища нередко находятся сами собой, по чистой случайности. А ещё, как бы сильно её ни зажимали, она всегда выходит из передряг."}
 {"id":"hero_grade:85899348736","en":"I'm not sure where we are, but Nono's going left!","ru":"Не знаю, где мы, но Ноно идёт налево!"}
 {"id":"hero_grade:85899348992","en":"Tiffy! Let's go!","ru":"Тиффи! Идём!"}
-{"id":"hero_grade:8589935616","en":"Marker","ru":"Маркер"}
+{"id":"hero_grade:8589935616","en":"Marking","ru":"Разметка"}
 {"id":"hero_grade:8589935872","en":"Morwyn's Thunder DMG dealt is increased by 25%.\n While the 4th or 5th hit of a Normal Attack is active, her Stagger Resistance is increased.","ru":"Громовый урон, наносимый Морвин, повышается на 25%.\n Пока активен 4-й или 5-й удар Обычной атаки, её Сопротивление оглушению повышается."}
 {"id":"hero_grade:8589936896","en":"The Perfect Young Lady of the Hakuon Family","ru":"Безупречная госпожа семьи Хакуон"}
 {"id":"hero_grade:8589937152","en":"For the next head of the family, this is nothing to boast about.","ru":"Для будущей главы семьи это не повод для гордости."}

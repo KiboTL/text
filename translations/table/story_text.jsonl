@@ -25127,7 +25127,7 @@
 {"id":"story_text:43518094701757184","en":"Terara","ru":"Терара"}
 {"id":"story_text:43518094701757440","en":"What should we do about these Evolution Cult members?","ru":"Что будем делать с этими из Культа эволюции?"}
 {"id":"story_text:43518098996724480","en":"Lumi","ru":"Луми"}
-{"id":"story_text:43518098996724736","en":"Just leave them be.\nThey've had everything stolen, so they shouldn't be able to cause any more trouble.","ru":"Просто оставьте их.\nУ них украли все вещи, так что больше они не набедокурят."}
+{"id":"story_text:43518098996724736","en":"Just leave them be.\nTheir belongings were stolen, so they shouldn't be able to cause any more trouble.","ru":"Просто оставьте их.\nУ них украли вещи, так что больше они не набедокурят."}
 {"id":"story_text:43518103291691776","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:43518103291692032","en":"Yeah, let's go report to the Village Chief.","ru":"Да, пойдём доложим старосте."}
 {"id":"story_text:43518107586659072","en":"Village Chief","ru":"Староста"}
@@ -26880,7 +26880,7 @@
 {"id":"story_text:43567400926315264","en":"Faridah","ru":"Фарида"}
 {"id":"story_text:43567400926315520","en":"With Yekuu's aid, we were able to defeat the Spitehorn.\nThanks to that, we have reclaimed this sacred ground.","ru":"С помощью Йекуу нам удалось одолеть Спайтхорна.\nБлагодаря этому мы вернули себе это святилище."}
 {"id":"story_text:43567405221282560","en":"Metsa","ru":"Метса"}
-{"id":"story_text:43567405221282816","en":"The karma here is certainly more stable than elsewhere...\nThat one's power must still be protecting this place.","ru":"Карма здесь и правда стабильнее, чем в других местах...\nДолжно быть, сила того самого существа и поныне хранит это место."}
+{"id":"story_text:43567405221282816","en":"The Karma here is more stable than elsewhere…\nThat one's power must still be protecting this place.","ru":"Карма здесь устойчивее, чем в других местах…\nПохоже, это место до сих пор оберегает сила того самого существа."}
 {"id":"story_text:43567409516249856","en":"Mitty","ru":"Митти"}
 {"id":"story_text:43567409516250112","en":"Um... who is this?","ru":"Эм... а это кто?"}
 {"id":"story_text:43567413811217152","en":"Metsa","ru":"Метса"}
@@ -28732,7 +28732,7 @@
 {"id":"story_text:43616689971004160","en":"Terara","ru":"Терара"}
 {"id":"story_text:43616689971004416","en":"Th-this is! It's the Ritual of Joined Hearts!","ru":"Э-это же! Это обряд соединения сердец!"}
 {"id":"story_text:43616694265971456","en":"Terara","ru":"Терара"}
-{"id":"story_text:43616694265971712","en":"Let me do it too! (Agh, ngh!)","ru":"Я тоже хочу! (А-а, нгх!)"}
+{"id":"story_text:43616694265971712","en":"Let me help too!","ru":"Я тоже помогу!"}
 {"id":"story_text:43616698560938752","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:43616698560939008","en":"Terara... you're putting too much into it!","ru":"Терара... ты слишком стараешься!"}
 {"id":"story_text:43616702855906048","en":"Terara","ru":"Терара"}
@@ -28936,7 +28936,7 @@
 {"id":"story_text:43626619935392512","en":"Rudaris","ru":"Рударис"}
 {"id":"story_text:43626619935392768","en":"That scale... would you show it to me?","ru":"Ту чешую... покажете мне?"}
 {"id":"story_text:43626624230359808","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:43626624230360064","en":"Yes.|I understand...","ru":"Да.|Понимаю..."}
+{"id":"story_text:43626624230360064","en":"Yeah.","ru":"Да."}
 {"id":"story_text:43626993597547264","en":"Rudaris","ru":"Рударис"}
 {"id":"story_text:43626993597547520","en":"My lord...?","ru":"Мой господин...?"}
 {"id":"story_text:43626997892514560","en":"Sigrid","ru":"Сигрид"}
@@ -31450,7 +31450,7 @@
 {"id":"story_text:43816049467982592","en":"Terara","ru":"Терара"}
 {"id":"story_text:43816049467982848","en":"Near… ho…","ru":"Нир… хо…"}
 {"id":"story_text:43816053762949888","en":"Terara","ru":"Терара"}
-{"id":"story_text:43816053762950144","en":"Ah… heh… hello…","ru":"А… здра… здравствуйте…"}
+{"id":"story_text:43816053762950144","en":"Neh…","ru":"Нэ…"}
 {"id":"story_text:43816058057917184","en":"Terara","ru":"Терара"}
 {"id":"story_text:43816058057917440","en":"*inhale*... *exhale*...","ru":"*вдох*... *выдох*..."}
 {"id":"story_text:43816062352884480","en":"Symphoria","ru":"Симфория"}
@@ -32455,7 +32455,7 @@
 {"id":"story_text:43824145481335552","en":"Komugi","ru":"Комуги"}
 {"id":"story_text:43824145481335808","en":"This is a statue of <color=#fed196>Krisha</color>, the Kibo that embodies gold and ears of wheat.\nHere in Fleece, everyone calls her the <color=#fed196>Goddess of Abundance</color>.","ru":"Это статуя <color=#fed196>Криши</color>, кибо, что воплощает золото и пшеничные колосья.\nВо Флисе её называют <color=#fed196>Богиней изобилия</color>."}
 {"id":"story_text:43824149776302848","en":"Lily","ru":"Лили"}
-{"id":"story_text:43824149776303104","en":"Gold and wheat also represent Fleece's two defining features: 'trade and agriculture.'\nIn that case, it wouldn't be an exaggeration to call Krisha the symbol of Fleece.","ru":"Золото и пшеница также олицетворяют две отличительные черты Флиса: «торговлю и земледелие».\nВ таком случае Кришу вполне можно назвать символом Флиса."}
+{"id":"story_text:43824149776303104","en":"Gold and wheat represent the two things Fleece is best known for: trade and agriculture.\nSo you could say Krisha is the symbol of Fleece.","ru":"Золото и пшеница символизируют торговлю и земледелие, которыми славится Флис.\nТак что Кришу вполне можно назвать символом Флиса."}
 {"id":"story_text:43824149776303616","en":"The symbol of Fleece...","ru":"Символ Флиса..."}
 {"id":"story_text:43824149776304128","en":"Then what about Aeolian?","ru":"А как же Эолиан?"}
 {"id":"story_text:43824154071270144","en":"{playerName}","ru":"{playerName}"}
@@ -37900,7 +37900,7 @@
 {"id":"story_text:85991266810069760","en":"Luruka","ru":"Лурука"}
 {"id":"story_text:85991266810070016","en":"Starborn, could you take some to Yaal, to Busera and his wife, and to Penny now that she's back home?","ru":"Господин Звездорождённый, отнесите, пожалуйста, отвар Яаль, Бусэре с женой и Пенни. Пенни уже дома.|Госпожа Звездорождённая, отнесите, пожалуйста, отвар Яаль, Бусэре с женой и Пенни. Пенни уже дома."}
 {"id":"story_text:85991271105037056","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:85991271105037312","en":"Yeah, I promise.","ru":"Да, обещаю."}
+{"id":"story_text:85991271105037312","en":"Yeah, I understand.","ru":"Да, понятно."}
 {"id":"story_text:85991275400004352","en":"Luruka","ru":"Лурука"}
 {"id":"story_text:85991275400004608","en":"Sis, let's take the medicine to the houses on the other side.","ru":"Сестрёнка, а мы разнесём лекарство по домам на другой стороне."}
 {"id":"story_text:85991279694971648","en":"Terara","ru":"Терара"}
@@ -38121,7 +38121,7 @@
 {"id":"story_text:86802160930521856","en":"Flame","ru":"Флэйм"}
 {"id":"story_text:86802160930522112","en":"Well, that's, uh... why, I wonder... maybe because I stepped into their territory...?\nI was just looking for Wolf, that's all.","ru":"Ну, я… Даже не знаю. Может, потому что забрёл на их территорию?\nЯ всего-то искал Вольфа."}
 {"id":"story_text:86802165225489152","en":"Flame","ru":"Флэйм"}
-{"id":"story_text:86802165225489408","en":"Oh, right, have you seen Wolf? He's Instructor Ral's Luporime, and he wears a fang necklace.\nActually, I was supposed to patrol with him, but he's nowhere to be found...","ru":"Кстати, Вольф тебе не попадался? Это инееволк инструктора Раля, у него ожерелье из клыков.\nМы должны были вместе идти в дозор, но его нигде нет…"}
+{"id":"story_text:86802165225489408","en":"Oh, right, have you seen Wolf? He's Captain Ral's Luporime, and he wears a fang necklace.\nActually, I was supposed to patrol with him, but he's nowhere to be found...","ru":"Кстати, Вольф тебе не попадался? Это инееволк капитана Раля, у него ожерелье из клыков.\nМы должны были вместе идти в дозор, но его нигде нет…"}
 {"id":"story_text:86802169520456448","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:86802169520456704","en":"No, I haven't seen him... But if I spot him, I'll let you know.","ru":"Нет, он мне не попадался… Но если увижу, дам знать."}
 {"id":"story_text:86802173815423744","en":"Flame","ru":"Флэйм"}
@@ -38356,11 +38356,11 @@
 {"id":"story_text:86888923564868352","en":"Tiffy","ru":"Тиффи"}
 {"id":"story_text:86888923564868608","en":"Hmm, I don't see it anywhere...\nThen let's search the area. Maybe it's hidden somewhere!","ru":"Хм, нигде не видно...\nТогда давайте поищем вокруг. Может, её где-то спрятали!"}
 {"id":"story_text:86888927859835648","en":"？？？","ru":"？？？"}
-{"id":"story_text:86888927859835904","en":"Puu!","ru":"Пуу!"}
+{"id":"story_text:86888927859835904","en":"Bwooo!","ru":"Бу-у-у!"}
 {"id":"story_text:86888932154802944","en":"Tiffy","ru":"Тиффи"}
 {"id":"story_text:86888932154803200","en":"Honestly, it's not snack time yet. First we find the Starlight Ore, then...","ru":"Да что ты, до перекуса ещё рано. Сначала найдём звёздную руду, а потом..."}
 {"id":"story_text:86888936449770240","en":"？？？","ru":"？？？"}
-{"id":"story_text:86888936449770496","en":"Pupu!!","ru":"Пупу!!"}
+{"id":"story_text:86888936449770496","en":"Bwooo!!","ru":"Бу-у-у!!"}
 {"id":"story_text:86888940744737536","en":"Tiffy","ru":"Тиффи"}
 {"id":"story_text:86888940744737792","en":"What is it? What's the matter?\nDon't tell me you're already tired?\nNo, that can't be... he doesn't usually make sounds like this...","ru":"Что такое? Что случилось?\nНеужели ты уже устал?\nНет, не может быть... обычно он так не хрюкает..."}
 {"id":"story_text:86888945039704832","en":"Nono","ru":"Ноно"}
@@ -39241,7 +39241,7 @@
 {"id":"story_text:88004369521312768","en":"Well... The thing is... Chiru came to me for help...","ru":"Ну... Дело в том, что Тиру просит о помощи..."}
 {"id":"story_text:88004373816279808","en":"Chiruru","ru":"Тируру"}
 {"id":"story_text:88004373816280064","en":"It seems to have something to do with Leafox...","ru":"Похоже, это как-то связано с Листолисом..."}
-{"id":"story_text:88004373816280576","en":"What?! Did Leafox do something?","ru":"Что?! Листолис что-то натворил?"}
+{"id":"story_text:88004373816280576","en":"What?! Did Leafox do something to you?","ru":"Что?! Листолис что-то тебе сделал?"}
 {"id":"story_text:88004373816281088","en":"Could Leafox and Chiru be fighting...?","ru":"Может, Листолис и Тиру поссорились?.."}
 {"id":"story_text:88004378111247104","en":"Chiruru","ru":"Тируру"}
 {"id":"story_text:88004378111247360","en":"I don't know exactly...\nBut Chiru seems really upset.","ru":"Подробностей я не знаю…\nНо Тиру, похоже, очень переживает."}
@@ -40834,7 +40834,7 @@
 {"id":"story_text:89348668515156992","en":"Hmm, the Starborn and I already know Wingfolk Village well.\nBut I bet our cow-horned friend and the Pammies are dying to look around.","ru":"Мы со Звездорождённым уже хорошо знаем Деревню крылатых.\nА вот нашей рогатой подруге и памми наверняка хочется всё осмотреть.|Мы со Звездорождённой уже хорошо знаем Деревню крылатых.\nА вот нашей рогатой подруге и памми наверняка хочется всё осмотреть."}
 {"id":"story_text:89348672810124288","en":"After a short rest in Wingfolk Village, Katalua went to get to know the locals a little better.","ru":"Немного отдохнув в Деревне крылатых, любопытная Каталуа пошла знакомиться с местными жителями."}
 {"id":"story_text:89348677105091328","en":"Katalua","ru":"Каталуа"}
-{"id":"story_text:89348677105091584","en":"...I've heard before that pulling out\na feather and blowing it at someone is how Wingfolk insult people...\nAnd that once a year there's a \"Molting Festival\" where everyone shakes off their old feathers...","ru":"…Я раньше слышала, что если выдернуть\nперо и сдуть его в сторону человека — это у крылатых означает оскорбление…\nА ещё раз в год бывает «Праздник линьки», когда все стряхивают старые перья…"}
+{"id":"story_text:89348677105091584","en":"I once heard that pulling out a feather and blowing it at someone is how the Wingfolk insult people…\nAnd that once a Covenant they hold a “Molting Festival,” where everyone shakes off their old feathers…","ru":"Слышала, у крылатых есть такое оскорбление: выдернуть перо и сдуть его в сторону другого…\nА ещё раз в завет у них бывает «Праздник линьки», когда все стряхивают старые перья…"}
 {"id":"story_text:89348681400058624","en":"Katalua","ru":"Каталуа"}
 {"id":"story_text:89348681400058880","en":"That's why I always thought Wingfolk were a bit strange.","ru":"Вот поэтому я всегда считала крылатых немного странными."}
 {"id":"story_text:89348685695025920","en":"Saturu","ru":"Сатуру"}
@@ -40989,7 +40989,7 @@
 {"id":"story_text:89380859295040256","en":"Katalua","ru":"Каталуа"}
 {"id":"story_text:89380859295040512","en":"Why is everyone here? D-did I do something wrong!?","ru":"Почему вы все здесь? Я ч-что-то натворила!?"}
 {"id":"story_text:89380863590007552","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:89380863590007808","en":"Calm down, Katalua.\nThis is the edge of Charlulu Village, but why were you sleeping out here?","ru":"Успокойся, Каталуа.\nЭто окраина деревни Шарлулу, но почему ты спала здесь?"}
+{"id":"story_text:89380863590007808","en":"Calm down, Katalua.\nWhy were you sleeping on the outskirts of the village?","ru":"Успокойся, Каталуа.\nПочему ты спала на окраине деревни?"}
 {"id":"story_text:89380867884974848","en":"Katalua","ru":"Каталуа"}
 {"id":"story_text:89380867884975104","en":"The edge of the village? Ah, oh no... I only meant to nap for a little bit...","ru":"Окраина деревни? А, ой... я же хотела только чуть-чуть вздремнуть..."}
 {"id":"story_text:89380872179942144","en":"Terara","ru":"Терара"}
@@ -41023,11 +41023,11 @@
 {"id":"story_text:89380932309484288","en":"Lumi","ru":"Луми"}
 {"id":"story_text:89380932309484544","en":"Say, Katalua, why didn't you ask Lilika how to farm?\nShe's the expert around here.","ru":"Кстати, Каталуа, почему ты не спросила Лилику, как работать в поле?\nУж кто-кто, а она в этом деле разбирается."}
 {"id":"story_text:89380936604451584","en":"Katalua","ru":"Каталуа"}
-{"id":"story_text:89380936604451840","en":"I did think about asking... but Lilika always seems so busy tending the field every day,\nand I couldn't find the right moment to speak up... so I got a little timid about it...","ru":"Я и правда думала спросить... но Лилика каждый день так занята уходом за полем,\nи я никак не могла найти момент, чтобы заговорить... и немного застеснялась..."}
+{"id":"story_text:89380936604451840","en":"I thought about asking, but Lilika always looks so busy working in the fields…\nI couldn't decide when I could ask without getting in her way…","ru":"Я хотела спросить, но Лилика каждый день так занята в поле…\nНе знала, когда к ней подойти, чтобы не помешать…"}
 {"id":"story_text:89380940899418880","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:89380940899419136","en":"It's okay, Katalua. I can teach you too.","ru":"Всё в порядке, Каталуа. Я тоже могу тебя научить."}
 {"id":"story_text:89380945194386176","en":"Katalua","ru":"Каталуа"}
-{"id":"story_text:89380945194386432","en":"Huh? Starborn, are you really sure?","ru":"А? Звездорождённый, ты правда не против?|А? Звездорождённая, ты правда не против?"}
+{"id":"story_text:89380945194386432","en":"Huh? You, Starborn? R-really?","ru":"А? Ты, Звездорождённый? П-правда?|А? Ты, Звездорождённая? П-правда?"}
 {"id":"story_text:89380945194386944","en":"When it comes to Farm Work, nobody's better than me.","ru":"В работе на ферме мне нет равных."}
 {"id":"story_text:89380945194387456","en":"I was just hoping for someone to help me dig holes, actually.","ru":"Мне как раз не хватало кого-нибудь, кто поможет копать ямы."}
 {"id":"story_text:89380949489353472","en":"Terara","ru":"Терара"}
@@ -41035,7 +41035,7 @@
 {"id":"story_text:89380953784320768","en":"Lumi","ru":"Луми"}
 {"id":"story_text:89380953784321024","en":"Mm. It'd save far more time than trekking all the way out to a lonely spot every day.","ru":"Угу. Это сэкономит куда больше времени, чем каждый день таскаться в такую даль."}
 {"id":"story_text:89380958079288064","en":"Katalua","ru":"Каталуа"}
-{"id":"story_text:89380958079288320","en":"If everyone says it's all right... then please, teach me, Starborn!","ru":"Раз вы все так говорите… Тогда научи меня, пожалуйста, Звездорождённый!|Раз вы все так говорите… Тогда научи меня, пожалуйста, Звездорождённая!"}
+{"id":"story_text:89380958079288320","en":"Th-thank you… I’m counting on you, Starborn!","ru":"С-спасибо… Буду на тебя рассчитывать, Звездорождённый!|С-спасибо… Буду на тебя рассчитывать, Звездорождённая!"}
 {"id":"story_text:89380962374255360","en":"Katalua","ru":"Каталуа"}
 {"id":"story_text:89380962374255616","en":"What a relief... Now I won't have to carry the hoe all the way out here again.","ru":"Как хорошо… Больше не придётся тащить мотыгу в такую даль."}
 {"id":"story_text:89380966669222656","en":"{playerName}","ru":"{playerName}"}

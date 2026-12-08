@@ -182,7 +182,7 @@
 {"id":"playercard_dress:43555263350528","en":"Icon \"Unfinished Orange Poem\"","ru":"Значок «Незаконченная оранжевая поэма»"}
 {"id":"playercard_dress:43555263350784","en":"Unlock Ruby's \"Unfinished Orange Poem\" Tuning to obtain this icon.","ru":"Откроется вместе с настройкой Руби «Незаконченная оранжевая поэма»."}
 {"id":"playercard_dress:43555263351040","en":"\"How about helping me design my next creation today? Hmph, don't lump me in with all the mediocrities around here. I'm hard to please.\"","ru":"«Может, сегодня вместе продумаем мой следующий проект? Хм, не равняй меня со всякими посредственностями. Мне непросто угодить.»."}
-{"id":"playercard_dress:43555263353088","en":"\"Today you're helping me design my next creation! Hmph, those other people might be easy to please. I've got higher standards.\"\nUnlock Ruby's \"Unfinished Orange Poem\" Tuning to obtain this icon.","ru":"«Сегодня ты поможешь мне придумать следующий проект! Хм, всяких там, может, и легко порадовать, а мне угодить непросто.».\nОткроется вместе с настройкой Руби «Незаконченная оранжевая поэма»."}
+{"id":"playercard_dress:43555263353088","en":"“How about you help me design my next creation today? Hmph! Don't lump me in with those ordinary folks. I'm hard to please.”\nUnlock Ruby’s “Unfinished Orange Poem” Tuning to obtain this icon.","ru":"«Сегодня ты поможешь мне придумать следующий проект! Хм, не ровняй меня с заурядными людьми. Мне не так-то просто угодить!»\nОткроется вместе с настройкой Руби «Незаконченная оранжевая поэма»."}
 {"id":"playercard_dress:43559558316544","en":"Whisper of the Wind","ru":"Шёпот ветра"}
 {"id":"playercard_dress:43559558317824","en":"Icon \"Whisper of the Wind\"","ru":"Значок «Шёпот ветра»"}
 {"id":"playercard_dress:43559558318080","en":"Unlock Symphoria's \"Whisper of the Wind\" Tuning to obtain this icon.","ru":"Откроется вместе с настройкой Симфории «Шёпот ветра»."}
@@ -227,7 +227,7 @@
 {"id":"playercard_dress:43593918056192","en":"Icon \"Bearer of a Glorious Name\"","ru":"Значок «Носительница славного имени»"}
 {"id":"playercard_dress:43593918056448","en":"Unlock Shalle's \"Bearer of a Glorious Name\" Tuning to obtain this icon.","ru":"Откроется вместе с настройкой Шалль «Носительница славного имени»."}
 {"id":"playercard_dress:43593918056704","en":"\"You're awake? Did you sleep well? Hee-hee, you couldn't possibly have had nightmares. I'm here, after all. You can sleep easy.\"","ru":"«Вы проснулись? Хорошо спалось? Хи-хи, какие уж тут кошмары. Я ведь рядом. Спите спокойно.»."}
-{"id":"playercard_dress:43593918058752","en":"\"You're awake? Did you sleep well? Hee-hee, you couldn't possibly have had nightmares. I'm here, after all. You can sleep easy.\"\nUnlock Shalle's \"Bearer of a Glorious Name\" Tuning to obtain this icon.","ru":"«Вы проснулись? Хорошо спалось? Хи-хи, какие уж тут кошмары. Я ведь рядом. Спите спокойно.».\nОткроется вместе с настройкой Шалль «Носительница славного имени»."}
+{"id":"playercard_dress:43593918058752","en":"“You’re awake? Did you sleep well? Hehe, there’s no reason to have nightmares with me here. Rest easy.”\nUnlock Shalle’s “Bearer of a Glorious Name” Tuning to obtain this icon.","ru":"«Вы уже проснулись? Хорошо спалось? Хи-хи, какие уж тут кошмары. Я ведь рядом. Спите спокойно».\nОткроется вместе с настройкой Шалль «Носительница славного имени»."}
 {"id":"playercard_dress:43598213022208","en":"The Hawk Lord's Resolve","ru":"Решимость Ястребиной владычицы"}
 {"id":"playercard_dress:43598213023488","en":"Icon \"The Hawk Lord's Resolve\"","ru":"Значок «Решимость Ястребиной владычицы»"}
 {"id":"playercard_dress:43598213023744","en":"Unlock Faridah's \"The Hawk Lord's Resolve\" Tuning to obtain this icon.","ru":"Откроется вместе с настройкой Фариды «Решимость Ястребиной владычицы»."}
@@ -428,11 +428,11 @@
 {"id":"playercard_dress:86771224283136","en":"A golden cottongrass without a name. Like every plant, it will have one of its own someday.","ru":"У этой золотистой пушицы пока нет имени. Когда-нибудь оно у неё появится, как у всех растений."}
 {"id":"playercard_dress:86771224283392","en":"A golden cottongrass without a name. Like every plant, it will have one of its own someday.","ru":"У этой золотистой пушицы пока нет имени. Когда-нибудь оно у неё появится, как у всех растений."}
 {"id":"playercard_dress:86771224285440","en":"A golden cottongrass without a name. Like every plant, it will have one of its own someday.","ru":"У этой золотистой пушицы пока нет имени. Когда-нибудь оно у неё появится, как у всех растений."}
-{"id":"playercard_dress:86775519248896","en":"Featherleaf Tree Ornament","ru":"Украшение из перистолистного дерева"}
-{"id":"playercard_dress:86775519250176","en":"Backdrop \"Featherleaf Tree Ornament\"","ru":"Фон «Украшение из перистолистного дерева»"}
-{"id":"playercard_dress:86775519250432","en":"An ornament made from a Featherleaf tree specimen.","ru":"Украшение из образца перистолистного дерева."}
-{"id":"playercard_dress:86775519250688","en":"An ornament made from a Featherleaf tree specimen.","ru":"Украшение из образца перистолистного дерева."}
-{"id":"playercard_dress:86775519252736","en":"An ornament made from a Featherleaf tree specimen.","ru":"Украшение из образца перистолистного дерева."}
+{"id":"playercard_dress:86775519248896","en":"Featherleaf Ornament","ru":"Украшение из перистого листа"}
+{"id":"playercard_dress:86775519250176","en":"Backdrop “Featherleaf Ornament”","ru":"Фон «Украшение из перистого листа»"}
+{"id":"playercard_dress:86775519250432","en":"An ornament made from a Featherleaf specimen.","ru":"Украшение из образца перистого листа."}
+{"id":"playercard_dress:86775519250688","en":"An ornament made from a Featherleaf specimen.","ru":"Украшение из образца перистого листа."}
+{"id":"playercard_dress:86775519252736","en":"An ornament made from a Featherleaf specimen.","ru":"Украшение из образца перистого листа."}
 {"id":"playercard_dress:86779814216192","en":"Anboson Leaf-Feather\nOrnament","ru":"Украшение из\nлистовых перьев Анбосона"}
 {"id":"playercard_dress:86779814217472","en":"Backdrop \"Anboson Leaf-Feather Ornament\"","ru":"Фон «Украшение из листовых перьев Анбосона»"}
 {"id":"playercard_dress:86779814217728","en":"An ornament made from a specimen of Anboson leaf-feathers.","ru":"Украшение из образца листовых перьев Анбосона."}

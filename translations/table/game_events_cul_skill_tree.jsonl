@@ -84,15 +84,15 @@
 {"id":"game_events_cul_skill_tree:3453153709312","en":"The whole team's Starpolar Charge recovery rate increases by 20%.","ru":"Скорость восстановления звёзднополярного заряда всей команды повышается на 20%."}
 {"id":"game_events_cul_skill_tree:3457448676352","en":"Offense-Defense Reversal V","ru":"Обращение нападения и защиты V"}
 {"id":"game_events_cul_skill_tree:3457448676608","en":"The whole team's DEF increases by 20%.","ru":"Защита всей команды повышается на 20%."}
-{"id":"game_events_cul_skill_tree:3461743643648","en":"The Pursuit of Mastery: Counter Slash","ru":"Стремление к мастерству: Ответный разрез"}
-{"id":"game_events_cul_skill_tree:3461743643904","en":"After Counter Slash reaches SS, Energy recovery rate increases by a further 0.03% for each point of Counter Slash affinity 1 (stackable).","ru":"После достижения ответным разрезом ранга SS скорость восстановления энергии дополнительно повышается на 0.03% за каждую единицу атрибута ответного разреза 1 (складывается)."}
-{"id":"game_events_cul_skill_tree:3466038609920","en":"Current training focus is Counter Slash.","ru":"Текущее направление тренировки — «Ответный разрез»."}
+{"id":"game_events_cul_skill_tree:3461743643648","en":"The Pursuit of Mastery: Counter Technique","ru":"Стремление к мастерству: Контрприём"}
+{"id":"game_events_cul_skill_tree:3461743643904","en":"After Counter Technique reaches SS, Energy recovery rate increases by a further 0.03% for each point of Counter Technique affinity 1 (stackable).","ru":"После достижения контрприёмом ранга SS скорость восстановления энергии дополнительно повышается на 0.03% за каждую единицу атрибута контрприёма 1 (складывается)."}
+{"id":"game_events_cul_skill_tree:3466038609920","en":"Current training focus is Counter Technique.","ru":"Текущее направление тренировки — «Контрприём»."}
 {"id":"game_events_cul_skill_tree:3466038610944","en":"Safe Return I","ru":"Благополучное возвращение I"}
 {"id":"game_events_cul_skill_tree:3466038611200","en":"After Minamoto Chiyo activates a Starflash Skill, gains a Shield equal to 20% of her Max HP and also increases her Stagger Resistance (duration: 15s).","ru":"После активации Минамото Тиё навыка звёздной вспышки она получает щит в размере 20% от максимального запаса HP, а также повышает своё сопротивление оглушению (длительность: 15 с)."}
-{"id":"game_events_cul_skill_tree:3470333577216","en":"Current training focus is Counter Slash.","ru":"Текущее направление тренировки — «Ответный разрез»."}
+{"id":"game_events_cul_skill_tree:3470333577216","en":"Current training focus is Counter Technique.","ru":"Текущее направление тренировки — «Контрприём»."}
 {"id":"game_events_cul_skill_tree:3470333578240","en":"Safe Return II","ru":"Благополучное возвращение II"}
 {"id":"game_events_cul_skill_tree:3470333578496","en":"After switching the controlled character, restores HP to the whole team equal to 8% of own Max HP (cooldown: 10s).","ru":"После смены управляемого персонажа всей команде восстанавливается HP в размере 8% от собственного максимального запаса HP (перезарядка: 10 с)."}
-{"id":"game_events_cul_skill_tree:3474628544512","en":"Current training focus is Counter Slash, or Shalle's support level is maxed.","ru":"Текущее направление тренировки — «Ответный разрез», либо уровень поддержки Шалль максимален."}
+{"id":"game_events_cul_skill_tree:3474628544512","en":"Current training focus is Counter Technique, or Shalle's support level is maxed.","ru":"Текущее направление тренировки — «Контрприём», либо уровень поддержки Шалль максимален."}
 {"id":"game_events_cul_skill_tree:3474628545536","en":"The King's Sword Arts","ru":"Искусство меча короля"}
 {"id":"game_events_cul_skill_tree:3474628545792","en":"After activating a Starflash Skill, the whole team's Starecho Skill cooldown is reduced by 50%, and all allies' Starpolar Charge increases by 10 (cooldown: 10s).","ru":"После активации навыка звёздной вспышки время перезарядки навыка звёздного эха всей команды сокращается на 50%, а звёзднополярный заряд всех союзников повышается на 10 (перезарядка: 10 с)."}
 {"id":"game_events_cul_skill_tree:3869765536768","en":"Ambush I","ru":"Засада I"}

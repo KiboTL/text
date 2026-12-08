@@ -698,22 +698,22 @@
 {"id":"common_item:1348624025911552","en":"Gold Drop","ru":"Золотая капля"}
 {"id":"common_item:1348624025911808","en":"A common flower used in cooking.","ru":"Обычный цветок, который используют в кулинарии."}
 {"id":"common_item:1348624025912064","en":"A golden flower with a fresh scent. Gold Drops bloom in the morning and collect plenty of dew by midday.","ru":"Золотистый цветок со свежим ароматом. Золотые капли распускаются утром, а к полудню на них скапливается много росы."}
-{"id":"common_item:1348624025914368","en":"Flower","ru":"Цветок"}
+{"id":"common_item:1348624025914368","en":"Flowers","ru":"Цветы"}
 {"id":"common_item:1348624025917440","en":"Area gathering","ru":"Сбор в области"}
 {"id":"common_item:1348628320878848","en":"Windybell","ru":"Виндибелл"}
 {"id":"common_item:1348628320879104","en":"A common flower used in cooking.","ru":"Обычный цветок, который используют в кулинарии."}
 {"id":"common_item:1348628320879360","en":"Windybell grows only in breezy places. Delicate tassels peek out between its petals. Rinse the petals one by one before adding them to a dish for a touch of color and flavor.","ru":"Виндибелл растёт только там, где свободно гуляет ветер. Между лепестками виднеются тонкие кисточки. Тщательно промытые лепестки придают блюду яркий цвет и тонкий вкус."}
-{"id":"common_item:1348628320881664","en":"Flower","ru":"Цветок"}
+{"id":"common_item:1348628320881664","en":"Flowers","ru":"Цветы"}
 {"id":"common_item:1348628320884736","en":"Area gathering","ru":"Сбор в области"}
 {"id":"common_item:1348632615846144","en":"Swiftie","ru":"Свифти"}
 {"id":"common_item:1348632615846400","en":"A common flower used in cooking.","ru":"Обычный цветок, который используют в кулинарии."}
 {"id":"common_item:1348632615846656","en":"A beautiful flower that looks like a certain kind of Kibo. Long hours in the sun give it its distinctive color. Someone with poor eyesight might even mistake it for a Kibo.","ru":"Красивый цветок, похожий на один из видов кибо. Долгое пребывание на солнце придаёт ему особый оттенок. Если зрение подводит, его легко принять за кибо."}
-{"id":"common_item:1348632615848960","en":"Flower","ru":"Цветок"}
+{"id":"common_item:1348632615848960","en":"Flowers","ru":"Цветы"}
 {"id":"common_item:1348632615852032","en":"Area gathering","ru":"Сбор в области"}
 {"id":"common_item:1348636910813440","en":"Kaduria","ru":"Кадурия"}
 {"id":"common_item:1348636910813696","en":"A common flower used in cooking.","ru":"Обычный цветок, который используют в кулинарии."}
 {"id":"common_item:1348636910813952","en":"A faintly glowing, cup-shaped flower common in ponds and lakes. Once picked, Kaduria ripens quickly. Its glow fades, and a fruit shaped like a feathery leaf forms inside the flower. Wild Gayaks often drink from ponds where Kaduria grows. That might be where it got its name.","ru":"Чашевидный цветок с лёгким свечением. Часто встречается в прудах и озёрах. После сбора кадурия быстро созревает: свет меркнет, а внутри цветка появляется плод, похожий на перистый лист. К прудам, где растёт кадурия, часто приходят на водопой дикие гаяки. Возможно, отсюда и пошло название цветка."}
-{"id":"common_item:1348636910816256","en":"Flower","ru":"Цветок"}
+{"id":"common_item:1348636910816256","en":"Flowers","ru":"Цветы"}
 {"id":"common_item:1348636910819328","en":"Area gathering","ru":"Сбор в области"}
 {"id":"common_item:1361508927799552","en":"Fiber","ru":"Волокно"}
 {"id":"common_item:1361508927799808","en":"A common fiber with many uses.","ru":"Обычное волокно для самых разных изделий."}
@@ -1185,52 +1185,52 @@
 {"id":"common_item:2143192975671552","en":"Thunder Crown","ru":"Корона грома"}
 {"id":"common_item:2143192975671808","en":"Required to evolve Boaraga into Kinglaraga.","ru":"Требуется для эволюции Боараги в Кинглагу."}
 {"id":"common_item:2143192975672064","en":"This sharp horn is a symbol of Kinglaraga's greatest glory. Whoever inherits it has a chance to become the next king.","ru":"Этот острый рог символизирует высшую славу Кинглаги. Тот, кто его унаследует, получит шанс стать новым королём."}
-{"id":"common_item:2143192975674368","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143192975674368","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143192975677440","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2143197270638848","en":"Metamorphosis Mirror","ru":"Зеркало метаморфозы"}
 {"id":"common_item:2143197270639104","en":"Required to evolve Lepidelic into Phantomfly.","ru":"Требуется для эволюции Лепиделика в Призракрыла."}
 {"id":"common_item:2143197270639360","en":"A Phantomfly has placed its spirit inside this mirror. A Lepidelic that looks into it answers the spirit's call. A seed takes root in its heart, one that will let it become a Phantomfly.","ru":"Призракрыл заключил в этом зеркале свой дух. Лепиделик, заглянувший в зеркало, откликается на его зов. В сердце Лепиделика прорастает семя, которое позволит ему стать Призракрылом."}
-{"id":"common_item:2143197270641664","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143197270641664","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143197270644736","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2143201565606144","en":"Veteran's Emblem","ru":"Знак ветерана"}
 {"id":"common_item:2143201565606400","en":"Required to evolve Trimannda into Giganshaura.","ru":"Требуется для эволюции Триманды в Гигансёуру."}
 {"id":"common_item:2143201565606656","en":"Only a battle-hardened Trimannda can claim this badge of honor, which carries the fighting spirit of a Giganshaura.","ru":"Знак отличия достаётся лишь Тримандам, закалённым в боях. В нём живёт боевой дух Гигансёуры."}
-{"id":"common_item:2143201565608960","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143201565608960","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143201565612032","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2143205860573440","en":"Breath of Resentment","ru":"Дыхание обиды"}
 {"id":"common_item:2143205860573696","en":"Required to evolve Drogeko into Folog.","ru":"Требуется для эволюции Дрогеко в Фолога."}
 {"id":"common_item:2143205860573952","en":"A violet mist of concentrated resentment fills this little bottle. Hold it to your ear and you might hear a plaintive wail. Is it just your imagination? Strangely, Drogeko loves this bottle and draws strength to evolve from the resentment inside, which never seems to run out.","ru":"В маленьком флаконе клубится фиолетовый туман, сгустившийся из затаённой обиды. Если поднести флакон к уху, можно услышать жалобный стон. Или только кажется? Как ни странно, Дрогеко обожает этот флакон и черпает в его неиссякаемой обиде силы для эволюции."}
-{"id":"common_item:2143205860576256","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143205860576256","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143205860579328","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2143210155540736","en":"Scorching Lava","ru":"Раскалённая лава"}
 {"id":"common_item:2143210155540992","en":"Required to evolve Almaro into Magmalos.","ru":"Требуется для эволюции Альмаро в Магмалоса."}
 {"id":"common_item:2143210155541248","en":"This lava is so hot that even Almaro envies it. It seems to give Almaro an even stronger desire to evolve.","ru":"Лава так горяча, что даже Альмаро ей завидует. Похоже, при виде неё Альмаро ещё сильнее хочет эволюционировать."}
-{"id":"common_item:2143210155543552","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143210155543552","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143210155546624","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2143214450508032","en":"Exceptionally Hard Ore","ru":"Необычайно твёрдая руда"}
 {"id":"common_item:2143214450508288","en":"Required to evolve Rubytle into Crimzor.","ru":"Требуется для эволюции Рубитла в Кримзора."}
 {"id":"common_item:2143214450508544","en":"For some reason, this ore is exceptionally hard. Rubytle seems to find it delicious all the same. Trying to bite through it unleashes the boundless potential within Rubytle…","ru":"По какой-то причине эта руда необычайно твёрдая, но Рубитлу она, похоже, очень по вкусу. В попытке разгрызть её Рубитл высвобождает весь свой безграничный потенциал…"}
-{"id":"common_item:2143214450510848","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143214450510848","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143214450513920","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2143218745475328","en":"Underground Treasure","ru":"Подземное сокровище"}
 {"id":"common_item:2143218745475584","en":"Required to evolve Senzaro into Granzalos.","ru":"Требуется для эволюции Сендзаро в Гранзалоса."}
 {"id":"common_item:2143218745475840","en":"To anyone else it's a worthless fragment. To Senzaro it's a treasure. Ever since Senzaro found something to protect, its growth has been astonishing.","ru":"Для других это всего лишь бесполезный осколок, а для Сендзаро — настоящее сокровище. С тех пор как у Сендзаро появилось то, что хочется защитить, рост кибо поразителен."}
-{"id":"common_item:2143218745478144","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143218745478144","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143218745481216","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2143227335409920","en":"Thunderstruck Branch","ru":"Ветвь, поражённая молнией"}
 {"id":"common_item:2143227335410176","en":"Required to evolve Raidon into Striyak.","ru":"Требуется для эволюции Райдона в Стрияка."}
 {"id":"common_item:2143227335410432","en":"This strange branch grew more vigorous after being struck by lightning. Raidon can sense the powerful life force within, which helps it evolve.","ru":"В эту необычную ветвь ударила молния, и ветвь стала только крепче. Райдон чувствует в ней мощную жизненную силу, которая помогает ему эволюционировать."}
-{"id":"common_item:2143227335412736","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143227335412736","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143227335415808","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2143231630377216","en":"Crimson Moonmist Bloom","ru":"Цветок багровой лунной дымки"}
 {"id":"common_item:2143231630377472","en":"Required to evolve Shadiva into Vespervamp.","ru":"Требуется для эволюции Шадивы в Сумерокрыла."}
 {"id":"common_item:2143231630377728","en":"A striking magical flower born of Shadiva's intense emotions. It can plunge thinking beings into nightmares. Shadiva is immune to its effects, and the flower is an important catalyst for its evolution.","ru":"Яркий волшебный цветок, рождённый сильными чувствами Шадивы. Он способен погружать разумных существ в кошмары. Для Шадивы он безвреден и служит важным катализатором эволюции."}
-{"id":"common_item:2143231630380032","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143231630380032","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143231630383104","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2143235925344512","en":"Light and Shadow Stone","ru":"Камень света и тени"}
 {"id":"common_item:2143235925344768","en":"Required to evolve Mephon into Mewolf.","ru":"Требуется для эволюции Мефона в Мьювольфа."}
 {"id":"common_item:2143235925345024","en":"A crystal forged in harsh conditions that holds two distinct kinds of energy. They seem at odds, yet are intimately entwined. Mephon sees itself in that bond, and the stone brings it a moment of profound insight.","ru":"Этот кристалл образовался в суровых условиях и заключает в себе два вида энергии. Они кажутся несовместимыми, хотя на деле тесно связаны. Мефон узнаёт в этой связи себя, и камень помогает ему многое понять."}
-{"id":"common_item:2143235925347328","en":"Kibo Evolution Item","ru":"Предмет для эволюции кибо"}
+{"id":"common_item:2143235925347328","en":"Kibo Growth Item","ru":"Предмет для развития кибо"}
 {"id":"common_item:2143235925350400","en":"Farm — Sparkling Curios","ru":"Ферма — Сверкающие диковины"}
 {"id":"common_item:2151778615296256","en":"Pristine Trace","ru":"Безупречный след"}
 {"id":"common_item:2151778615296512","en":"A trace of a memory that has yet to take shape. Used for Observation of Origins, Everlasting Observation, and Eternal Order Observation.","ru":"След памяти, которая ещё не обрела форму. Используется в «Наблюдении истока», «Непреходящем наблюдении» и «Наблюдении вечного порядка»."}

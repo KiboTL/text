@@ -3301,7 +3301,7 @@
 {"id":"story_convenient:130789489399301376","en":"Lumi","ru":"Луми"}
 {"id":"story_convenient:130789489399301632","en":"Hmm... I can't believe the furnace actually caught fire...","ru":"Хм... Вот уж не думала, что печь и правда загорится..."}
 {"id":"story_convenient:130789493694268672","en":"Tiffy","ru":"Тиффи"}
-{"id":"story_convenient:130789493694268928","en":"Um... how about we ask Chiruru?\nMaybe the answer we're looking for is in those wood carvings!","ru":"Эм... может, спросим Тируру?\nВозможно, ответ, который мы ищем, кроется именно в этих деревянных скульптурах!"}
+{"id":"story_convenient:130789493694268928","en":"How about asking Chiruru? Maybe the wood carving holds the answer!","ru":"Может, спросим Чирулу? Вдруг ответ подскажет та деревянная фигурка!"}
 {"id":"story_convenient:130911036973778176","en":"Lisa","ru":"Лиза"}
 {"id":"story_convenient:130911036973778432","en":"I can't seem to settle down...","ru":"Что-то мне не по себе..."}
 {"id":"story_convenient:130911041268745472","en":"{playerName}","ru":"{playerName}"}
@@ -7424,7 +7424,7 @@
 {"id":"story_convenient:2190873559402808576","en":"Terara","ru":"Терара"}
 {"id":"story_convenient:2190873559402808832","en":"What should we do with these Evolution Cult people?","ru":"Что нам делать с этими людьми из Культа эволюции?"}
 {"id":"story_convenient:2190873563697775872","en":"Lumi","ru":"Луми"}
-{"id":"story_convenient:2190873563697776128","en":"Just leave them be.\nThey've had everything stolen, so they shouldn't be able to cause any more trouble.","ru":"Просто оставьте их.\nУ них украли все вещи, так что больше они не набедокурят."}
+{"id":"story_convenient:2190873563697776128","en":"Just leave them be.\nTheir belongings were stolen, so they shouldn't be able to cause any more trouble.","ru":"Просто оставьте их.\nУ них украли вещи, так что больше они не набедокурят."}
 {"id":"story_convenient:2190873567992743168","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_convenient:2190873567992743424","en":"Yeah, let's head back and report to the Village Chief.","ru":"Ага, давай вернёмся и доложим Старосте."}
 {"id":"story_convenient:2190873988899538176","en":"Village Chief","ru":"Староста"}
@@ -7711,7 +7711,7 @@
 {"id":"story_convenient:2190884301116015872","en":"Metsa","ru":"Метса"}
 {"id":"story_convenient:2190884301116016128","en":"Yes. Starborn, may I borrow your workshop again?","ru":"Да. Звездорождённый, можно снова воспользоваться твоей мастерской?"}
 {"id":"story_convenient:2190884305410983168","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_convenient:2190884305410983424","en":"Sure, I promise.","ru":"Да, обещаю."}
+{"id":"story_convenient:2190884305410983424","en":"Of course.","ru":"Да, конечно."}
 {"id":"story_convenient:2190884726317778176","en":"Metsa","ru":"Метса"}
 {"id":"story_convenient:2190884726317778432","en":"We're making a sacred relic called the <color=#fed196>Sacred Tree Wedge</color>.","ru":"Мы сделаем священную реликвию под названием <color=#fed196>«Клин священного древа»</color>."}
 {"id":"story_convenient:2190884730612745472","en":"Metsa","ru":"Метса"}
@@ -7973,7 +7973,7 @@
 {"id":"story_convenient:2190893324842304768","en":"Terara","ru":"Терара"}
 {"id":"story_convenient:2190893324842305024","en":"Those stories of Gramps in his younger days\nmight actually be true...","ru":"Может, рассказы о молодости дедули\nи правда не выдумки..."}
 {"id":"story_convenient:2190893329137272064","en":"Village Chief","ru":"Староста"}
-{"id":"story_convenient:2190893329137272320","en":"Ho ho, I told you, didn't I.\nI'm still going strong—I haven't lived a hundred-some Covenants for nothing.","ru":"Хо-хо, я ведь говорил.\nЯ ещё в форме — не зря прожил более ста заветов."}
+{"id":"story_convenient:2190893329137272320","en":"Ho ho, I told you, didn't I?\nI haven't lived a hundred Covenants for nothing.","ru":"Хо-хо, я ведь говорил.\nНе зря я прожил сотню заветов."}
 {"id":"story_convenient:2190893333432239360","en":"Village Chief","ru":"Староста"}
 {"id":"story_convenient:2190893333432239616","en":"So, you youngsters,\nthink you can keep up with me?","ru":"Ну что, молодёжь,\nсможете за мной угнаться?"}
 {"id":"story_convenient:2190893337727206656","en":"Ral","ru":"Раль"}
@@ -7983,7 +7983,7 @@
 {"id":"story_convenient:2190893745749099776","en":"Symphoria","ru":"Симфория"}
 {"id":"story_convenient:2190893745749100032","en":"Frenzied Kibos are swarming in!\nTheir target must be... the Arrow Tower!","ru":"Взбешённые кибо наступают!\nИх цель... должно быть, Стрелковая башня!"}
 {"id":"story_convenient:2190893750044067072","en":"Lumi","ru":"Луми"}
-{"id":"story_convenient:2190893750044067328","en":"Starborn! Let's protect the Arrow Tower together!\nIt'll be bad if they hit our rear!","ru":"Звездорождённый! Давай вместе защитим Стрелковую башню!\nЕсли ударят в тыл, будет худо!"}
+{"id":"story_convenient:2190893750044067328","en":"Let's protect the Arrow Tower together!\nWe can't let them hit our rear!","ru":"Давай вместе защитим Стрелковую башню!\nНельзя дать им ударить в тыл!"}
 {"id":"story_convenient:2190894175245829376","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_convenient:2190894175245829632","en":"Fore and Fall!\nI'm here to help!","ru":"Форе и Фолл!\nЯ пришёл на помощь!"}
 {"id":"story_convenient:2190894179540796672","en":"Phantomfly","ru":"Призракрыл"}
@@ -8011,13 +8011,13 @@
 {"id":"story_convenient:2190895081483928832","en":"Faridah","ru":"Фарида"}
 {"id":"story_convenient:2190895081483929088","en":"Starborn... sorry, can you handle the enemies on the ground?\nThe sky is the Wingfolk's domain—leave it to us!","ru":"Звездорождённый... прости, можешь взять на себя врагов на земле?\nНебо — вотчина Крылатых, предоставь его нам!"}
 {"id":"story_convenient:2190895463736018176","en":"Mitty","ru":"Митти"}
-{"id":"story_convenient:2190895463736018432","en":"Take that!","ru":"Вот так!"}
+{"id":"story_convenient:2190895463736018432","en":"Eek!","ru":"Ай!"}
 {"id":"story_convenient:2190895468030985472","en":"Lumi","ru":"Луми"}
 {"id":"story_convenient:2190895468030985728","en":"Long-range attack magic! Starborn, dodge!","ru":"Магия дальнего боя! Звездорождённый, уклоняйся!"}
 {"id":"story_convenient:2190895472325952768","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_convenient:2190895472325953024","en":"Mitty, are you all right?","ru":"Митти, ты в порядке?"}
 {"id":"story_convenient:2190895476620920064","en":"Mitty","ru":"Митти"}
-{"id":"story_convenient:2190895476620920320","en":"N-no! It's nothing!","ru":"Н-нет! Всё в порядке!"}
+{"id":"story_convenient:2190895476620920320","en":"I-I'm fine!","ru":"Я… я в порядке!"}
 {"id":"story_convenient:2190895480915887360","en":"Symphoria","ru":"Симфория"}
 {"id":"story_convenient:2190895480915887616","en":"Such tremendous firepower...\nIf this attack keeps up, everyone fighting in the sky will be at a disadvantage!","ru":"Какая чудовищная мощь...\nЕсли этот обстрел продолжится, всем, кто сражается в небе, придётся туго!"}
 {"id":"story_convenient:2190895485210854656","en":"Lumi","ru":"Луми"}
@@ -8029,7 +8029,7 @@
 {"id":"story_convenient:2190895897527715072","en":"Symphoria","ru":"Симфория"}
 {"id":"story_convenient:2190895897527715328","en":"It's them casting the spells!\nWe have to stop them!","ru":"Это они читают заклинания!\nНужно их остановить!"}
 {"id":"story_convenient:2190895901822682368","en":"Mitty","ru":"Митти"}
-{"id":"story_convenient:2190895901822682624","en":"I'll help too!|I'll help too!","ru":"Я тоже помогу!|Я тоже помогу!"}
+{"id":"story_convenient:2190895901822682624","en":"I'm coming too!","ru":"Я тоже иду!"}
 {"id":"story_convenient:2190895906117649664","en":"Flammy","ru":"Фламми"}
 {"id":"story_convenient:2190895906117649920","en":"Tweet!","ru":"Пи-и!"}
 {"id":"story_convenient:2190895910412616960","en":"Faridah","ru":"Фарида"}
@@ -8432,7 +8432,7 @@
 {"id":"story_convenient:2190905775952495872","en":"Terara","ru":"Терара"}
 {"id":"story_convenient:2190905775952496128","en":"This is bad, he's fired up.\nKeep your distance!","ru":"Плохо дело, он разъярён.\nДержитесь подальше!"}
 {"id":"story_convenient:2190905814607201536","en":"Symphoria","ru":"Симфория"}
-{"id":"story_convenient:2190905814607201792","en":"Everyone, be careful!","ru":"Все, осторожно!"}
+{"id":"story_convenient:2190905814607201792","en":"Dire Beasts are being drawn here…\nStay on your guard!","ru":"Сюда стягиваются лютые звери…\nНе теряйте бдительности!"}
 {"id":"story_convenient:2190905818902168832","en":"Terara","ru":"Терара"}
 {"id":"story_convenient:2190905818902169088","en":"Whoa!\nWhat destructive power...","ru":"Ого!\nВот это разрушительная сила..."}
 {"id":"story_convenient:2190906201154258176","en":"Symphoria","ru":"Симфория"}
@@ -10854,7 +10854,7 @@
 {"id":"story_convenient:2233850303541675264","en":"Terara","ru":"Терара"}
 {"id":"story_convenient:2233850303541675520","en":"No sign of movement... Should we get closer?","ru":"Никаких признаков движения... Подойдём ближе?"}
 {"id":"story_convenient:2233850307836642560","en":"Symphoria","ru":"Симфория"}
-{"id":"story_convenient:2233850307836642816","en":"Yes, let's go.","ru":"Да, идёмте."}
+{"id":"story_convenient:2233850307836642816","en":"Yes, let's go too.","ru":"Да, мы тоже пойдём."}
 {"id":"story_convenient:2233850720153502976","en":"Lumi","ru":"Луми"}
 {"id":"story_convenient:2233850720153503232","en":"Wha—what? It came back to life!?","ru":"Ч-что? Он ожил?!"}
 {"id":"story_convenient:2233850724448470272","en":"Terara","ru":"Терара"}
@@ -11229,16 +11229,16 @@
 {"id":"story_convenient:2233892381336274432","en":"The statue's head lies shattered on the ground. The cracks are not from natural wear, but from violent destruction.","ru":"Голова статуи разбита на земле. Трещины не от естественного износа, а от жестокого разрушения."}
 {"id":"story_convenient:2233892810833004032","en":"A branch so thick. It's impossible to tell where it draws its nutrients from.","ru":"Настолько толстая ветвь. Непонятно, откуда она берёт питательные вещества."}
 {"id":"story_convenient:2233893240329733632","en":"Legend says that when a star falls, it slowly crumbles and scatters into fine sand. Its brilliance does not fade, and where it gathers, it becomes an endless, radiant blue sea—a sight surely no different from what lies before your eyes.","ru":"Легенда гласит: когда звезда падает, она медленно рассыпается и обращается в мелкий песок. Её сияние не угасает, и там, где оно собирается, возникает бескрайнее лучезарное синее море, — зрелище, что наверняка ничем не отличается от того, что раскинулось перед твоими глазами."}
-{"id":"story_convenient:2233893669826463232","en":"Needless to say, without wings it's hard to reach the other side. Trying recklessly would only1 drop you a layer down, so it's not a good option.","ru":"Само собой, без крыльев добраться до той стороны трудно. Безрассудная попытка лишь1 сбросит тебя на слой ниже, так что это не лучший выбор."}
+{"id":"story_convenient:2233893669826463232","en":"Without wings, it's hard to reach the other side.\nJump carelessly and you'll only fall to the first level. Hardly a good idea.","ru":"Без крыльев на ту сторону трудно добраться.\nЕсли прыгнуть наудачу, упадёшь на первый ярус. Так себе затея."}
 {"id":"story_convenient:2233894099323192832","en":"The break in the giant stone blade exposes the Energy Core inside. Dense Karma seeps out, drawing your gaze upward along its flow. Thick fog hides the blade halfway up. Its hilt may be on a higher level.","ru":"В разломе огромного каменного клинка видно энергетическое ядро. Наружу сочится густая карма. Взгляд невольно следует за ней вверх, туда, где клинок скрывается в тумане. Возможно, рукоять ярусом выше."}
 {"id":"story_convenient:2233894528819922432","en":"No ruin can resist new life. These greens are always the first to find past tragedies.","ru":"Никакие руины не устоят перед новой жизнью. Эта зелень всегда первой находит былые трагедии."}
 {"id":"story_convenient:2233894958316652032","en":"The sun, which should hang high in the sky, has fallen to the ground, so sunlight and dust are indistinguishable.","ru":"Солнце, что должно висеть высоко в небе, пало на землю, и теперь солнечный свет не отличить от пыли."}
 {"id":"story_convenient:2233895387813381632","en":"For a labyrinth Guardian to be in a room this small is a design of pure malice. Fortunately, it shows no sign of attacking us.","ru":"То, что Защитник лабиринта находится в такой тесной комнате, — поистине злонамеренный замысел. К счастью, он не выказывает намерения напасть на нас."}
 {"id":"story_convenient:2233895817310111232","en":"An implement from the Dragon King Era. It might be for holding coins, or perhaps for sweet drinks. Or it could conceivably be a Kibo Hut.","ru":"Приспособление Эпохи драконьих королей. Возможно, для монет, а возможно, для сладких напитков. Нельзя исключать и того, что это Хижина кибо."}
 {"id":"story_convenient:2233896246806840832","en":"A weapon rack found in every era. Its plain, unchanging form is the very limit of imagination.","ru":"Стойка для оружия, встречающаяся в любую эпоху. Её простой неизменный облик — предел воображения."}
-{"id":"story_convenient:2233896676303570432","en":"The incubators lining the entire wall seem to each have their purpose. But the upper rows are too high; without a tool, it would be hard to place eggs in them... Surely they didn't just throw them in?","ru":"Инкубаторы, выстроившиеся вдоль всей стены, похоже, у каждого имеют своё назначение. Но верхние ряды слишком высоки; без приспособления туда трудно положить яйца... Неужели их просто бросали внутрь?"}
+{"id":"story_convenient:2233896676303570432","en":"The incubators lining the wall seem to have different purposes.\nThe upper rows are too high to load with eggs without machinery…\nSurely they didn’t just toss the eggs in?","ru":"У инкубаторов вдоль всей стены, похоже, разное назначение.\nВерхние ряды слишком высоко, чтобы положить туда яйца без механизма…\nНеужели яйца просто забрасывали внутрь?"}
 {"id":"story_convenient:2233897105800300032","en":"A Dragonborn statue of a different shape. The outline is simple, and the form is rounded. Even so, its height far exceeds that of a human.","ru":"Изваяние драконорождённого иной формы. Очертания простые, форма округлая. И всё же в высоту оно намного превосходит человека."}
-{"id":"story_convenient:2233897535297029632","en":"It has the same shape as the crystal clusters growing along Karmana Shore. The energy is pure, and such crystals only form where there is abundant Star Vessel Energy. It has not yet been eroded by Sunya.","ru":"Она той же формы, что и скопления кристаллов, растущие по Берегу Карманы. Энергия чиста, и такие кристаллы рождаются лишь там, где достаточно Энергии Звёздного сосуда. Эрозия Суньи ещё не коснулась её."}
+{"id":"story_convenient:2233897535297029632","en":"It has the same shape as the crystal clusters growing along Karmana Shore.\nIts energy is pure. Crystals like this only form where Star Vessel Energy is plentiful.\nIt seems untouched by Sunya so far.","ru":"По форме этот кристалл похож на скопления кристаллов на берегу Карманы.\nЭнергия чиста. Такие кристаллы образуются лишь там, где много энергии Звёздного сосуда.\nПохоже, Сунья до него ещё не добралась."}
 {"id":"story_convenient:2233897964793758976","en":"Lumi","ru":"Луми"}
 {"id":"story_convenient:2233897964793759232","en":"Hm? Jils is asking for help? Did he get mixed up in some kind of trouble?","ru":"Хм? Джилс просит о помощи? Он что, вляпался в какую-то передрягу?"}
 {"id":"story_convenient:2233897969088726272","en":"{playerName}","ru":"{playerName}"}
@@ -11953,7 +11953,7 @@
 {"id":"story_convenient:2234001048303830272","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_convenient:2234001048303830528","en":"We can't let it rampage here.\nWe have to stop it somehow!","ru":"Нельзя позволить ему буйствовать здесь.\nНадо его как-то остановить!"}
 {"id":"story_convenient:2234001052598797568","en":"Minamoto Chiyo","ru":"Минамото Тиё"}
-{"id":"story_convenient:2234001052598797824","en":"The time has come to test Counter Slash...\nLeave this to me and Oborokage!","ru":"Пришло время испытать «Ответный разрез»...\nПредоставьте это мне и «Оборо»!"}
+{"id":"story_convenient:2234001052598797824","en":"The time has come to test Counter Technique…\nLeave this to me and Oborokage!","ru":"Пришло время испытать «Контрприём»…\nПредоставьте это мне и «Оборо»!"}
 {"id":"story_convenient:2234001473505592576","en":"Ruby","ru":"Руби"}
 {"id":"story_convenient:2234001473505592832","en":"The Keen Magic Swordswoman?\nYou've finally shown yourself!","ru":"Отточенная мастер клинка?\nНаконец-то ты показалась!"}
 {"id":"story_convenient:2234001477800559872","en":"Fergut","ru":"Фергут"}
@@ -11961,7 +11961,7 @@
 {"id":"story_convenient:2234001482095527168","en":"Minamoto Chiyo","ru":"Минамото Тиё"}
 {"id":"story_convenient:2234001482095527424","en":"I've found the mastermind!\nThat man from the Red Scorpion Gang was incited by the Evolution Cult and unleashed a Frenzied Kibo!","ru":"Я выяснила, кто за всем стоит!\nТот человек из Красного Скорпиона был подстрекаем Культом эволюции и выпустил взбешённого кибо!"}
 {"id":"story_convenient:2234001486390494464","en":"Ezio","ru":"Эцио"}
-{"id":"story_convenient:2234001486390494720","en":"Damn it, so it really was that idiot's doing!\nBut cleaning up after your underlings is a boss's duty...\nFrom now on, I'll have to go without eating Pepe Candy!","ru":"Проклятье, так это всё-таки выходка того дурака!\nНо разгребать за подчинёнными — обязанность главаря...\nС этого дня придётся обходиться без конфет «Пепе»!"}
+{"id":"story_convenient:2234001486390494720","en":"Damn it, so it really was that idiot's doing!\nBut a boss has to clean up his underlings' messes.\nI've got to do it, even if it means giving up Pepe Candy!","ru":"Проклятье, так это всё-таки выходка того дурака!\nНо главарю положено разгребать за своими.\nПридётся взяться за дело, даже если больше не видать конфет «Пепе»!"}
 {"id":"story_convenient:2234001490685461760","en":"Nameless","ru":"Безымянный"}
 {"id":"story_convenient:2234001490685462016","en":"Then I shall lend a hand as well!","ru":"Тогда и я помогу!"}
 {"id":"story_convenient:2234001903002322176","en":"Minamoto Chiyo","ru":"Минамото Тиё"}
@@ -20870,7 +20870,7 @@
 {"id":"story_convenient:43582334527603968","en":"Terara","ru":"Терара"}
 {"id":"story_convenient:43582334527604224","en":"Those stories about Grandpa when he was young…\nMaybe they're true after all.","ru":"Истории про дедушку в молодости…\nМожет, это и правда."}
 {"id":"story_convenient:43582338822571264","en":"Village Chief","ru":"Староста"}
-{"id":"story_convenient:43582338822571520","en":"Ho ho, I told you, didn't I?\nI'm still going strong—I haven't lived over a hundred Covenants for nothing.","ru":"Хо-хо, я же говорил.\nЯ всё ещё в строю — не зря прожил больше сотни заветов."}
+{"id":"story_convenient:43582338822571520","en":"Ho ho, I told you, didn't I?\nI haven't lived a hundred Covenants for nothing.","ru":"Хо-хо, я ведь говорил.\nНе зря я прожил сотню заветов."}
 {"id":"story_convenient:43582343117538560","en":"Village Chief","ru":"Староста"}
 {"id":"story_convenient:43582343117538816","en":"Well then, young folks,\nthink you can keep up with me?","ru":"Ну что, молодёжь,\nсможете за мной угнаться?"}
 {"id":"story_convenient:43582347412505856","en":"Ral","ru":"Раль"}
@@ -21196,7 +21196,7 @@
 {"id":"story_convenient:43620993528235264","en":"Lumi","ru":"Луми"}
 {"id":"story_convenient:43620993528235520","en":"What!?\nThen we have no choice but to run!","ru":"Что!?\nТогда нам ничего не остаётся, кроме как бежать!"}
 {"id":"story_convenient:43620997823202560","en":"Symphoria","ru":"Симфория"}
-{"id":"story_convenient:43620997823202816","en":"Watch out!","ru":"Берегись!"}
+{"id":"story_convenient:43620997823202816","en":"Watch out!\nThat attack will come again.","ru":"Осторожно!\nЭта атака повторится."}
 {"id":"story_convenient:43621002118169856","en":"Terara","ru":"Терара"}
 {"id":"story_convenient:43621002118170112","en":"This is never-ending!\nIsn't there a way to stop it!?","ru":"Это же бесконечно!\nРазве нет способа это остановить!?"}
 {"id":"story_convenient:43621410140062976","en":"Rudaris","ru":"Рударис"}
@@ -22906,7 +22906,7 @@
 {"id":"story_convenient:88047705741329664","en":"Kiri","ru":"Кири"}
 {"id":"story_convenient:88047705741329920","en":"A white Skyhawk? Haha, that's a good omen!","ru":"Белый Небесный ястреб? Ха-ха, это добрый знак!"}
 {"id":"story_convenient:88047710036296960","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_convenient:88047710036297216","en":"It's a shame I lost sight of it, though...","ru":"Жаль, теперь его не видно…"}
+{"id":"story_convenient:88047710036297216","en":"I lost sight of it…","ru":"Эх, теперь его не видно…"}
 {"id":"story_convenient:88047714331264256","en":"Kiri","ru":"Кири"}
 {"id":"story_convenient:88047714331264512","en":"Come to think of it... lately, a human in strange clothes has been\nwandering around these parts.\nCould it be that they're also looking for Skyhawks?","ru":"Кстати… Говорят, в последнее время здесь часто бродит человек в странной одежде.\nМожет, он тоже ищет небесных ястребов?"}
 {"id":"story_convenient:88047714331264768","en":"A human in strange clothes?","ru":"Человек в странной одежде?"}

@@ -1,28 +1,28 @@
 {"id":"goods:2156077877559808","en":"Clear Star Vessel Crystal","ru":"Прозрачный кристалл Звёздного сосуда"}
 {"id":"goods:2156077877560064","en":"Gives a character or Anima 2,000 EXP.","ru":"Даёт персонажу или аниме 2 000 ед. опыта."}
 {"id":"goods:2156077877565440","en":"Monthly purchase limit: {0}/{1}","ru":"Лимит покупки на месяц: {0}/{1}"}
-{"id":"goods:2156082172527104","en":"Shining Kibo Egg · Fire","ru":"Сияющее яйцо кибо · огонь"}
-{"id":"goods:2156082172527360","en":"Hatches into a Fire Kibo. It seems to carry a trace of a Jadefox.","ru":"Из этого яйца вылупится кибо стихии огня. Кажется, в нём чувствуется присутствие нефритового лисёнка."}
+{"id":"goods:2156082172527104","en":"Lustrous Emberbloom Egg","ru":"Блестящее яйцо огнецвета"}
+{"id":"goods:2156082172527360","en":"Hatches into a Fire Kibo. You are guaranteed to get a Jadefox within six hatches.","ru":"Из этого яйца вылупится кибо стихии огня. За шесть вылуплений вы обязательно получите нефритового лисёнка."}
 {"id":"goods:2156082172528640","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:2156082172532736","en":"Monthly purchase limit: {0}/{1}","ru":"Лимит покупки на месяц: {0}/{1}"}
-{"id":"goods:2156086467494400","en":"Special Kibo Egg · Fire","ru":"Особое яйцо кибо · огонь"}
-{"id":"goods:2156086467494656","en":"Hatches into a Fire Kibo. It seems to carry a trace of a Drafi.","ru":"Из этого яйца вылупится кибо стихии огня. Кажется, в нём чувствуется присутствие драфи."}
+{"id":"goods:2156086467494400","en":"Lustrous Blaze Egg","ru":"Блестящее яйцо пламени"}
+{"id":"goods:2156086467494656","en":"Hatches into a Fire Kibo. You are guaranteed to get a Drafi within six hatches.","ru":"Из этого яйца вылупится кибо стихии огня. За шесть вылуплений вы обязательно получите драфи."}
 {"id":"goods:2156086467495936","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:2156086467500032","en":"Monthly purchase limit: {0}/{1}","ru":"Лимит покупки на месяц: {0}/{1}"}
-{"id":"goods:2156090762461696","en":"Shining Kibo Egg · Water","ru":"Сияющее яйцо кибо · вода"}
-{"id":"goods:2156090762461952","en":"Hatches into a Water Kibo. It seems to carry a trace of a Razurin.","ru":"Из этого яйца вылупится кибо стихии воды. Кажется, в нём чувствуется присутствие разурина."}
+{"id":"goods:2156090762461696","en":"Lustrous Sapphire Egg","ru":"Блестящее сапфировое яйцо"}
+{"id":"goods:2156090762461952","en":"Hatches into a Water Kibo. You are guaranteed to get a Razurin within six hatches.","ru":"Из этого яйца вылупится кибо стихии воды. За шесть вылуплений вы обязательно получите разурина."}
 {"id":"goods:2156090762463232","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:2156090762467328","en":"Monthly purchase limit: {0}/{1}","ru":"Лимит покупки на месяц: {0}/{1}"}
-{"id":"goods:2156095057428992","en":"Shining Kibo Egg · Ice","ru":"Сияющее яйцо кибо · лёд"}
-{"id":"goods:2156095057429248","en":"Hatches into an Ice Kibo. It seems to carry a trace of a Snowbow.","ru":"Из этого яйца вылупится кибо стихии льда. Кажется, в нём чувствуется присутствие сноубоу."}
+{"id":"goods:2156095057428992","en":"Lustrous Snowfluff Egg","ru":"Блестящее яйцо снежного пуха"}
+{"id":"goods:2156095057429248","en":"Hatches into an Ice Kibo. You are guaranteed to get a Snowbow within six hatches.","ru":"Из этого яйца вылупится кибо стихии льда. За шесть вылуплений вы обязательно получите сноубоу."}
 {"id":"goods:2156095057430528","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:2156095057434624","en":"Monthly purchase limit: {0}/{1}","ru":"Лимит покупки на месяц: {0}/{1}"}
-{"id":"goods:2156099352396288","en":"Shining Kibo Egg · Wind","ru":"Сияющее яйцо кибо · ветер"}
-{"id":"goods:2156099352396544","en":"Hatches into a Wind Kibo. It seems to carry a trace of a Grifa.","ru":"Из этого яйца вылупится кибо стихии ветра. Кажется, в нём чувствуется присутствие грифы."}
+{"id":"goods:2156099352396288","en":"Lustrous Windwing Egg","ru":"Блестящее яйцо крыла ветра"}
+{"id":"goods:2156099352396544","en":"Hatches into a Wind Kibo. You are guaranteed to get a Grifa within six hatches.","ru":"Из этого яйца вылупится кибо стихии ветра. За шесть вылуплений вы обязательно получите грифу."}
 {"id":"goods:2156099352397824","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:2156099352401920","en":"Monthly purchase limit: {0}/{1}","ru":"Лимит покупки на месяц: {0}/{1}"}
-{"id":"goods:2156103647363584","en":"Shining Kibo Egg · Lightning","ru":"Сияющее яйцо кибо · молния"}
-{"id":"goods:2156103647363840","en":"Hatches into a Lightning Kibo. It seems to carry a trace of an Elekri.","ru":"Из этого яйца вылупится кибо стихии молнии. Кажется, в нём чувствуется присутствие элекри."}
+{"id":"goods:2156103647363584","en":"Lustrous Lightning Egg","ru":"Блестящее яйцо молнии"}
+{"id":"goods:2156103647363840","en":"Hatches into a Lightning Kibo. You are guaranteed to get an Elekri within six hatches.","ru":"Из этого яйца вылупится кибо стихии молнии. За шесть вылуплений вы обязательно получите элекри."}
 {"id":"goods:2156103647365120","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:2156103647369216","en":"Monthly purchase limit: {0}/{1}","ru":"Лимит покупки на месяц: {0}/{1}"}
 {"id":"goods:2156107942330880","en":"Pristine Stella Card","ru":"Безупречная карта звёзд"}
@@ -54,8 +54,8 @@
 {"id":"goods:2156142302069504","en":"Supplies used exclusively in Kibo Potential Training.","ru":"Припасы, которые используются только для тренировки потенциала кибо."}
 {"id":"goods:2156142302070784","en":"Unlocks at Star Knowledge Level 40","ru":"Открывается на уровне звёздных знаний 40"}
 {"id":"goods:2156142302074880","en":"Weekly purchase limit: {0}/{1}","ru":"Лимит покупки на неделю: {0}/{1}"}
-{"id":"goods:2156146597036544","en":"Icescale Egg","ru":"Яйцо ледяной чешуи"}
-{"id":"goods:2156146597036800","en":"An ornate Kibo egg that looks as if it were formed from frost. An unknown creature grows inside.","ru":"Нарядное яйцо кибо, словно сотканное из инея. Внутри зреет неведомое существо."}
+{"id":"goods:2156146597036544","en":"Lustrous Icescale Egg","ru":"Блестящее яйцо ледяной чешуи"}
+{"id":"goods:2156146597036800","en":"A mysterious Kibo egg. You are guaranteed to get a Jadeon within six hatches.","ru":"Загадочное яйцо кибо. За шесть вылуплений вы обязательно получите джейдиона."}
 {"id":"goods:2156146597038080","en":"Unlocks at Star Knowledge Level 30","ru":"Открывается на уровне звёздных знаний 30"}
 {"id":"goods:2156146597042176","en":"Monthly purchase limit: {0}/{1}","ru":"Лимит покупки на месяц: {0}/{1}"}
 {"id":"goods:2164667812151808","en":"Clear Star Vessel Crystal","ru":"Прозрачный кристалл Звёздного сосуда"}
@@ -975,7 +975,7 @@
 {"id":"goods:8848508803090432","en":"Unlocks at Star Knowledge Level 20","ru":"Открывается на уровне звёздных знаний 20"}
 {"id":"goods:8848508803094528","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
 {"id":"goods:8848925414916608","en":"Leather Notebook","ru":"Кожаный блокнот"}
-{"id":"goods:8848925414916864","en":"A pocket notebook with a leather cover. Give it to a companion to strengthen your Bond.","ru":"Карманный блокнот в кожаном переплёте. Подарите спутнику, чтобы укрепить связь с ним."}
+{"id":"goods:8848925414916864","en":"A leather-bound notebook. Give it to a companion to raise their affinity.","ru":"Блокнот в кожаном переплёте. Такой подарок повышает близость со спутником."}
 {"id":"goods:8848925414918144","en":"Unlocks at Star Knowledge Level 25","ru":"Открывается на уровне звёздных знаний 25"}
 {"id":"goods:8848925414922240","en":"Remaining this week: {0}","ru":"Осталось на этой неделе: {0}"}
 {"id":"goods:8848929709883904","en":"Grilled Meat Bowl Voucher","ru":"Талон на рис с жареным мясом"}

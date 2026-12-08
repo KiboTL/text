@@ -159,7 +159,7 @@
 {"id":"game_events_cul_status:85972360364544","en":"Flying Pearls, Splashing Jade","ru":"Летящие жемчужины, брызжущий нефрит"}
 {"id":"game_events_cul_status:85972360364800","en":"Relaxing together with her master, Chiyo felt her motivation well up! Iai gained during training: +15%.","ru":"Отдыхая вместе с наставником, Тиё почувствовала прилив воодушевления! Получаемое Иай во время тренировок: +15%."}
 {"id":"game_events_cul_status:85976655331840","en":"Waves of Wheat Swaying in the Wind","ru":"Волны колосьев под ветром"}
-{"id":"game_events_cul_status:85976655332096","en":"Relaxing with her master lifts Chiyo's spirits too! Counter Slash gained during training: +15%.","ru":"Отдых с наставником поднимает и настрой Тиё! Получаемый Ответный разрез во время тренировок: +15%."}
+{"id":"game_events_cul_status:85976655332096","en":"Relaxing with her master lifts Chiyo's spirits too! Counter Technique gained during training: +15%.","ru":"Отдых с наставником поднимает и настрой Тиё! Получаемый Контрприём во время тренировок: +15%."}
 {"id":"game_events_cul_status:85980950299136","en":"Lush Greenery","ru":"Буйная зелень"}
 {"id":"game_events_cul_status:85980950299392","en":"Relaxing together with her master, Chiyo grew even more motivated! Subdue gained during training: +15%.","ru":"Отдыхая вместе с наставником, Тиё стала ещё целеустремлённее! Получаемое Подавление во время тренировок: +15%."}
 {"id":"game_events_cul_status:85985245266432","en":"The Instant Flowers Scatter","ru":"Мгновение, когда опадают цветы"}
@@ -169,7 +169,7 @@
 {"id":"game_events_cul_status:85993835201024","en":"Inferno Wild Dance! Stellar Cascade!","ru":"Неистовый танец пламени! Звёздный каскад!"}
 {"id":"game_events_cul_status:85993835201280","en":"Persuaded by Ruby, Chiyo no longer fears anything! Iai gained during training: +5%.","ru":"Убеждённая Руби, Тиё больше ничего не боится! Получаемое Иай во время тренировок: +5%."}
 {"id":"game_events_cul_status:85998130168320","en":"The King's Martial Arts","ru":"Боевое искусство короля"}
-{"id":"game_events_cul_status:85998130168576","en":"Competing in skill against the contestants of the King's Arena, Chiyo learned a great deal. Counter Slash gained during training +5%.","ru":"Состязаясь в мастерстве с участниками Королевской арены, Тиё многому научилась. Получаемый Ответный разрез во время тренировок +5%."}
+{"id":"game_events_cul_status:85998130168576","en":"Competing in skill against the contestants of the King's Arena, Chiyo learned a great deal. Counter Technique gained during training +5%.","ru":"Состязаясь в мастерстве с участниками Королевской арены, Тиё многому научилась. Получаемый Контрприём во время тренировок +5%."}
 {"id":"game_events_cul_status:86002425135616","en":"Moonlit Shadow of the Long Night","ru":"Лунная тень долгой ночи"}
 {"id":"game_events_cul_status:86002425135872","en":"Thanks to her master's training regimen, Chiyo cleared her mind and found inner clarity. Subdue gained during training: +5%.","ru":"Благодаря программе тренировок наставника Тиё отбросила лишние мысли, и её дух очистился. Получаемое Подавление во время тренировок: +5%."}
 {"id":"game_events_cul_status:86006720102912","en":"Prep Master","ru":"Мастер подготовки"}
@@ -183,7 +183,7 @@
 {"id":"game_events_cul_status:86023899972096","en":"The Scientific Sword Arts Revolution","ru":"Научная революция Искусства меча"}
 {"id":"game_events_cul_status:86023899972352","en":"With a \"helping hand\" from Ruby's technology, Chiyo's Sword Arts improved by leaps and bounds... Iai gained during training: +30%.","ru":"С «помощью» технологий Руби Искусство меча Тиё взлетело до небес... Получаемое Иай во время тренировок: +30%."}
 {"id":"game_events_cul_status:86028194939392","en":"The Blade Without an Edge","ru":"Клинок без лезвия"}
-{"id":"game_events_cul_status:86028194939648","en":"Training with a greatsword truly brings great benefits after all. Counter Slash gained during training: +30%.","ru":"Тренировки с двуручным мечом и вправду приносят немалую пользу. Получаемый Ответный разрез во время тренировок: +30%."}
+{"id":"game_events_cul_status:86028194939648","en":"Training with a greatsword truly brings great benefits after all. Counter Technique gained during training: +30%.","ru":"Тренировки с двуручным мечом и вправду приносят немалую пользу. Получаемый Контрприём во время тренировок: +30%."}
 {"id":"game_events_cul_status:86032489906688","en":"Friendly Rival","ru":"Достойный соперник"}
 {"id":"game_events_cul_status:86032489906944","en":"Even though it was only stage acting, Chiyo learned much from it. Subdue gained during training: +30%.","ru":"Хоть это была всего лишь игра на сцене, Тиё многому из неё вынесла. Получаемое Подавление во время тренировок: +30%."}
 {"id":"game_events_cul_status:86036784873984","en":"Shadow Tactics","ru":"Тактика тени"}
@@ -211,7 +211,7 @@
 {"id":"game_events_cul_status:86084029514240","en":"A Thousand Flashes in an Instant","ru":"Тысяча вспышек в одно мгновение"}
 {"id":"game_events_cul_status:86084029514496","en":"Knowledge gained from books deepened Chiyo's understanding of Iai. Iai gained during training: +10%.","ru":"Знания, почерпнутые из книг, углубили понимание Тиё искусства Иай. Получаемое Иай во время тренировок: +10%."}
 {"id":"game_events_cul_status:86088324481536","en":"Turning Force Against Itself","ru":"Обратить силу против неё самой"}
-{"id":"game_events_cul_status:86088324481792","en":"The knowledge recorded in books gave Chiyo some kind of insight. Counter Slash gained during training: +10%.","ru":"Знания, записанные в книгах, дали Тиё некое озарение. Получаемый Ответный разрез во время тренировок: +10%."}
+{"id":"game_events_cul_status:86088324481792","en":"The knowledge recorded in books gave Chiyo some kind of insight. Counter Technique gained during training: +10%.","ru":"Знания, записанные в книгах, дали Тиё некое озарение. Получаемый Контрприём во время тренировок: +10%."}
 {"id":"game_events_cul_status:86092619448832","en":"Resolved Effortlessly","ru":"Решено без труда"}
 {"id":"game_events_cul_status:86092619449088","en":"Thanks to knowledge gleaned from books, Chiyo had a flash of insight. Subdue stat gain during training +10%.","ru":"Благодаря знаниям из книг Тиё обрела озарение. Прирост характеристик в режиме «Подавление» во время тренировки +10%."}
 {"id":"game_events_cul_status:86096914416128","en":"Trace-Less Flash","ru":"Вспышка без следа"}
@@ -271,7 +271,7 @@
 {"id":"game_events_cul_status:86298777879040","en":"Crimson Phantom","ru":"Алый призрак"}
 {"id":"game_events_cul_status:86298777879296","en":"Ruby's assistance. Iai stats during training +20%.","ru":"Помощь Руби. Характеристики иай во время тренировки +20%."}
 {"id":"game_events_cul_status:86303072846336","en":"A Knight's Promise","ru":"Обещание рыцаря"}
-{"id":"game_events_cul_status:86303072846592","en":"Shalle's assistance. Counter Slash stats during training +20%.","ru":"Помощь Шалль. Характеристики «Ответного разреза» во время тренировки +20%."}
+{"id":"game_events_cul_status:86303072846592","en":"Shalle's assistance. Counter Technique stats during training +20%.","ru":"Помощь Шалль. Характеристики «Контрприёма» во время тренировки +20%."}
 {"id":"game_events_cul_status:86307367813632","en":"An Officer's Keen Eye","ru":"Зоркость стража"}
 {"id":"game_events_cul_status:86307367813888","en":"Shiroro's assistance. Mind's Eye stats during training +20%.","ru":"Помощь Сироро. Характеристики «Внутреннего ока» во время тренировки +20%."}
 {"id":"game_events_cul_status:86311662780928","en":"Receptionist's Kindness","ru":"Доброта регистраторши"}

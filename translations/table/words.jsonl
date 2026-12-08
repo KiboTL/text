@@ -872,7 +872,7 @@
 {"id":"words:-3596088749944579938","en":"Exploration Progress Reward","ru":"Награда за прогресс исследования"}
 {"id":"words:-3601318699715116985","en":"Turn the Mechanism Pedestal","ru":"Повернуть постамент механизма"}
 {"id":"words:-3601412590867023474","en":"Large","ru":"Большой"}
-{"id":"words:-3602149633322990967","en":"Give the Boar Tusk to Wolf (Luporime)","ru":"Отдать кабаний клык Вольфу (инееволку)"}
+{"id":"words:-3602149633322990967","en":"Give the Boaraga Tusk to Wolf (Luporime)","ru":"Отдать Вольфу (инееволку) клык боараги"}
 {"id":"words:-3604229819141931627","en":"Spirit Family","ru":"Семейство духов"}
 {"id":"words:-360645328234654813","en":"Add {0} to the block list?","ru":"Добавить {0} в чёрный список?"}
 {"id":"words:-3607114960189155741","en":"Daily","ru":"Ежедневное"}
@@ -1151,6 +1151,7 @@
 {"id":"words:-4338794754381026886","en":"Friends:","ru":"Друзья:"}
 {"id":"words:-4340477801238452615","en":"Enter Name","ru":"Ввод имени"}
 {"id":"words:-4341490786973807728","en":"Connection Failed","ru":"Ошибка подключения"}
+{"id":"words:-4342064197684906871","en":"December 17","ru":"17 декабря"}
 {"id":"words:-4349079209545152377","en":"A new trait has been unlocked.","ru":"Открыта новая особенность."}
 {"id":"words:-4350859175110636926","en":"To the Fight","ru":"К бою"}
 {"id":"words:-4352550286776870002","en":"Selected Observation progress","ru":"Прогресс выбранного наблюдения"}
@@ -1865,7 +1866,7 @@
 {"id":"words:-6754654078525998801","en":"*Tap to skip >>","ru":"*Коснитесь, чтобы пропустить >>"}
 {"id":"words:-676060560465187196","en":"Actions Remaining Today","ru":"Осталось действий на сегодня"}
 {"id":"words:-6771244065648776677","en":"You don't own any characters who can wear this outfit. Purchase it?","ru":"У вас нет персонажей, которые могут носить этот костюм. Купить его?"}
-{"id":"words:-677666834023112583","en":"Counter Slash Training Facility Level Up","ru":"Повышение уровня тренировочного центра ответного разреза"}
+{"id":"words:-677666834023112583","en":"Counter Technique Training Facility Level Up","ru":"Повышение уровня тренировочного центра контрприёма"}
 {"id":"words:-6777750910801279719","en":"Select to swap positions","ru":"Выберите, чтобы поменять местами"}
 {"id":"words:-6789707158090255595","en":"{0} is full.","ru":"{0} заполнено."}
 {"id":"words:-6791991046767303019","en":"Custom Color","ru":"Пользовательский цвет"}
@@ -2692,7 +2693,7 @@
 {"id":"words:-952479025888137701","en":"Abandon Challenge","ru":"Отказаться от испытания"}
 {"id":"words:-952914608339649952","en":"Growth Time","ru":"Время роста"}
 {"id":"words:-95372030553293236","en":"There are no produce ready to harvest.","ru":"Нет урожая, готового к сбору."}
-{"id":"words:-954197626452418417","en":"Farming Dispatch in progress...","ru":"Идёт отправка на возделывание..."}
+{"id":"words:-954197626452418417","en":"Farming in progress…","ru":"Идёт работа на грядках…"}
 {"id":"words:-956939316426714136","en":"Your opponent surrendered, so you won this fight!","ru":"Соперник сдался, и вы победили в этом бою!"}
 {"id":"words:-957127880459178285","en":"Remove Random Resonance?","ru":"Удалить Случайный резонанс?"}
 {"id":"words:-958661018086779139","en":"Action Points","ru":"Очки действий"}
@@ -2877,7 +2878,7 @@
 {"id":"words:1529006245455470419","en":"Go Back and Adjust","ru":"Вернуться и настроить"}
 {"id":"words:1531184784620282369","en":"Lure the Spitehorn to the endpoint","ru":"Заманить Спайтхорна к конечной точке"}
 {"id":"words:1535289714277173146","en":"Do Not Calculate","ru":"Не рассчитывать"}
-{"id":"words:1542282636167664469","en":"·Hatching a Kibo Egg grants the corresponding Kibo.\n·The possible hatch results may differ for each Kibo Egg. Please check the details screen.","ru":"·Вылупление Яйца кибо даёт соответствующего кибо.\n·Возможные результаты вылупления могут отличаться для каждого Яйца кибо. Проверьте информацию на экране сведений."}
+{"id":"words:1542282636167664469","en":"· Hatch a Kibo Egg to obtain a Kibo.\n· Possible hatch results vary by egg. Check the egg’s details for the full list.\n· If an egg guarantees a specified Kibo within a set number of hatches, the count resets when that Kibo hatches from that egg.","ru":"· Из яйца кибо вылупляется кибо.\n· Возможные результаты зависят от яйца. Их список указан в его описании.\n· Если яйцо гарантирует определённого кибо за указанное число вылуплений, счётчик сбрасывается, когда этот кибо вылупляется из такого яйца."}
 {"id":"words:1548042695927129009","en":"Not enough Hunting Points.","ru":"Недостаточно охотничьих очков."}
 {"id":"words:1548426514462613461","en":"You still have Action Points left today. Leaving will prevent you from continuing your journey. Continue?","ru":"У вас ещё остались Очки действий на сегодня. Если выйти, продолжить странствие не удастся. Продолжить?"}
 {"id":"words:1549777925353037173","en":"Rock","ru":"Рок"}
@@ -3343,6 +3344,7 @@
 {"id":"words:3184696825045799926","en":"Abandon your current training progress and restart {0}?","ru":"Отказаться от текущего прогресса тренировки и начать {0} заново?"}
 {"id":"words:3186262070592196640","en":"Obtained Destiny Bond <{0}>","ru":"Получены Узы судьбы <{0}>"}
 {"id":"words:3187634642034612419","en":"Star Blessing List","ru":"Список звёздных благословений"}
+{"id":"words:3188184706482853055","en":"Upcoming","ru":"Скоро"}
 {"id":"words:3193219069212573522","en":"Precision Dispatch","ru":"Точная отправка"}
 {"id":"words:3195040597236623381","en":"Change Channel","ru":"Сменить канал"}
 {"id":"words:3197577014410040169","en":"Your opponent did not respond to the fight invitation.","ru":"Соперник не ответил на приглашение на бой."}
