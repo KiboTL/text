@@ -43,11 +43,11 @@
 {"id":"world_city:257749577367808","en":"Equipment Dungeon — Evergreen Protection (Difficulty 3)","ru":"Подземелье снаряжения — «Вечнозелёное покровительство», сложность 3"}
 {"id":"world_city:257753872335104","en":"Equipment Dungeon — Evergreen Protection (Difficulty 4)","ru":"Подземелье снаряжения — «Вечнозелёное покровительство», сложность 4"}
 {"id":"world_city:257758167302400","en":"Equipment Dungeon — Evergreen Protection (Difficulty 5)","ru":"Подземелье снаряжения — «Вечнозелёное покровительство», сложность 5"}
-{"id":"world_city:257783937106176","en":"Equipment Dungeon — Ward of the Air (Difficulty 1)","ru":"Подземелье снаряжения — «Воздушный покров», сложность 1"}
-{"id":"world_city:257788232073472","en":"Equipment Dungeon — Ward of the Air (Difficulty 2)","ru":"Подземелье снаряжения — «Воздушный покров», сложность 2"}
-{"id":"world_city:257792527040768","en":"Equipment Dungeon — Ward of the Air (Difficulty 3)","ru":"Подземелье снаряжения — «Воздушный покров», сложность 3"}
-{"id":"world_city:257796822008064","en":"Equipment Dungeon — Ward of the Air (Difficulty 4)","ru":"Подземелье снаряжения — «Воздушный покров», сложность 4"}
-{"id":"world_city:257801116975360","en":"Equipment Dungeon — Ward of the Air (Difficulty 5)","ru":"Подземелье снаряжения — «Воздушный покров», сложность 5"}
+{"id":"world_city:257783937106176","en":"Equipment Dungeon — Air's Embrace (Difficulty 1)","ru":"Подземелье снаряжения — «Объятия воздуха», сложность 1"}
+{"id":"world_city:257788232073472","en":"Equipment Dungeon — Air's Embrace (Difficulty 2)","ru":"Подземелье снаряжения — «Объятия воздуха», сложность 2"}
+{"id":"world_city:257792527040768","en":"Equipment Dungeon — Air's Embrace (Difficulty 3)","ru":"Подземелье снаряжения — «Объятия воздуха», сложность 3"}
+{"id":"world_city:257796822008064","en":"Equipment Dungeon — Air's Embrace (Difficulty 4)","ru":"Подземелье снаряжения — «Объятия воздуха», сложность 4"}
+{"id":"world_city:257801116975360","en":"Equipment Dungeon — Air's Embrace (Difficulty 5)","ru":"Подземелье снаряжения — «Объятия воздуха», сложность 5"}
 {"id":"world_city:257826886779136","en":"Equipment Dungeon — Unnamed, Difficulty 1","ru":"Подземелье снаряжения — безымянное, сложность 1"}
 {"id":"world_city:257831181746432","en":"Equipment Dungeon — Unnamed, Difficulty 2","ru":"Подземелье снаряжения — безымянное, сложность 2"}
 {"id":"world_city:257835476713728","en":"Equipment Dungeon — Unnamed, Difficulty 3","ru":"Подземелье снаряжения — безымянное, сложность 3"}
@@ -58,21 +58,21 @@
 {"id":"world_city:257878426386688","en":"Equipment Dungeon — Heavy Shield of Bedrock (Difficulty 3)","ru":"Подземелье снаряжения — «Тяжёлый каменный щит», сложность 3"}
 {"id":"world_city:257882721353984","en":"Equipment Dungeon — Heavy Shield of Bedrock (Difficulty 4)","ru":"Подземелье снаряжения — «Тяжёлый каменный щит», сложность 4"}
 {"id":"world_city:257887016321280","en":"Equipment Dungeon — Heavy Shield of Bedrock (Difficulty 5)","ru":"Подземелье снаряжения — «Тяжёлый каменный щит», сложность 5"}
-{"id":"world_city:257912786125056","en":"Equipment Dungeon — Ward of the Blazing Flame (Difficulty 1)","ru":"Подземелье снаряжения — «Защита пылающего пламени», сложность 1"}
-{"id":"world_city:257917081092352","en":"Equipment Dungeon — Ward of the Blazing Flame (Difficulty 2)","ru":"Подземелье снаряжения — «Защита пылающего пламени», сложность 2"}
-{"id":"world_city:257921376059648","en":"Equipment Dungeon — Ward of the Blazing Flame (Difficulty 3)","ru":"Подземелье снаряжения — «Защита пылающего пламени», сложность 3"}
-{"id":"world_city:257925671026944","en":"Equipment Dungeon — Ward of the Blazing Flame (Difficulty 4)","ru":"Подземелье снаряжения — «Защита пылающего пламени», сложность 4"}
-{"id":"world_city:257929965994240","en":"Equipment Dungeon — Ward of the Blazing Flame (Difficulty 5)","ru":"Подземелье снаряжения — «Защита пылающего пламени», сложность 5"}
+{"id":"world_city:257912786125056","en":"Equipment Dungeon — Blessing of the Blazing Flame (Difficulty 1)","ru":"Подземелье снаряжения — «Благословение яростного пламени», сложность 1"}
+{"id":"world_city:257917081092352","en":"Equipment Dungeon — Blessing of the Blazing Flame (Difficulty 2)","ru":"Подземелье снаряжения — «Благословение яростного пламени», сложность 2"}
+{"id":"world_city:257921376059648","en":"Equipment Dungeon — Blessing of the Blazing Flame (Difficulty 3)","ru":"Подземелье снаряжения — «Благословение яростного пламени», сложность 3"}
+{"id":"world_city:257925671026944","en":"Equipment Dungeon — Blessing of the Blazing Flame (Difficulty 4)","ru":"Подземелье снаряжения — «Благословение яростного пламени», сложность 4"}
+{"id":"world_city:257929965994240","en":"Equipment Dungeon — Blessing of the Blazing Flame (Difficulty 5)","ru":"Подземелье снаряжения — «Благословение яростного пламени», сложность 5"}
 {"id":"world_city:257955735798016","en":"Equipment Dungeon — Ward of the Torrent (Difficulty 1)","ru":"Подземелье снаряжения — «Защита потока», сложность 1"}
 {"id":"world_city:257960030765312","en":"Equipment Dungeon — Ward of the Torrent, Difficulty 2","ru":"Подземелье снаряжения — «Защита потока», сложность 2"}
 {"id":"world_city:257964325732608","en":"Equipment Dungeon — Ward of the Torrent, Difficulty 3","ru":"Подземелье снаряжения — «Защита потока», сложность 3"}
 {"id":"world_city:257968620699904","en":"Equipment Dungeon — Ward of the Torrent, Difficulty 4","ru":"Подземелье снаряжения — «Защита потока», сложность 4"}
 {"id":"world_city:257972915667200","en":"Equipment Dungeon — Ward of the Torrent, Difficulty 5","ru":"Подземелье снаряжения — «Защита потока», сложность 5"}
-{"id":"world_city:257998685470976","en":"Equipment Dungeon — Wall of Bitter Cold, Difficulty 1","ru":"Подземелье снаряжения — «Стена лютого холода», сложность 1"}
-{"id":"world_city:258002980438272","en":"Equipment Dungeon — Wall of Bitter Cold, Difficulty 2","ru":"Подземелье снаряжения — «Стена лютого холода», сложность 2"}
-{"id":"world_city:258007275405568","en":"Equipment Dungeon — Wall of Bitter Cold, Difficulty 3","ru":"Подземелье снаряжения — «Стена лютого холода», сложность 3"}
-{"id":"world_city:258011570372864","en":"Equipment Dungeon — Wall of Bitter Cold, Difficulty 4","ru":"Подземелье снаряжения — «Стена лютого холода», сложность 4"}
-{"id":"world_city:258015865340160","en":"Equipment Dungeon — Wall of Bitter Cold, Difficulty 5","ru":"Подземелье снаряжения — «Стена лютого холода», сложность 5"}
+{"id":"world_city:257998685470976","en":"Equipment Dungeon — Bulwark of Bitter Cold, Difficulty 1","ru":"Подземелье снаряжения — «Оплот лютого холода», сложность 1"}
+{"id":"world_city:258002980438272","en":"Equipment Dungeon — Bulwark of Bitter Cold, Difficulty 2","ru":"Подземелье снаряжения — «Оплот лютого холода», сложность 2"}
+{"id":"world_city:258007275405568","en":"Equipment Dungeon — Bulwark of Bitter Cold, Difficulty 3","ru":"Подземелье снаряжения — «Оплот лютого холода», сложность 3"}
+{"id":"world_city:258011570372864","en":"Equipment Dungeon — Bulwark of Bitter Cold, Difficulty 4","ru":"Подземелье снаряжения — «Оплот лютого холода», сложность 4"}
+{"id":"world_city:258015865340160","en":"Equipment Dungeon — Bulwark of Bitter Cold, Difficulty 5","ru":"Подземелье снаряжения — «Оплот лютого холода», сложность 5"}
 {"id":"world_city:258041635143936","en":"Equipment Dungeon — Unnamed 1, Difficulty 1","ru":"Подземелье снаряжения — безымянное 1, сложность 1"}
 {"id":"world_city:258045930111232","en":"Equipment Dungeon — Unnamed 1, Difficulty 2","ru":"Подземелье снаряжения — безымянное 1, сложность 2"}
 {"id":"world_city:258050225078528","en":"Equipment Dungeon — Unnamed 1, Difficulty 3","ru":"Подземелье снаряжения — безымянное 1, сложность 3"}

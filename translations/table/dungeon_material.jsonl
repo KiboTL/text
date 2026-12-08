@@ -3,13 +3,13 @@
 {"id":"dungeon_material:129291400511744","en":"Ward of the Azure Thunder","ru":"Защита лазурного грома"}
 {"id":"dungeon_material:129295695479040","en":"Ward of the Azure Thunder","ru":"Защита лазурного грома"}
 {"id":"dungeon_material:129299990446336","en":"Ward of the Azure Thunder","ru":"Защита лазурного грома"}
-{"id":"dungeon_material:129712307306752","en":"Ward of the Blazing Flame","ru":"Защита пылающего пламени"}
-{"id":"dungeon_material:129716602274048","en":"Ward of the Blazing Flame","ru":"Защита пылающего пламени"}
-{"id":"dungeon_material:129720897241344","en":"Ward of the Blazing Flame","ru":"Защита пылающего пламени"}
-{"id":"dungeon_material:129725192208640","en":"Ward of the Blazing Flame","ru":"Защита пылающего пламени"}
-{"id":"dungeon_material:129729487175936","en":"Ward of the Blazing Flame","ru":"Защита пылающего пламени"}
-{"id":"dungeon_material:130150393970944","en":"Ward of the Air","ru":"Воздушный покров"}
-{"id":"dungeon_material:130154688938240","en":"Ward of the Air","ru":"Воздушный покров"}
+{"id":"dungeon_material:129712307306752","en":"Blessing of the Blazing Flame","ru":"Благословение яростного пламени"}
+{"id":"dungeon_material:129716602274048","en":"Blessing of the Blazing Flame","ru":"Благословение яростного пламени"}
+{"id":"dungeon_material:129720897241344","en":"Blessing of the Blazing Flame","ru":"Благословение яростного пламени"}
+{"id":"dungeon_material:129725192208640","en":"Blessing of the Blazing Flame","ru":"Благословение яростного пламени"}
+{"id":"dungeon_material:129729487175936","en":"Blessing of the Blazing Flame","ru":"Благословение яростного пламени"}
+{"id":"dungeon_material:130150393970944","en":"Air's Embrace","ru":"Объятия воздуха"}
+{"id":"dungeon_material:130154688938240","en":"Air's Embrace","ru":"Объятия воздуха"}
 {"id":"dungeon_material:130579890700544","en":"Heavy Shield of Bedrock","ru":"Тяжёлый каменный щит"}
 {"id":"dungeon_material:130584185667840","en":"Heavy Shield of Bedrock","ru":"Тяжёлый каменный щит"}
 {"id":"dungeon_material:131000797495552","en":"Evergreen Protection","ru":"Вечнозелёное покровительство"}
@@ -20,16 +20,16 @@
 {"id":"dungeon_material:131434589192448","en":"Ward of the Torrent","ru":"Защита потока"}
 {"id":"dungeon_material:131438884159744","en":"Ward of the Torrent","ru":"Защита потока"}
 {"id":"dungeon_material:131443179127040","en":"Ward of the Torrent","ru":"Защита потока"}
-{"id":"dungeon_material:131868380889344","en":"Wall of Bitter Cold","ru":"Стена лютого холода"}
-{"id":"dungeon_material:131872675856640","en":"Wall of Bitter Cold","ru":"Стена лютого холода"}
+{"id":"dungeon_material:131868380889344","en":"Bulwark of Bitter Cold","ru":"Оплот лютого холода"}
+{"id":"dungeon_material:131872675856640","en":"Bulwark of Bitter Cold","ru":"Оплот лютого холода"}
 {"id":"dungeon_material:132297877618944","en":"Guard of Sun and Moon","ru":"Защита солнца и луны"}
 {"id":"dungeon_material:132302172586240","en":"Guard of Sun and Moon","ru":"Защита солнца и луны"}
-{"id":"dungeon_material:132727374348544","en":"Ward of the Blaze","ru":"Защита пламени"}
-{"id":"dungeon_material:132731669315840","en":"Ward of the Blaze","ru":"Защита пламени"}
-{"id":"dungeon_material:133148281143552","en":"The Hill Frontier","ru":"Предгорная окраина"}
-{"id":"dungeon_material:133152576110848","en":"The Hill Frontier","ru":"Предгорная окраина"}
-{"id":"dungeon_material:133156871078144","en":"The Hill Frontier","ru":"Предгорная окраина"}
-{"id":"dungeon_material:133161166045440","en":"The Hill Frontier","ru":"Предгорная окраина"}
+{"id":"dungeon_material:132727374348544","en":"Blaze Barrier","ru":"Огненный барьер"}
+{"id":"dungeon_material:132731669315840","en":"Blaze Barrier","ru":"Огненный барьер"}
+{"id":"dungeon_material:133148281143552","en":"The Hill Border","ru":"Рубеж холмов"}
+{"id":"dungeon_material:133152576110848","en":"The Hill Border","ru":"Рубеж холмов"}
+{"id":"dungeon_material:133156871078144","en":"The Hill Border","ru":"Рубеж холмов"}
+{"id":"dungeon_material:133161166045440","en":"The Hill Border","ru":"Рубеж холмов"}
 {"id":"dungeon_material:43383464657152","en":"Silver Radiance","ru":"Серебряное сияние"}
 {"id":"dungeon_material:43387759624448","en":"Silver Radiance","ru":"Серебряное сияние"}
 {"id":"dungeon_material:43392054591744","en":"Silver Radiance","ru":"Серебряное сияние"}

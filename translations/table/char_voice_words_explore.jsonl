@@ -740,7 +740,7 @@
 {"id":"char_voice_words_explore:463860762950400","en":"I can see eeeverything!","ru":"Всё-всё видно!"}
 {"id":"char_voice_words_explore:463860762950656","en":"Become the Strongest Hunter's Kibo!","ru":"Стань кибо Сильнейшего охотника!"}
 {"id":"char_voice_words_explore:463860762950912","en":"Hop.","ru":"Прыг."}
-{"id":"char_voice_words_explore:463860762951168","en":"Ugh!?|Whoa...!","ru":"Ух!?|Ой...!"}
+{"id":"char_voice_words_explore:463860762951168","en":"Whoa…!","ru":"Ой…!"}
 {"id":"char_voice_words_explore:463860762951424","en":"Hup.","ru":"Оп."}
 {"id":"char_voice_words_explore:463860762951680","en":"There!","ru":"Вот так!"}
 {"id":"char_voice_words_explore:463860762951936","en":"Hop.","ru":"Прыг."}
@@ -1256,7 +1256,7 @@
 {"id":"char_voice_words_explore:854702786875136","en":"Hmm... should we gather a little?","ru":"Хм... может, немного соберём?"}
 {"id":"char_voice_words_explore:854702786875392","en":"Now that's an interesting find.","ru":"Вот это интересная находка."}
 {"id":"char_voice_words_explore:854702786875648","en":"This could come in handy.","ru":"Пригодится."}
-{"id":"char_voice_words_explore:854702786875904","en":"Lucky us.","ru":"Повезло нам."}
+{"id":"char_voice_words_explore:854702786875904","en":"Lucky.","ru":"Повезло."}
 {"id":"char_voice_words_explore:854702786876160","en":"Easy peasy.","ru":"Легко и просто."}
 {"id":"char_voice_words_explore:854702786876416","en":"All right.","ru":"Готово."}
 {"id":"char_voice_words_explore:854702786876672","en":"Is something missing?","ru":"Чего-то не хватает?"}
@@ -1316,12 +1316,12 @@
 {"id":"char_voice_words_explore:854707081842432","en":"Might as well gather it.","ru":"На всякий случай соберу."}
 {"id":"char_voice_words_explore:854707081842688","en":"Alright, got it.","ru":"Отлично, собрал."}
 {"id":"char_voice_words_explore:854707081842944","en":"Not bad.","ru":"Неплохо."}
-{"id":"char_voice_words_explore:854707081843200","en":"Lucky me.","ru":"Повезло мне."}
+{"id":"char_voice_words_explore:854707081843200","en":"Lucky.","ru":"Повезло."}
 {"id":"char_voice_words_explore:854707081843456","en":"Hmm, so that solves it.","ru":"Хм, вот и разгадка."}
 {"id":"char_voice_words_explore:854707081843712","en":"Alright.","ru":"Хорошо."}
 {"id":"char_voice_words_explore:854707081843968","en":"Is something missing?","ru":"Чего-то не хватает?"}
 {"id":"char_voice_words_explore:854707081844224","en":"What exactly is missing...","ru":"Чего же именно не хватает..."}
-{"id":"char_voice_words_explore:854707081844480","en":"I'm right here.","ru":"Я здесь."}
+{"id":"char_voice_words_explore:854707081844480","en":"I'll go.","ru":"Я пойду."}
 {"id":"char_voice_words_explore:854707081844736","en":"This place is...","ru":"Это место..."}
 {"id":"char_voice_words_explore:854707081844992","en":"That's a strange look.","ru":"Странный вид."}
 {"id":"char_voice_words_explore:854707081845248","en":"This area might be dangerous.","ru":"Здесь может быть опасно."}
@@ -1335,7 +1335,7 @@
 {"id":"char_voice_words_explore:854707081847296","en":"Thanks, you really saved me.","ru":"Спасибо, ты меня выручил."}
 {"id":"char_voice_words_explore:854707081847552","en":"Good work, everyone.","ru":"Все молодцы."}
 {"id":"char_voice_words_explore:854707081847808","en":"Yeah, we win!","ru":"Да, мы победили!"}
-{"id":"char_voice_words_explore:854707081848064","en":"Maybe I should rest a bit.","ru":"Пожалуй, стоит немного отдохнуть."}
+{"id":"char_voice_words_explore:854707081848064","en":"A little rest would do some good.","ru":"Стоит немного отдохнуть."}
 {"id":"char_voice_words_explore:854707081848320","en":"Leave it to me.","ru":"Положись на меня."}
 {"id":"char_voice_words_explore:854707081848576","en":"Yep. All done!","ru":"Ага. Готово!"}
 {"id":"char_voice_words_explore:854707081848832","en":"That went smoothly.","ru":"Всё прошло гладко."}
@@ -1352,7 +1352,7 @@
 {"id":"char_voice_words_explore:854707081851648","en":"Ride the current...","ru":"По течению..."}
 {"id":"char_voice_words_explore:854707081851904","en":"Hah, what a view...","ru":"Хах, какой вид..."}
 {"id":"char_voice_words_explore:854707081852160","en":"Could you give me a hand?","ru":"Не поможешь немного?"}
-{"id":"char_voice_words_explore:854707081852416","en":"Let's go together.","ru":"Пойдём вместе."}
+{"id":"char_voice_words_explore:854707081852416","en":"Let's go.","ru":"Пойдём."}
 {"id":"char_voice_words_explore:854707081852672","en":"There are so many places I've got to go.","ru":"Мне нужно побывать во многих местах."}
 {"id":"char_voice_words_explore:854707081853440","en":"Now travelling will be easier.","ru":"Теперь передвигаться будет проще."}
 {"id":"char_voice_words_explore:854707081853696","en":"Time to head somewhere new.","ru":"Пора отправиться в новое место."}

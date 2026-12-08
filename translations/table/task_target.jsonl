@@ -1901,7 +1901,7 @@
 {"id":"task_target:86760508337684992","en":"Defeat the Wowky","ru":"Победите Вауки"}
 {"id":"task_target:86760508337686016","en":"Battle","ru":"Битва"}
 {"id":"task_target:86760512632652288","en":"Follow Bluda","ru":"Следуйте за Блудой"}
-{"id":"task_target:86760516927619584","en":"You've arrived at the shore of Cascade Lake","ru":"Вы добрались до берега озера Каскад"}
+{"id":"task_target:86760516927619584","en":"Go to the shore of Cascade Lake","ru":"Отправиться к берегу озера Каскад"}
 {"id":"task_target:86760516927620608","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:86760521222586880","en":"Talk to Polly","ru":"Поговорите с Полли"}
 {"id":"task_target:86760521222587904","en":"Talk","ru":"Поговорить"}
@@ -2008,10 +2008,10 @@
 {"id":"task_target:87189579865522688","en":"Drive off the Red Scorpion Gang","ru":"Прогоните банду «Красный скорпион»"}
 {"id":"task_target:87189579865523712","en":"Defeat the Red Scorpion Gang","ru":"Одолеть банду «Красный скорпион»"}
 {"id":"task_target:87189584160489984","en":"Find the energy device the Boltantis seeks","ru":"Найдите энергетическое устройство, которое ищет Болтантис"}
-{"id":"task_target:87189584160491008","en":"Find the energy device","ru":"Найти энергетическое устройство"}
-{"id":"task_target:87189588455457280","en":"Give the energy device to the Boltantis","ru":"Отдайте энергетическое устройство Болтантису"}
-{"id":"task_target:87189588455458304","en":"Give the device","ru":"Подарить устройство"}
-{"id":"task_target:87189588455458816","en":"Give the energy device to the Boltantis.","ru":"Отдайте энергетическое устройство Болтантису."}
+{"id":"task_target:87189584160491008","en":"Find the Energy Core","ru":"Найти энергетическое ядро"}
+{"id":"task_target:87189588455457280","en":"Give the Energy Core to the Boltantis","ru":"Отдайте энергетическое ядро Болтантису"}
+{"id":"task_target:87189588455458304","en":"Give the Energy Core as a gift","ru":"Подарить энергетическое ядро"}
+{"id":"task_target:87189588455458816","en":"Give the Energy Core to the Boltantis","ru":"Отдайте энергетическое ядро Болтантису"}
 {"id":"task_target:87191272082637312","en":"Talk to Rofi","ru":"Поговорите с Рофи"}
 {"id":"task_target:87191272082638336","en":"Talk","ru":"Поговорить"}
 {"id":"task_target:87191276377604608","en":"Hear what everyone is talking about","ru":"Послушайте, о чём говорят люди"}

@@ -2236,11 +2236,11 @@
 {"id":"story_convenient:130138806148924672","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_convenient:130138806148924928","en":"(His scythe is thick with rust. It could use some care. Maybe some rustproof oil would help.)","ru":"(Коса совсем заржавела, надо бы за ней поухаживать. Может, поможет антикоррозийное масло.)"}
 {"id":"story_convenient:130138810443891968","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_convenient:130138810443892224","en":"(He's standing all alone in the wheat field, and he looks so downcast... Oh, he's watching the other Kibo play. Maybe he wants a friend.)","ru":"(Стоит один посреди пшеничного поля, вид у него какой-то грустный… Ой, он смотрит, как играют другие кибо. Может, тоже хочет с кем-нибудь подружиться?)"}
+{"id":"story_convenient:130138810443892224","en":"(He's all alone in the wheat field, looking rather glum.\nOh, that Otamit is watching the other Kibo play.\nMaybe he'd like a Kibo friend.)","ru":"(Он стоит один посреди пшеничного поля, такой грустный.\nОй, этот Отамит смотрит, как играют другие кибо.\nМожет, ему тоже хочется с кем-нибудь подружиться?)"}
 {"id":"story_convenient:130139231350686976","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_convenient:130139231350687232","en":"(His scythe is thick with rust. It could use some care. Maybe some rustproof oil would help.)","ru":"(Коса совсем заржавела, надо бы за ней поухаживать. Может, поможет антикоррозийное масло.)"}
 {"id":"story_convenient:130139660847416576","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_convenient:130139660847416832","en":"(He's standing all alone in the wheat field, and he looks so downcast... Oh, he's watching the other Kibo play. Maybe he wants a friend.)","ru":"(Стоит один посреди пшеничного поля, вид у него какой-то грустный… Ой, он смотрит, как играют другие кибо. Может, тоже хочет с кем-нибудь подружиться?)"}
+{"id":"story_convenient:130139660847416832","en":"(He's all alone in the wheat field, looking rather glum.\nOh, that Otamit is watching the other Kibo play.\nMaybe he'd like a Kibo friend.)","ru":"(Он стоит один посреди пшеничного поля, такой грустный.\nОй, этот Отамит смотрит, как играют другие кибо.\nМожет, ему тоже хочется с кем-нибудь подружиться?)"}
 {"id":"story_convenient:130140090344146176","en":"Libby","ru":"Либи"}
 {"id":"story_convenient:130140090344146432","en":"That's Dada!","ru":"Это Дада!"}
 {"id":"story_convenient:130140094639113472","en":"Libby","ru":"Либи"}
@@ -6687,7 +6687,7 @@
 {"id":"story_convenient:215212655059666176","en":"Iron Fang","ru":"Железный клык"}
 {"id":"story_convenient:215212655059666432","en":"Hello, is there anything I can help with?","ru":"Здравствуй, чем-нибудь помочь?"}
 {"id":"story_convenient:215213084556395776","en":"Rotch","ru":"Ротч"}
-{"id":"story_convenient:215213084556396032","en":"Conversation... I need to be ready for it at any time. ...Eek! A-are you talking to me? Um, h-hello, w-welcome... Ugh, I should just not have bothered...","ru":"Разговор... Надо быть готовой к нему в любой момент. ...Ай! Т-ты со мной говоришь? Эм, п-привет, д-добро пожаловать... У-у, зря я вообще начала..."}
+{"id":"story_convenient:215213084556396032","en":"Sigh… I need to be ready in case someone talks to me.\nOh! Um, h-hello. Welcome… Ugh, that won't do…","ru":"Эх… Надо быть наготове, вдруг со мной кто-нибудь заговорит.\nОй! Эм, з-здравствуйте. Добро пожаловать… У-у, так не пойдёт…"}
 {"id":"story_convenient:215213514053125376","en":"Volo","ru":"Воло"}
 {"id":"story_convenient:215213514053125632","en":"I am the most useful person in this village, so call on me anytime something comes up!","ru":"Я в этой деревне самый полезный, так что обращайся, если что-нибудь случится!"}
 {"id":"story_convenient:215213943549854976","en":"Shaaru","ru":"Шаару"}
@@ -11252,7 +11252,7 @@
 {"id":"story_convenient:2233898402880423168","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_convenient:2233898402880423424","en":"Go see for yourself and you'll understand.","ru":"Увидишь своими глазами и поймёшь."}
 {"id":"story_convenient:2233898823787218176","en":"Lumi","ru":"Луми"}
-{"id":"story_convenient:2233898823787218432","en":"Amalthea, huh... She was pretty impressive when she showed up to put out that fire. And she can make crops grow as well as call down rain?","ru":"Амальтея, значит... Здорово она тогда справилась с пожаром. А ведь она, оказывается, не только вызывает дождь, но и помогает посевам расти."}
+{"id":"story_convenient:2233898823787218432","en":"Amalthea, huh… She was pretty impressive when she showed up to put out that fire.\nAnd she can make crops grow as well as call down rain?","ru":"Амальтея, значит… Здорово она тогда справилась с пожаром.\nА ведь она, оказывается, умеет и дождь вызывать, и посевам расти помогает…"}
 {"id":"story_convenient:2233898828082185472","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_convenient:2233898828082185728","en":"I bet she gets along with Fleece's \"Goddess of Abundance.\"","ru":"Наверняка она ладит с «Богиней изобилия» Флиса."}
 {"id":"story_convenient:2233898832377152768","en":"Shiroro","ru":"Сироро"}
@@ -11981,7 +11981,7 @@
 {"id":"story_convenient:2234004054780937472","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_convenient:2234004054780937728","en":"A letter for me? Let's see...","ru":"Письмо мне? Ну-ка..."}
 {"id":"story_convenient:2234004479982699776","en":"Shiroro","ru":"Сироро"}
-{"id":"story_convenient:2234004479982700032","en":"Ah, there it is! Look, right there!","ru":"Ах, вот оно! Смотрите, вон там!"}
+{"id":"story_convenient:2234004479982700032","en":"Ah, there they are! Look, right over there!","ru":"А, вот же! Смотрите, вон там!"}
 {"id":"story_convenient:2234242421170898176","en":"Master Challenge Receptionist","ru":"Администратор испытания мастера"}
 {"id":"story_convenient:2234242421170898432","en":"Welcome to the House of Golden Grain, home of the Kibo Fight Association!","ru":"Добро пожаловать в Дом золотого колоса, обитель Ассоциации кибо-боёв!"}
 {"id":"story_convenient:2234242425465865472","en":"Master Challenge Receptionist","ru":"Администратор испытания мастера"}

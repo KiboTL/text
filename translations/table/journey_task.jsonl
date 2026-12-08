@@ -395,15 +395,15 @@
 {"id":"journey_task:172674865169408","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
 {"id":"journey_task:172674865169664","en":"Star-Journeying Path: 3","ru":"Звёздный путь: 3"}
 {"id":"journey_task:172674865171456","en":"Path of Trials","ru":"Путь испытаний"}
-{"id":"journey_task:172674865171712","en":"Clear Crisis Subjugation·2","ru":"Пройти «Подавление кризиса»·2"}
+{"id":"journey_task:172674865171712","en":"Clear Crisis Subjugation on Difficulty II","ru":"Пройти «Подавление кризиса» на сложности II"}
 {"id":"journey_task:172679160136704","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
-{"id":"journey_task:172679160136960","en":"Clear Crisis Subjugation·2","ru":"Пройти «Подавление кризиса»·2"}
+{"id":"journey_task:172679160136960","en":"Clear Crisis Subjugation on Difficulty II","ru":"Пройти «Подавление кризиса» на сложности II"}
 {"id":"journey_task:172679160138752","en":"Path of Trials","ru":"Путь испытаний"}
-{"id":"journey_task:172679160139008","en":"Clear Crisis Subjugation·3","ru":"Пройти «Подавление кризиса»·3"}
+{"id":"journey_task:172679160139008","en":"Clear Crisis Subjugation on Difficulty III","ru":"Пройти «Подавление кризиса» на сложности III"}
 {"id":"journey_task:172683455104000","en":"Unlocks upon completing the journey quest \"{0}\"","ru":"Открывается после завершения задания путешествия «{0}»"}
-{"id":"journey_task:172683455104256","en":"Clear Crisis Subjugation·3","ru":"Пройти «Подавление кризиса»·3"}
+{"id":"journey_task:172683455104256","en":"Clear Crisis Subjugation on Difficulty III","ru":"Пройти «Подавление кризиса» на сложности III"}
 {"id":"journey_task:172683455106048","en":"Path of Trials","ru":"Путь испытаний"}
-{"id":"journey_task:172683455106304","en":"Clear Crisis Subjugation·4","ru":"Пройти «Подавление кризиса»·4"}
+{"id":"journey_task:172683455106304","en":"Clear Crisis Subjugation on Difficulty IV","ru":"Пройти «Подавление кризиса» на сложности IV"}
 {"id":"journey_task:172687750073344","en":"Path of Trials","ru":"Путь испытаний"}
 {"id":"journey_task:172687750073600","en":"Generous with Praise","ru":"Не скупиться на похвалу"}
 {"id":"journey_task:172692045040640","en":"Path of Trials","ru":"Путь испытаний"}

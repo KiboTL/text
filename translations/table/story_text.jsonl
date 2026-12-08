@@ -539,7 +539,7 @@
 {"id":"story_text:129539263074140928","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:129539263074141184","en":"Wow! Let's get going, then!","ru":"Вот это да! Тогда в путь!"}
 {"id":"story_text:129540083412894464","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:129540083412894720","en":"I'm back, Ms. Sophia. Is this the doll you were looking for?","ru":"София, посмотрите. Это та кукла, которую вы искали?"}
+{"id":"story_text:129540083412894720","en":"I'm back, Ms. Sophia. Is this the doll you were looking for?","ru":"София, я вернулся. Это та кукла, которую вы искали?|София, я вернулась. Это та кукла, которую вы искали?"}
 {"id":"story_text:129540087707861760","en":"Sophia","ru":"София"}
 {"id":"story_text:129540087707862016","en":"Yes, yes, that's the one! Isn't it adorable?\nBut where did you find it?","ru":"Да-да, она! Правда, прелесть?\nГде же она нашлась?"}
 {"id":"story_text:129540092002829056","en":"{playerName}","ru":"{playerName}"}
@@ -1051,7 +1051,7 @@
 {"id":"story_text:130142671619490560","en":"Libby","ru":"Либи"}
 {"id":"story_text:130142671619490816","en":"It's a Heavyro's favorite fruit!\nWhen we found him, he was going \"Brrr, brrr\" and munching on grass. So we picked some fruit for him!","ru":"Это любимые фрукты хэвиро!\nКогда мы его нашли, он жевал траву и фыркал: «Бр-р-р, бр-р-р». Вот мы и собрали ему фруктов!"}
 {"id":"story_text:130142675914457856","en":"Serindy","ru":"Серинди"}
-{"id":"story_text:130142675914458112","en":"So then, the reason he ran off was... because he was hungry?","ru":"Значит, он убежал потому... что проголодался?"}
+{"id":"story_text:130142675914458112","en":"So this little one ran away… because he was hungry?","ru":"Значит, малыш убежал… потому что проголодался?"}
 {"id":"story_text:130142680209425152","en":"\"Apple Pie\"","ru":"«Яблочный пирог»"}
 {"id":"story_text:130142680209425408","en":"Gururu...","ru":"Гуруру..."}
 {"id":"story_text:130142684504392448","en":"Libby","ru":"Либи"}
@@ -9566,7 +9566,7 @@
 {"id":"story_text:262468045618807552","en":"Cathbelle","ru":"Кэтбелль"}
 {"id":"story_text:262468045618807808","en":"Seems you really do live up to the title “Fleece Kibo Fight Fanatic”...","ru":"Похоже, титул «Фанат боёв кибо из Флиса»\nи правда вам подходит...|Похоже, титул «Фанатка боёв кибо из Флиса»\nи правда вам подходит..."}
 {"id":"story_text:262468045618808320","en":"What kind of title is that...","ru":"Что это за титул такой..."}
-{"id":"story_text:262468045618808832","en":"When, where, and how did I get a title like that?\nI've never heard of it.","ru":"Когда, где и как у меня появился этот титул?\nВпервые о нём слышу."}
+{"id":"story_text:262468045618808832","en":"Since when have I had a title like that?\nI've never heard of it.","ru":"И давно у меня такой титул?\nВпервые о нём слышу."}
 {"id":"story_text:262468049913774848","en":"Cathbelle","ru":"Кэтбелль"}
 {"id":"story_text:262468049913775104","en":"What is it? Do you like it?\nI went to some trouble to come up with it just now.","ru":"Что такое? Вам понравилось?\nЯ только что его придумала. Пришлось поломать голову."}
 {"id":"story_text:262468054208742144","en":"{playerName}","ru":"{playerName}"}
@@ -9702,15 +9702,15 @@
 {"id":"story_text:2791729609983394560","en":"Lilika","ru":"Лилика"}
 {"id":"story_text:2791729609983394816","en":"Then, till the field <color=#3266b4>and...</color>","ru":"Потом вскопай поле <color=#3266b4>и...</color>"}
 {"id":"story_text:2791730035185156864","en":"Lilika","ru":"Лилика"}
-{"id":"story_text:2791730035185157120","en":"Boss, over here, over here!\nI've already stocked up on the seeds you need for farm work!","ru":"Босс, сюда, сюда!\nЯ уже закупилась семенами, которые нужны для работы на ферме!"}
+{"id":"story_text:2791730035185157120","en":"I've already stocked up on all the seeds you need for farm work!\nBoss, over here!","ru":"Я уже закупилась всеми семенами, которые нужны для работы на ферме!\nБосс, сюда!"}
 {"id":"story_text:2791730039480124160","en":"Lilika","ru":"Лилика"}
-{"id":"story_text:2791730039480124416","en":"Try buying <color=#3266b4>seeds </color>for the crops you want to grow.","ru":"Попробуй купить <color=#3266b4>семена </color>той культуры, которую хочешь вырастить."}
+{"id":"story_text:2791730039480124416","en":"Pick the crop you want to grow and try buying some <color=#3266b4>seeds</color>.","ru":"Выбери, что хочешь вырастить, и попробуй купить <color=#3266b4>семена</color>."}
 {"id":"story_text:2791730043775091456","en":"Lilika","ru":"Лилика"}
 {"id":"story_text:2791730043775091712","en":"You don't need to pay this time!\nIt's so you can get used to things, Boss.","ru":"В этот раз платить не нужно!\nЭто чтобы ты освоился, босс."}
 {"id":"story_text:2791730048070058752","en":"Lilika","ru":"Лилика"}
-{"id":"story_text:2791730048070059008","en":"I stock up on seeds regularly, you know.","ru":"Я ведь регулярно закупаю семена."}
+{"id":"story_text:2791730048070059008","en":"I restock regularly, you know.","ru":"Я ведь регулярно пополняю запасы."}
 {"id":"story_text:2791730052365026048","en":"Lilika","ru":"Лилика"}
-{"id":"story_text:2791730052365026304","en":"Even if what you want isn't there right now, a little wait and it might arrive!","ru":"Даже если нужного тебе сейчас нет, немного подожди — и товар может поступить!"}
+{"id":"story_text:2791730052365026304","en":"If I don't have what you want right now,\ntry coming back in a little while. It might be in stock by then!","ru":"Даже если нужного тебе сейчас нет,\nзагляни чуть позже. Может, как раз завезут!"}
 {"id":"story_text:2791730056659993344","en":"Lilika","ru":"Лилика"}
 {"id":"story_text:2791730056659993600","en":"It's kind of similar to waiting for crops to ripen, isn't it?","ru":"Это ведь чем-то похоже на ожидание, когда поспеет урожай, да?"}
 {"id":"story_text:2791730464681886464","en":"Lilika","ru":"Лилика"}
@@ -17530,7 +17530,7 @@
 {"id":"story_text:43391367396721408","en":"Luruka","ru":"Лурука"}
 {"id":"story_text:43391367396721664","en":"No, there's no use worrying about it.\nThe ritual is ready. Let's ask the Elder Spirits where our companions have gone.","ru":"Нет, не стоит об этом беспокоиться.\nВсё готово к обряду. Давайте спросим у Древних духов, где наши спутники."}
 {"id":"story_text:43391371691688704","en":"Luruka","ru":"Лурука"}
-{"id":"story_text:43391371691688960","en":"Big Sister, I'll start preparing the ritual to commune with the Elder Spirits here.\nGo look around this area.","ru":"Сестрёнка, я начну здесь готовить обряд общения с Древними духами.\nОсмотритесь пока тут."}
+{"id":"story_text:43391371691688960","en":"Sis, I'll stay here and prepare the ritual to commune with the Elder Spirits.\nCould you look around with the Starborn?","ru":"Сестрёнка, я останусь здесь и подготовлю обряд общения с Древними духами.\nА ты пока осмотрись здесь вместе со Звездорождённым."}
 {"id":"story_text:43391629389726464","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:43391629389726720","en":"What a strange leaf.","ru":"Какой странный лист."}
 {"id":"story_text:43391633684693760","en":"Terara","ru":"Терара"}
@@ -19486,7 +19486,7 @@
 {"id":"story_text:43425589696135936","en":"Lumi","ru":"Луми"}
 {"id":"story_text:43425589696136192","en":"Why is everyone looking at me with such doubt?","ru":"Почему все смотрят на меня с таким сомнением?"}
 {"id":"story_text:43425593991103232","en":"Lumi","ru":"Луми"}
-{"id":"story_text:43425593991103488","en":"You're all thinking the same thing, aren't you? “Oh no,\none little gust and Lumi will blow away!”","ru":"Да вы же все думаете: «Ой, только бы ветер не подул,\nа то Луми и от лёгкого порыва унесёт!»"}
+{"id":"story_text:43425593991103488","en":"You all look like you’re thinking, “Oh no, one little gust and Lumi will blow away!”","ru":"У вас на лицах написано: «Ой, Луми ведь и лёгким порывом ветра унесёт!»"}
 {"id":"story_text:43425598286070528","en":"Terara","ru":"Терара"}
 {"id":"story_text:43425598286070784","en":"No, we're not doubting you.","ru":"Нет, мы вовсе не сомневаемся."}
 {"id":"story_text:43425602581037824","en":"Terara","ru":"Терара"}
@@ -20077,7 +20077,7 @@
 {"id":"story_text:43433131658707712","en":"Terara","ru":"Терара"}
 {"id":"story_text:43433131658707968","en":"Looking back... maybe they've been struggling for food all along.","ru":"Если подумать... может, они всё это время бедствовали с едой."}
 {"id":"story_text:43433135953675008","en":"Symphoria","ru":"Симфория"}
-{"id":"story_text:43433135953675264","en":"The root cause must be the <color=#fed196>Dire Beasts</color> in the Hawk Range.\nTheir prey fled into Charlulu Village's territory, so they had no choice but to cross the agreed border to survive.","ru":"Первопричина, должно быть, <color=#fed196>Лютые звери</color> в Ястребином хребте.\nИх добыча убежала на земли деревни Шарлулу, и им пришлось пересечь условленную границу, чтобы выжить."}
+{"id":"story_text:43433135953675264","en":"The trouble must have started with the <color=#fed196>Dire Beasts</color> in the Hawk Range.\nThe Wingfolk's prey fled into Charlulu Village's territory,\nso they had to cross the agreed border to survive.","ru":"Должно быть, всё началось из-за <color=#fed196>лютых зверей</color> в Ястребином хребте.\nДобыча крылатых убежала на земли деревни Шарлулу,\nи им пришлось пересечь условленную границу, чтобы выжить."}
 {"id":"story_text:43433144543609600","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:43433144543609856","en":"Let's head back to the village and report to the Village Chief. We can ask about the Wingfolk too.","ru":"Вернёмся в деревню и доложим Старосте. Заодно расспросим о Крылатых."}
 {"id":"story_text:43433148838576896","en":"Terara","ru":"Терара"}
@@ -20117,7 +20117,7 @@
 {"id":"story_text:43433780198769408","en":"Terara","ru":"Терара"}
 {"id":"story_text:43433780198769664","en":"So that's what's been going on... Is this the Dire Beasts' doing too?","ru":"Вот оно что... Неужели Лютые звери тоже в этом виноваты?"}
 {"id":"story_text:43433784493736704","en":"Sol","ru":"Сол"}
-{"id":"story_text:43433784493736960","en":"Yeah... First the weird Kibo, now Dire Beasts!\nYou have no idea how hard it's been for me... Not that explaining it to you would help!","ru":"Ага... Сначала странные кибо, теперь Лютые звери!\nТы даже не представляешь, как мне тяжко... Хотя тебе всё равно не понять!"}
+{"id":"story_text:43433784493736960","en":"Yeah… First the weird Kibo, now Dire Beasts!\nYou have no idea how hard it's been for me…\nWell, not that you'd understand anyway!","ru":"Ага… Сначала странные кибо, теперь лютые звери!\nТы даже не представляешь, как мне тяжко…\nХотя тебе всё равно не понять!"}
 {"id":"story_text:43433788788704000","en":"Terara","ru":"Терара"}
 {"id":"story_text:43433788788704256","en":"Ahaha... Sorry, sorry. I jumped to conclusions...","ru":"Ахаха... Прости-прости. Я поспешила с выводами..."}
 {"id":"story_text:43433793083671296","en":"Sol","ru":"Сол"}
@@ -25651,7 +25651,7 @@
 {"id":"story_text:43524833505444608","en":"Village Chief","ru":"Староста"}
 {"id":"story_text:43524833505444864","en":"What you saw was the Calamity that rained down on this valley a hundred Covenants ago...\nthe form of the Dire Beast sealed by Karmana's power...","ru":"Ты увидел(увидела) то бедствие, что обрушилось на эту долину сто заветов назад...\nоблик лютого зверя, запечатанного силой Карманы..."}
 {"id":"story_text:43524837800411904","en":"Lumi","ru":"Луми"}
-{"id":"story_text:43524837800412160","en":"A disaster beast sealed away by that enormous Karmana crystal?\nCould it be above <ruby=Curse Class>Curse Class</ruby>?!","ru":"Зверь бедствий, запечатанный в том огромном кристалле Кармана?\nНеужели он выше <ruby=проклятый ранг>проклятого ранга</ruby>?!"}
+{"id":"story_text:43524837800412160","en":"A disaster beast sealed away by that enormous Karmana crystal?\nCould it be above “<ruby=Curse Class>Curse Class</ruby>”?!","ru":"Зверь бедствий, запечатанный в том огромном кристалле Кармана?\nНеужели он выше «<ruby=проклятый ранг>проклятого ранга</ruby>»?!"}
 {"id":"story_text:43524842095379200","en":"Village Chief","ru":"Староста"}
 {"id":"story_text:43524842095379456","en":"It has a name passed down since ancient times...\nBut even in the village legends, speaking it was considered taboo.","ru":"У него есть имя, переданное с древности...\nНо даже в деревенских легендах произносить его считалось табу."}
 {"id":"story_text:43524846390346496","en":"Village Chief","ru":"Староста"}
@@ -40254,7 +40254,7 @@
 {"id":"story_text:89211203791880960","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:89211203791881216","en":"Shouldn't we take it into town and have a doctor look at it?","ru":"Может, отвести его в город и показать врачу?"}
 {"id":"story_text:89211208086848256","en":"Barrett","ru":"Барретт"}
-{"id":"story_text:89211208086848512","en":"Yeah... that one needs some rest too,\nand someone should look after it. But...","ru":"Да... ему ведь тоже нужен отдых,\nи кто-то должен за ним присматривать. Но..."}
+{"id":"story_text:89211208086848512","en":"Yeah… this little one needs some rest,\nand someone should look after him. But…","ru":"Да… малышу тоже нужен отдых,\nи кому-то надо за ним присмотреть. Но…"}
 {"id":"story_text:89211212381815552","en":"{playerName}","ru":"{playerName}"}
 {"id":"story_text:89211212381815808","en":"What's wrong? Are you scared Grandma Ralin will yell at you?","ru":"Что такое? Боишься, что бабушка Ралин будет ругать?"}
 {"id":"story_text:89211216676782848","en":"Barrett","ru":"Барретт"}
@@ -43558,7 +43558,7 @@
 {"id":"story_text:89684968749400832","en":"Komugi","ru":"Комуги"}
 {"id":"story_text:89684968749401088","en":"Of course I know that! Amalthea is Fleece's—","ru":"Конечно, я знаю! Амальтея для Флиса — это..."}
 {"id":"story_text:89684973044368128","en":"Komugi","ru":"Комуги"}
-{"id":"story_text:89684973044368384","en":"Sweet Spring's Blessing!","ru":"«Благословение сладкого источника»!"}
+{"id":"story_text:89684973044368384","en":"The “Grace Dew”!","ru":"«Роса благодати»!"}
 {"id":"story_text:89685363886392064","en":"Lumi","ru":"Луми"}
 {"id":"story_text:89685363886392320","en":"And so their scheme has gone up in smoke.","ru":"Вот и пошёл их план прахом."}
 {"id":"story_text:89685368181359360","en":"{playerName}","ru":"{playerName}"}
@@ -43741,7 +43741,7 @@
 {"id":"story_text:89725341441983232","en":"Udda","ru":"Удда"}
 {"id":"story_text:89725341441983488","en":"Bog! Bogu~","ru":"Бог! Бог-у~"}
 {"id":"story_text:89725350031917824","en":"{playerName}","ru":"{playerName}"}
-{"id":"story_text:89725350031918080","en":"That's...!?","ru":"Это...!?"}
+{"id":"story_text:89725350031918080","en":"This is…?!","ru":"Это...!?"}
 {"id":"story_text:89725354326885120","en":"Anais","ru":"Анаис"}
 {"id":"story_text:89725354326885376","en":"It looks like a gift from the tree the Udda was protecting.\nMaybe this is the forest’s way of saying thank you…","ru":"Похоже, это подарок от дерева, которое охранял удда.\nНаверное, так лес говорит нам спасибо…"}
 {"id":"story_text:89725358621852416","en":"Anais","ru":"Анаис"}

@@ -1380,15 +1380,15 @@
 {"id":"pami_letter_reply:56201807436711168","en":"{playerName}","ru":"{playerName}"}
 {"id":"pami_letter_reply:56614115707191808","en":"Yes, thank you.","ru":"Да, спасибо."}
 {"id":"pami_letter_reply:56614115707192064","en":"Maple","ru":"Мейпл"}
-{"id":"pami_letter_reply:56614115707192320","en":"I didn't expect to get a letter like this. Maple really is so warm. Then I'll gladly take you up on it!","ru":"Не ожидал получить такое письмо. Мейпл и правда очень добрая. Тогда я с удовольствием приму приглашение!"}
+{"id":"pami_letter_reply:56614115707192320","en":"I didn't expect a letter like this. You're really kind, Maple. I'll be sure to ask if I need anything!","ru":"Вот уж сюрприз — такое письмо! Мейпл, ты и правда очень добрая. Если понадобится помощь, обязательно обращусь к тебе!"}
 {"id":"pami_letter_reply:56614115707192576","en":"{playerName}","ru":"{playerName}"}
-{"id":"pami_letter_reply:56614120002159104","en":"You actually noticed me?","ru":"Ты правда меня заметила?"}
+{"id":"pami_letter_reply:56614120002159104","en":"You noticed me?","ru":"Так ты меня заметила?"}
 {"id":"pami_letter_reply:56614120002159360","en":"Maple","ru":"Мейпл"}
-{"id":"pami_letter_reply:56614120002159616","en":"Huh? I can't believe Maple noticed me.\nDoes Maple remember everyone she's seen at the Association?","ru":"А? Неужели Мейпл меня заметила.\nНеужели Мейпл помнит всех, кого видела в Ассоциации?"}
+{"id":"pami_letter_reply:56614120002159616","en":"Oh! I didn't realize you'd noticed me, Maple.\nDo you remember everyone you see at the Association?","ru":"Ой! Так ты меня заметила, Мейпл.\nТы помнишь всех, кого встречаешь в Ассоциации?"}
 {"id":"pami_letter_reply:56614120002159872","en":"{playerName}","ru":"{playerName}"}
 {"id":"pami_letter_reply:56614124297126400","en":"Looking forward to working with you.","ru":"Рассчитываю на дальнейшее сотрудничество."}
 {"id":"pami_letter_reply:56614124297126656","en":"Maple","ru":"Мейпл"}
-{"id":"pami_letter_reply:56614124297126912","en":"Good work, Maple. I'll be showing up at the Adventurers' Guild and the Kibo Fight Association a lot from now on, so please look after me!","ru":"Спасибо за труды, Мейпл. С этого дня я буду часто бывать в Гильдии искателей приключений и Ассоциации кибо-боёв, так что рассчитываю на тебя!"}
+{"id":"pami_letter_reply:56614124297126912","en":"Thanks, Maple.\nI’ll be spending a lot of time at the Adventurers' Guild and the Kibo Fight Association, so I'll be seeing you around!","ru":"Спасибо, Мейпл.\nЯ теперь часто буду бывать в Гильдии искателей приключений и Ассоциации кибо-боёв. Ещё увидимся!"}
 {"id":"pami_letter_reply:56614124297127168","en":"{playerName}","ru":"{playerName}"}
 {"id":"pami_letter_reply:56618410674487808","en":"You're working hard too.","ru":"Ты тоже много трудишься."}
 {"id":"pami_letter_reply:56618410674488064","en":"Maple","ru":"Мейпл"}

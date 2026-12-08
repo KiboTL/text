@@ -96,12 +96,12 @@
 {"id":"char_voice_words_battle:433826056641536","en":"Whoa! What a razor-sharp move!","ru":"Ух ты! Какой отточенный приём!"}
 {"id":"char_voice_words_battle:433826056641792","en":"The big one's down!","ru":"Здоровяк повержен!"}
 {"id":"char_voice_words_battle:433826056642048","en":"Leave it to Peipei!","ru":"Положись на Пэйпэй!"}
-{"id":"char_voice_words_battle:433826056642304","en":"Peipei will help!/Peipei will give it a try!","ru":"Пэйпэй поможет!/Пэйпэй попробует!"}
+{"id":"char_voice_words_battle:433826056642304","en":"Peipei will help!","ru":"Пэйпэй поможет!"}
 {"id":"char_voice_words_battle:433826056642560","en":"I'm ready anytime!","ru":"Я готова в любой момент!"}
 {"id":"char_voice_words_battle:433826056642816","en":"When it's over, can I have a baozi?","ru":"Когда всё закончится, можно мне баоцзы?"}
 {"id":"char_voice_words_battle:433826056643072","en":"Representing Jiyi Tower, it's Peipei!","ru":"От имени Башни Цзиъи выступает Пэйпэй!"}
 {"id":"char_voice_words_battle:433826056643328","en":"Mmm... something feels weird...","ru":"М-м... как-то странно..."}
-{"id":"char_voice_words_battle:433826056643584","en":"Did something happen?","ru":"Что-то случилось?"}
+{"id":"char_voice_words_battle:433826056643584","en":"Are you okay?","ru":"Ты в порядке?"}
 {"id":"char_voice_words_battle:433826056643840","en":"You must look after yourself during a match, too.","ru":"На поединке тоже нужно следить за самочувствием."}
 {"id":"char_voice_words_battle:433826056644096","en":"Don't stop now!","ru":"Не останавливайтесь!"}
 {"id":"char_voice_words_battle:433826056644352","en":"500... Did we count that right?","ru":"500... Мы точно правильно посчитали?"}
@@ -336,7 +336,7 @@
 {"id":"char_voice_words_battle:446680893766144","en":"Ngh, I must revise the plan!","ru":"Нгх, нужно скорректировать план!"}
 {"id":"char_voice_words_battle:446680893766400","en":"It seems their plan is to wear us down.","ru":"Похоже, их замысел — истощить нас."}
 {"id":"char_voice_words_battle:446680893766656","en":"The situation has changed. Stay alert!","ru":"Обстановка изменилась. Будьте начеку!"}
-{"id":"char_voice_words_battle:446680893766912","en":"Let me hear your final words!／Your final words, if you please.","ru":"Скажи последнее слово!／Изволь произнести последнее слово."}
+{"id":"char_voice_words_battle:446680893766912","en":"Any last words?","ru":"Последние слова?"}
 {"id":"char_voice_words_battle:446680893767168","en":"Prepare for battle!","ru":"Готовьтесь к бою!"}
 {"id":"char_voice_words_battle:446680893767424","en":"Hakukin Oni, come forth.","ru":"Они Хакукин, выходи."}
 {"id":"char_voice_words_battle:459565795639552","en":"Symphoria","ru":"Симфория"}
@@ -911,24 +911,24 @@
 {"id":"char_voice_words_battle:854707081846016","en":"Don't get in the way!","ru":"Не мешай!"}
 {"id":"char_voice_words_battle:854707081846272","en":"My turn!","ru":"Мой черёд!"}
 {"id":"char_voice_words_battle:854707081846528","en":"Everyone, leave the attacking to me!","ru":"Все, атаку доверьте мне!"}
-{"id":"char_voice_words_battle:854707081846784","en":"Here we go!","ru":"Начинаем!"}
+{"id":"char_voice_words_battle:854707081846784","en":"Shall we begin?","ru":"Ну что, начнём?"}
 {"id":"char_voice_words_battle:854707081847040","en":"This is my cue.","ru":"Мой выход."}
-{"id":"char_voice_words_battle:854707081847296","en":"I'll make you regret this.","ru":"Заставлю тебя пожалеть."}
+{"id":"char_voice_words_battle:854707081847296","en":"Out of the way.","ru":"Уйди с дороги."}
 {"id":"char_voice_words_battle:854707081847552","en":"Something's wrong...","ru":"Что-то не так..."}
 {"id":"char_voice_words_battle:854707081847808","en":"Are you okay?","ru":"Ты в порядке?"}
-{"id":"char_voice_words_battle:854707081848064","en":"Can you keep going a little longer?","ru":"Ещё немного продержишься?"}
+{"id":"char_voice_words_battle:854707081848064","en":"Can you still keep going?","ru":"Ещё можешь продолжать?"}
 {"id":"char_voice_words_battle:854707081848320","en":"Nice pace!","ru":"Хороший темп!"}
 {"id":"char_voice_words_battle:854707081848576","en":"Keep it up!","ru":"Продолжай!"}
 {"id":"char_voice_words_battle:854707081848832","en":"All the way to the end!","ru":"До самого конца!"}
 {"id":"char_voice_words_battle:854707081849088","en":"Let's give it everything!","ru":"Покажем всё, на что способны!"}
 {"id":"char_voice_words_battle:854707081849344","en":"A chance! It's our partner's turn!","ru":"Шанс! Выходи, напарник!"}
-{"id":"char_voice_words_battle:854707081849600","en":"Spot-on judgment!","ru":"Точное решение!"}
+{"id":"char_voice_words_battle:854707081849600","en":"Good call!","ru":"Хорошее решение!"}
 {"id":"char_voice_words_battle:854707081851136","en":"I've got a bad feeling about this.","ru":"У меня дурное предчувствие."}
 {"id":"char_voice_words_battle:854707081851392","en":"Here it comes. Everyone, get ready!","ru":"Приближается. Все, готовьтесь!"}
-{"id":"char_voice_words_battle:854707081851648","en":"Focus.","ru":"Сосредоточься."}
+{"id":"char_voice_words_battle:854707081851648","en":"I need to focus too.","ru":"Мне тоже нужно сосредоточиться."}
 {"id":"char_voice_words_battle:854707081851904","en":"Don't let your guard down.","ru":"Не расслабляйся."}
 {"id":"char_voice_words_battle:854707081852160","en":"Got any more tricks up your sleeve?","ru":"У тебя есть ещё козыри?"}
-{"id":"char_voice_words_battle:854707081852416","en":"Hurry.","ru":"Поторопись."}
+{"id":"char_voice_words_battle:854707081852416","en":"Let's hurry.","ru":"Поспешим."}
 {"id":"char_voice_words_battle:854707081852672","en":"Don't hesitate.","ru":"Не сомневайся."}
 {"id":"char_voice_words_battle:854707081852928","en":"I'm not beaten yet...!","ru":"Я ещё не проиграл...!"}
 {"id":"char_voice_words_battle:854707081853184","en":"Look out, dodge!","ru":"Осторожно, уклоняйся!"}
@@ -936,8 +936,8 @@
 {"id":"char_voice_words_battle:854707081853696","en":"It's calling for reinforcements...?!","ru":"Оно зовёт подмогу...?!"}
 {"id":"char_voice_words_battle:854707081853952","en":"The battle's changing... stay sharp.","ru":"Ход боя изменился... будьте осторожны."}
 {"id":"char_voice_words_battle:854707081854208","en":"That's not enough to beat me.","ru":"Этого недостаточно, чтобы победить меня."}
-{"id":"char_voice_words_battle:854707081854464","en":"Let's go together.","ru":"Пойдём вместе."}
-{"id":"char_voice_words_battle:854707081854720","en":"Let's go together.","ru":"Пойдём вместе."}
+{"id":"char_voice_words_battle:854707081854464","en":"Let's go.","ru":"Пойдём."}
+{"id":"char_voice_words_battle:854707081854720","en":"Let's go.","ru":"Пойдём."}
 {"id":"char_voice_words_battle:854707081854976","en":"This encounter is the stars' guidance!","ru":"Эта встреча — путеводная звезда!"}
 {"id":"char_voice_words_battle:854707081855232","en":"Looks like I have to try again...","ru":"Похоже, придётся попробовать ещё раз..."}
 {"id":"char_voice_words_battle:854707081855488","en":"Is something missing?","ru":"Чего-то не хватает?"}

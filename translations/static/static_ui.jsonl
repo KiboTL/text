@@ -9,7 +9,7 @@
 {"id":"static:00DCF32C","en":"Required: 0/25","ru":"Требуется: 0/25"}
 {"id":"static:01132943","en":"Large","ru":"Крупный"}
 {"id":"static:0122D2D0","en":"jp six chars six chars","ru":"jp шесть символов шесть символов"}
-{"id":"static:01247419","en":"2-piece set: Crit +15%\\\n2-piece set: Crit +15%","ru":"2 предмета: крит. удар +15%\\\n2 предмета: крит. удар +15%"}
+{"id":"static:01247419","en":"2-piece set: Crit +15%\\n2-piece set: Crit +15%","ru":"2 предмета: крит. удар +15%\\n2 предмета: крит. удар +15%"}
 {"id":"static:01285E09","en":"Trial","ru":"Пробный"}
 {"id":"static:01317419","en":"jp01m 30s","ru":"jp01 мин 30 с"}
 {"id":"static:0133E40B","en":"A rare Kibo was spotted nearby","ru":"Поблизости обнаружен редкий кибо"}
@@ -62,7 +62,7 @@
 {"id":"static:03813AE3","en":"Quick Bag","ru":"Быстрая сумка"}
 {"id":"static:039445AE","en":"You can call for Ready again in 23 seconds.","ru":"Снова запросить готовность можно через 23 секунд."}
 {"id":"static:0398B981","en":"Anomalous Star Nest","ru":"Гнездо аномальных звёзд"}
-{"id":"static:03AF8168","en":"The journey isn't over. The tale of the stars awaits a new chapter… The journey isn't over. The tale of the stars awaits a new\\\nchapter…","ru":"Путешествие ещё не окончено. Историю звёзд ждёт новая глава… Путешествие ещё не окончено. Историю звёзд ждёт новая\\\nглава…"}
+{"id":"static:03AF8168","en":"The journey goes on. The story woven by the stars is about to begin a new chapter… The journey goes on. The story woven by the stars is about to begin a new chapter…","ru":"Путешествие продолжается. В истории, которую ткут звёзды, вот-вот начнётся новая глава… Путешествие продолжается. В истории, которую ткут звёзды, вот-вот начнётся новая глава…"}
 {"id":"static:03C7C0AC","en":"s","ru":"с"}
 {"id":"static:03F38597","en":"Speed","ru":"Скорость"}
 {"id":"static:04183FF6","en":"Probability Details","ru":"Подробности вероятности"}
@@ -73,7 +73,7 @@
 {"id":"static:047F7871","en":"Shiny","ru":"Сияющий"}
 {"id":"static:048AEB42","en":"jp Attribute Counter Damage","ru":"jp Урон за счёт превосходства стихии"}
 {"id":"static:04F11051","en":"Restores 9% of the character's Max HP, then further restores 4000 HP1","ru":"Восстанавливает 9% от максимального HP персонажа, а затем дополнительно восстанавливает 4000 HP1"}
-{"id":"static:04FEBE01","en":"'lv:'","ru":"'ур:'"}
+{"id":"static:04FEBE01","en":"lv:","ru":"ур:"}
 {"id":"static:0530287B","en":"Plains Area","ru":"Равнинная область"}
 {"id":"static:0537A64D","en":"Quick Select","ru":"Быстрый выбор"}
 {"id":"static:0541026D","en":"X3","ru":"X3"}
@@ -101,7 +101,7 @@
 {"id":"static:070F558E","en":"If 7 days have passed since purchase, or if you have received the item from the mailbox, or if\n you have also used the item,\nit cannot be canceled (refunded).\n Payments made by minors without the consent of a guardian\ncan be canceled.<link=http://m.nexon.com/terms/60><color=#ffae3b><u>[View Cancellation Policy]</u></color></link>","ru":"Если с момента покупки прошло более 7 дней, или если вы получили предмет из почтового ящика, или если\n вы также использовали предмет,\nотмена (возврат) невозможна.\n Платежи, совершённые несовершеннолетними без согласия законного представителя,\nмогут быть отменены.<link=http://m.nexon.com/terms/60><color=#ffae3b><u>[Проверить правила отмены]</u></color></link>"}
 {"id":"static:0715E74C","en":"Match found","ru":"Совпадение найдено"}
 {"id":"static:07348D3D","en":"Automatically receive seeds from harvests","ru":"Автоматически получать семена при сборе урожая"}
-{"id":"static:07569551","en":"Subjugation · Aura","ru":"Уничтожение · Аура"}
+{"id":"static:07569551","en":"Hunt · Fore","ru":"Охота · Форе"}
 {"id":"static:078C9865","en":"Fake Cabbird, Real Boaraga","ru":"Фальшивый капустокрыл, настоящая боарага"}
 {"id":"static:07AE4EB6","en":"Seven-Character Name","ru":"Имя из семи символов"}
 {"id":"static:07B1830E","en":"Select a Character","ru":"Выбор персонажа"}
@@ -255,7 +255,7 @@
 {"id":"static:1278FDBD","en":"Kibo (No. 3)","ru":"Кибо (№ 3)"}
 {"id":"static:12795470","en":"Dialogue option is an optiona 15-character option","ru":"Вариант диалога — необязательный вариант с 15 символами"}
 {"id":"static:12918B4E","en":"Switch to Construction","ru":"Переключиться на строительство"}
-{"id":"static:12982FAE","en":"'Space\n\n\n'","ru":"'Пробел\n\n\n'"}
+{"id":"static:12982FAE","en":"Space\\n\\n\\n","ru":"Пробел\\n\\n\\n"}
 {"id":"static:12B942D8","en":"Murderous Sword Aura00000000000","ru":"Убийственная аура клинка00000000000"}
 {"id":"static:12C19AB0","en":"Gorgeous Basket??","ru":"Роскошная корзина??"}
 {"id":"static:12D317C1","en":"Progress the main story and raise your Star Knowledge Level to unlock higher Map Levels.","ru":"Проходите основной сюжет и повышайте уровень звёздных знаний, чтобы открывать более высокие уровни карты."}
@@ -266,7 +266,7 @@
 {"id":"static:1318633C","en":"Complete!","ru":"Завершено!"}
 {"id":"static:131F6F6B","en":"Exposure","ru":"Экспозиция"}
 {"id":"static:1327D7A0","en":"Leave Team","ru":"Покинуть команду"}
-{"id":"static:132BF2BE","en":"'Q\n\n\n'","ru":"'Q\n\n\n'"}
+{"id":"static:132BF2BE","en":"Q\\n\\n\\n","ru":"Q\\n\\n\\n"}
 {"id":"static:13333600","en":"Edit Marker","ru":"Редактировать маркер"}
 {"id":"static:133E95A5","en":"MI_Preparation","ru":"MI_Подготовка"}
 {"id":"static:133FD33A","en":"Completing Star Blessing will consume the following items. Perform Star Blessing all at once?","ru":"Завершение звёздного благословения потребует следующие предметы. Выполнить звёздное благословение сразу для всех?"}
@@ -466,7 +466,7 @@
 {"id":"static:1F97BB83","en":"Planting Spot","ru":"Место для посадки"}
 {"id":"static:1F9CD81D","en":"Resonance Bell","ru":"Колокол резонанса"}
 {"id":"static:1FB68761","en":"GENE","ru":"GENE"}
-{"id":"static:1FC508FB","en":"Away\\\nWill return later","ru":"Отошёл\\\nВернусь позже"}
+{"id":"static:1FC508FB","en":"Away\\nWill return later","ru":"Отошёл\\nВернусь позже"}
 {"id":"static:1FD104E5","en":"Last Week's Cooperative Players List","ru":"Список игроков, сотрудничавших на прошлой неделе"}
 {"id":"static:1FF34386","en":"The 3rd hit of a Normal Attack deals area flame damage and burns the target hit, dealing 30% of Attack as damage every 1s for 8s.","ru":"3-й удар обычной атаки наносит огненный урон по площади и поджигает поражённую цель, нанося 30% от силы атаки урона каждые 1 с в течение 8 с."}
 {"id":"static:20083A6B","en":"Purple Button SFX","ru":"Звук фиолетовой кнопки"}
@@ -701,7 +701,7 @@
 {"id":"static:30A2A61D","en":"Multiple attribute counter effects stack","ru":"Эффекты противостояния нескольких атрибутов складываются"}
 {"id":"static:30A4B140","en":"Level Difference Suppression","ru":"Подавление из-за разницы уровней"}
 {"id":"static:30AC1A33","en":"EXP Gained:","ru":"Получено опыта:"}
-{"id":"static:30ACC1AC","en":"'MAX\n\n\n'","ru":"'MAX\n\n\n'"}
+{"id":"static:30ACC1AC","en":"MAX\\n\\n\\n","ru":"MAX\\n\\n\\n"}
 {"id":"static:30CF3873","en":"Assign Kibo","ru":"Назначить кибо"}
 {"id":"static:30D92BC2","en":"Character-exclusive theme scenes and motions","ru":"Эксклюзивные сцены и движения персонажа"}
 {"id":"static:30E2A471","en":"Change the Starborn's appearance in-game","ru":"Изменить внешность Звездорождённого в игре"}
@@ -835,7 +835,7 @@
 {"id":"static:3A8A2231","en":"Exit and Check Results","ru":"Выйти и проверить результаты"}
 {"id":"static:3A9CB790","en":"Level Up Rewards","ru":"Награды за уровень"}
 {"id":"static:3AA5ABB3","en":"Mandrake Lv.1","ru":"Мандрагора ур.1"}
-{"id":"static:3AB24C01","en":"- S E N T -'","ru":"- S E N T -'"}
+{"id":"static:3AB24C01","en":"- S E N T -","ru":"- S E N T -"}
 {"id":"static:3AD2CBA2","en":"Cancel Matching","ru":"Отменить подбор"}
 {"id":"static:3B226098","en":"Win Streak","ru":"Серия побед"}
 {"id":"static:3B415FBA","en":"1111111111111111111111111111111111111111111111111111111111111111111111111111111111111","ru":"1111111111111111111111111111111111111111111111111111111111111111111111111111111111111"}
@@ -1099,7 +1099,7 @@
 {"id":"static:4CCC7E14","en":"Temporarily leave this stage","ru":"Временно покинуть этот этап"}
 {"id":"static:4CEDCCA7","en":"Equip All","ru":"Экипировать всё"}
 {"id":"static:4CFBF646","en":"Event Description","ru":"Описание события"}
-{"id":"static:4D19A07C","en":"Handmade\\xB7Weapon","ru":"Самодельное\\xB7оружие"}
+{"id":"static:4D19A07C","en":"Handmade · Weapon","ru":"Самодельное оружие"}
 {"id":"static:4D26AEF9","en":"Complete","ru":"Завершено"}
 {"id":"static:4D2F066D","en":"In progress...","ru":"Выполняется..."}
 {"id":"static:4D419CA9","en":"In Use","ru":"Используется"}
@@ -1304,7 +1304,7 @@
 {"id":"static:5BD93974","en":"HDFXCHF JDJ","ru":"HDFXCHF JDJ"}
 {"id":"static:5C00308B","en":"Deals DMG equal to 10%% of current HP per second, then applies Dark DMG+35%.","ru":"Каждую секунду наносит урон в размере 10%% от текущего HP и накладывает тёмный урон+35%."}
 {"id":"static:5C1E16E0","en":"Vacant","ru":"Свободно"}
-{"id":"static:5C380FA5","en":"Subjugation\\xB7Giganshaura","ru":"Охота\\xB7Гигансёура"}
+{"id":"static:5C380FA5","en":"Hunt · Giganshaura","ru":"Охота · Гигансёура"}
 {"id":"static:5C46CB96","en":"Yearning across a thousand miles, yearning across a thousand miles, yearning across a thousand miles","ru":"Стремление за тысячи миль, стремление за тысячи миль, стремление за тысячи миль"}
 {"id":"static:5C5219C0","en":"Kibo Fight","ru":"Бой кибо"}
 {"id":"static:5C532DED","en":"Hatch Preview","ru":"Предпросмотр вылупления"}
@@ -1317,7 +1317,7 @@
 {"id":"static:5CD6DC81","en":"Unlock All","ru":"Разблокировать всё"}
 {"id":"static:5CD8CB2B","en":"Current Level","ru":"Текущий уровень"}
 {"id":"static:5CF0D356","en":"Kibo Series","ru":"Серия кибо"}
-{"id":"static:5CF6A9BB","en":"\\\\xA530","ru":"\\\\xA530"}
+{"id":"static:5CF6A9BB","en":"\\xA530","ru":"\\xA530"}
 {"id":"static:5D066CAE","en":"The character is in perfect condition.","ru":"Персонаж в отличном состоянии."}
 {"id":"static:5D097238","en":"Loginia Federation","ru":"Федерация Лоджиния"}
 {"id":"static:5D3D1089","en":"Ascension Preview","ru":"Предпросмотр вознесения"}
@@ -1357,7 +1357,7 @@
 {"id":"static:5F61D5EB","en":"Remaining exchange time:","ru":"Оставшееся время обмена:"}
 {"id":"static:5F8A70DB","en":"Select 1 Anima to feature","ru":"Выберите анимы для повышения шанса: 1"}
 {"id":"static:5FB17797","en":"and General","ru":"и Общее"}
-{"id":"static:5FD1CB10","en":"Star Ode\\xB7Star Ⅰ","ru":"Звёздная ода\\xB7Звезда Ⅰ"}
+{"id":"static:5FD1CB10","en":"Star Ode · Star I","ru":"Звёздная ода · Звезда I"}
 {"id":"static:5FDDB1B9","en":"Retrieve 【Spicy Red Berry x5】 from the Southern Valley\nRetrieve\n from the Southern Valley 【Spicy Red Berry x5】","ru":"Забрать 【Острая красная ягода x5】 из Южной долины\nЗабрать\n из Южной долины 【Острая красная ягода x5】"}
 {"id":"static:6007945A","en":"Choose story branch","ru":"Выберите развитие сюжета"}
 {"id":"static:600E29E6","en":"Average Aptitude of Wild Kibo","ru":"Средняя одарённость диких кибо"}
@@ -1473,10 +1473,10 @@
 {"id":"static:68A31BD0","en":"Power of the Pack","ru":"Сила Стаи"}
 {"id":"static:68B14D6B","en":"Production","ru":"Добыча"}
 {"id":"static:68B6C810","en":"Complete","ru":"Завершено"}
-{"id":"static:68E5696C","en":"APPVER:'","ru":"APPVER:'"}
+{"id":"static:68E5696C","en":"APPVER:","ru":"APPVER:"}
 {"id":"static:68E69347","en":"~Crafted~","ru":"~Создано~"}
 {"id":"static:68F414A8","en":"The annual Fleece amateur shrub-pruning contest was held as scheduled, but this time something astonishing happened. For this rookie reporter, that heaven-sent scoop was a true blessing, and I dashed to the scene as eagerly as a Folog leaping at bait.\nPaul, who came from the Rosia Empire, was invited by a friend to take part in this year's contest, and won first place with his entry \"Perfect Square,\" earning the highest score in the contest's history. But at that moment, when everyone should have been celebrating, right after receiving his award, he grabbed his gardening shears and charged at the second-place entry. In just three snips, the runner-up piece \"Dancing Chimomo\" became \"Slippery Xiaoyu\"—every branch was cut away, and the shrub was reduced to a perfectly round sphere.\nAs a result, Paul was stripped of his eligibility and his first-place title for deliberately destroying another contestant's work.\nWhen I asked him afterward about his motive, he told me he's actually a bit neurotic...\n\"A friend invited me to enter. They said I could earn Yuni if I trimmed that thing into a square. It wasn't hard, so I finished quickly—but the person next to me, what they were cutting, I just couldn't stand it. Doesn't it bother you to see all those extra branches? Ugh, I was breaking out in cold sweats from how uncomfortable it was...\"\n\"Shut up!\"\nBetween interviews, the creator of \"Dancing Chimomo\" came running over.\n\"That's not Xiaoyu, it's Chimomo! Those branches aren't extra either! They're an abstract representation of a Chimomo's tentacles!\"\nThe heated argument drew the attention of other contestants and spectators alike. Oh dear, looks like another brawl is starting. At least I won't be short on material for the next issue.\nAnyway, the victory effectively went to third place—a boy living in Fleece named Paul. His piece, titled \"Burning Art,\" was extremely original; rather than gardening shears, he shaped the shrub with fire. The scorch marks scattered across the lush green shrub were the scars of the plant being torn apart in the flames, and the remaining branches and leaves reaching upward alongside those wounds spoke of indomitable vitality, leaving a powerful impression on all who saw it. This work is truly the most concrete expression of the pain of growth.","ru":"Ежегодный любительский конкурс по обрезке кустарников во Флисе прошёл по расписанию, но на этот раз случилось нечто поразительное. Для меня, начинающего репортёра, эта свалившаяся с неба сенсация стала настоящим благословением, и я помчался на место, как Фолог, бросающийся на приманку.\nПол, прибывший из Империи Розия, по приглашению друга принял участие в нынешнем конкурсе и победил со своей работой «Идеальный квадрат», набрав высший балл за всю историю конкурса. Но в тот самый момент, когда все должны были праздновать, сразу после награждения он схватил садовые ножницы и бросился к работе, занявшей второе место. Всего тремя срезами работа под названием «Танцующий Тимомо» превратилась в «гладкую Сяоюй» — все ветви были срезаны, и кустарник стал идеально ровным шаром.\nВ результате Пола лишили права участвовать в конкурсе и права на первое место за умышленное уничтожение чужой работы.\nКогда после конкурса я спросил его о мотивах, он ответил, что на самом деле он немного нервный...\n«Друг пригласил меня участвовать. Сказал, что если подстричь это в квадрат, можно заработать Юни. Это было не так уж сложно, я быстро управился, но то, что стриг сосед, я просто не мог вытерпеть. Неужели тебя не раздражает смотреть на лишние ветки? Ах, у меня от этого холодный пот градом шёл, настолько неприятно...»\n«Замолчи!»\nВо время интервью к нам подбежал автор «Танцующего Тимомо».\n«Это не Сяоюй, а Тимомо! И эти ветки не лишние! Это абстрактное изображение щупалец Тимомо!»\nЯростная перепалка привлекла внимание других участников и зрителей, пришедших на конкурс. Ох, кажется, снова началась драка. Зато на материал для следующего выпуска жаловаться не придётся.\nТак или иначе, победа фактически досталась занявшему третье место — мальчику по имени Пол, живущему во Флисе. Его работа под названием «Пылающее искусство» оказалась крайне оригинальной: вместо садовых ножниц он создал её, обрезая кустарник огнём. Разбросанные по густой зелени кустарника подпалины были следами того, как растение раздирало пламя, а оставшиеся ветви и листья, тянущиеся вверх вместе с этими ранами, говорили о несгибаемой жизненной силе и производили сильное впечатление на каждого, кто их видел. Эта работа — поистине самое наглядное выражение боли роста."}
-{"id":"static:68F9741E","en":"Profession\\xB7Logging","ru":"Профессия\\xB7Лесозаготовка"}
+{"id":"static:68F9741E","en":"Profession · Logging","ru":"Профессия · Лесозаготовка"}
 {"id":"static:69221112","en":"Nothing useful here for now","ru":"Здесь пока ничего полезного"}
 {"id":"static:692E6C27","en":"Hatching","ru":"Вылупление"}
 {"id":"static:6930057B","en":"Factor Fruit","ru":"Плод фактора"}
@@ -1491,7 +1491,7 @@
 {"id":"static:69D00534","en":"Ranch Points","ru":"Очки загона"}
 {"id":"static:69D2660B","en":"Recommended","ru":"Рекомендуется"}
 {"id":"static:69F2CB34","en":"Wind","ru":"Ветер"}
-{"id":"static:69FA973D","en":"Essential Travel Log\\xB7Prologue","ru":"Обязательный путевой журнал\\xB7Пролог"}
+{"id":"static:69FA973D","en":"Essential Travel Log · Prologue","ru":"Обязательный путевой журнал · Пролог"}
 {"id":"static:6A061313","en":"MAX","ru":"МАКС"}
 {"id":"static:6A078DE1","en":"Log In","ru":"Войти"}
 {"id":"static:6A131121","en":"Updates in 2 d 24 h.","ru":"Обновится через 2 д 24 ч."}
@@ -1563,7 +1563,7 @@
 {"id":"static:6F4FB3FF","en":"111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","ru":"111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"}
 {"id":"static:6F5AF718","en":"Standby","ru":"Ожидание"}
 {"id":"static:6F66D5FE","en":"Free First Claim","ru":"Бесплатно в первый раз"}
-{"id":"static:6F7765E1","en":"Amberpine Trial·Advanced","ru":"Испытание Янтарной сосны·Высший уровень"}
+{"id":"static:6F7765E1","en":"Anboson's Trial · Advanced","ru":"Испытание Анбосона · Высший уровень"}
 {"id":"static:6F8E7B9D","en":"Huff huff","ru":"Пых-пых"}
 {"id":"static:6F8F5771","en":"m","ru":"м"}
 {"id":"static:6F912673","en":"Equipment","ru":"Снаряжение"}
@@ -1646,7 +1646,7 @@
 {"id":"static:751A3CC7","en":"Stage Name","ru":"Название этапа"}
 {"id":"static:751D31DD","en":"05","ru":"05"}
 {"id":"static:7533EFC2","en":"Back","ru":"Спина"}
-{"id":"static:7536BA42","en":"TIME:'","ru":"ВРЕМЯ:'"}
+{"id":"static:7536BA42","en":"TIME:","ru":"ВРЕМЯ:"}
 {"id":"static:7547C4A4","en":"The 3rd hit of a Normal Attack deals area fire damage and applies Burn to hit targets. Targets take damage equal to 30% of ATK every second (for 8 sec).","ru":"3-й удар обычной атаки наносит огненный урон по области и накладывает на задетые цели горение. Цели каждую секунду получают урон в размере 30% от силы атаки (8 сек.)."}
 {"id":"static:757F1AB3","en":"Go to Settings","ru":"Перейти в настройки"}
 {"id":"static:758520CB","en":"ALLIY MISSION","ru":"ЗАДАНИЕ СОЮЗА"}
@@ -1689,7 +1689,7 @@
 {"id":"static:786CCB51","en":"Publish Recruitment Info","ru":"Опубликовать информацию о наборе"}
 {"id":"static:78720FED","en":"Kibo Level Up","ru":"Повышение уровня кибо"}
 {"id":"static:787B5677","en":"Gender","ru":"Пол"}
-{"id":"static:787C9A8E","en":"'E\n\n\n'","ru":"'E\n\n\n'"}
+{"id":"static:787C9A8E","en":"E\\n\\n\\n","ru":"E\\n\\n\\n"}
 {"id":"static:789A9E7F","en":"Gathering Insight","ru":"Навыки собирательства"}
 {"id":"static:78B41BD8","en":"No Class EXP","ru":"Нет опыта профессии"}
 {"id":"static:78BC9108","en":"Stack Count","ru":"Количество стаков"}
@@ -1745,7 +1745,7 @@
 {"id":"static:7BEF7725","en":"Cleared","ru":"Пройдено"}
 {"id":"static:7BF54E28","en":"Selected","ru":"Выбрано"}
 {"id":"static:7C02B9CE","en":"Warp","ru":"Телепорт"}
-{"id":"static:7C1C4CFA","en":"Detailed description of the Ritual Vessel. A treasure originating from the mountain forests and guarded by the Pammy for generations.\\\nA treasure originating from the mountain forests and guarded by the Pammy for generations.","ru":"Подробное описание Ритуального сосуда. Сокровище, происходящее из горных лесов и поколениями охраняемое памми.\\\nСокровище, происходящее из горных лесов и поколениями охраняемое памми."}
+{"id":"static:7C1C4CFA","en":"Detailed description of the Ritual Vessel. A treasure from the mountain forests that the Pammy have guarded for generations.\\nA treasure from the mountain forests that the Pammy have guarded for generations.","ru":"Подробное описание ритуального сосуда. Сокровище из горных лесов, которое памми хранят из поколения в поколение.\\nСокровище из горных лесов, которое памми хранят из поколения в поколение."}
 {"id":"static:7C1D8628","en":"Complete all limited-time quests","ru":"Завершить все ограниченные по времени задания"}
 {"id":"static:7C1F079A","en":"Basic Combat Techniques","ru":"Основы боевой техники"}
 {"id":"static:7C254EBF","en":"Reset to Default","ru":"Сбросить настройки"}
@@ -1822,7 +1822,7 @@
 {"id":"static:81233D75","en":"Declined","ru":"Отклонено"}
 {"id":"static:81251103","en":"Superior Gene","ru":"Превосходный ген"}
 {"id":"static:81469CC7","en":"Restores HP to a single designated ally equal to 30% of the user's Max HP, then further restores 300 HP.","ru":"Восстанавливает выбранному союзнику HP в размере 30% от максимального HP пользователя, а затем дополнительно восстанавливает 300 HP."}
-{"id":"static:81785B94","en":"Spirit Summon · Revival","ru":"Призыв духа · Возрождение"}
+{"id":"static:81785B94","en":"Call of the Spirits · Revival","ru":"Зов духов · Возрождение"}
 {"id":"static:81C14E3A","en":"ATK Up","ru":"Повышение атаки"}
 {"id":"static:81C287D5","en":"Lv.100 Name Text","ru":"Ур.100 Имя текстом"}
 {"id":"static:81C8E07B","en":"This area is not yet unlocked","ru":"Эта область ещё не открыта"}
@@ -2025,7 +2025,7 @@
 {"id":"static:91054A56","en":"Breeding Breeding","ru":"Разведение разведение"}
 {"id":"static:9107D4DA","en":"Limited-time Reward","ru":"Награда за ограниченное время"}
 {"id":"static:91091FA3","en":"RACE","ru":"РАСА"}
-{"id":"static:9128999D","en":"Difficulty II\\xB7Treasure Chest Preview","ru":"Сложность II\\xB7Предпросмотр сундука с сокровищами"}
+{"id":"static:9128999D","en":"Difficulty II · Treasure Chest Preview","ru":"Сложность II · Предпросмотр сундука с сокровищами"}
 {"id":"static:912EC803","en":"asdf","ru":"asdf"}
 {"id":"static:9133CC2C","en":"Lv.2  |","ru":"Ур.2  |"}
 {"id":"static:91399C48","en":"MI_Full State","ru":"MI_Состояние насыщения"}
@@ -2154,7 +2154,7 @@
 {"id":"static:986FFB30","en":"Selected:","ru":"Выбрано:"}
 {"id":"static:9875E246","en":"Rewards reset after","ru":"Сброс наград через"}
 {"id":"static:98AB49E4","en":"Equip All","ru":"Экипировать всё"}
-{"id":"static:98C521BC","en":"'Lv.60\n\n\n'","ru":"'Ур.60\n\n\n'"}
+{"id":"static:98C521BC","en":"Lv.60\\n\\n\\n","ru":"Ур.60\\n\\n\\n"}
 {"id":"static:98C8D052","en":"Blue Button","ru":"Синяя кнопка"}
 {"id":"static:98D8CCAC","en":"Snow Crystal Sacred Sword<color=#3c749b>+3</color>","ru":"Священный меч снежного кристалла<color=#3c749b>+3</color>"}
 {"id":"static:98F13708","en":"20","ru":"20"}
@@ -2248,7 +2248,7 @@
 {"id":"static:A03A2340","en":"Chronicle of Stars","ru":"Хроника звёзд"}
 {"id":"static:A05128ED","en":"Total Time Required","ru":"Общее затраченное время"}
 {"id":"static:A06C3285","en":"Standby","ru":"Ожидание"}
-{"id":"static:A078EB5E","en":"\\xB7 New quest!","ru":"\\xB7 Новое задание!"}
+{"id":"static:A078EB5E","en":"· New quest!","ru":"· Новое задание!"}
 {"id":"static:A08D2FC4","en":"Exchange All","ru":"Обменять все"}
 {"id":"static:A09002EC","en":"[Elemental Storm]","ru":"［Элементный шторм］"}
 {"id":"static:A0B1A25F","en":"2P","ru":"2P"}
@@ -2302,7 +2302,7 @@
 {"id":"static:A5326065","en":"Left Mouse Button","ru":"Левая кнопка мыши"}
 {"id":"static:A53CB810","en":"Charlulu Village","ru":"деревня Шарлулу"}
 {"id":"static:A53CBD5C","en":"Chiyo's stamina has recovered, and some currency was obtained.","ru":"Выносливость Тиё восстановлена, получена валюта."}
-{"id":"static:A5636BCD","en":"Star Blessing\\xB7Attack\\xB7IV","ru":"Звёздное благословение\\xB7Атака\\xB7IV"}
+{"id":"static:A5636BCD","en":"Star Blessing · Attack · IV","ru":"Звёздное благословение · Атака · IV"}
 {"id":"static:A56A24F0","en":"Stage Simulator","ru":"Симулятор сцены"}
 {"id":"static:A5A60458","en":"Can you find where Umi is hiding?","ru":"Сможешь найти, где спряталась Уми?"}
 {"id":"static:A5B02B88","en":"Defeat the King of Kamaitachi (Boss)","ru":"Победите короля камаитати (босса)"}
@@ -2327,7 +2327,7 @@
 {"id":"static:A7BA4711","en":"Stop Recording","ru":"Остановить запись"}
 {"id":"static:A7BDEE32","en":"Lv.","ru":"Ур."}
 {"id":"static:A7BE4215","en":"Additional Service","ru":"Дополнительная услуга"}
-{"id":"static:A7BF38D6","en":"Thunderbolt\\xB7Raijin","ru":"Громовой удар\\xB7Райдзин"}
+{"id":"static:A7BF38D6","en":"Thunderbolt · Raijin","ru":"Громовой удар · Райдзин"}
 {"id":"static:A7C802CE","en":"All Things in Creation","ru":"Всё сущее"}
 {"id":"static:A7E3C506","en":"ARCHIVES","ru":"АРХИВЫ"}
 {"id":"static:A7ECCF6B","en":"Star Nest Shop","ru":"Магазин Звёздного гнезда"}
@@ -2370,13 +2370,13 @@
 {"id":"static:AA4A2216","en":"Loading scene. Please wait.","ru":"Загрузка сцены. Пожалуйста, подождите"}
 {"id":"static:AA527D8B","en":"Process Fish Meat","ru":"Обработать рыбное мясо"}
 {"id":"static:AA5DE111","en":"Starlink attempts this week","ru":"Попытки звёздной связи на этой неделе"}
-{"id":"static:AA8104FB","en":"Required Consumable Materials","ru":"Требуемые расходные материалы"}
+{"id":"static:AA8104FB","en":"Consumables","ru":"Расходные предметы"}
 {"id":"static:AA8343BA","en":"HAIR","ru":"HAIR"}
 {"id":"static:AA8FB77E","en":"completed","ru":"completed"}
 {"id":"static:AA9BF9C8","en":"There are no gifts you can send.","ru":"Нет подарков, которые можно отправить."}
 {"id":"static:AAA46765","en":"6 d 5 h 32 min","ru":"6 д 5 ч 32 мин"}
 {"id":"static:AAAB9C59","en":"Test text","ru":"Тестовый текст"}
-{"id":"static:AAAF2515","en":"FOV:'","ru":"FOV:'"}
+{"id":"static:AAAF2515","en":"FOV:","ru":"FOV:"}
 {"id":"static:AAB32389","en":"14","ru":"14"}
 {"id":"static:AAE35592","en":"CRIT Rate + 5%","ru":"Шанс крит. удара + 5%"}
 {"id":"static:AAE886B2","en":"Designated","ru":"Назначено"}
@@ -2396,7 +2396,7 @@
 {"id":"static:AC12CDE8","en":"Star Handbook\\xB7Part Three. You're settling into life on this continent, where many new things are waiting to be explored.\nThere is still plenty for explorers to find and experience.","ru":"Звёздный справочник\\xB7Часть третья. Ты постепенно привыкаешь к жизни на этом континенте, где ещё столько всего предстоит исследовать.\nПутешественников ждёт ещё много открытий и новых впечатлений."}
 {"id":"static:AC30C16B","en":"Lv.<size=24>16</size>","ru":"Lv.<size=24>16</size>"}
 {"id":"static:AC37387A","en":"Species: Forest Bear","ru":"Вид: лесной медведь"}
-{"id":"static:AC3F595D","en":"Innate\\xB7Thunder God","ru":"Врождённый\\xB7Бог грома"}
+{"id":"static:AC3F595D","en":"Innate · Thunder God","ru":"Врождённый · Бог грома"}
 {"id":"static:AC45D51B","en":"Production","ru":"Производство"}
 {"id":"static:AC48E202","en":"Move-in Time▲","ru":"Время заселения▲"}
 {"id":"static:AC781A49","en":"Please move the camera to the correct position.","ru":"Переместите камеру в правильное положение."}
@@ -2490,7 +2490,7 @@
 {"id":"static:B2598F04","en":"Title","ru":"Титул"}
 {"id":"static:B2786200","en":"NOW","ru":"СЕЙЧАС"}
 {"id":"static:B27893BF","en":"Lv.60","ru":"Lv.60"}
-{"id":"static:B29BC907","en":"Main\\\nStory","ru":"Основная\\\nистория"}
+{"id":"static:B29BC907","en":"Main\\nStory","ru":"Основная\\nистория"}
 {"id":"static:B2AEE036","en":"About Hatching","ru":"О вылуплении"}
 {"id":"static:B2AFE1D1","en":"Select Part","ru":"Выбрать часть"}
 {"id":"static:B2C70337","en":"Hide UI","ru":"Скрыть интерфейс"}
@@ -2502,7 +2502,7 @@
 {"id":"static:B31F98D1","en":"Difficulty I","ru":"Сложность I"}
 {"id":"static:B333B63B","en":"Estimated Income","ru":"Ожидаемый доход"}
 {"id":"static:B343EE64","en":"Required to claim rewards:","ru":"Требуется для получения наград:"}
-{"id":"static:B3495CC2","en":"Hunt\\xB7Giant Hedgehog Beast","ru":"Охота\\xB7Гигантский ёж"}
+{"id":"static:B3495CC2","en":"Hunt · Giant Hedgehog Beast","ru":"Охота · Гигантский ёж"}
 {"id":"static:B35E6EA3","en":"Quest Complete","ru":"Задание выполнено"}
 {"id":"static:B370CE69","en":"Elemental Counter Damage","ru":"Урон по уязвимому элементу"}
 {"id":"static:B37410A1","en":"Red Button Sound Effect","ru":"Звук красной кнопки"}
@@ -2531,7 +2531,7 @@
 {"id":"static:B50339A1","en":"NONE","ru":"НЕТ"}
 {"id":"static:B53171DB","en":"When dispatched to a mining site, ore mining time is reduced by 5%.","ru":"При отправке на рудник время добычи руды сокращается на 5%."}
 {"id":"static:B539D1CF","en":"Exclusive Icon","ru":"Эксклюзивная иконка"}
-{"id":"static:B544585E","en":"Because you've grown close to the Cabbirds, they're overjoyed. They've laid lots of\n eggs and even gave you 2 as a gift!\n\\\nWith a 50% chance, gain 100 Fragments and 2 random Sacred Relics from 1★ to 3★.\n\\\nWith a 25% chance, lose 1 3★ Sacred Relics.\n\\\nWith a 25% chance, nothing happens.","ru":"Вы так сблизились с капустокрылами, что они очень обрадовались. Они снесли много яиц —\n шт. — и даже подарили вам 2!\n\\\nС вероятностью 50% вы получите 100 осколков и 2 случайных священных реликвий от 1★ до 3★.\n\\\nС вероятностью 25% вы потеряете 1 священных реликвий 3★.\n\\\nС вероятностью 25% ничего не произойдёт."}
+{"id":"static:B544585E","en":"The Cabbirds are thrilled to have you as a friend. They've laid lots of eggs and given you two as a gift!\\n50% chance to gain 100 Fragments and 2 random 1★–3★ Sacred Relics.\\n25% chance to lose 1 3★ Sacred Relic.\\n25% chance that nothing happens.","ru":"Капустокрылы так рады дружбе с вами, что снесли много яиц и подарили вам два!\\nШанс 50% — получить 100 осколков и 2 случайные священные реликвии от 1★ до 3★.\\nШанс 25% — потерять 1 священную реликвию 3★.\\nШанс 25% — ничего не произойдёт."}
 {"id":"static:B568A7D0","en":"Factor Details","ru":"О факторах"}
 {"id":"static:B56CAAB2","en":"Tap anywhere to close","ru":"Нажмите в любом месте, чтобы закрыть"}
 {"id":"static:B58C7549","en":"Add","ru":"Добавить"}
@@ -2542,7 +2542,7 @@
 {"id":"static:B5C744DB","en":"Short Flying Animation","ru":"Короткая анимация полёта"}
 {"id":"static:B5ED6096","en":"Required: <color=#ff5f5f>0</color>/2","ru":"Требуется: <color=#ff5f5f>0</color>/2"}
 {"id":"static:B608A362","en":"Show stackEffect when UI is hidden","ru":"Показывать stackEffect при скрытом интерфейсе"}
-{"id":"static:B60C4DAA","en":"Farm Buildings\\xB7Stage I","ru":"Постройки на ферме\\xB7Этап I"}
+{"id":"static:B60C4DAA","en":"Farm Buildings · Stage I","ru":"Постройки на ферме · Этап I"}
 {"id":"static:B60DB3EB","en":"Replace Marker","ru":"Заменить метку"}
 {"id":"static:B6112DB6","en":"Set Off","ru":"Отправиться"}
 {"id":"static:B62D8DEE","en":"After purchase, you receive the following rewards","ru":"После покупки вы получите следующие награды"}
@@ -2575,7 +2575,7 @@
 {"id":"static:B8F00A13","en":"Kibo Ranch","ru":"Загон кибо"}
 {"id":"static:B90C7559","en":"Continue","ru":"Продолжить"}
 {"id":"static:B9377DD2","en":"Change Cover","ru":"Сменить обложку"}
-{"id":"static:B9733B11","en":"Taunt\\xB7Power","ru":"Провокация\\xB7Сила"}
+{"id":"static:B9733B11","en":"Taunt · Power","ru":"Провокация · Сила"}
 {"id":"static:B999D23C","en":"Select Training Goal","ru":"Выберите цель тренировки"}
 {"id":"static:B9A47CC7","en":"Check Mutation Results","ru":"Проверить результаты мутации"}
 {"id":"static:B9A942B9","en":"Rate Up","ru":"Повышенный шанс"}
@@ -2768,7 +2768,7 @@
 {"id":"static:C5C75EF1","en":"Select Light","ru":"Выбрать Лайта"}
 {"id":"static:C5DF2D64","en":"Cooking","ru":"Кулинария"}
 {"id":"static:C5E1F01E","en":"Tap to select","ru":"Нажмите, чтобы выбрать"}
-{"id":"static:C5E2B926","en":"Lv.35'","ru":"Ур.35'"}
+{"id":"static:C5E2B926","en":"Lv.35","ru":"Ур.35"}
 {"id":"static:C5E323E5","en":"Feed Kibo","ru":"Покормить кибо"}
 {"id":"static:C5EA2CA1","en":"Stat Info","ru":"Информация о характеристиках"}
 {"id":"static:C5F3AE50","en":"Fixed Trait","ru":"Фиксированная особенность"}
@@ -2980,7 +2980,7 @@
 {"id":"static:D7EC2D3F","en":"Name","ru":"Название"}
 {"id":"static:D81BB206","en":"None","ru":"Нет"}
 {"id":"static:D8217811","en":"Equipment Enhancement Level","ru":"Уровень усиления снаряжения"}
-{"id":"static:D83D5389","en":"Subjugation · Kinglaraga","ru":"Покорение · Кинглага"}
+{"id":"static:D83D5389","en":"Hunt · Kinglaraga","ru":"Охота · Кинглага"}
 {"id":"static:D83E7DD6","en":"Kibo","ru":"Кибо"}
 {"id":"static:D84CE27F","en":"Stock 156/600","ru":"В наличии 156/600"}
 {"id":"static:D84FF70C","en":"Exclusive Animation:","ru":"Особое представление:"}
@@ -3079,7 +3079,7 @@
 {"id":"static:E008E6FB","en":"Obtain 1 random rewards","ru":"Получить случайные награды: 1 шт."}
 {"id":"static:E017AE58","en":"Invite to Team","ru":"Приглашение в команду"}
 {"id":"static:E0200AB2","en":"Release to switch","ru":"Отпустите, чтобы переключить"}
-{"id":"static:E02CE2F7","en":"Subjugation · Kinglaraga","ru":"Покорение · Кинглага"}
+{"id":"static:E02CE2F7","en":"Hunt · Kinglaraga","ru":"Охота · Кинглага"}
 {"id":"static:E03200A6","en":"Level Up","ru":"Повысить уровень"}
 {"id":"static:E0545759","en":"x 500","ru":"x 500"}
 {"id":"static:E06A970E","en":"Required items:","ru":"Необходимые предметы:"}
@@ -3161,7 +3161,7 @@
 {"id":"static:E500B4CE","en":"Start Survey","ru":"Начать исследование"}
 {"id":"static:E52ACE0E","en":"Area Boss","ru":"Босс области"}
 {"id":"static:E5359E65","en":"Journey Complete","ru":"Путешествие завершено"}
-{"id":"static:E5452BF7","en":"Hunt\\xB7Great Stingtail Eagle","ru":"Охота\\xB7Большой орёл-шипохвост"}
+{"id":"static:E5452BF7","en":"Hunt · Spitehorn","ru":"Охота · Спайтхорн"}
 {"id":"static:E5586CEA","en":"Everything has been exchanged.","ru":"Всё обменяно."}
 {"id":"static:E5739F0A","en":"Add Chat Contact","ru":"Добавить собеседника"}
 {"id":"static:E5857BDA","en":"BATTLE     CLEAR","ru":"BATTLE     CLEAR"}
@@ -3209,7 +3209,7 @@
 {"id":"static:E7E35CF1","en":"MI_Unbuilt","ru":"МИ_Не построено"}
 {"id":"static:E7F8CBD8","en":"tab","ru":"вкладка"}
 {"id":"static:E83A256E","en":"Confirm","ru":"Подтвердить"}
-{"id":"static:E868DA28","en":"- COMPLETED -'","ru":"- ЗАВЕРШЕНО -'"}
+{"id":"static:E868DA28","en":"- COMPLETED -","ru":"- ЗАВЕРШЕНО -"}
 {"id":"static:E868F29A","en":"77mm","ru":"77мм"}
 {"id":"static:E869E776","en":"Stop Tracking","ru":"Не отслеживать"}
 {"id":"static:E8704720","en":"Arrival Date","ru":"Дата прибытия"}
@@ -3325,7 +3325,7 @@
 {"id":"static:F0409ECF","en":"Not Selected","ru":"Не выбрано"}
 {"id":"static:F047EF69","en":"<color=green>12+1</color>/12","ru":"<color=green>12+1</color>/12"}
 {"id":"static:F0523BF3","en":"Boss","ru":"Босс"}
-{"id":"static:F0591C80","en":"THE CHAPTER '","ru":"ГЛАВА '"}
+{"id":"static:F0591C80","en":"THE CHAPTER","ru":"ГЛАВА"}
 {"id":"static:F0705F3D","en":"Time Required","ru":"Необходимое время"}
 {"id":"static:F08AFD1F","en":"Selected","ru":"Выбрано"}
 {"id":"static:F094E416","en":"This Season's Buffs","ru":"Усиления этого сезона"}
@@ -3355,7 +3355,7 @@
 {"id":"static:F23C5F60","en":"MORE","ru":"ЕЩЁ"}
 {"id":"static:F2535079","en":"Restores 100 HP to all team members.","ru":"Восстанавливает 100 HP всем членам команды."}
 {"id":"static:F259FC6A","en":"~Construction~","ru":"~Строительство~"}
-{"id":"static:F260AFC4","en":"Craft 5 Radiant Flame Cores","ru":"Создать «Пламенное ядро сияния» ×5"}
+{"id":"static:F260AFC4","en":"Craft 5 Radiant Flame Cores · Courage","ru":"Создать «Пламенное ядро сияния · Храбрость» ×5"}
 {"id":"static:F26225BD","en":"Details","ru":"Подробности"}
 {"id":"static:F275BF1C","en":"Buff activated","ru":"Усиление активировано"}
 {"id":"static:F27AB93D","en":"Consume [Key x1] to open the Treasure Chest?","ru":"Потратить [Ключ ×1], чтобы открыть сундук с сокровищами?"}
@@ -3429,7 +3429,7 @@
 {"id":"static:F6C2363E","en":"Skip?","ru":"Пропустить?"}
 {"id":"static:F6EBF8F5","en":"Active","ru":"Активно"}
 {"id":"static:F6EDFE55","en":"Skill Details","ru":"Подробности навыка"}
-{"id":"static:F6F2572C","en":"'UP\n\n\n'","ru":"'ПОВЫШ\n\n\n'"}
+{"id":"static:F6F2572C","en":"UP\\n\\n\\n","ru":"ПОВЫШ\\n\\n\\n"}
 {"id":"static:F6F9D7A8","en":"<color=#f45757>20</color>/10","ru":"<color=#f45757>20</color>/10"}
 {"id":"static:F737DC80","en":"Every Monday, Wednesday, and Friday, this becomes 2x","ru":"Каждый понедельник, среду и пятницу — ×2"}
 {"id":"static:F74F1E0B","en":"Obtained Items List","ru":"Список полученных предметов"}
